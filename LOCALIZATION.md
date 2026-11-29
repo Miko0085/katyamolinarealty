@@ -8,3 +8,7 @@ Initial translated content scope: index.html, real-estate.html, yachting.html, a
 Other pages retain English main content with a localized notice, including property search/detail, individual development detail pages, articles and video detail pages. Shared header/footer are localized where the shared script is used. Brand/project names, contact details, and addresses remain as supplied. Legal translations are draft translations, not approved MLS language.
 
 Spanish uses neutral Latin American usage; no independent native-speaker review yet. English source is preserved, except the homepage CTA grammar fix. This is a prototype, not a production localization or SEO solution. Keep existing noindex and demo forms.
+
+## Second rollout
+
+Translated article bodies, video detail page interface and all three sample yacht detail pages into Spanish and Russian. No video audio or transcripts were generated. Pages: journal-miami-buyers-guide.html, journal-branded-residences-guide.html, journal-yacht-acquisition-guide.html, journal-investment-checklist.html, journal-miami-video-library.html, video-brickell.html, video-investment.html, video-market.html, video-miami-reference.html, video-waterfront.html, video-yachting.html, yacht-details.html, yacht-flybridge.html, yacht-sport.html. Language selector placed before the contact CTA on desktop and before the mobile menu. Remaining property and individual development pages still display the explicit English-content notice. Browser acceptance and native Spanish review remain pending.

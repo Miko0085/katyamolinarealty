@@ -1665,11 +1665,283 @@ const translations = {
   "Zoom out": [
     "Alejar",
     "Уменьшить"
+  ],
+  "Article · Real Estate · DEMO": [
+    "Artículo · Bienes raíces · DEMO",
+    "Статья · Недвижимость · ДЕМО"
+  ],
+  "Article · New Developments · DEMO": [
+    "Artículo · Nuevos proyectos · DEMO",
+    "Статья · Новостройки · ДЕМО"
+  ],
+  "Article · Yachting · DEMO": [
+    "Artículo · Yates · DEMO",
+    "Статья · Яхты · ДЕМО"
+  ],
+  "Article · Investments · DEMO": [
+    "Artículo · Inversiones · DEMO",
+    "Статья · Инвестиции · ДЕМО"
+  ],
+  "Video · Real Estate · DEMO": [
+    "Video · Bienes raíces · DEMO",
+    "Видео · Недвижимость · ДЕМО"
+  ],
+  "Start by defining the way you want to live: proximity to work, the waterfront, schools, and everyday amenities. Compare neighborhoods in person where possible.": [
+    "Empiece por definir cómo quiere vivir: la cercanía al trabajo, al agua, a las escuelas y a los servicios cotidianos. Siempre que sea posible, visite y compare los distintos vecindarios.",
+    "Начните с определения желаемого образа жизни: близость к работе, воде, школам и повседневной инфраструктуре. По возможности посетите и сравните районы лично."
+  ],
+  "Before making an offer, discuss financing, ownership costs, insurance and association requirements with qualified local professionals. Ask your advisor to explain the transaction process and the documents you will need.": [
+    "Antes de presentar una oferta, consulte con profesionales locales calificados sobre financiamiento, costos de propiedad, seguros y requisitos de la asociación. Pida a su asesor que le explique el proceso de compraventa y los documentos necesarios.",
+    "Перед тем как сделать предложение, обсудите финансирование, расходы на содержание, страхование и требования ассоциации собственников с квалифицированными местными специалистами. Попросите консультанта объяснить порядок сделки и необходимые документы."
+  ],
+  "Prototype content — editorial approval required before publication.": [
+    "Contenido del prototipo: requiere aprobación editorial antes de publicarse.",
+    "Материал прототипа — перед публикацией требуется редакционное согласование."
+  ],
+  "Discuss with our team": [
+    "Converse con nuestro equipo",
+    "Обсудить с нашей командой"
+  ],
+  "Related stories": [
+    "Historias relacionadas",
+    "Похожие материалы"
+  ],
+  "All stories": [
+    "Todas las historias",
+    "Все материалы"
+  ],
+  "Look beyond the brand name. Compare the floor plans, building services, developer track record and ongoing ownership costs.": [
+    "Mire más allá de la marca. Compare los planos, los servicios del edificio, la trayectoria del desarrollador y los gastos recurrentes de propiedad.",
+    "Не ограничивайтесь названием бренда. Сравните планировки, сервис здания, опыт девелопера и регулярные расходы на содержание недвижимости."
+  ],
+  "Ask for current availability, deposit terms, completion estimates and the applicable disclosures directly from the project representatives.": [
+    "Solicite directamente a los representantes del proyecto información actualizada sobre disponibilidad, condiciones de depósito, plazos estimados de entrega y avisos legales aplicables.",
+    "Запросите у представителей проекта актуальную доступность, условия внесения депозита, предполагаемые сроки завершения и необходимые юридические раскрытия."
+  ],
+  "Consider intended cruising areas, guest capacity, maintenance requirements and the support network before narrowing your selection.": [
+    "Antes de reducir sus opciones, considere las zonas de navegación previstas, la capacidad de invitados, las necesidades de mantenimiento y la red de asistencia.",
+    "Перед окончательным выбором оцените районы плавания, вместимость, требования к обслуживанию и доступность сервисной поддержки."
+  ],
+  "Arrange an independent survey and discuss operating costs, berthing and insurance with qualified specialists.": [
+    "Organice una inspección náutica independiente y consulte con especialistas calificados sobre costos operativos, amarre y seguros.",
+    "Организуйте независимый технический осмотр яхты и обсудите эксплуатационные расходы, стоянку и страхование с квалифицированными специалистами."
+  ],
+  "Define your objectives and risk tolerance before comparing opportunities. Consider your holding period, financing and potential operating costs.": [
+    "Defina sus objetivos y tolerancia al riesgo antes de comparar oportunidades. Considere el plazo de tenencia, el financiamiento y los posibles costos operativos.",
+    "Определите цели и допустимый риск, прежде чем сравнивать предложения. Учитывайте срок владения, финансирование и возможные эксплуатационные расходы."
+  ],
+  "Request independent legal, tax and financial advice before committing capital.": [
+    "Solicite asesoría legal, fiscal y financiera independiente antes de comprometer capital.",
+    "Перед вложением капитала получите независимые юридические, налоговые и финансовые консультации."
+  ],
+  "▶ Load external YouTube video": [
+    "▶ Cargar video externo de YouTube",
+    "▶ Загрузить стороннее видео YouTube"
+  ],
+  "Third-party content · David Siddons Group.": [
+    "Contenido de terceros · David Siddons Group.",
+    "Сторонний материал · David Siddons Group."
+  ],
+  "Watch on YouTube": [
+    "Ver en YouTube",
+    "Смотреть на YouTube"
+  ],
+  "This is a third-party video reference from David Siddons Group, included solely to demonstrate the video player. It is not a Molina Group or Katya Molina publication.": [
+    "Este video de terceros, de David Siddons Group, se incluye únicamente para demostrar el reproductor. No es una publicación de Molina Group ni de Katya Molina.",
+    "Это стороннее видео David Siddons Group, добавленное исключительно для демонстрации проигрывателя. Оно не является публикацией Molina Group или Кати Молиной."
+  ],
+  "New Developments · editorial placeholder": [
+    "Nuevos proyectos · Contenido editorial provisional",
+    "Новостройки · Демонстрационный материал"
+  ],
+  "Investments · editorial placeholder": [
+    "Inversiones · Contenido editorial provisional",
+    "Инвестиции · Демонстрационный материал"
+  ],
+  "Market Insights · editorial placeholder": [
+    "Análisis del mercado · Contenido editorial provisional",
+    "Обзоры рынка · Демонстрационный материал"
+  ],
+  "Property Tours · editorial placeholder": [
+    "Recorridos de propiedades · Contenido editorial provisional",
+    "Обзоры объектов · Демонстрационный материал"
+  ],
+  "Yachting · editorial placeholder": [
+    "Yates · Contenido editorial provisional",
+    "Яхты · Демонстрационный материал"
+  ],
+  "Real Estate · external reference": [
+    "Bienes raíces · Referencia externa",
+    "Недвижимость · Сторонний материал"
+  ],
+  "Illustrative editorial concept; not a published video.": [
+    "Concepto editorial ilustrativo; no es un video publicado.",
+    "Иллюстративная концепция, не опубликованное видео."
+  ],
+  "Copy page link": [
+    "Copiar enlace de la página",
+    "Копировать ссылку"
+  ],
+  "Editorial preview · no video attached": [
+    "Vista previa editorial · Sin video adjunto",
+    "Предварительный материал · Видео не добавлено"
+  ],
+  "No media connected.": [
+    "No hay contenido multimedia conectado.",
+    "Медиаматериал не подключён."
+  ],
+  "Video chapters": [
+    "Capítulos del video",
+    "Главы видео"
+  ],
+  "Sample chapter layout only.": [
+    "Solo un ejemplo de estructura de capítulos.",
+    "Только пример структуры глав."
+  ],
+  "Introduction": [
+    "Introducción",
+    "Введение"
+  ],
+  "Topic overview": [
+    "Resumen del tema",
+    "Обзор темы"
+  ],
+  "Closing notes": [
+    "Comentarios finales",
+    "Заключение"
+  ],
+  "About this video": [
+    "Acerca de este video",
+    "Об этом видео"
+  ],
+  "Editorial preview for the MOLINA video library. Original descriptions and transcripts will be imported or reviewed before publication.": [
+    "Vista previa editorial de la videoteca de MOLINA. Las descripciones y transcripciones originales se importarán o revisarán antes de la publicación.",
+    "Предварительный материал видеотеки MOLINA. Оригинальные описания и расшифровки будут импортированы или проверены до публикации."
+  ],
+  "Read transcript": [
+    "Leer transcripción",
+    "Читать расшифровку"
+  ],
+  "No verified transcript available. These are sample navigation cues, not spoken words.": [
+    "No hay una transcripción verificada. Estas son referencias de navegación de muestra, no palabras pronunciadas.",
+    "Проверенная расшифровка отсутствует. Это демонстрационные навигационные отметки, а не произнесённые слова."
+  ],
+  "Explore related content": [
+    "Explorar contenido relacionado",
+    "Похожие материалы"
+  ],
+  "Suggested editorial links; not verified subjects of the video.": [
+    "Enlaces editoriales sugeridos; no son temas verificados del video.",
+    "Рекомендуемые ссылки, а не подтверждённые темы видео."
+  ],
+  "Explore related development": [
+    "Explorar proyecto relacionado",
+    "Посмотреть связанный проект"
+  ],
+  "Explore related demo property": [
+    "Explorar propiedad de muestra relacionada",
+    "Посмотреть связанный демо-объект"
+  ],
+  "Related videos": [
+    "Videos relacionados",
+    "Похожие видео"
+  ],
+  "Third-party reference from David Siddons Group; not a Katya Molina publication.": [
+    "Referencia de terceros de David Siddons Group; no es una publicación de Katya Molina.",
+    "Сторонний материал David Siddons Group, не публикация Кати Молиной."
+  ],
+  "▶ Load YouTube video": [
+    "▶ Cargar video de YouTube",
+    "▶ Загрузить видео YouTube"
+  ],
+  "Open on YouTube": [
+    "Abrir en YouTube",
+    "Открыть на YouTube"
+  ],
+  "Technical seek markers, not verified chapters.": [
+    "Marcadores técnicos de reproducción, no capítulos verificados.",
+    "Технические отметки перемотки, не подтверждённые главы."
+  ],
+  "Start": [
+    "Inicio",
+    "Начало"
+  ],
+  "Seek test A": [
+    "Prueba de reproducción A",
+    "Тест перемотки A"
+  ],
+  "Seek test B": [
+    "Prueba de reproducción B",
+    "Тест перемотки B"
+  ],
+  "← Back to yachts": [
+    "← Volver a yates",
+    "← Вернуться к яхтам"
+  ],
+  "Fictional concept · Not actual yacht inventory": [
+    "Concepto ficticio · No es inventario real de yates",
+    "Вымышленная концепция · Не реальный каталог яхт"
+  ],
+  "Price on request": [
+    "Precio a consultar",
+    "Цена по запросу"
+  ],
+  "85 ft": [
+    "85 pies",
+    "85 футов"
+  ],
+  "72 ft": [
+    "72 pies",
+    "72 фута"
+  ],
+  "58 ft": [
+    "58 pies",
+    "58 футов"
+  ],
+  "Length": [
+    "Eslora",
+    "Длина"
+  ],
+  "Cabins": [
+    "Camarotes",
+    "Каюты"
+  ],
+  "Sample yacht profile for private brokerage consultations. Dimensions and specifications are fictional.": [
+    "Ficha de muestra de un yate para consultas privadas de intermediación. Las dimensiones y especificaciones son ficticias.",
+    "Демонстрационная карточка яхты для частных брокерских консультаций. Размеры и характеристики вымышлены."
+  ],
+  "Tell us what you are interested in": [
+    "Cuéntenos qué le interesa",
+    "Расскажите, что вас интересует"
+  ],
+  "Link copied": [
+    "Enlace copiado",
+    "Ссылка скопирована"
+  ],
+  "Link copied!": [
+    "¡Enlace copiado!",
+    "Ссылка скопирована!"
+  ],
+  "Copied!": [
+    "¡Copiado!",
+    "Скопировано!"
+  ],
+  "Copy link": [
+    "Copiar enlace",
+    "Копировать ссылку"
+  ],
+  "Video Library": [
+    "Videos de YouTube",
+    "Видео на YouTube"
+  ],
+  "Insights & Media": [
+    "Blog",
+    "Блог"
   ]
 };
 const supported = new Set(['en','es','ru']);
 const locales = {en:'en-US',es:'es-419',ru:'ru'};
-const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html"]);
+const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yacht-flybridge.html","yacht-sport.html"]);
 const page = location.pathname.split('/').pop() || 'index.html';
 const params = new URLSearchParams(location.search);
 let remembered;
@@ -1763,7 +2035,7 @@ for(const [code,label] of [['en','English (US)'],['es','Español'],['ru','Рус
 }
 control.append(summary,menu);
 const toggle=header.querySelector('.menu');
-header.insertBefore(control,toggle||null);
+header.insertBefore(control,header.querySelector(':scope > .btn')||toggle||null);
 document.addEventListener('click',event=>{if(!control.contains(event.target))control.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&control.open){control.open=false;summary.focus();}});
 control.addEventListener('toggle',()=>{if(control.open){document.querySelectorAll('#nav .drop-toggle[aria-expanded="true"]').forEach(b=>{const p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=true;b.setAttribute('aria-expanded','false');});}});
