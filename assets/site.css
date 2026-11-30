@@ -156,3 +156,43 @@ body.has-photo-hero main>.mol-breadcrumb{margin-top:0;margin-bottom:24px}
 @media(min-width:1101px){.site-header header{gap:12px}.site-header header nav{gap:6px 10px}.site-header header>.btn{gap:12px;padding-inline:16px}.site-header #nav .hub-disclosure{min-width:13px;width:13px}}
 @media(max-width:1100px){.site-header .mol-language{margin-left:auto}.site-header header{gap:10px}.site-header .menu{flex:0 0 auto}.site-header header>a:first-child{flex:0 1 auto;min-width:0}}
 @media(max-width:420px){.site-header header img{width:clamp(98px,28vw,125px)}.site-header .mol-language summary{min-width:52px;padding-inline:7px}.site-header .menu{white-space:nowrap}}
+
+/* MOLINA design system — rounded UI surfaces, shared across all locales. */
+:root{--mol-radius:30px}
+/* Interactive controls and outlined icon containers. */
+.btn,.menu,.filters select,.filters input,form input:not([type=checkbox]):not([type=radio]):not([type=range]),form select,form textarea,
+.idx-shell input,.idx-shell select,.idx-shell button,.detail-v5 button,.detail-v5 input,.detail-v5 textarea,
+.idx-filterbar summary,.journal-tools button,.journal-tools select,.journal-tools input,.video-load,
+.site-header header>.btn,.site-header #nav .hub-disclosure,.site-header .mol-language summary,
+.footer-social a,.footer-social span,.hub-links a{
+  border-radius:var(--mol-radius);
+}
+.idx-shell .idx-fav,.idx-shell .map-pin{border-radius:var(--mol-radius)!important}
+/* Cards, framed images, and inset sections. */
+.card,.card-link,.panel,.filters,.quick-inquiry,.agent-strip,.cta,.future-card,.project-entry,.project-placeholder,
+.idx-shell,.idx-card,.idx-pop,.map-preview,.map-label,.idx-photo span,.fact,.detail-agent,.detail-notice,
+.similar-card,.journal-card,.journal-social,.journal-vertical,.journal-video,.journal-play,.mol-language-notice,
+.dev-intro,.dev-cover,.dev-facts,.dev-amenity-grid>article,.dev-gallery-grid a,
+.founder>img:not(.graphic),.detail-grid>img,.detail-gallery>img,.project-sample-gallery img,.journal-article-image,.dev-editorial>img,
+.agent-strip img,.detail-agent img,.detail-thumbs button{
+  border-radius:var(--mol-radius);
+}
+/* Clip only media/card boundaries, not form panels or menus with popovers. */
+.card,.idx-card,.similar-card,.journal-card,.journal-vertical,.journal-video,.detail-thumbs button,.dev-cover,.dev-facts,.dev-gallery-grid a{
+  overflow:hidden;
+}
+.dev-intro{overflow:hidden}
+.idx-map{border-radius:var(--mol-radius)}
+/* Preserve working dropdown scroll and positioning. */
+.site-header .dropdown,.site-header .project-dropdown,.site-header .mol-language-options{
+  border-radius:var(--mol-radius);
+  padding:12px;
+}
+.site-header .dropdown a,.site-header .mol-language-options button{
+  border-radius:var(--mol-radius);
+}
+/* Separate pill controls rather than leaving a square joined edge. */
+.quick-row{gap:8px}
+@media(max-width:1100px){.site-header header nav.open{border-radius:var(--mol-radius)}}
+/* Keep edge-to-edge photographic heroes, fixed header and full-width brand bands square.
+   Do not round SVG artwork, logos, map graphics, or unframed inline links. */
