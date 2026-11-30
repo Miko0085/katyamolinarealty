@@ -1939,6 +1939,7 @@ const translations = {
     "Блог"
   ]
 };
+translations.Overview = ['Descripción general','Обзор'];
 const supported = new Set(['en','es','ru']);
 const locales = {en:'en-US',es:'es-419',ru:'ru'};
 const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yacht-flybridge.html","yacht-sport.html"]);
@@ -2021,7 +2022,7 @@ if(lang!=='en'){
 }
 if(!header)return;
 const control=document.createElement('details');control.className='mol-language';control.dataset.noTranslation='';
-const summary=document.createElement('summary');summary.textContent=lang.toUpperCase()+' ▾';
+const summary=document.createElement('summary');summary.textContent=lang.toUpperCase();
 summary.setAttribute('aria-label',{en:'Choose language',es:'Elegir idioma',ru:'Выбрать язык'}[lang]);
 const menu=document.createElement('div');menu.className='mol-language-options';
 for(const [code,label] of [['en','English (US)'],['es','Español'],['ru','Русский']]){
@@ -2038,5 +2039,5 @@ const toggle=header.querySelector('.menu');
 header.insertBefore(control,header.querySelector(':scope > .btn')||toggle||null);
 document.addEventListener('click',event=>{if(!control.contains(event.target))control.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&control.open){control.open=false;summary.focus();}});
-control.addEventListener('toggle',()=>{if(control.open){document.querySelectorAll('#nav .drop-toggle[aria-expanded="true"]').forEach(b=>{const p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=true;b.setAttribute('aria-expanded','false');});}});
+control.addEventListener('toggle',()=>{if(control.open&&typeof closeDrops==='function')closeDrops();});
 })();
