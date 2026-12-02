@@ -1,5 +1,5 @@
 /* MOLINA campaign preview — shared by both layouts; scoped to avoid site regressions. */
-body.campaign{--header-height:96px;background:var(--paper);padding-top:var(--header-height)}
+body.campaign{background:var(--paper);padding-top:0}
 .campaign .campaign-header{position:fixed;inset:0 0 auto;z-index:1000;background:var(--violet);color:white}
 .campaign .campaign-header header{min-height:var(--header-height);gap:24px;flex-wrap:nowrap}
 .campaign .campaign-header img{width:175px}
@@ -85,7 +85,7 @@ body.campaign{--header-height:96px;background:var(--paper);padding-top:var(--hea
 .campaign.editorial .gallery-grid a{min-height:0}
 .campaign.editorial .gallery-grid a:first-child img{min-height:440px}
 @media(max-width:900px){
- body.campaign{--header-height:80px}
+ 
  .campaign .campaign-header .campaign-nav{display:none}
  .campaign .campaign-header img{width:140px}
  .campaign .hero-layout,.campaign .campaign-split,.campaign.editorial .editorial-lead .campaign-split{grid-template-columns:1fr}
@@ -100,7 +100,7 @@ body.campaign{--header-height:96px;background:var(--paper);padding-top:var(--hea
  .campaign .campaign-footer .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
- body.campaign{--header-height:72px}
+ 
  .campaign .campaign-header header{gap:12px}
  .campaign .campaign-header img{width:115px}
  .campaign .campaign-header .btn{font-size:11px;padding:10px 14px;min-height:44px;gap:0}
