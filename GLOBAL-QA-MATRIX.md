@@ -1,0 +1,11 @@
+# Global QA matrix — autonomous pass
+
+- QA-001/002: yacht menu and shared layout: rerun on full checkout.
+- QA-003: all 14 Property Details checked; 13 additional map buttons removed; embedded maps retained.
+- QA-004: 54 ES/RU UI dictionary entries added. QA-005: full content translation and native review pending.
+- QA-006: Aviation hidden in global header/footer templates and home cards; routes retained noindex, no design changes.
+- QA-007: local link/asset/anchor, duplicate ID, H1, alt, JS syntax, noindex audit; dynamic anchors are explicitly excluded from static anchor check and require runtime tests. External links counted, not availability-tested.
+- QA-008/009: Chromium viewport, JS errors, filters, compact demo forms, language regression suite; results are separate Actions artifact, not assumed PASS.
+- QA-010: 19 development routes still need TPL-05 content rollout. No unsupported media, floor plans, developer facts or pricing may be fabricated.
+- QA-011: current scope documented. QA-012: production SEO deferred until canonical domain and index authorization.
+- Launch gates: image/font permissions, verified commercial data, privacy, MLS/IDX, WordPress sync, production delivery. No production changes.

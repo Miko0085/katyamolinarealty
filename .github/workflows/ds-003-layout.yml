@@ -29,6 +29,7 @@ jobs:
           cat /tmp/layout-result.json
           node scripts/sync-global-layout.mjs --check
           node scripts/check-yacht-routes.mjs
+          node scripts/global-static-qa.mjs
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           import {execFileSync} from 'node:child_process';
@@ -44,7 +45,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '*.html' artifacts/qa/ds-003-full.json
+          git add -- '*.html' artifacts/qa/ds-003-full.json artifacts/qa/global-static.json
           git diff --cached --quiet && exit 0
           git commit -m "DS-003 materialize static layout across all root HTML routes"
           git push origin HEAD:main
