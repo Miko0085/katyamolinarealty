@@ -21,3 +21,14 @@ html body .rent-catalog .idx-cards>p { grid-column:1/-1; }
 @media(max-width:1100px){html body .rent-catalog .idx-cards{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:760px){html body .rent-catalog .idx-cards{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:520px){html body .rent-catalog .idx-cards{grid-template-columns:minmax(0,1fr);}html body .rent-catalog .idx-controls .idx-row:first-child input[type=search]{flex:1 0 100%;width:100%;}}
+
+/* Owner correction: grid default; List is split cards + map; Map is map-only. */
+html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only){display:grid;grid-template-columns:minmax(320px,40%) minmax(0,1fr);gap:var(--molina-grid-gap);align-items:start}
+html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only) .idx-cards{grid-template-columns:minmax(0,1fr)}
+html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only) .idx-card>a{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr)}
+html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only) .idx-photo{aspect-ratio:auto;min-height:150px}
+html body .rent-catalog .idx-layout.map-only .idx-cards{display:none}
+html body .rent-catalog .idx-layout.cards-only .idx-map{display:none}
+html body .rent-catalog .idx-map{min-height:580px}
+html body .rent-catalog .rent-views button{min-height:44px}
+@media(max-width:900px){html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only){grid-template-columns:minmax(0,1fr)}html body .rent-catalog .idx-map{min-height:420px}}
