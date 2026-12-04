@@ -3,3 +3,5 @@ Blog hub contains the same four draft articles and six video records as the resp
 
 ## TPL-01 WordPress reference revision
 Video detail only: violet H1, compact metadata and outlined Copy page link; 2:1 player/chapter columns when verified chapters exist, full-width player otherwise; left-aligned description at 50% width, horizontal section dividers, compact related video cards (category/title/verified date and duration when available, otherwise explicit preview status), existing Luxury Portrait at bottom. Original YouTube thumbnail for the external reference; demo placeholders retained. No transcripts. Articles and catalogs unchanged in this revision. Browser QA pending.
+
+Owner correction: remove Explore related content, speculative project/property links and inline Request consultation CTA from all video detail pages. Keep Description, Related Videos and the shared Luxury Portrait form.
