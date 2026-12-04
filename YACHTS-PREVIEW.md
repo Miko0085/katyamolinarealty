@@ -1,0 +1,2 @@
+# Yacht page proposals
+Six isolated noindex preview routes. Production navigation and existing pages unchanged. Fictional listing; no real inventory, verified pricing or partner logos. Filter layout not functional. Gallery uses one concept image; shared slider deferred until multiple actual images. Browser QA pending. Preview lead script is a temporary scoped copy of global lead logic for approval, not final architecture.
