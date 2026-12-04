@@ -12,3 +12,6 @@
 
 ## FILTER-001
 Owner correction: all catalog filter fields and actions stack full-width at <=760px; desktop Search is a horizontal capsule, aligned at control bottom, not stretched to label height. Shared CSS covers form.filters, idx-controls, journal-tools and mobile filter popovers; Grid/List/Map remain view controls. Added 27 browser geometry checks across nine routes at 390/760/1440px. Visual acceptance pending.
+
+## Browser CI remediation
+Both prior runs failed before any test executed: ubuntu-latest resolved to Ubuntu 26.04, unsupported by Playwright 1.51.1. Pin Ubuntu 24.04; run all 94 scenarios separately on Chromium and WebKit (188 executions), with independent artifacts and failure traces. Runtime results pending. WebKit desktop runner is not a physical iPhone test.
