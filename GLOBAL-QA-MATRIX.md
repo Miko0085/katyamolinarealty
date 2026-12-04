@@ -15,3 +15,6 @@ Owner correction: all catalog filter fields and actions stack full-width at <=76
 
 ## Browser CI remediation
 Both prior runs failed before any test executed: ubuntu-latest resolved to Ubuntu 26.04, unsupported by Playwright 1.51.1. Pin Ubuntu 24.04; run all 94 scenarios separately on Chromium and WebKit (188 executions), with independent artifacts and failure traces. Runtime results pending. WebKit desktop runner is not a physical iPhone test.
+
+## Verified browser checkpoint
+Run 47419007722: Chromium 94/94 PASS; WebKit 94/94 PASS. Both completed; no failures reported. Includes FILTER-001. Static audit at earlier baseline: 239 routes, 19,887 local references, zero missing files/anchors/duplicate IDs/noindex/map/menu issues; three missing source H1. Contact hero now materialized in HTML using identical existing runtime markup; legacy demo development H2 titles promoted to H1. Added five regression cases per browser for source/rendered H1 and mobile/desktop navigation. New run pending. Physical iPhone and editorial visual acceptance still outstanding.

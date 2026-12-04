@@ -7,6 +7,9 @@ on:
       - 'assets/site.css'
       - 'assets/molina-design-system.css'
       - 'tests/global-qa.spec.mjs'
+      - '*.html'
+      - 'assets/*.js'
+      - 'assets/*.css'
   workflow_dispatch:
 permissions:
   contents: read
