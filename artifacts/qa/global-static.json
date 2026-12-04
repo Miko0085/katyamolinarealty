@@ -1,0 +1,94 @@
+{
+  "routes": 239,
+  "redirects": 22,
+  "contentPages": 217,
+  "localReferences": 19887,
+  "missingFiles": [],
+  "missingAnchors": [],
+  "duplicateIds": [],
+  "headingIssues": [
+    {
+      "page": "contact.html",
+      "h1": 0
+    },
+    {
+      "page": "development-details.html",
+      "h1": 0
+    },
+    {
+      "page": "development-urban.html",
+      "h1": 0
+    }
+  ],
+  "missingNoindex": [],
+  "missingAlt": [],
+  "externalReferences": 2465,
+  "scriptSyntax": [
+    {
+      "file": "campaign-landing.js",
+      "status": "PASS"
+    },
+    {
+      "file": "catalog.js",
+      "status": "PASS"
+    },
+    {
+      "file": "development-card-images.js",
+      "status": "PASS"
+    },
+    {
+      "file": "expert-editorial.js",
+      "status": "PASS"
+    },
+    {
+      "file": "i18n.js",
+      "status": "PASS"
+    },
+    {
+      "file": "lead-forms.js",
+      "status": "PASS"
+    },
+    {
+      "file": "listings.js",
+      "status": "PASS"
+    },
+    {
+      "file": "project-gallery.js",
+      "status": "PASS"
+    },
+    {
+      "file": "property-information.js",
+      "status": "PASS"
+    },
+    {
+      "file": "site.js",
+      "status": "PASS"
+    },
+    {
+      "file": "video.js",
+      "status": "PASS"
+    },
+    {
+      "file": "yacht-catalog.js",
+      "status": "PASS"
+    },
+    {
+      "file": "yacht-commercial-preview.js",
+      "status": "PASS"
+    },
+    {
+      "file": "yacht-commercial.js",
+      "status": "PASS"
+    },
+    {
+      "file": "yacht-preview-catalog.js",
+      "status": "PASS"
+    },
+    {
+      "file": "yacht-preview-lead.js",
+      "status": "PASS"
+    }
+  ],
+  "mapIssues": [],
+  "navigationIssues": []
+}

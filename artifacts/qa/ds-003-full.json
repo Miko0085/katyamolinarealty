@@ -1,7 +1,7 @@
 {
   "mode": "write",
   "pages": 239,
-  "changes": 212,
+  "changes": 217,
   "variants": {
     "footer": 211,
     "footer-agent": 3,
@@ -222,9 +222,14 @@
     "video-would-you-live-in-this-24-million-mansion.html",
     "video-would-you-pay-5-million-for-this-beach-condo-armani-casa-residences-in-pompano-beach.html",
     "video-your-smartest-investment-right-now-continuum-club-residences-north-bay-village.html",
-    "videos.html"
+    "videos.html",
+    "yacht-charter-details.html",
+    "yacht-charter.html",
+    "yacht-details.html",
+    "yachting.html",
+    "yachts-for-sale.html"
   ],
-  "baseline": "66d688a3f26faff951ff82bde819fe426acb8e66",
+  "baseline": "ee5649f1387ccc1fe08aa690ec85d7bd75e4d71c",
   "allRoutesProcessed": true,
   "sourceContentPreservation": "PASS",
   "idempotency": "PASS",
