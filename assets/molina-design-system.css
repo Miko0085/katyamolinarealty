@@ -302,3 +302,32 @@ html body.has-photo-hero .photo-hero > .hero-copy {
   text-align: center;
 }
 html body.has-photo-hero .photo-hero :is(h1,p) { text-wrap: balance; }
+
+/* Owner correction: a single vertical rhythm after direct page breadcrumbs. */
+:root{--mol-breadcrumb-gap:32px;--mol-breadcrumb-inset:24px;--mol-breadcrumb-rule-gap:12px}
+html body main > .mol-breadcrumb{margin-block:0 var(--mol-breadcrumb-gap);padding-block:0 var(--mol-breadcrumb-rule-gap);font-size:var(--mol-body-s-size);line-height:1.6}
+html body.has-photo-hero main > .photo-hero:has(+ .mol-breadcrumb){margin-bottom:var(--mol-breadcrumb-inset)}
+html body main > .mol-breadcrumb + :is(section,article,header,div){margin-top:0;padding-top:0}
+html body main > .mol-breadcrumb + :is(section,article,header,div) > :is(.intro,.media-detail-head,.idx-top,.dev-page,.detail-v5){margin-top:0;padding-top:0}
+html body main > .mol-breadcrumb + section > .dev-page > .dev-intro{margin-top:0}
+html body main > .mol-breadcrumb + section > .intro > :first-child > :first-child,
+html body main > .mol-breadcrumb + section > .idx-top > h1,
+html body main > .mol-breadcrumb + section > h1,
+html body main > .mol-breadcrumb + section > h2,
+html body main > .mol-breadcrumb + header > :first-child,
+html body main > .mol-breadcrumb + article > header > :first-child{margin-top:0}
+html body main > .mol-breadcrumb + .mol-language-notice{margin-top:0}
+html body main > .mol-breadcrumb + .mol-language-notice + :is(section,article,header,div){margin-top:0;padding-top:0}
+html body main > .mol-breadcrumb + .mol-language-notice + :is(section,article,header,div) > :is(.intro,.media-detail-head,.idx-top,.dev-page,.detail-v5){margin-top:0;padding-top:0}
+@media(max-width:760px){:root{--mol-breadcrumb-gap:24px;--mol-breadcrumb-inset:20px}}
+/* Canonical heading roles win over legacy component-local typography.
+   Explicit compact card, advisor and utility roles remain distinct. */
+html body main :is(h1,.mol-type-h1):not(.mol-type-h2,.mol-type-h3,.mol-type-subhead,.mol-type-subhead2){
+ font-family:var(--mol-font-display)!important;font-size:var(--mol-h1-size)!important;font-weight:var(--mol-h1-weight)!important;line-height:var(--mol-h1-leading)!important;letter-spacing:var(--mol-h1-tracking)!important;text-transform:none!important
+}
+html body main :is(h2,.mol-type-h2):not(.mol-type-h1,.mol-type-h3,.mol-type-subhead,.mol-type-subhead2):not(:is(.agent-sidebar,.agent-about,.agent-details,.agent-directory-copy) h2){
+ font-family:var(--mol-font-sans)!important;font-size:var(--mol-h2-size)!important;font-weight:var(--mol-h2-weight)!important;line-height:var(--mol-h2-leading)!important;letter-spacing:var(--mol-h2-tracking)!important;text-transform:none!important
+}
+html body main :is(h3,.mol-type-h3):not(.mol-type-h1,.mol-type-h2,.mol-type-subhead,.mol-type-subhead2):not(:is(.card-copy,.journal-card,.listing-copy,.project-entry,.panel,.vcard,.similar-card,.idx-pop,.idx-info,.residence-card,.amenity-card,.project-links,.property-feature-grid,.property-advisor,.property-enquiry,.mol-lead-identity,.agent-directory-copy) h3){
+ font-family:var(--mol-font-sans)!important;font-size:var(--mol-h3-size)!important;font-weight:var(--mol-h3-weight)!important;line-height:var(--mol-h3-leading)!important;letter-spacing:var(--mol-h3-tracking)!important;text-transform:none!important
+}

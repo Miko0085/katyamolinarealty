@@ -50,3 +50,6 @@ Use Home as the reference for photo-cover heroes: centered overline, H1, subtitl
 - Full-bleed margins cancel the shared gutter only inside known gutter-bearing main wrappers.
 - Catalogue, article, video and UI role mappings share the same type tokens.
 - Source checks only: no rendered-browser or multilingual acceptance claimed. Property Details, Rent Search, full lead forms and yacht architecture are separate implementation steps.
+
+## Global breadcrumb and heading consistency — owner correction
+Direct page breadcrumb: 12px rule inset, 32px gap to first content block (24px on mobile). Photo hero to breadcrumb: 24px (20px mobile). Remove accumulated first-section top margin/padding, including nested intro/catalog/detail headers. Preserve later section spacing. Canonical main-content H1/H2/H3 use existing global tokens, with explicit card/advisor/utility exceptions. H2 in article/video prose and related sections now uses H2 instead of H3 unless explicitly assigned another role. CSS cascade guard is transitional; legacy declarations remain for rollback. Aviation routes still excluded per prior owner decision. Source-level review only; rendered geometry and font metrics require browser QA.
