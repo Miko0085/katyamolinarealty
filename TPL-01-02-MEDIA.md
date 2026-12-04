@@ -11,3 +11,6 @@ Owner correction: preserve WordPress 2:1 player/chapter composition even for dem
 Owner correction: remove the video detail category/status overline above H1; keep factual source disclosure in metadata/description. Force content header to normal block flow, left-align title, metadata and share control. Align chapter heading top with video frame, removing sidebar top padding. Global H1 role unchanged.
 
 Owner correction: remove the visible click-to-load explanation, external Open on YouTube link and successful Player ready message below the player. Preserve the click-to-load button, chapter controls and meaningful error feedback.
+
+## Real video import — 2026-12-04
+143 published records from supplied Dec 3 fixture, cross-checked against 143 thumbnail manifest entries. Static detail files retain fixture slugs except encoded emoji removed for safe file names, title, source description, original dates, duration, categories and valid original chapter markers; 4 related videos in same category. Catalog and Blog share all 143 videos; four existing draft articles remain. Thumbnail URLs use manifest-listed hqdefault renditions for preview; exact bytes have not been independently recovered or verified for the HTML repository. Noindex and demo-only inquiry handling preserved. No transcript or speculative links. Browser and playback verification pending.

@@ -36,18 +36,6 @@
     ]
   },
   {
-    "slug": "miami-video-library",
-    "title": "South Florida real estate — video format reference",
-    "category": "Real Estate",
-    "kind": "Video",
-    "img": 2,
-    "desc": "External video example showing how a local luxury team presents its expertise.",
-    "body": [
-      "This is a third-party video reference from David Siddons Group, included solely to demonstrate the video player. It is not a Molina Group or Katya Molina publication."
-    ],
-    "youtube": "aRHlTxYRSkc"
-  },
-  {
     "slug": "investment-checklist",
     "title": "Preparing your property investment brief",
     "category": "Investments",

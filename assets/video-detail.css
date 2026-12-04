@@ -37,3 +37,6 @@ html body main.video-detail > header.watch-head.media-detail-head .video-meta{di
 html body main.video-detail .watch-layout{align-items:start}
 html body main.video-detail .watch-chapters{align-self:start;padding:0;margin:0}
 html body main.video-detail .watch-chapters h2{margin:0 0 16px;padding:0;text-align:left}
+
+html body main.video-detail .video-description{white-space:pre-wrap;overflow-wrap:anywhere;width:50%;max-width:86ch;font-family:var(--mol-font-sans);font-size:var(--mol-body-m-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading)}
+@media(max-width:900px){html body main.video-detail .video-description{width:100%}}
