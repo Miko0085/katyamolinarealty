@@ -2,41 +2,41 @@
 html body .mol-lead-section{box-sizing:border-box;background:var(--paper);color:var(--ink);padding-block:clamp(40px,6vw,90px);scroll-margin-top:calc(var(--header-height,112px) + 20px)}
 html body .wrap>main>.mol-lead-section,html body main.wrap>.mol-lead-section{margin-inline:calc(-1 * var(--molina-gutter));padding-inline:var(--molina-gutter)}
 html body.campaign .mol-lead-section{padding-inline:var(--molina-gutter)}
-html body .mol-lead-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,80px);align-items:start;width:100%;margin:auto}
-html body .mol-lead-advisor{min-width:0;display:grid;justify-items:start;gap:14px}
+html body .mol-lead-inner{display:grid;grid-template-columns:var(--mol-columns-equal);gap:var(--mol-gap-lead);align-items:var(--mol-columns-align);width:100%;margin:auto}
+html body .mol-lead-advisor{min-width:0;display:grid;justify-items:start;gap:var(--mol-space-14)}
 html body .mol-lead-advisor h2{color:var(--ink);margin:0;max-width:23ch}
 html body .mol-lead-advisor p{margin:0;max-width:55ch}
-html body .mol-lead-portrait{display:block;width:min(280px,100%);aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:var(--mol-radius-media);margin-top:8px}
-html body .mol-lead-identity{display:grid;gap:5px;min-width:0}
+html body .mol-lead-portrait{display:block;width:min(280px,100%);aspect-ratio:var(--mol-aspect-portrait);object-fit:cover;object-position:center 25%;border-radius:var(--mol-radius-media);margin-top:var(--mol-space-8)}
+html body .mol-lead-identity{display:grid;gap:var(--mol-space-5);min-width:0}
 html body .mol-lead-identity h3{font-family:var(--mol-font-sans);font-size:var(--mol-subhead-size);font-weight:var(--mol-subhead-weight);line-height:var(--mol-subhead-leading);margin:0;color:var(--ink)}
 html body .mol-lead-license{font-size:var(--mol-body-s-size);color:var(--gray)}
-html body .mol-lead-contacts{display:grid;gap:5px;margin-top:12px;overflow-wrap:anywhere}
+html body .mol-lead-contacts{display:grid;gap:var(--mol-space-5);margin-top:var(--mol-space-12);overflow-wrap:anywhere}
 html body .mol-lead-contacts a{color:var(--ink);text-decoration:none}
 html body .mol-lead-contacts a:hover{text-decoration:underline}
-html body .mol-lead-form{min-width:0;width:100%;background:#fff;color:var(--ink);border:1px solid #dedede;border-radius:var(--mol-radius-modal);padding:clamp(20px,3vw,44px);display:grid;gap:18px;text-align:left;scroll-margin-top:calc(var(--header-height,112px) + 20px)}
+html body .mol-lead-form{min-width:0;width:100%;background:#fff;color:var(--ink);border:1px solid #dedede;border-radius:var(--mol-radius-modal);padding:clamp(20px,3vw,44px);display:grid;gap:var(--mol-space-18);text-align:left;scroll-margin-top:calc(var(--header-height,112px) + 20px)}
 html body .mol-lead-form h3{margin:0;color:var(--ink)}
-html body .mol-lead-fields{display:grid;gap:16px}
-html body .mol-lead-form label{display:grid;gap:7px;margin:0;color:var(--ink);font-family:var(--mol-font-sans);font-size:var(--mol-body-m-size);font-weight:var(--mol-ui-label-weight);line-height:var(--mol-body-leading)}
-html body .mol-lead-form :is(input:not([type=checkbox]),select,textarea){display:block;box-sizing:border-box;width:100%;min-width:0;min-height:48px;margin:0;padding:12px 14px;border:1px solid #ccc;border-radius:var(--mol-radius-input);background:white;color:var(--ink);font-family:var(--mol-font-sans);font-weight:var(--mol-ui-input-weight);font-size:16px;line-height:1.5}
+html body .mol-lead-fields{display:grid;gap:var(--mol-space-16)}
+html body .mol-lead-form label{display:grid;gap:var(--mol-space-7);margin:0;color:var(--ink);font-family:var(--mol-font-sans);font-size:var(--mol-body-m-size);font-weight:var(--mol-ui-label-weight);line-height:var(--mol-body-leading)}
+html body .mol-lead-form :is(input:not([type=checkbox]),select,textarea){display:block;box-sizing:border-box;width:100%;min-width:0;min-height:var(--mol-field-height);margin:0;padding:var(--mol-space-12) var(--mol-space-14);border:var(--mol-field-border);border-radius:var(--mol-radius-input);background:white;color:var(--ink);font-family:var(--mol-font-sans);font-weight:var(--mol-ui-input-weight);font-size:16px;line-height:1.5}
 html body .mol-lead-form textarea{min-height:100px;resize:vertical}
-html body .mol-lead-form .mol-lead-consent{display:flex;align-items:flex-start;gap:10px;font-size:var(--mol-body-s-size)}
+html body .mol-lead-form .mol-lead-consent{display:flex;align-items:flex-start;gap:var(--mol-space-10);font-size:var(--mol-body-s-size)}
 html body .mol-lead-form .mol-lead-consent input{width:18px;height:18px;min-height:0;flex:none;margin:1px 0 0;accent-color:var(--violet)}
-html body .mol-lead-form .mol-lead-submit{width:100%;min-height:48px;background:var(--violet);color:#fff;border:1px solid var(--violet);border-radius:var(--mol-radius-button);margin:0;justify-content:center;cursor:pointer}
+html body .mol-lead-form .mol-lead-submit{width:100%;min-height:var(--mol-field-height);background:var(--violet);color:#fff;border:var(--mol-outline-button-border);border-radius:var(--mol-radius-button);margin:0;justify-content:center;cursor:pointer}
 html body .mol-lead-form .mol-lead-submit:disabled{opacity:.55;cursor:not-allowed}
 html body .mol-lead-form .mol-lead-status{color:var(--gray);font-size:var(--mol-body-s-size);margin:0}
 html body .mol-lead-context{margin:0;color:var(--gray)}
-html body .mol-lead-disclosure{margin-top:28px}
+html body .mol-lead-disclosure{margin-top:var(--mol-space-28)}
 html body .mol-lead-form :is(input,select,textarea,button):focus-visible{outline:2px solid var(--violet);outline-offset:2px}
-@media(max-width:760px){html body .mol-lead-inner{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){html body .mol-lead-inner{grid-template-columns:var(--mol-columns-single)}}
 
 /* Luxury Portrait — MOLINA Edition. Approved global full-form layout; compact conversion form remains separate. */
-html body .mol-lead-luxury .mol-lead-inner{align-items:start;gap:clamp(24px,4vw,64px)}
-html body .mol-lead-luxury .mol-lead-form{align-self:start;border:0;box-shadow:none;padding:clamp(24px,3.5vw,56px);gap:20px}
-html body .mol-lead-luxury .mol-lead-luxury-intro{display:grid;gap:14px}
+html body .mol-lead-luxury .mol-lead-inner{align-items:var(--mol-columns-align);gap:var(--mol-gap-luxury)}
+html body .mol-lead-luxury .mol-lead-form{align-self:var(--mol-columns-align);border:0;box-shadow:none;padding:clamp(24px,3.5vw,56px);gap:var(--mol-space-20)}
+html body .mol-lead-luxury .mol-lead-luxury-intro{display:grid;gap:var(--mol-space-14)}
 html body .mol-lead-luxury .mol-lead-luxury-intro h2{color:var(--ink);margin:0;max-width:23ch}
 html body .mol-lead-luxury .mol-lead-luxury-intro p{color:var(--gray);margin:0;max-width:55ch}
-html body .mol-lead-luxury .mol-lead-advisor{width:100%;display:grid;gap:18px;align-self:start;justify-items:start}
-html body .mol-lead-luxury .mol-lead-portrait{width:100%;aspect-ratio:4/5;max-height:760px;object-fit:cover;object-position:center 25%;margin:0;border-radius:var(--mol-radius-media)}
-html body .mol-lead-luxury .mol-lead-identity{width:100%;gap:5px}
-html body .mol-lead-luxury .mol-lead-contacts{margin-top:12px}
-@media(max-width:760px){html body .mol-lead-luxury .mol-lead-inner{grid-template-columns:minmax(0,1fr);gap:28px}html body .mol-lead-luxury .mol-lead-portrait{max-height:560px}html body .mol-lead-luxury .mol-lead-form{padding:24px}}
+html body .mol-lead-luxury .mol-lead-advisor{width:100%;display:grid;gap:var(--mol-space-18);align-self:var(--mol-columns-align);justify-items:start}
+html body .mol-lead-luxury .mol-lead-portrait{width:100%;aspect-ratio:var(--mol-aspect-portrait);max-height:760px;object-fit:cover;object-position:center 25%;margin:0;border-radius:var(--mol-radius-media)}
+html body .mol-lead-luxury .mol-lead-identity{width:100%;gap:var(--mol-space-5)}
+html body .mol-lead-luxury .mol-lead-contacts{margin-top:var(--mol-space-12)}
+@media(max-width:760px){html body .mol-lead-luxury .mol-lead-inner{grid-template-columns:var(--mol-columns-single);gap:var(--mol-space-28)}html body .mol-lead-luxury .mol-lead-portrait{max-height:560px}html body .mol-lead-luxury .mol-lead-form{padding:var(--mol-space-24)}}

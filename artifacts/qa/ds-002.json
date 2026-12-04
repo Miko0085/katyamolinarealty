@@ -1,0 +1,35 @@
+{
+  "task": "DS-002",
+  "baseline": "ff00e54c26d7491133c971015ba9ddca5cee754e",
+  "scope": [
+    "assets/media-library.css",
+    "assets/video-detail.css",
+    "assets/expert-editorial.css",
+    "assets/lead-forms.css",
+    "assets/property-information.css",
+    "assets/property-catalog.css",
+    "assets/agents.css"
+  ],
+  "tokenCount": 50,
+  "substitutions": {
+    "assets/media-library.css": 26,
+    "assets/video-detail.css": 50,
+    "assets/expert-editorial.css": 47,
+    "assets/lead-forms.css": 33,
+    "assets/property-information.css": 22,
+    "assets/property-catalog.css": 16,
+    "assets/agents.css": 14
+  },
+  "sourceEquivalence": "PASS (after new token expansion and whitespace normalization)",
+  "selectorsAndMediaQueries": "unchanged",
+  "htmlChanged": 0,
+  "jsChanged": 0,
+  "wordpressChanged": false,
+  "aviationChanged": false,
+  "browserVisualQA": "NOT RUN",
+  "notes": [
+    "Existing component-specific values preserved.",
+    "CSS rules retain original cascade positions.",
+    "No claim of all-site visual acceptance."
+  ]
+}

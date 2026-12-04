@@ -1,39 +1,39 @@
 /* TPL-02 pilot only — global MOLINA typography roles remain authoritative. */
-html body main.expert-article-detail>.expert-editorial{max-width:none;margin:0 0 48px;padding:0}
-html body main.expert-article-detail .expert-header{display:block;width:100%;max-width:none;text-align:left;margin:0 0 28px;padding:0}
-html body main.expert-article-detail .expert-header h1{color:var(--violet);margin:12px 0 18px;text-align:left;max-width:none}
-html body main.expert-article-detail .expert-header .journal-lead{font-size:var(--mol-body-l-size);line-height:var(--mol-body-leading);margin:0 0 24px;max-width:76ch}
-html body main.expert-article-detail .expert-meta{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
-html body main.expert-article-detail .expert-meta p{margin:0 0 4px}
+html body main.expert-article-detail>.expert-editorial{max-width:none;margin:0 0 var(--mol-space-48);padding:0}
+html body main.expert-article-detail .expert-header{display:var(--mol-content-header-display);width:var(--mol-content-header-width);max-width:var(--mol-content-header-max-width);text-align:var(--mol-content-header-align);margin:0 0 var(--mol-space-28);padding:0}
+html body main.expert-article-detail .expert-header h1{color:var(--mol-content-header-color);margin:var(--mol-space-12) 0 var(--mol-space-18);text-align:var(--mol-content-header-align);max-width:none}
+html body main.expert-article-detail .expert-header .journal-lead{font-size:var(--mol-body-l-size);line-height:var(--mol-body-leading);margin:0 0 var(--mol-space-24);max-width:var(--mol-readable-editorial)}
+html body main.expert-article-detail .expert-meta{display:flex;align-items:end;justify-content:space-between;gap:var(--mol-space-16);flex-wrap:wrap}
+html body main.expert-article-detail .expert-meta p{margin:0 0 var(--mol-space-4)}
 html body main.expert-article-detail .expert-byline{font-weight:var(--mol-ui-label-weight)}
-html body main.expert-article-detail .expert-share{border:1px solid var(--violet);border-radius:var(--mol-radius-button);background:transparent;color:var(--violet);padding:10px 18px;font:inherit;font-weight:var(--mol-ui-button-weight);cursor:pointer}
+html body main.expert-article-detail .expert-share{border:var(--mol-outline-button-border);border-radius:var(--mol-radius-button);background:transparent;color:var(--violet);padding:var(--mol-outline-button-padding);font:inherit;font-weight:var(--mol-ui-button-weight);cursor:pointer}
 html body main.expert-article-detail #article-share-status{display:block;font-size:var(--mol-body-s-size)}
-html body main.expert-article-detail .expert-cover{margin:0 0 40px}
-html body main.expert-article-detail .expert-cover img{aspect-ratio:16/7;max-height:620px}
-html body main.expert-article-detail .expert-cover figcaption{font-size:var(--mol-body-s-size);color:var(--gray);margin-top:8px}
-html body main.expert-article-detail .expert-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,80px);align-items:start}
-html body main.expert-article-detail .expert-prose{margin:0;max-width:76ch;min-width:0;font-size:var(--mol-body-l-size);line-height:var(--mol-body-leading)}
-html body main.expert-article-detail .expert-prose section{margin:0 0 40px;scroll-margin-top:125px}
-html body main.expert-article-detail .expert-prose h2{color:var(--ink);margin:0 0 18px}
-html body main.expert-article-detail .expert-prose h3{color:var(--ink);margin:26px 0 10px}
-html body main.expert-article-detail .expert-prose p{margin:0 0 16px}
-html body main.expert-article-detail .expert-prose a,html body main.expert-article-detail .expert-contents a{color:var(--violet);text-decoration:underline;text-underline-offset:3px}
-html body main.expert-article-detail .expert-takeaways{background:white;border-left:3px solid var(--violet);border-radius:0 var(--mol-radius-card) var(--mol-radius-card) 0;padding:20px 24px}
-html body main.expert-article-detail .expert-takeaways ul{margin:0;padding-left:22px}
-html body main.expert-article-detail .expert-takeaways li+li{margin-top:12px}
-html body main.expert-article-detail .expert-sidebar{min-width:0;align-self:start;display:grid;gap:32px}
-html body main.expert-article-detail .expert-sidebar h2.mol-type-subhead{font-size:var(--mol-subhead-size)!important;font-weight:var(--mol-subhead-weight)!important;line-height:var(--mol-subhead-leading)!important;margin:0 0 16px;color:var(--ink)}
-html body main.expert-article-detail .expert-contents{display:block;position:static;border-bottom:1px solid #d6d6d6;padding:0 0 24px}
-html body main.expert-article-detail .expert-contents ol{display:grid;gap:12px;margin:0;padding-left:22px}
-html body main.expert-article-detail .expert-table-wrap{overflow-x:auto;border:1px solid #d6d6d6;border-radius:var(--mol-radius-card);background:white}
+html body main.expert-article-detail .expert-cover{margin:0 0 var(--mol-space-40)}
+html body main.expert-article-detail .expert-cover img{aspect-ratio:var(--mol-aspect-editorial-cover);max-height:620px}
+html body main.expert-article-detail .expert-cover figcaption{font-size:var(--mol-body-s-size);color:var(--gray);margin-top:var(--mol-space-8)}
+html body main.expert-article-detail .expert-layout{display:grid;grid-template-columns:var(--mol-columns-content-aside);gap:var(--mol-gap-editorial);align-items:var(--mol-columns-align)}
+html body main.expert-article-detail .expert-prose{margin:0;max-width:var(--mol-readable-editorial);min-width:0;font-size:var(--mol-body-l-size);line-height:var(--mol-body-leading)}
+html body main.expert-article-detail .expert-prose section{margin:0 0 var(--mol-space-40);scroll-margin-top:125px}
+html body main.expert-article-detail .expert-prose h2{color:var(--ink);margin:0 0 var(--mol-space-18)}
+html body main.expert-article-detail .expert-prose h3{color:var(--ink);margin:var(--mol-space-26) 0 var(--mol-space-10)}
+html body main.expert-article-detail .expert-prose p{margin:0 0 var(--mol-space-16)}
+html body main.expert-article-detail .expert-prose a,html body main.expert-article-detail .expert-contents a{color:var(--violet);text-decoration:underline;text-underline-offset:var(--mol-inline-link-offset)}
+html body main.expert-article-detail .expert-takeaways{background:white;border-left:3px solid var(--violet);border-radius:0 var(--mol-radius-card) var(--mol-radius-card) 0;padding:var(--mol-space-20) var(--mol-space-24)}
+html body main.expert-article-detail .expert-takeaways ul{margin:0;padding-left:var(--mol-space-22)}
+html body main.expert-article-detail .expert-takeaways li+li{margin-top:var(--mol-space-12)}
+html body main.expert-article-detail .expert-sidebar{min-width:0;align-self:var(--mol-columns-align);display:grid;gap:var(--mol-space-32)}
+html body main.expert-article-detail .expert-sidebar h2.mol-type-subhead{font-size:var(--mol-subhead-size)!important;font-weight:var(--mol-subhead-weight)!important;line-height:var(--mol-subhead-leading)!important;margin:0 0 var(--mol-space-16);color:var(--ink)}
+html body main.expert-article-detail .expert-contents{display:block;position:static;border-bottom:var(--mol-divider);padding:0 0 var(--mol-space-24)}
+html body main.expert-article-detail .expert-contents ol{display:grid;gap:var(--mol-space-12);margin:0;padding-left:var(--mol-space-22)}
+html body main.expert-article-detail .expert-table-wrap{overflow-x:auto;border:var(--mol-divider);border-radius:var(--mol-radius-card);background:white}
 html body main.expert-article-detail .expert-table-wrap table{border-collapse:collapse;width:100%;font-size:var(--mol-body-m-size);text-align:left}
-html body main.expert-article-detail .expert-table-wrap caption{text-align:left;padding:14px 16px;color:var(--gray)}
-html body main.expert-article-detail .expert-table-wrap :is(th,td){padding:14px 16px;border-top:1px solid #ddd;vertical-align:top}
+html body main.expert-article-detail .expert-table-wrap caption{text-align:left;padding:var(--mol-space-14) var(--mol-space-16);color:var(--gray)}
+html body main.expert-article-detail .expert-table-wrap :is(th,td){padding:var(--mol-space-14) var(--mol-space-16);border-top:var(--mol-divider-soft);vertical-align:top}
 html body main.expert-article-detail .expert-table-wrap th{font-weight:var(--mol-ui-label-weight)}
-html body main.expert-article-detail .expert-faq details{border-bottom:1px solid #d6d6d6;padding:16px 0}
+html body main.expert-article-detail .expert-faq details{border-bottom:var(--mol-divider);padding:var(--mol-space-16) 0}
 html body main.expert-article-detail .expert-faq summary{cursor:pointer;font-weight:var(--mol-ui-label-weight)}
-html body main.expert-article-detail .expert-faq details p{margin:12px 0 0}
-html body main.expert-article-detail .expert-end-note{border-top:1px solid #d6d6d6;padding-top:16px;font-size:var(--mol-body-s-size);color:var(--gray)}
-html body main.expert-article-detail .expert-editorial+.journal-section{border-top:1px solid #d6d6d6;padding-top:32px}
-@media(max-width:900px){html body main.expert-article-detail .expert-layout{display:flex;flex-direction:column;gap:28px}html body main.expert-article-detail .expert-sidebar{display:contents}html body main.expert-article-detail .expert-contents{order:-1;width:100%}html body main.expert-article-detail .expert-side-video{width:100%;max-width:440px}html body main.expert-article-detail .expert-prose{max-width:100%;width:100%}}
-@media(max-width:520px){html body main.expert-article-detail .expert-cover img{aspect-ratio:4/3}html body main.expert-article-detail .expert-takeaways{padding:16px}}
+html body main.expert-article-detail .expert-faq details p{margin:var(--mol-space-12) 0 0}
+html body main.expert-article-detail .expert-end-note{border-top:var(--mol-divider);padding-top:var(--mol-space-16);font-size:var(--mol-body-s-size);color:var(--gray)}
+html body main.expert-article-detail .expert-editorial+.journal-section{border-top:var(--mol-divider);padding-top:var(--mol-space-32)}
+@media(max-width:900px){html body main.expert-article-detail .expert-layout{display:flex;flex-direction:column;gap:var(--mol-space-28)}html body main.expert-article-detail .expert-sidebar{display:contents}html body main.expert-article-detail .expert-contents{order:-1;width:100%}html body main.expert-article-detail .expert-side-video{width:100%;max-width:440px}html body main.expert-article-detail .expert-prose{max-width:100%;width:100%}}
+@media(max-width:520px){html body main.expert-article-detail .expert-cover img{aspect-ratio:var(--mol-aspect-mobile-cover)}html body main.expert-article-detail .expert-takeaways{padding:var(--mol-space-16)}}

@@ -331,3 +331,58 @@ html body main :is(h2,.mol-type-h2):not(.mol-type-h1,.mol-type-h3,.mol-type-subh
 html body main :is(h3,.mol-type-h3):not(.mol-type-h1,.mol-type-h2,.mol-type-subhead,.mol-type-subhead2):not(:is(.card-copy,.journal-card,.listing-copy,.project-entry,.panel,.vcard,.similar-card,.idx-pop,.idx-info,.residence-card,.amenity-card,.project-links,.property-feature-grid,.property-advisor,.property-enquiry,.mol-lead-identity,.agent-directory-copy) h3){
  font-family:var(--mol-font-sans)!important;font-size:var(--mol-h3-size)!important;font-weight:var(--mol-h3-weight)!important;line-height:var(--mol-h3-leading)!important;letter-spacing:var(--mol-h3-tracking)!important;text-transform:none!important
 }
+
+/* DS-002: shared presentation vocabulary. Existing values preserved exactly.
+   Components own their selectors and breakpoint-specific composition. */
+:root {
+  --mol-space-4: 4px;
+  --mol-space-5: 5px;
+  --mol-space-7: 7px;
+  --mol-space-8: 8px;
+  --mol-space-10: 10px;
+  --mol-space-12: 12px;
+  --mol-space-14: 14px;
+  --mol-space-16: 16px;
+  --mol-space-18: 18px;
+  --mol-space-20: 20px;
+  --mol-space-22: 22px;
+  --mol-space-24: 24px;
+  --mol-space-26: 26px;
+  --mol-space-28: 28px;
+  --mol-space-32: 32px;
+  --mol-space-36: 36px;
+  --mol-space-40: 40px;
+  --mol-space-48: 48px;
+  --mol-divider: 1px solid #d6d6d6;
+  --mol-divider-soft: 1px solid #ddd;
+  --mol-field-border: 1px solid #ccc;
+  --mol-columns-content-aside: minmax(0,2fr) minmax(0,1fr);
+  --mol-columns-equal: repeat(2,minmax(0,1fr));
+  --mol-columns-cards-4: repeat(4,minmax(0,1fr));
+  --mol-columns-cards-3: repeat(3,minmax(0,1fr));
+  --mol-columns-cards-2: repeat(2,minmax(0,1fr));
+  --mol-columns-single: minmax(0,1fr);
+  --mol-columns-align: start;
+  --mol-content-header-align: left;
+  --mol-content-header-display: block;
+  --mol-content-header-width: 100%;
+  --mol-content-header-max-width: none;
+  --mol-content-header-color: var(--violet);
+  --mol-gap-video: clamp(20px,2.4vw,48px);
+  --mol-gap-editorial: clamp(24px,4vw,80px);
+  --mol-gap-lead: clamp(24px,5vw,80px);
+  --mol-gap-luxury: clamp(24px,4vw,64px);
+  --mol-readable-editorial: 76ch;
+  --mol-readable-video: 86ch;
+  --mol-aspect-video: 16/9;
+  --mol-aspect-editorial-cover: 16/7;
+  --mol-aspect-portrait: 4/5;
+  --mol-aspect-mobile-cover: 4/3;
+  --mol-outline-button-border: 1px solid var(--violet);
+  --mol-outline-button-padding: 10px 18px;
+  --mol-chapter-padding: 12px 16px;
+  --mol-inline-link-offset: 3px;
+  --mol-focus-width: 2px;
+  --mol-control-height: 44px;
+  --mol-field-height: 48px;
+}

@@ -53,3 +53,28 @@ Use Home as the reference for photo-cover heroes: centered overline, H1, subtitl
 
 ## Global breadcrumb and heading consistency — owner correction
 Direct page breadcrumb: 12px rule inset, 32px gap to first content block (24px on mobile). Photo hero to breadcrumb: 24px (20px mobile). Remove accumulated first-section top margin/padding, including nested intro/catalog/detail headers. Preserve later section spacing. Canonical main-content H1/H2/H3 use existing global tokens, with explicit card/advisor/utility exceptions. H2 in article/video prose and related sections now uses H2 instead of H3 unless explicitly assigned another role. CSS cascade guard is transitional; legacy declarations remain for rollback. Aviation routes still excluded per prior owner decision. Source-level review only; rendered geometry and font metrics require browser QA.
+
+## DS-002 — Global Design System Consolidation (2026-12-04)
+
+**Status:** source-level consolidation; no redesign or visual approval implied. Existing typography, palette, global gutters, breadcrumb rhythm, header/hero behavior and responsive breakpoints remain unchanged. The earlier route count (76) predates the 143 real video pages and is historical.
+
+### Shared spacing and layout contract
+
+- Use the existing spacing vocabulary: 4, 5, 7, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 32, 36, 40 and 48 px, exposed as `--mol-space-N`. This is a migration inventory, not a newly imposed uniform scale; do not round existing values. Component-specific fluid geometry remains permissible.
+- Breadcrumb: existing 32/24 px content gap, 24/20 px hero inset, 12 px rule inset. No compounded first-section padding. Hero headings retain centered composition; informational Video Details and the Expert Editorial pilot use left-aligned content headers, normal block flow and violet H1. Navigation header remains a separate component.
+- Layout primitives: `--mol-columns-content-aside` (2:1), `--mol-columns-equal` (1:1), four/three/two/single card columns, `--mol-columns-align` (start). Apply by component; never impose a universal two-column layout.
+- Preserve different fluid column gaps: video `clamp(20px,2.4vw,48px)`; editorial `clamp(24px,4vw,80px)`; lead base `clamp(24px,5vw,80px)`; Luxury Portrait `clamp(24px,4vw,64px)`. Sidebar and form/portrait align to the top, not vertical center.
+- Responsive rules stay at the existing values: media/editorial and property List collapse at 900px; lead form at 760px; card grid 4/3/2/1 at 1100/760/520px. CSS custom properties are not used in media query conditions.
+- Shared readable widths: editorial 76ch, video description 86ch with 50% desktop width; both expand at their existing mobile breakpoint. Video and media cards use 16:9, editorial cover 16:7, portrait 4:5, mobile article cover 4:3.
+- Section divider `--mol-divider` = 1px solid #d6d6d6; soft divider #ddd; existing field border #ccc. Keep existing borders where different. Outline button padding 10px 18px; chapter control padding 12px 16px. Existing colors, corner radii and interaction states preserved.
+- Video title-to-meta spacing 24px, metadata row spacing 8px, header bottom 24px, chapter heading bottom 16px. Expert Editorial retains pilot-specific title margins 12/18px and header bottom 28px. These are distinct template recipes, not interchangeable global margins.
+- Luxury Portrait remains the shared lead component: equal columns, form first, advisor portrait second, top-aligned, 12px form radius, 8px fields, violet capsule submit, mobile stack; no social icons or profile button. Do not copy its CSS into individual pages.
+- Media cards, property cards and Agent Directory retain their existing typography and dimensions, including the documented compact property-card exception. TPL-02 remains a pilot awaiting owner approval; no rollout or content changes in DS-002.
+
+### Implementation ownership
+
+`assets/molina-design-system.css` owns shared values and global rules. `media-library.css`, `video-detail.css`, `expert-editorial.css`, `lead-forms.css`, `property-information.css`, `property-catalog.css`, and `agents.css` consume shared tokens while retaining their existing selectors and cascade positions. Do not move scoped selectors to an earlier stylesheet just to deduplicate them; the resulting priority change can alter rendering. New shared components should consume this contract. Other legacy templates are deferred to final visual/responsive QA.
+
+### Validation
+
+All migrated CSS compared against the pre-change version after recursively expanding the new tokens and normalizing whitespace. Declaration values, selectors, order and media queries remain equivalent. No HTML, JS, SEO, font binaries, content, or WordPress changes. Aviation excluded. Browser computed-style comparison and visual regression remain outstanding; source equivalence does not replace rendered QA. See `artifacts/qa/ds-002.json`.
