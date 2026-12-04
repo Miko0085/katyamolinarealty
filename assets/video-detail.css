@@ -1,0 +1,28 @@
+/* TPL-01 — approved WordPress reference layout; video details only. */
+html body main.video-detail .watch-head{margin:0 0 24px;padding:0}
+html body main.video-detail .watch-head h1{color:var(--violet);max-width:none;margin:8px 0 24px}
+html body main.video-detail .watch-head .video-meta{font-size:var(--mol-body-s-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading);margin:0 0 8px;color:var(--gray)}
+html body main.video-detail #share-video{font-family:var(--mol-font-sans);font-weight:var(--mol-ui-button-weight);font-size:var(--mol-body-m-size);color:var(--violet);background:transparent;border:1px solid var(--violet);border-radius:var(--mol-radius-button);padding:10px 18px;cursor:pointer}
+html body main.video-detail .watch-layout{gap:clamp(20px,2.4vw,48px);align-items:start}
+html body main.video-detail .watch-layout[data-has-chapters="true"]{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+html body main.video-detail .watch-layout[data-has-chapters="false"]{grid-template-columns:minmax(0,1fr)}
+html body main.video-detail .watch-player{max-width:none;width:100%;margin:0;aspect-ratio:16/9;border-radius:var(--mol-radius-media)}
+html body main.video-detail .watch-player img{opacity:1}
+html body main.video-detail #load-player{font-family:var(--mol-font-sans);font-weight:var(--mol-ui-button-weight);border-radius:var(--mol-radius-button);padding:12px 20px;cursor:pointer}
+html body main.video-detail .watch-chapters{background:transparent;border:0;padding:16px 0 0;min-width:0}
+html body main.video-detail .watch-chapters[hidden]{display:none}
+html body main.video-detail .watch-chapters h2{color:var(--ink);margin:0 0 16px}
+html body main.video-detail .watch-chapters button{background:white;border:1px solid var(--violet);color:var(--violet);border-radius:var(--mol-radius-input);padding:12px 16px;line-height:1.4;margin:8px 0;font-weight:var(--mol-ui-button-weight)}
+html body main.video-detail .watch-chapters button.active{background:var(--violet);color:white}
+html body main.video-detail .video-player-meta p{margin:8px 0;font-size:var(--mol-body-m-size)}
+html body main.video-detail #player-status a{color:var(--violet)}
+html body main.video-detail #chapter-status-fallback:empty{display:none}
+html body main.video-detail .watch-prose{max-width:none;margin:24px 0 0;padding:32px 0;border-top:1px solid #d6d6d6}
+html body main.video-detail .watch-prose h2{color:var(--ink);margin:0 0 20px}
+html body main.video-detail .watch-prose h2:not(:first-child){margin-top:32px}
+html body main.video-detail .watch-prose p{max-width:min(100%,86ch);width:50%;margin:0 0 12px}
+html body main.video-detail .video-related{margin:0 0 40px;padding:32px 0 0;border-top:1px solid #d6d6d6}
+html body main.video-detail .video-related h2{color:var(--ink);margin:0 0 20px}
+html body main.video-detail .video-related .media-card-copy{padding:18px;gap:8px}
+html body main.video-detail .video-related .media-status{font-size:var(--mol-body-s-size)}
+@media(max-width:900px){html body main.video-detail .watch-layout[data-has-chapters="true"]{grid-template-columns:minmax(0,1fr)}html body main.video-detail .watch-prose p{width:100%}}
