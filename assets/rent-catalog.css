@@ -1,0 +1,23 @@
+/* Rent Search — owner-approved filters + grid, scoped to rent only. */
+html body .rent-catalog { background:transparent; border:0; border-radius:0; margin-bottom:36px; }
+html body .rent-catalog .idx-top { padding:clamp(24px,4vw,56px) 0; }
+html body .rent-catalog .idx-layout { display:block; min-height:0; }
+html body .rent-catalog .idx-results { border:0; }
+html body .rent-catalog .idx-controls { background:white; border:1px solid #ddd; border-radius:var(--mol-radius-card); padding:clamp(16px,2vw,24px); }
+html body .rent-catalog .idx-controls input[type=search] { min-width:0; min-height:44px; }
+html body .rent-catalog .idx-controls button { min-height:44px; }
+html body .rent-catalog .idx-toolbar { padding:24px 0 16px; }
+html body .rent-catalog .idx-toolbar select { max-width:100%; min-height:44px; }
+html body .rent-catalog .idx-cards { padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--molina-grid-gap); max-height:none; overflow:visible; }
+html body .rent-catalog .idx-card { display:flex; flex-direction:column; min-width:0; border-radius:var(--mol-radius-card); }
+html body .rent-catalog .idx-card>a { display:flex; flex-direction:column; height:100%; }
+html body .rent-catalog .idx-photo { height:auto; min-height:0; aspect-ratio:4/3; }
+html body .rent-catalog .idx-photo img { border-radius:var(--mol-radius-media); }
+html body .rent-catalog .idx-info { padding:16px; min-width:0; }
+html body .rent-catalog .idx-info h3 { overflow-wrap:anywhere; }
+html body .rent-catalog .idx-info p { font-size:var(--mol-body-s-size); font-weight:var(--mol-body-weight); }
+html body .rent-catalog .idx-pop { max-width:100%; }
+html body .rent-catalog .idx-cards>p { grid-column:1/-1; }
+@media(max-width:1100px){html body .rent-catalog .idx-cards{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:760px){html body .rent-catalog .idx-cards{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){html body .rent-catalog .idx-cards{grid-template-columns:minmax(0,1fr);}html body .rent-catalog .idx-controls .idx-row:first-child input[type=search]{flex:1 0 100%;width:100%;}}
