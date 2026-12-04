@@ -1,0 +1,18 @@
+/* TPL-04: directory and accepted Hybrid profile extensions. */
+.agents-directory .agents-intro{padding-block:clamp(28px,5vw,76px);max-width:76ch}
+.agents-directory .agents-intro h1{margin:12px 0 16px}
+.agents-directory .agents-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--molina-grid-gap);padding-bottom:clamp(36px,5vw,76px)}
+.agents-directory .agent-directory-card{min-width:0;background:white;border:1px solid #ddd;border-radius:var(--mol-radius-card);overflow:hidden}
+.agents-directory .agent-directory-photo{display:block;aspect-ratio:4/5;overflow:hidden}
+.agents-directory .agent-directory-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.agents-directory .agent-directory-copy{padding:20px;display:grid;gap:12px;min-width:0}
+html body .agents-directory .agent-directory-copy h2{font-size:var(--mol-subhead-size);font-weight:var(--mol-subhead-weight);line-height:var(--mol-subhead-leading);margin:0}
+.agents-directory .agent-directory-copy p{margin:0}
+.agents-directory .agent-directory-actions{display:flex;flex-wrap:wrap;gap:8px}
+.agents-directory .agent-directory-actions .btn{min-height:44px}
+.agents-directory .agent-directory-actions .secondary{background:white;border:1px solid var(--violet);color:var(--violet)}
+.agent-main .agent-directory-back{display:inline-block;margin-top:24px;color:var(--violet);font-weight:var(--mol-ui-nav-weight)}
+.agent-main .agent-listing-price{font-size:20px;font-weight:var(--mol-ui-price-weight);color:var(--ink)}
+@media(max-width:1100px){.agents-directory .agents-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.agents-directory .agents-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.agents-directory .agents-grid{grid-template-columns:minmax(0,1fr)}}
