@@ -121,3 +121,28 @@ body.campaign{background:var(--paper);padding-top:0}
  .campaign .campaign-band .btn{max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* MOLINA centered photo hero: same composition as Home.
+   Single-message heroes share one centered column; Conversion keeps its lead form. */
+.campaign .hero-message {
+  width: 100%;
+  max-width: 1100px;
+  min-width: 0;
+  margin-inline: auto;
+  text-align: center;
+}
+.campaign .hero-message h1 { text-wrap: balance; overflow-wrap: break-word; }
+.campaign .hero-message p { margin-inline: auto; max-width: 860px; text-wrap: balance; }
+.campaign .hero-message .btn { background: transparent; color: white; border: 1px solid white; }
+.campaign .hero-message .btn:hover,
+.campaign .hero-message .btn:focus-visible { background: white; color: var(--violet); }
+.campaign .hero-layout:has(> .hero-message:only-child) { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.campaign .campaign-hero::after { background: linear-gradient(180deg,rgba(15,14,24,.68),rgba(15,14,24,.48) 34%,rgba(15,14,24,.48) 72%,rgba(15,14,24,.54)); }
+.campaign .hero-layout { padding-top: max(70px, calc(var(--header-height, 96px) + 32px)); }
+@media (max-width: 900px) {
+  .campaign .hero-layout { padding-top: max(56px, calc(var(--header-height, 80px) + 24px)); }
+}
+@media (max-width: 560px) {
+  .campaign .hero-layout { padding-top: max(34px, calc(var(--header-height, 80px) + 24px)); }
+  .campaign .hero-message .btn { max-width: 100%; }
+}
