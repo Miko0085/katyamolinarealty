@@ -87,3 +87,6 @@ Shared static header/footer source templates and deterministic build-time genera
 
 ### TPL-02 rollout
 Expert Editorial body and approved Photo Hero are now shared across all four article details. Optional editorial blocks depend on real available content; no empty side-video, sources or FAQ components. Short articles use the same content/aside layout with section anchors. See TPL-01-02-MEDIA.md.
+
+### TPL-05 pilot — project information and Gallery Slider
+Reusable project-information and project-gallery assets introduced. Existing global photo hero and Luxury Portrait retained. Gallery uses static image markup, scroll snap, thumbnails, arrows, counter and native dialog. Floor plans and other optional blocks require actual content. Viceroy original concept only; no current offer. See TPL-05-NEW-DEVELOPMENT.md.

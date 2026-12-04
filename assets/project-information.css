@@ -1,0 +1,15 @@
+/* TPL-05 — global typography and spacing tokens remain authoritative. */
+.project-information .project-info-section{padding:var(--mol-space-48) 0;border-bottom:var(--mol-divider);scroll-margin-top:calc(var(--header-height,96px) + 24px)}
+.project-information .project-info-section h2{color:var(--ink);margin:0 0 var(--mol-space-24)}
+.project-information .project-info-section p{max-width:var(--mol-readable-editorial);margin:0 0 var(--mol-space-16)}
+.project-information .project-info-note{color:var(--gray);font-size:var(--mol-body-s-size)}
+.project-info-facts{display:grid;grid-template-columns:var(--mol-columns-equal);margin:0;gap:0 var(--molina-grid-gap)}
+.project-info-facts>div{display:grid;grid-template-columns:1fr 1fr;gap:var(--mol-space-16);border-top:var(--mol-divider);padding:var(--mol-space-16) 0}
+.project-info-facts dt{color:var(--gray)}.project-info-facts dd{margin:0;font-weight:var(--mol-ui-label-weight)}
+.project-info-list{display:grid;grid-template-columns:var(--mol-columns-equal);gap:var(--mol-space-16);padding-left:var(--mol-space-24)}
+.project-information .project-map{display:block;width:100%;height:clamp(320px,50vw,560px);border:0;border-radius:var(--mol-radius-media);margin-bottom:var(--mol-space-16)}
+.project-info-video{display:grid;grid-template-columns:var(--mol-columns-equal);gap:var(--molina-grid-gap);align-items:center;text-decoration:none;color:var(--ink);max-width:900px}
+.project-info-video img{width:100%;height:auto;aspect-ratio:var(--mol-aspect-video,16/9);object-fit:cover;border-radius:var(--mol-radius-media)}
+.project-info-related{display:grid;grid-template-columns:var(--mol-columns-equal);gap:var(--molina-grid-gap);margin-bottom:var(--mol-space-24)}
+.project-info-related a{display:block;background:white;padding:var(--mol-space-24);border-radius:var(--mol-radius-card);text-decoration:none;color:var(--ink)}
+@media(max-width:760px){.project-info-facts,.project-info-list,.project-info-video,.project-info-related{grid-template-columns:1fr}.project-information .project-info-section{padding:var(--mol-space-32) 0}}
