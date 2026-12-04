@@ -1,0 +1,1 @@
+(()=>{const b=document.querySelector('#share-article'),s=document.querySelector('#article-share-status');if(!b||!s)return;b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]);s.textContent='Link copied'}catch{s.textContent='Copy the address from your browser.'}})})();
