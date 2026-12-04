@@ -1,0 +1,224 @@
+/* MOLINA Design System — shared prototype implementation, pilot 2026-12-04.
+   Source: local WordPress Design System (ADR-019/034/035/036, WF004).
+   Loaded after legacy page styles on approved reference pages only. */
+@font-face {
+  font-family: Outfit;
+  src: url("fonts/Outfit-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Aida;
+  src: local("Aida Light"), local("Aida-Light");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+/* Aida remains the approved display face. No commercial font file is distributed. */
+:root {
+  --violet: #4105F2;
+  --red: #F20540;
+  --paper: #F5F5F5;
+  --ink: #383838;
+  --gray: #54565A;
+  --mol-font-display: "Aida", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mol-font-sans: "Outfit", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mol-font-fallback: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mol-overline-size: clamp(12px, 11px + .25vw, 16px);
+  --mol-h1-size: clamp(44px, 28px + 3.2vw, 96px);
+  --mol-h2-size: clamp(32px, 22px + 2vw, 60px);
+  --mol-h3-size: clamp(26px, 18px + 1.4vw, 48px);
+  --mol-subhead-size: clamp(22px, 16px + .9vw, 34px);
+  --mol-subhead2-size: clamp(19px, 15px + .45vw, 24px);
+  --mol-body-l-size: clamp(17px, 15px + .25vw, 20px);
+  --mol-body-m-size: 16px;
+  --mol-body-s-size: clamp(12px, 11px + .1vw, 13px);
+  --mol-caption-size: 12px;
+  --mol-overline-weight: 400; --mol-overline-leading: 1; --mol-overline-tracking: .1em;
+  --mol-h1-weight: 300; --mol-h1-leading: 1; --mol-h1-tracking: 0;
+  --mol-h2-weight: 500; --mol-h2-leading: 1.1; --mol-h2-tracking: 0;
+  --mol-h3-weight: 500; --mol-h3-leading: 1.2; --mol-h3-tracking: 0;
+  --mol-subhead-weight: 400; --mol-subhead-leading: 1.3; --mol-subhead-tracking: 0;
+  --mol-subhead2-weight: 400; --mol-subhead2-leading: 1.3; --mol-subhead2-tracking: 0;
+  --mol-body-weight: 300; --mol-body-leading: 1.5; --mol-body-tracking: 0;
+  --mol-caption-weight: 700; --mol-caption-leading: 1.5; --mol-caption-tracking: .1em;
+  --mol-ui-nav-weight: 400; --mol-ui-button-weight: 500;
+  --mol-ui-input-weight: 400; --mol-ui-label-weight: 400;
+  --mol-ui-control-weight: 400; --mol-ui-price-weight: 500;
+  --mol-emphasis-weight: 600;
+  --molina-canvas: 100%; --molina-container-max: none;
+  --molina-gutter: clamp(16px, 2.8vw, 64px);
+  --molina-content-width: calc(100% - 2 * var(--molina-gutter));
+  --molina-grid-gap: clamp(12px, 1.5vw, 24px);
+  --mol-radius-button: 9999px; --mol-radius-input: 8px;
+  --mol-radius-card: 8px; --mol-radius-media: 4px;
+  --mol-radius-dropdown: 4px; --mol-radius-mobile-nav: 8px;
+  --mol-radius-modal: 12px; --mol-radius-none: 0px;
+  /* Existing prototype names remain compatible. */
+  --mol-radius-full: var(--mol-radius-button);
+  --mol-radius-sm: var(--mol-radius-media);
+  --mol-radius-md: var(--mol-radius-card);
+  --mol-radius-lg: var(--mol-radius-modal);
+  --g: var(--molina-gutter);
+}
+@media (max-width:760px) { :root { --molina-gutter: 16px; } }
+:lang(ru) {
+  --mol-font-display: var(--mol-font-fallback);
+  --mol-font-sans: var(--mol-font-fallback);
+}
+/* Role-based styles, including legacy selectors on the three pilot routes. */
+html body {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-m-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body :is(h1,.mol-type-h1),
+html body.home-overlay #home > .hero .hero-copy h1,
+html body.has-photo-hero .photo-hero h1,
+html body.has-photo-hero #home > .photo-hero .hero-copy h1,
+html body.agent-page .agent-contact h1,
+html body.campaign h1 {
+  font-family: var(--mol-font-display);
+  font-size: var(--mol-h1-size);
+  font-weight: var(--mol-h1-weight);
+  line-height: var(--mol-h1-leading);
+  letter-spacing: var(--mol-h1-tracking);
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+html body :is(h2,.mol-type-h2),
+html body .quick-inquiry h2,
+html body .section h2,
+html body.agent-page .agent-main .section-head h2,
+html body.campaign .campaign-form h2 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-h2-size);
+  font-weight: var(--mol-h2-weight);
+  line-height: var(--mol-h2-leading);
+  letter-spacing: var(--mol-h2-tracking);
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+html body :is(h3,.mol-type-h3),
+html body.agent-page :is(.agent-sidebar,.agent-about,.agent-details) h2 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-h3-size);
+  font-weight: var(--mol-h3-weight);
+  line-height: var(--mol-h3-leading);
+  letter-spacing: var(--mol-h3-tracking);
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+html body .mol-type-subhead {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-subhead-size);
+  font-weight: var(--mol-subhead-weight);
+  line-height: var(--mol-subhead-leading);
+  letter-spacing: var(--mol-subhead-tracking);
+}
+html body :is(h4,.mol-type-subhead2),
+html body :is(.card-copy,.journal-card,.listing-copy,.project-entry,.panel) h3,
+html body.agent-page .agent-main .listing-copy h3,
+html body.campaign :is(.residence-card,.amenity-card,.project-links) h3 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-subhead2-size);
+  font-weight: var(--mol-subhead2-weight);
+  line-height: var(--mol-subhead2-leading);
+  letter-spacing: var(--mol-subhead2-tracking);
+  overflow-wrap: break-word;
+}
+html body .mol-type-body-m,
+html body :is(.agent-about,.agent-details,.campaign-section) p:not([class]) {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-m-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body .mol-type-body-l,
+html body :is(.hero-copy,.intro,.founder,.hero-message) > p,
+html body.has-photo-hero .photo-hero p,
+html body.has-photo-hero #home > .photo-hero .hero-copy p {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-l-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body :is(small,figcaption,.mol-type-body-s,.muted,.campaign-note,.demo-note,.footer-disclosure,.footer-review),
+html body .campaign .campaign-footer .disclosure p {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-s-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body :is(.eyebrow,.mol-type-overline,.mol-footer h2,.campaign-footer .eyebrow) {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-overline-size);
+  font-weight: var(--mol-overline-weight);
+  line-height: var(--mol-overline-leading);
+  letter-spacing: var(--mol-overline-tracking);
+  text-transform: uppercase;
+}
+html body .mol-type-caption {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-caption-size);
+  font-weight: var(--mol-caption-weight);
+  line-height: var(--mol-caption-leading);
+  letter-spacing: var(--mol-caption-tracking);
+  text-transform: uppercase;
+}
+html body :is(strong,b) { font-weight: var(--mol-emphasis-weight); }
+html body :is(nav,.mol-footer .footer-links,.mol-breadcrumb,.campaign-nav),
+html body .site-header #nav :is(a,button,.hub-nav-link,.drop-toggle,.mobile-hub-label,.hub-disclosure) {
+  font-family: var(--mol-font-sans);
+  font-weight: var(--mol-ui-nav-weight);
+  letter-spacing: 0;
+}
+html body :is(.btn,.video-load),
+html body .site-header header > .btn,
+html body.campaign .campaign-header .btn {
+  font-family: var(--mol-font-sans);
+  font-weight: var(--mol-ui-button-weight);
+  letter-spacing: 0;
+  border-radius: var(--mol-radius-button);
+}
+html body :is(input,textarea,select,label,summary) {
+  font-family: var(--mol-font-sans);
+  font-weight: var(--mol-ui-input-weight);
+}
+html body :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select) {
+  border-radius: var(--mol-radius-input);
+}
+html body .wrap, html body.campaign .campaign-inner {
+  width: var(--molina-canvas);
+  max-width: var(--molina-container-max);
+  padding-inline: var(--molina-gutter);
+}
+html body :is(.cards,.listing-grid,.gallery-grid,.residence-grid,.amenity-grid) {
+  gap: var(--molina-grid-gap);
+}
+html body :is(.card,.listing,.qrbox,.agent-page .bio,.agent-page .panel) {
+  border-radius: var(--mol-radius-card);
+}
+html body :is(.card img,.listing .photo,.portrait,.campaign-photo) {
+  border-radius: var(--mol-radius-media);
+}
+html body .campaign .campaign-form { border-radius: var(--mol-radius-modal); }
+html body .site-header .dropdown { border-radius: var(--mol-radius-dropdown); }
+html body .site-header header nav.open { border-radius: var(--mol-radius-mobile-nav); }
+html body :is(.site-header,.hero,.campaign-hero,.cta,.brand-band) {
+  border-radius: var(--mol-radius-none);
+}
+/* Documented compact property-card exception: price leads, title is 16px. */
+html body .idx-info h3 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-m-size);
+  font-weight: var(--mol-subhead2-weight);
+  line-height: var(--mol-subhead2-leading);
+  letter-spacing: 0;
+}
