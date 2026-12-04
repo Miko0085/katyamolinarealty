@@ -48,7 +48,7 @@
   --mol-ui-control-weight: 400; --mol-ui-price-weight: 500;
   --mol-emphasis-weight: 600;
   --molina-canvas: 100%; --molina-container-max: none;
-  --molina-gutter: clamp(16px, 2.8vw, 64px);
+  --molina-gutter: clamp(25px, calc(4vw + 5px), 101px);
   --molina-content-width: calc(100% - 2 * var(--molina-gutter));
   --molina-grid-gap: clamp(12px, 1.5vw, 24px);
   --mol-radius-button: 9999px; --mol-radius-input: 8px;
@@ -62,7 +62,7 @@
   --mol-radius-lg: var(--mol-radius-modal);
   --g: var(--molina-gutter);
 }
-@media (max-width:760px) { :root { --molina-gutter: 16px; } }
+@media (max-width:760px) { :root { --molina-gutter: 25px; } }
 :lang(ru) {
   --mol-font-display: var(--mol-font-fallback);
   --mol-font-sans: var(--mol-font-fallback);

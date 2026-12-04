@@ -29,7 +29,7 @@ Outfit is self-hosted from the official Google Fonts repository, under SIL OFL 1
 
 ## Palette / layout / shape
 
-Violet #4105F2; red #F20540; paper #F5F5F5; ink #383838; gray #54565A. Full-width canvas; gutters clamp(16px,2.8vw,64px), 16px at <=760px; grid gap clamp(12px,1.5vw,24px). Local readable measures remain permitted. Navigation breakpoint 1100px and stacked hero CTA breakpoint 650px remain the target; existing component geometry is not fully remediated by this pilot. Buttons capsule; inputs/cards 8px; media/dropdowns 4px; mobile nav 8px; modal 12px; full-bleed bands 0px. Use shared tokens, not alternative palettes, local heading clamp sizes or negative tracking. Preserve existing layout and interaction decisions unless owner approves changes.
+Violet #4105F2; red #F20540; paper #F5F5F5; ink #383838; gray #54565A. Full-width canvas; gutters clamp(25px, calc(4vw + 5px), 101px), 25px at <=760px (owner-approved update 2026-12-04); grid gap clamp(12px,1.5vw,24px). Local readable measures remain permitted. Navigation breakpoint 1100px and stacked hero CTA breakpoint 650px remain the target; existing component geometry is not fully remediated by this pilot. Buttons capsule; inputs/cards 8px; media/dropdowns 4px; mobile nav 8px; modal 12px; full-bleed bands 0px. Use shared tokens, not alternative palettes, local heading clamp sizes or negative tracking. Preserve existing layout and interaction decisions unless owner approves changes.
 
 ## Latest owner decisions
 
