@@ -1,0 +1,76 @@
+/* TPL-03 — Property Information. Shared campaign composition, MOLINA tokens. */
+.property-page .property-information .campaign-section {
+  padding-block: clamp(38px, 4.5vw, 70px);
+}
+.property-page .property-information .campaign-hero {
+  min-height: clamp(420px, 65vh, 650px);
+}
+.property-page .property-information [id] {
+  scroll-margin-top: calc(var(--header-height, 112px) + 24px);
+}
+.property-page .property-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .42fr);
+  align-items: start;
+  gap: var(--molina-grid-gap);
+}
+.property-page .property-overview > div:first-child { max-width: 76ch; }
+.property-page .property-price-block {
+  border-inline-start: 1px solid #ccc;
+  padding-inline-start: clamp(20px, 3vw, 48px);
+  min-width: 0;
+}
+html body.property-page .property-price {
+  font-family: var(--mol-font-sans);
+  font-weight: var(--mol-ui-price-weight);
+  font-size: clamp(28px, 3vw, 45px);
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--violet);
+  margin: 14px 0 24px;
+  overflow-wrap: anywhere;
+}
+html body.property-page .property-demo-notice {
+  font-size: var(--mol-body-s-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  border-inline-start: 3px solid var(--violet);
+  padding: 14px 18px;
+  background: white;
+  margin-top: 24px;
+}
+.property-page .property-facts { max-width: 780px; }
+.property-page .property-facts dt { font-weight: var(--mol-ui-label-weight); }
+.property-page .property-facts dd { font-weight: var(--mol-body-weight); }
+.property-page .property-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--molina-grid-gap); }
+html body.property-page .property-feature-grid h3,
+html body.property-page .property-advisor h3,
+html body.property-page .property-enquiry h3 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-subhead2-size);
+  font-weight: var(--mol-subhead2-weight);
+  line-height: var(--mol-subhead2-leading);
+  letter-spacing: var(--mol-subhead2-tracking);
+}
+.property-page .property-map { display:block; width:100%; height:clamp(300px,43vw,510px); border:0; border-radius:var(--mol-radius-media); margin:24px 0 16px; background:#e9e9e9; }
+.property-page .similar-homes { margin:0; padding:0; }
+html body.property-page .similar-heading h2 {
+  font-size:var(--mol-h2-size); font-weight:var(--mol-h2-weight); line-height:var(--mol-h2-leading); letter-spacing:var(--mol-h2-tracking); text-transform:none;
+}
+.property-page .similar-grid { gap:var(--molina-grid-gap); grid-template-columns:repeat(4,minmax(0,1fr)); }
+.property-page .property-contact { align-items:start; }
+.property-page .property-advisor { display:grid;grid-template-columns: minmax(90px,130px) minmax(0,1fr); gap:20px;align-items:start; margin:24px 0; }
+.property-page .property-advisor img { width:100%; aspect-ratio:4/5;object-fit:cover;border-radius:var(--mol-radius-media); }
+.property-page .property-advisor a { display:block;color:var(--violet);overflow-wrap:anywhere; margin:8px 0; }
+.property-page .property-advisor h3 { margin-top:0; }
+.property-page .property-enquiry .form-fields { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.property-page .property-form-wide { grid-column:1/-1; }
+.property-page .property-enquiry label { margin:0; font-weight:var(--mol-ui-label-weight); }
+.property-page .property-enquiry input, .property-page .property-enquiry select,.property-page .property-enquiry textarea { min-width:0; margin-top:0; font-weight:var(--mol-ui-input-weight); }
+.property-page .property-enquiry textarea { resize:vertical; }
+.property-page .property-enquiry .property-consent { display:flex;align-items:flex-start;gap:10px; }
+.property-page .property-enquiry .property-consent input { width:18px;height:18px;min-height:0;flex:none;margin-top:2px;accent-color:var(--violet); }
+.property-page .property-enquiry button:disabled { opacity:.55;cursor:not-allowed; }
+@media(max-width:1100px){.property-page .similar-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:760px){.property-page .property-overview,.property-page .property-feature-grid{grid-template-columns:1fr;}.property-page .property-price-block{border-inline-start:0;padding-inline-start:0;border-top:1px solid #ccc;padding-top:20px;}.property-page .similar-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:520px){.property-page .similar-grid,.property-page .property-enquiry .form-fields{grid-template-columns:1fr;}.property-page .property-gallery{grid-template-columns:1fr;}.property-page .property-advisor{grid-template-columns:90px minmax(0,1fr);gap:12px;}}
