@@ -6,3 +6,6 @@ Grid is the default view, not the exclusive view. Restore List (split listing ca
 
 ## Stable search controls
 Owner clarification: search, filters, count, sorting and view switcher stay above the results at the same full content width in Grid, List and Map. Only the results region changes layout. Buy remains unchanged. Browser acceptance pending.
+
+## Buy / Rent parity
+Owner requested identical catalogue presentation. Both routes now use property-catalog.css and identical catalogue markup except heading and data-mode. Grid is default, List splits results and map, Map is map-only; full-width controls remain stable. Existing shared catalog.js retains transaction-specific records, price presets, monthly rent formatting, buy-only HOA filter and separate saved searches. Old rent-catalog.css retained unreferenced for rollback. Browser acceptance pending.
