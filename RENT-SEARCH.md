@@ -3,3 +3,6 @@ Owner decision O-4: filters + grid, without mandatory split map. Existing demo s
 
 ## Owner correction
 Grid is the default view, not the exclusive view. Restore List (split listing cards and map on desktop; stacked on narrow screens) and Map (map only), with synchronized existing filters and illustrative map pins. No change to Buy view behavior. Runtime and visual QA pending.
+
+## Stable search controls
+Owner clarification: search, filters, count, sorting and view switcher stay above the results at the same full content width in Grid, List and Map. Only the results region changes layout. Buy remains unchanged. Browser acceptance pending.

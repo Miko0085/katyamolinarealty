@@ -32,3 +32,9 @@ html body .rent-catalog .idx-layout.cards-only .idx-map{display:none}
 html body .rent-catalog .idx-map{min-height:580px}
 html body .rent-catalog .rent-views button{min-height:44px}
 @media(max-width:900px){html body .rent-catalog .idx-layout:not(.cards-only):not(.map-only){grid-template-columns:minmax(0,1fr)}html body .rent-catalog .idx-map{min-height:420px}}
+
+/* Filters and view controls are independent of the result layout. */
+html body .rent-catalog .rent-search-header { width:100%; min-width:0; }
+html body .rent-catalog .rent-search-header .idx-controls,
+html body .rent-catalog .rent-search-header .idx-toolbar { width:100%; box-sizing:border-box; }
+html body .rent-catalog .idx-layout.map-only > .idx-results { display:none; }
