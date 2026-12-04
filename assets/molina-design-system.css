@@ -1,6 +1,6 @@
-/* MOLINA Design System — shared prototype implementation, pilot 2026-12-04.
+/* MOLINA Design System — shared prototype implementation, rollout 2026-12-04.
    Source: local WordPress Design System (ADR-019/034/035/036, WF004).
-   Loaded after legacy page styles on approved reference pages only. */
+   Loaded after legacy page styles on eligible content routes. */
 @font-face {
   font-family: Outfit;
   src: url("fonts/Outfit-VariableFont_wght.ttf") format("truetype");
@@ -67,7 +67,7 @@
   --mol-font-display: var(--mol-font-fallback);
   --mol-font-sans: var(--mol-font-fallback);
 }
-/* Role-based styles, including legacy selectors on the three pilot routes. */
+/* Role-based styles, including legacy selectors on public content routes. */
 html body {
   font-family: var(--mol-font-sans);
   font-size: var(--mol-body-m-size);
@@ -225,11 +225,13 @@ html body .idx-info h3 {
 
 /* Full-bleed section backgrounds: cancel exactly the shared outer gutter.
    Keep the inner content inset and avoid viewport-width/scrollbar overflow. */
-html body #home > .hero,
-html body.has-photo-hero main > .photo-hero,
-html body.has-photo-hero #home > .photo-hero,
-html body main > .quick-inquiry,
-html body main > .cta {
+html body .wrap > #home > .hero,
+html body.has-photo-hero .wrap > main > .photo-hero,
+html body.has-photo-hero main.wrap > .photo-hero,
+html body .wrap > main > .quick-inquiry,
+html body main.wrap > .quick-inquiry,
+html body .wrap > main > .cta,
+html body main.wrap > .cta {
   margin-inline: calc(-1 * var(--molina-gutter));
   width: auto;
   border-radius: var(--mol-radius-none);
@@ -238,3 +240,65 @@ html body main > .quick-inquiry,
 html body main > .cta {
   padding-inline: var(--molina-gutter);
 }
+
+/* Rollout: shared roles for catalogues, articles, and video templates. */
+html body .site-header header,
+html body .site-header .mol-language {
+  font-family: var(--mol-font-sans);
+}
+html body :is(.vcard,.journal-card,.similar-card,.idx-pop) h3 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-subhead2-size);
+  font-weight: var(--mol-subhead2-weight);
+  line-height: var(--mol-subhead2-leading);
+  letter-spacing: var(--mol-subhead2-tracking);
+}
+html body :is(.watch-prose,.detail-content,.journal-prose) h2,
+html body .similar-heading h2 {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-h3-size);
+  font-weight: var(--mol-h3-weight);
+  line-height: var(--mol-h3-leading);
+  letter-spacing: var(--mol-h3-tracking);
+}
+html body :is(.watch-prose,.detail-content,.journal-prose) p {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-m-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body :is(.idx-top,.watch-head) > p {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-body-l-size);
+  font-weight: var(--mol-body-weight);
+  line-height: var(--mol-body-leading);
+  letter-spacing: var(--mol-body-tracking);
+}
+html body :is(.idx-price,.detail-price,.similar-card-price) {
+  font-family: var(--mol-font-sans);
+  font-weight: var(--mol-ui-price-weight);
+}
+html body :is(.demo-label,.sample,.mol-type-caption) {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-caption-size);
+  font-weight: var(--mol-caption-weight);
+  line-height: var(--mol-caption-leading);
+  letter-spacing: var(--mol-caption-tracking);
+  text-transform: uppercase;
+}
+html body .campaign .highlight strong {
+  font-family: var(--mol-font-sans);
+  font-size: var(--mol-subhead-size);
+  font-weight: var(--mol-subhead-weight);
+  line-height: var(--mol-subhead-leading);
+  letter-spacing: var(--mol-subhead-tracking);
+}
+html body.has-photo-hero .photo-hero {
+  text-align: center;
+}
+html body.has-photo-hero .photo-hero > .hero-copy {
+  align-items: center;
+  text-align: center;
+}
+html body.has-photo-hero .photo-hero :is(h1,p) { text-wrap: balance; }

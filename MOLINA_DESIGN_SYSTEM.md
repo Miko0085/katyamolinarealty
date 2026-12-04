@@ -1,10 +1,10 @@
-# MOLINA Design System — prototype pilot
+# MOLINA Design System — prototype rollout
 
 Date: 2026-12-04. Source: existing WordPress MOLINA Design System, original guideline hierarchy as transcribed in that document, ADR-019/034/035/036 and WF004. Owner authorized starting without a new independent verification of the original PDF or local WordPress runtime.
 
 ## Scope
 
-`assets/molina-design-system.css` is the shared public presentation implementation. The first rollout is intentionally limited to `index.html`, `agent-hybrid.html` (approved TPL-04) and `landing-viceroy-information.html` (approved Information reference). Load it after existing page CSS. Do not copy PHP, Gutenberg, WordPress database settings or infrastructure. Existing content, navigation, SVG logos and noindex remain intact. Aviation is unchanged. Extend to remaining routes only after review.
+`assets/molina-design-system.css` is the shared public presentation implementation. The shared stylesheet is now linked after page-specific styles on 76 content routes, following owner feedback on the three reference pages. The four redirect stubs and Aviation / Private Jet Charter are excluded. Existing content, navigation, SVG logos and noindex remain intact. No PHP, Gutenberg, database settings or WordPress infrastructure are transferred. The original three reference pages remain the design baseline. Further template-specific visual review is required.
 
 ## Typography
 
@@ -44,3 +44,9 @@ Photo hero covers, full-width Quick Inquiry and CTA background bands extend to b
 
 ### Centered hero composition (owner feedback 2026-12-04)
 Use Home as the reference for photo-cover heroes: centered overline, H1, subtitle and CTA; centered single-column message, balanced line breaks, full-bleed image and vertical dark overlay, outlined white hero buttons. Apply this principle to Information, Editorial and future public photo heroes. Conversion landing retains its separate lead-form column; its message is centered within its column. Ordinary body copy, specifications, tables and forms retain readable alignment. The shared campaign stylesheet implements this for existing campaign routes; remaining legacy templates must inherit the same rule during rollout. Do not change agent-profile identity composition or ordinary content alignment by this rule.
+
+## Rollout checkpoint — 2026-12-04
+- Static stylesheet links: 73 new, 3 existing; 4 redirect stubs unchanged; 2 Aviation routes unchanged.
+- Full-bleed margins cancel the shared gutter only inside known gutter-bearing main wrappers.
+- Catalogue, article, video and UI role mappings share the same type tokens.
+- Source checks only: no rendered-browser or multilingual acceptance claimed. Property Details, Rent Search, full lead forms and yacht architecture are separate implementation steps.
