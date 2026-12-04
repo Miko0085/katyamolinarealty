@@ -1,0 +1,3 @@
+# New Developments catalogue — photo tiles
+
+All 20 existing project routes and source summaries preserved. Reuse Real Estate Hub `.cards`, `.card`, `.listing-copy` styles and existing search/location filter. Remove redundant hub-links from both hubs. Seven projects use original reference image URLs (Viceroy existing pilot image, six retrieved from previous Molina project gallery links); URLs are source-associated but availability and rights have not been independently verified. Thirteen projects use explicitly labelled illustrative architecture image. Remote image errors fall back to same labelled illustration. Viceroy remains historical concept. No detail template rollout or changes to WordPress. Browser QA pending.
