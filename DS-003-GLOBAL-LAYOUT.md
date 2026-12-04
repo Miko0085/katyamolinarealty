@@ -9,3 +9,6 @@ From repository root, run `node scripts/sync-global-layout.mjs`, then `node scri
 ## Initial checkpoint
 
 Ten representative routes materialized and verified in this commit. Full repository sweep not yet executed: run generator on a full checkout and review any rejected variants before claiming all-route parity. No visual browser QA. Existing noindex, article hero, page bodies, forms, CSS and WordPress unchanged. Aida licensing remains a separate gate.
+
+## Full checkout execution
+The dedicated DS-003 migration workflow runs the generator on a full checkout, validates the unchanged page bodies and idempotency, and commits only generated root HTML and the full QA report. A non-fast-forward push fails rather than overwriting concurrent work. Workflow execution and browser verification are separate gates.
