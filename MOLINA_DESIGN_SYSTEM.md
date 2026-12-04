@@ -78,3 +78,6 @@ Direct page breadcrumb: 12px rule inset, 32px gap to first content block (24px o
 ### Validation
 
 All migrated CSS compared against the pre-change version after recursively expanding the new tokens and normalizing whitespace. Declaration values, selectors, order and media queries remain equivalent. No HTML, JS, SEO, font binaries, content, or WordPress changes. Aviation excluded. Browser computed-style comparison and visual regression remain outstanding; source equivalence does not replace rendered QA. See `artifacts/qa/ds-002.json`.
+
+### Article hero — owner correction
+TPL-02 uses the shared full-bleed photographic hero (same geometry, overlay and responsive behavior as Investments). Unique H1 centered in white with original category and lead; no duplicate article title or cover in body. Breadcrumb follows hero; body text and sidebar remain left aligned. No required hero CTA for editorial pages. Video Details remains unchanged with left-aligned H1 and no photographic hero. Article body recipe remains pending final approval.

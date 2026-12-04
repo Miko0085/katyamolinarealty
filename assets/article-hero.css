@@ -1,0 +1,3 @@
+/* TPL-02 article hero: reuse the existing global photo-hero runtime and sizing.
+   No overrides to global H1, header, gutters or breakpoints. */
+html body main.article-detail .article-post-meta{margin:0 0 var(--mol-space-24)}
