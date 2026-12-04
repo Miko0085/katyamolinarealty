@@ -1,0 +1,2 @@
+# Yacht layout studies
+Three isolated noindex compositions for owner review using the same MALTESE FALCON charter reference. A Editorial: title/price, large single image, narrow editorial body. B Split: photo and introduction/price side by side. C Broker: photo first, narrative with specification sidebar. No changes to existing routes or catalogs. Single verified source photograph; no empty photo tiles or fictitious interiors. Gallery links to Burgess, rights pending. Global preview lead form reused. Browser QA pending. Sale adaptation follows owner choice.
