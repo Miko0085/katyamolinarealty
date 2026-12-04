@@ -20,3 +20,6 @@ Only journal-branded-residences-guide.html changed. Left-aligned global H1; trut
 
 ## VIDEO-SEO-001
 See VIDEO-SEO-001.md and artifacts/qa/video-seo-001.json. Supersedes click-only embed implementation for the noindex preview; production consent and final-domain indexing gates remain open.
+
+## TPL-02 clean visual-review checkpoint
+Removed the Sources & verification placeholder and its contents link, internal draft/approval notes, and pending author/date labels from the pilot body and related cards. Use MOLINA Journal as a section label, not a claim of authorship. Sources & References is optional and appears only when actual references are supplied. Omit unconfirmed author/date/reading time; do not generate publication schema prematurely. Existing project routes verified; table remains a due-diligence checklist rather than a price comparison. Keep illustrative image disclosure. Pilot remains noindex and editorial copy unapproved; internal review state is documented here rather than in public-facing prose. Existing CSS and other articles unchanged. Owner visual approval and browser QA pending before rollout.
