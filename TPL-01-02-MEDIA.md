@@ -17,3 +17,6 @@ Owner correction: remove the visible click-to-load explanation, external Open on
 
 ## TPL-02 Expert Editorial pilot — pending owner approval
 Only journal-branded-residences-guide.html changed. Left-aligned global H1; truthful draft metadata; illustrative cover; static semantic article body, takeaway list, H2/H3 sections, project research table, optional native FAQ, sources/verification note; 2:1 sidebar with real anchor navigation and existing related video; mobile contents precede prose; related articles and shared Luxury Portrait preserved. Expanded sample copy requires editorial review. No invented author/date, pricing, statistics, citations or JSON-LD claiming a published article. Production canonical, verified author/date schema, hreflang and indexing remain launch gates. Other article routes unchanged. Browser QA pending.
+
+## VIDEO-SEO-001
+See VIDEO-SEO-001.md and artifacts/qa/video-seo-001.json. Supersedes click-only embed implementation for the noindex preview; production consent and final-domain indexing gates remain open.

@@ -40,3 +40,16 @@ html body main.video-detail .watch-chapters h2{margin:0 0 16px;padding:0;text-al
 
 html body main.video-detail .video-description{white-space:pre-wrap;overflow-wrap:anywhere;width:50%;max-width:86ch;font-family:var(--mol-font-sans);font-size:var(--mol-body-m-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading)}
 @media(max-width:900px){html body main.video-detail .video-description{width:100%}}
+
+/* VIDEO-SEO-001 — static accessible embed and crawlable chapters, no layout change. */
+html body main.video-detail .watch-player{position:relative;overflow:hidden;background:var(--ink)}
+html body main.video-detail .watch-player iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0}
+html body main.video-detail .video-author a,html body main.video-detail .video-description a{color:var(--violet);text-decoration:underline;text-underline-offset:3px}
+html body main.video-detail .video-chapter-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+html body main.video-detail .video-chapter-list a{display:block;background:white;border:1px solid var(--violet);color:var(--violet);border-radius:var(--mol-radius-input);padding:12px 16px;line-height:1.4;font-weight:var(--mol-ui-button-weight);text-decoration:none}
+html body main.video-detail .video-chapter-list a.active{background:var(--violet);color:white}
+html body main.video-detail .video-chapter-list a:focus-visible,html body main.video-detail #share-video:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+html body main.video-detail .video-description{white-space:normal}
+html body main.video-detail .video-description p{width:100%;max-width:none;margin:0 0 16px}
+html body main.video-detail .video-description ul{padding-left:22px;margin:0 0 16px}
+html body main.video-detail .video-player-meta p:empty,html body main.video-detail #share-status:empty{display:none}
