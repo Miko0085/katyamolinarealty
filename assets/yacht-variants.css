@@ -14,3 +14,6 @@
 
 /* Owner-approved Broker composition: extra space below the two section headings only. */
 .yacht-variant-broker .yv-section-spacious > h2 { margin-bottom: clamp(32px, 3vw, 48px); }
+
+/* Semantic H3 uses compact subheading role for feature and season labels. */
+html body .yacht-variant-broker :is(.yv-features,.yv-rates) h3.mol-type-subhead2 { font-size:var(--mol-subhead2-size); font-weight:var(--mol-h2-weight); line-height:var(--mol-subhead2-leading); margin:0 0 12px; }
