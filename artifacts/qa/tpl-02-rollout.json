@@ -1,0 +1,28 @@
+{
+  "baseline": "0c914cdc48e3d9dff7186df21f819ef9b5774129",
+  "pilotUnchanged": true,
+  "checks": [
+    {
+      "path": "journal-miami-buyers-guide.html",
+      "originalParagraphsPreserved": 2,
+      "heroUnchanged": true,
+      "sections": 2,
+      "relatedVideo": "what-documents-do-foreigners-need-to-buy-real-estate-in-miami"
+    },
+    {
+      "path": "journal-yacht-acquisition-guide.html",
+      "originalParagraphsPreserved": 2,
+      "heroUnchanged": true,
+      "sections": 2,
+      "relatedVideo": null
+    },
+    {
+      "path": "journal-investment-checklist.html",
+      "originalParagraphsPreserved": 2,
+      "heroUnchanged": true,
+      "sections": 2,
+      "relatedVideo": "how-to-evaluate-a-property-for-investment-potential"
+    }
+  ],
+  "browserQA": "NOT RUN"
+}

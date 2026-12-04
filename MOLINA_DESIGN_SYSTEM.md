@@ -84,3 +84,6 @@ TPL-02 uses the shared full-bleed photographic hero (same geometry, overlay and 
 
 ## DS-003 — Global Layout Components
 Shared static header/footer source templates and deterministic build-time generator introduced. Preserve existing layout variants and JS interactions. See DS-003-GLOBAL-LAYOUT.md for scope and pending full sweep.
+
+### TPL-02 rollout
+Expert Editorial body and approved Photo Hero are now shared across all four article details. Optional editorial blocks depend on real available content; no empty side-video, sources or FAQ components. Short articles use the same content/aside layout with section anchors. See TPL-01-02-MEDIA.md.

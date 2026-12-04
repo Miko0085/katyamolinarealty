@@ -1,4 +1,4 @@
-/* TPL-02 pilot only — global MOLINA typography roles remain authoritative. */
+/* TPL-02 shared article template — global MOLINA typography roles remain authoritative. */
 html body main.expert-article-detail>.expert-editorial{max-width:none;margin:0 0 var(--mol-space-48);padding:0}
 html body main.expert-article-detail .expert-header{display:var(--mol-content-header-display);width:var(--mol-content-header-width);max-width:var(--mol-content-header-max-width);text-align:var(--mol-content-header-align);margin:0 0 var(--mol-space-28);padding:0}
 html body main.expert-article-detail .expert-header h1{color:var(--mol-content-header-color);margin:var(--mol-space-12) 0 var(--mol-space-18);text-align:var(--mol-content-header-align);max-width:none}
@@ -37,3 +37,7 @@ html body main.expert-article-detail .expert-end-note{border-top:var(--mol-divid
 html body main.expert-article-detail .expert-editorial+.journal-section{border-top:var(--mol-divider);padding-top:var(--mol-space-32)}
 @media(max-width:900px){html body main.expert-article-detail .expert-layout{display:flex;flex-direction:column;gap:var(--mol-space-28)}html body main.expert-article-detail .expert-sidebar{display:contents}html body main.expert-article-detail .expert-contents{order:-1;width:100%}html body main.expert-article-detail .expert-side-video{width:100%;max-width:440px}html body main.expert-article-detail .expert-prose{max-width:100%;width:100%}}
 @media(max-width:520px){html body main.expert-article-detail .expert-cover img{aspect-ratio:var(--mol-aspect-mobile-cover)}html body main.expert-article-detail .expert-takeaways{padding:var(--mol-space-16)}}
+
+html body main.expert-article-detail .expert-actions{display:flex;flex-wrap:wrap;gap:var(--mol-space-12);margin:0 0 var(--mol-space-24)}
+html body main.expert-article-detail .expert-actions a{text-decoration:none}
+html body main.expert-article-detail .expert-sidebar:not(:has(.expert-side-video)) .expert-contents{border-bottom:0;padding-bottom:0}

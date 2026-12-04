@@ -29,3 +29,6 @@ All four article routes now use the existing Investments-style page-hero / photo
 
 ## Owner approval — Article Photo Hero
 Approved on 2026-12-04: full-width shared photo hero, centered white H1, category and lead, transparent header at top, breadcrumbs below, no duplicated title or cover. Article body approval remains separate.
+
+## Expert Editorial rollout — owner authorized
+All four articles now use Expert Editorial and approved Photo Hero. The three shorter articles preserve original paragraphs verbatim and use two descriptive H2 sections with matching contents anchors. Related videos added only where a clear relevant existing video was identified (buyer documents and investment evaluation); yacht article has no video. No artificial FAQ, takeaways, sources, dates or author metadata. Existing inline CTA links and global final form preserved. All noindex, draft copy subject to editorial approval; browser QA pending.
