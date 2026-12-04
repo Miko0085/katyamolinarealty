@@ -26,3 +26,6 @@ Removed the Sources & verification placeholder and its contents link, internal d
 
 ## Owner correction — article photo hero
 All four article routes now use the existing Investments-style page-hero / photo-hero system: original article cover as background, centered white unique H1, category and original lead, transparent header at top and breadcrumb below hero. No duplicate body H1 or cover. No new hero CTA (reading is the primary action); shared final lead form remains. Expert Editorial body remains pilot-only pending approval; the other three article bodies retain their existing content/layout. Noindex retained. Browser QA pending.
+
+## Owner approval — Article Photo Hero
+Approved on 2026-12-04: full-width shared photo hero, centered white H1, category and lead, transparent header at top, breadcrumbs below, no duplicated title or cover. Article body approval remains separate.

@@ -1,0 +1,49 @@
+{
+  "baseline": "855e5bc5f0b55609855a7d4f245b36db7339b23f",
+  "verified": [
+    {
+      "path": "index.html",
+      "variant": "footer"
+    },
+    {
+      "path": "agent-hybrid.html",
+      "variant": "footer-agent"
+    },
+    {
+      "path": "landing-viceroy-conversion.html",
+      "variant": "footer-campaign-conversion"
+    },
+    {
+      "path": "landing-viceroy-editorial.html",
+      "variant": "footer-campaign-editorial"
+    },
+    {
+      "path": "landing-viceroy-information.html",
+      "variant": "footer-campaign-information"
+    },
+    {
+      "path": "buy.html",
+      "variant": "footer"
+    },
+    {
+      "path": "rent.html",
+      "variant": "footer"
+    },
+    {
+      "path": "journal-branded-residences-guide.html",
+      "variant": "footer"
+    },
+    {
+      "path": "video-nobe-park-miami-beach-review-north-beach-condos-airbnb.html",
+      "variant": "footer"
+    },
+    {
+      "path": "videos.html",
+      "variant": "footer"
+    }
+  ],
+  "sourceContentPreservation": "PASS",
+  "idempotency": "PASS",
+  "fullSweep": "pending",
+  "browserQA": "not run"
+}

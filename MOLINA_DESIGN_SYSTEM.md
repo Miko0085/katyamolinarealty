@@ -81,3 +81,6 @@ All migrated CSS compared against the pre-change version after recursively expan
 
 ### Article hero — owner correction
 TPL-02 uses the shared full-bleed photographic hero (same geometry, overlay and responsive behavior as Investments). Unique H1 centered in white with original category and lead; no duplicate article title or cover in body. Breadcrumb follows hero; body text and sidebar remain left aligned. No required hero CTA for editorial pages. Video Details remains unchanged with left-aligned H1 and no photographic hero. Article body recipe remains pending final approval.
+
+## DS-003 — Global Layout Components
+Shared static header/footer source templates and deterministic build-time generator introduced. Preserve existing layout variants and JS interactions. See DS-003-GLOBAL-LAYOUT.md for scope and pending full sweep.
