@@ -38,3 +38,6 @@ Hybrid agent profile; Information composition for separate Property Details and 
 ## Verification status
 
 This is a first implementation checkpoint, not a browser or visual acceptance report. Verify computed sizes, actual rendered fonts, overflow, responsive geometry, and EN/ES/RU before expanding to all routes. Font asset publication approval for Aida and any existing third-party photography rights remain separate launch gates.
+
+### Full-bleed section rule (owner feedback 2026-12-04)
+Photo hero covers, full-width Quick Inquiry and CTA background bands extend to both viewport edges; no white side strips. In a shared gutter wrapper cancel the same responsive gutter with negative inline margins and auto width. Do not use 100vw (scrollbar overflow risk). Keep internal text, forms and controls inset by the shared gutter or a larger component-local readable measure. Ordinary content and cards retain their gutters. Header and footer bands remain full width.

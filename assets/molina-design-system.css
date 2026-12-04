@@ -222,3 +222,19 @@ html body .idx-info h3 {
   line-height: var(--mol-subhead2-leading);
   letter-spacing: 0;
 }
+
+/* Full-bleed section backgrounds: cancel exactly the shared outer gutter.
+   Keep the inner content inset and avoid viewport-width/scrollbar overflow. */
+html body #home > .hero,
+html body.has-photo-hero main > .photo-hero,
+html body.has-photo-hero #home > .photo-hero,
+html body main > .quick-inquiry,
+html body main > .cta {
+  margin-inline: calc(-1 * var(--molina-gutter));
+  width: auto;
+  border-radius: var(--mol-radius-none);
+}
+html body main > .quick-inquiry,
+html body main > .cta {
+  padding-inline: var(--molina-gutter);
+}
