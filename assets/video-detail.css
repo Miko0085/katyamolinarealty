@@ -29,3 +29,11 @@ html body main.video-detail .video-related .media-status{font-size:var(--mol-bod
 
 html body main.video-detail .watch-chapters .video-chapters-empty{color:var(--gray);font-size:var(--mol-body-m-size);margin:12px 0}
 html body main.video-detail .watch-chapters p:empty{display:none}
+
+/* Owner correction: content header is not a navigation header; align all elements to the left. */
+html body main.video-detail > header.watch-head.media-detail-head{display:block;width:100%;max-width:none;min-height:0;height:auto;text-align:left;align-items:start;justify-content:start;padding:0;margin:0 0 24px}
+html body main.video-detail > header.watch-head.media-detail-head h1{display:block;text-align:left;width:100%;max-width:none;margin:0 0 24px;text-wrap:wrap}
+html body main.video-detail > header.watch-head.media-detail-head .video-meta{display:block;text-align:left;margin:0 0 8px}
+html body main.video-detail .watch-layout{align-items:start}
+html body main.video-detail .watch-chapters{align-self:start;padding:0;margin:0}
+html body main.video-detail .watch-chapters h2{margin:0 0 16px;padding:0;text-align:left}

@@ -7,3 +7,5 @@ Video detail only: violet H1, compact metadata and outlined Copy page link; 2:1 
 Owner correction: remove Explore related content, speculative project/property links and inline Request consultation CTA from all video detail pages. Keep Description, Related Videos and the shared Luxury Portrait form.
 
 Owner correction: preserve WordPress 2:1 player/chapter composition even for demo records with no verified chapters. Show explicit empty state, never fabricate clickable timestamps. Stack on mobile.
+
+Owner correction: remove the video detail category/status overline above H1; keep factual source disclosure in metadata/description. Force content header to normal block flow, left-align title, metadata and share control. Align chapter heading top with video frame, removing sidebar top padding. Global H1 role unchanged.
