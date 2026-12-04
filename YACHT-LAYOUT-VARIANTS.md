@@ -1,2 +1,4 @@
 # Yacht layout studies
 Three isolated noindex compositions for owner review using the same MALTESE FALCON charter reference. A Editorial: title/price, large single image, narrow editorial body. B Split: photo and introduction/price side by side. C Broker: photo first, narrative with specification sidebar. No changes to existing routes or catalogs. Single verified source photograph; no empty photo tiles or fictitious interiors. Gallery links to Burgess, rights pending. Global preview lead form reused. Browser QA pending. Sale adaptation follows owner choice.
+
+Owner selected C — Premium Brokerage, 2026-12-04. Increase spacing beneath Life on board and Charter seasons H2 from 24px to responsive 32–48px. Other compositions and canonical listing routes unchanged. Awaiting visual confirmation of spacing.

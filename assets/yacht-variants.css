@@ -11,3 +11,6 @@
 .yv-main-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:start}.yv-spec-aside{margin-top:64px;padding:28px;background:white;border-radius:var(--mol-radius-card)}.yv-spec-aside h2{margin:0 0 22px}
 @media(max-width:900px){.yv-split,.yv-main-grid{grid-template-columns:1fr}.yv-spec-aside{margin-top:0}.yv-heading{align-items:start}.yv-section{padding:48px 0}}
 @media(max-width:620px){.yv-heading{flex-direction:column;gap:24px}.yv-heading .yv-price{align-items:start}.yv-facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.yv-features,.yv-rates{grid-template-columns:1fr;gap:24px}.yv-section{padding:40px 0}.yv-price strong{white-space:normal}}
+
+/* Owner-approved Broker composition: extra space below the two section headings only. */
+.yacht-variant-broker .yv-section-spacious > h2 { margin-bottom: clamp(32px, 3vw, 48px); }
