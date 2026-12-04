@@ -28,6 +28,7 @@ jobs:
           node scripts/sync-global-layout.mjs > /tmp/layout-result.json
           cat /tmp/layout-result.json
           node scripts/sync-global-layout.mjs --check
+          node scripts/check-yacht-routes.mjs
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           import {execFileSync} from 'node:child_process';

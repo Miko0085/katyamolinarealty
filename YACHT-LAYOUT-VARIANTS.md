@@ -12,3 +12,5 @@ Owner correction: Broker canvas matches Property Details' global width and respo
 Owner correction: compact inquiry on Broker pilot only. Retain full name and email (required), phone and message (optional), privacy acknowledgement and existing yacht context. Remove interest selector and six additional charter fields; availability CTA still prefills message. Other forms unchanged. Preview does not transmit data. Browser QA pending.
 
 Sale adaptation: existing preview-yacht-sale-details.html now uses the approved Broker variant C, same fluid canvas, 1.7:1 columns, typography, commercial sidebar and compact four-field inquiry. VANISH source facts retained from prior sale preview, asking price EUR135m retained for consistency with catalogue (source discrepancy remains documented in data audit). Charter seasons omitted. Viewing CTA prefills message; Save uses separate yacht key. Generic cover explicitly illustrative; original gallery link retained. No actual sale offer, live viewing or submission. Charter pilot unchanged. Browser QA pending.
+
+Approved layouts promoted to canonical routes; see YACHTS-ARCHITECTURE.md.
