@@ -1939,10 +1939,228 @@ const translations = {
     "Блог"
   ]
 };
+Object.assign(translations, {
+  "Yachts for Sale": [
+    "Yates en venta",
+    "Яхты на продажу"
+  ],
+  "Property type": [
+    "Tipo de propiedad",
+    "Тип недвижимости"
+  ],
+  "All property types": [
+    "Todos los tipos",
+    "Все типы недвижимости"
+  ],
+  "Contact broker": [
+    "Contactar al bróker",
+    "Связаться с брокером"
+  ],
+  "Check availability": [
+    "Consultar disponibilidad",
+    "Уточнить доступность"
+  ],
+  "Request a viewing": [
+    "Solicitar una visita",
+    "Запросить просмотр"
+  ],
+  "Sale information": [
+    "Información de venta",
+    "Информация о продаже"
+  ],
+  "Charter information": [
+    "Información de alquiler",
+    "Информация об аренде"
+  ],
+  "Save": [
+    "Guardar",
+    "Сохранить"
+  ],
+  "Saved": [
+    "Guardado",
+    "Сохранено"
+  ],
+  "Share": [
+    "Compartir",
+    "Поделиться"
+  ],
+  "Weekly rate from": [
+    "Tarifa semanal desde",
+    "Стоимость недели от"
+  ],
+  "Asking price": [
+    "Precio de venta",
+    "Цена продажи"
+  ],
+  "Guests": [
+    "Invitados",
+    "Гости"
+  ],
+  "Yacht Type": [
+    "Tipo de yate",
+    "Тип яхты"
+  ],
+  "Asking Price": [
+    "Precio de venta",
+    "Цена продажи"
+  ],
+  "Weekly Rate": [
+    "Tarifa semanal",
+    "Стоимость недели"
+  ],
+  "Any": [
+    "Cualquiera",
+    "Любой"
+  ],
+  "Under 50 m": [
+    "Menos de 50 m",
+    "До 50 м"
+  ],
+  "50 m and above": [
+    "50 m o más",
+    "От 50 м"
+  ],
+  "Up to 12": [
+    "Hasta 12",
+    "До 12"
+  ],
+  "13 or more": [
+    "13 o más",
+    "От 13"
+  ],
+  "Motor yacht": [
+    "Yate a motor",
+    "Моторная яхта"
+  ],
+  "Sailing yacht": [
+    "Velero",
+    "Парусная яхта"
+  ],
+  "No matching yachts.": [
+    "No se encontraron yates.",
+    "Яхты не найдены."
+  ],
+  "Yacht name, builder or location": [
+    "Nombre, astillero o ubicación",
+    "Название, верфь или локация"
+  ],
+  "About the yacht": [
+    "Acerca del yate",
+    "О яхте"
+  ],
+  "Life on board": [
+    "Vida a bordo",
+    "Жизнь на борту"
+  ],
+  "Charter seasons": [
+    "Temporadas de alquiler",
+    "Сезоны аренды"
+  ],
+  "Specifications": [
+    "Especificaciones",
+    "Характеристики"
+  ],
+  "Summer": [
+    "Verano",
+    "Лето"
+  ],
+  "Winter": [
+    "Invierno",
+    "Зима"
+  ],
+  "Outdoor living": [
+    "Espacios al aire libre",
+    "Открытые пространства"
+  ],
+  "Private accommodation": [
+    "Alojamiento privado",
+    "Гостевые каюты"
+  ],
+  "Wellness": [
+    "Bienestar",
+    "Оздоровление"
+  ],
+  "On the water": [
+    "En el agua",
+    "На воде"
+  ],
+  "Onboard access": [
+    "Acceso a bordo",
+    "Доступ на борту"
+  ],
+  "Deck spaces": [
+    "Espacios de cubierta",
+    "Пространства палубы"
+  ],
+  "Our yacht services": [
+    "Nuestros servicios de yates",
+    "Наши услуги в сфере яхтинга"
+  ],
+  "Featured yacht references": [
+    "Yates de referencia destacados",
+    "Примеры яхт"
+  ],
+  "Yacht acquisition and private charter.": [
+    "Compra de yates y alquiler privado.",
+    "Покупка и частная аренда яхт."
+  ],
+  "Explore yacht acquisition": [
+    "Explorar opciones de compra",
+    "Подобрать яхту для покупки"
+  ],
+  "Plan a private experience": [
+    "Planificar una experiencia privada",
+    "Спланировать частный чартер"
+  ],
+  "External reference inventory · Design preview only · Not offered by MOLINA": [
+    "Catálogo externo de referencia · Solo demostración · No es una oferta de MOLINA",
+    "Внешний демонстрационный каталог · Не является предложением MOLINA"
+  ],
+  "Demonstration catalog — not live inventory.": [
+    "Catálogo de demostración, sin inventario en tiempo real.",
+    "Демонстрационный каталог, не реальные предложения."
+  ],
+  "Homes, condominiums and townhouses for sale or rent.": [
+    "Casas, condominios y casas adosadas en venta o alquiler.",
+    "Дома, квартиры и таунхаусы для покупки или аренды."
+  ],
+  "Office and retail property examples for sale or lease.": [
+    "Ejemplos de oficinas y locales comerciales en venta o alquiler.",
+    "Примеры офисных и торговых помещений для покупки или аренды."
+  ],
+  "Demo listing · Buy · Residential": [
+    "Ejemplo · Compra · Residencial",
+    "Демо · Покупка · Жилая недвижимость"
+  ],
+  "Demo listing · Rent · Residential": [
+    "Ejemplo · Alquiler · Residencial",
+    "Демо · Аренда · Жилая недвижимость"
+  ],
+  "Demo listing · Buy · Commercial": [
+    "Ejemplo · Compra · Comercial",
+    "Демо · Покупка · Коммерческая недвижимость"
+  ],
+  "Demo listing · Rent · Commercial": [
+    "Ejemplo · Alquiler · Comercial",
+    "Демо · Аренда · Коммерческая недвижимость"
+  ],
+  "Illustrative image": [
+    "Imagen ilustrativa",
+    "Иллюстративное изображение"
+  ],
+  "Yacht sales & charter": [
+    "Venta y alquiler de yates",
+    "Продажа и аренда яхт"
+  ],
+  "Discuss your next yacht.": [
+    "Hablemos de su próximo yate.",
+    "Обсудим вашу следующую яхту."
+  ]
+});
 translations.Overview = ['Descripción general','Обзор'];
 const supported = new Set(['en','es','ru']);
 const locales = {en:'en-US',es:'es-419',ru:'ru'};
-const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yacht-flybridge.html","yacht-sport.html"]);
+const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yachts-for-sale.html","yacht-charter-details.html"]);
 const page = location.pathname.split('/').pop() || 'index.html';
 const params = new URLSearchParams(location.search);
 let remembered;
@@ -1950,6 +2168,7 @@ try { remembered = localStorage.getItem('molina-language'); } catch (_) {}
 const lang = supported.has(params.get('lang')) ? params.get('lang') : supported.has(remembered) ? remembered : 'en';
 try { localStorage.setItem('molina-language',lang); } catch (_) {}
 document.documentElement.lang = locales[lang];
+const partialPages = new Set(['real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
 const full = localizedPages.has(page);
 const column = lang === 'es' ? 0 : 1;
 const normalize = s => s.replace(/\s+/g,' ').trim();
@@ -2006,9 +2225,10 @@ if(lang!=='en'){
   localize(header); localize(footer); localize(notice);
   if(full && main){
     localize(main);
+    if(partialPages.has(page)){const warning=document.createElement('p');warning.className='mol-language-notice';warning.lang=locales[lang];warning.textContent=lang==='es'?'La interfaz está traducida parcialmente; algunos detalles siguen en inglés.':'Интерфейс частично переведён; некоторые описания остаются на английском.';const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero');if(anchor)anchor.after(warning);else main.prepend(warning);}
     const h1=main.querySelector('h1');if(h1)document.title=h1.textContent.trim()+' | Molina Group';
     // Existing demo filters and forms write new English status text. Localize only status regions.
-    main.querySelectorAll('#count,#journal-count,.form-result').forEach(e=>{
+    main.querySelectorAll('#count,#journal-count,.form-result,[data-yacht-count],.yv-action-status,[data-yv-save] span').forEach(e=>{
       const observer=new MutationObserver(()=>{const next=translate(e.textContent);if(next!==e.textContent)e.textContent=next;});
       observer.observe(e,{childList:true,characterData:true,subtree:true});
     });

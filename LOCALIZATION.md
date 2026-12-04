@@ -12,3 +12,6 @@ Spanish uses neutral Latin American usage; no independent native-speaker review 
 ## Second rollout
 
 Translated article bodies, video detail page interface and all three sample yacht detail pages into Spanish and Russian. No video audio or transcripts were generated. Pages: journal-miami-buyers-guide.html, journal-branded-residences-guide.html, journal-yacht-acquisition-guide.html, journal-investment-checklist.html, journal-miami-video-library.html, video-brickell.html, video-investment.html, video-market.html, video-miami-reference.html, video-waterfront.html, video-yachting.html, yacht-details.html, yacht-flybridge.html, yacht-sport.html. Language selector placed before the contact CTA on desktop and before the mobile menu. Remaining property and individual development pages still display the explicit English-content notice. Browser acceptance and native Spanish review remain pending.
+
+## QA-004 — current navigation and catalogues
+Added ES/RU interface terminology for yacht and property filters, menus and broker actions; updated canonical yacht route list. Partial translation notices remain on changed hubs and yacht pages. Full content translation and browser acceptance are not claimed.

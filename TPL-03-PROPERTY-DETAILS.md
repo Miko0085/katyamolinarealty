@@ -9,3 +9,5 @@ This is one reference page, not a mass update of the 12 property pages. Reuse sh
 
 ## Rollout
 Owner accepted the representative composition. All 12 existing demo property routes now share the same Information layout, CSS and form handler. Sale/rent prices, original description, source photos, facts, feature labels, related inventory and neighborhood maps are retained per listing; commercial bedrooms are omitted and studios identified. Existing related commercial empty state preserved. Static source invariants passed; browser, maps availability, language and visual acceptance remain pending. No new listings or Off Market records invented.
+
+Owner correction: remove external Open in Google Maps buttons from all Property Details routes; retain embedded maps. Automated rollout is part of global QA.
