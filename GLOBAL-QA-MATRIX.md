@@ -9,3 +9,6 @@
 - QA-010: 19 development routes still need TPL-05 content rollout. No unsupported media, floor plans, developer facts or pricing may be fabricated.
 - QA-011: current scope documented. QA-012: production SEO deferred until canonical domain and index authorization.
 - Launch gates: image/font permissions, verified commercial data, privacy, MLS/IDX, WordPress sync, production delivery. No production changes.
+
+## FILTER-001
+Owner correction: all catalog filter fields and actions stack full-width at <=760px; desktop Search is a horizontal capsule, aligned at control bottom, not stretched to label height. Shared CSS covers form.filters, idx-controls, journal-tools and mobile filter popovers; Grid/List/Map remain view controls. Added 27 browser geometry checks across nine routes at 390/760/1440px. Visual acceptance pending.

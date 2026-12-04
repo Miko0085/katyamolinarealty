@@ -201,3 +201,68 @@ body.campaign .campaign-hero .hero-layout{padding-top:calc(var(--header-height,1
 @media(max-width:1100px){.site-header header>a:first-child img{width:125px}.site-header header nav.open{max-height:calc(100dvh - var(--header-height) - 12px);overflow:auto;overscroll-behavior:contain}.site-header header{flex-wrap:nowrap}}
 @media(max-width:420px){.site-header header>a:first-child img{width:clamp(98px,28vw,125px)}}
 @media(prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+
+/* FILTER-001 — shared responsive filter controls.
+   Desktop: align actions to the bottom, never stretch them to label height.
+   Mobile (existing 760px breakpoint): one full-width control per row. */
+html body main form.filters {
+  display:flex; flex-wrap:wrap; align-items:flex-end;
+  gap:var(--molina-grid-gap,12px); box-sizing:border-box;
+}
+html body main form.filters > label {
+  flex:1 1 160px; min-width:0; max-width:100%;
+}
+html body main form.filters > label :is(input,select) {
+  box-sizing:border-box; width:100%; min-width:0;
+  min-height:var(--mol-control-height,44px);
+}
+html body main form.filters > button.btn {
+  flex:0 0 auto; align-self:flex-end; width:auto;
+  min-width:112px; min-height:var(--mol-control-height,44px);
+  height:auto; padding:12px 24px; box-sizing:border-box;
+  line-height:1.25; justify-content:center;
+}
+html body main :is(.idx-controls,.journal-tools) :is(input[type=search],select,button,summary) {
+  box-sizing:border-box; min-height:var(--mol-control-height,44px);
+}
+html body main .idx-controls .idx-row { align-items:flex-end; }
+html body main .idx-controls .idx-row > button {
+  flex:0 0 auto; align-self:flex-end; height:auto;
+  padding:10px 20px; line-height:1.25;
+}
+html body main .idx-controls .idx-row > :is(.primary,#idx-go,[data-yacht-apply]) {min-width:112px;}
+html body main .journal-tools > div {align-items:center;}
+html body main .journal-tools button {height:auto;padding:10px 20px;line-height:1.25;}
+@media (max-width:760px) {
+  html body main form.filters,
+  html body main .idx-controls .idx-row,
+  html body main .journal-tools {
+    display:flex; flex-direction:column; align-items:stretch; gap:12px;
+  }
+  html body main form.filters > label,
+  html body main form.filters > button.btn,
+  html body main .idx-controls .idx-row > :is(input,select,label,button,details),
+  html body main .journal-tools > :is(label,div) {
+    flex:0 0 auto; align-self:stretch; width:100%; min-width:0; max-width:100%;
+    box-sizing:border-box;
+  }
+  html body main .idx-controls .idx-row:first-child input[type=search] {
+    flex:0 0 auto; width:100%;
+  }
+  html body main .idx-controls :is(label > select,details > summary) {width:100%;box-sizing:border-box;}
+  html body main .idx-controls .idx-filterbar > .idx-pop {
+    position:static; flex:0 0 auto; width:100%; min-width:0; max-width:100%;
+    box-sizing:border-box; max-height:none; overflow:visible;
+  }
+  html body main .idx-controls .idx-filterbar > .idx-pop[hidden] {display:none;}
+  html body main .idx-controls .idx-pop :is(select,input:not([type=checkbox]):not([type=radio]):not([type=range])) {width:100%;min-width:0;box-sizing:border-box;}
+  html body main .idx-controls .idx-pop :is(.idx-row,.pop-actions) {flex-direction:column;align-items:stretch;}
+  html body main .journal-tools > div {display:flex;flex-direction:column;align-items:stretch;gap:8px;}
+  html body main .journal-tools > div > button {width:100%;min-width:0;}
+  html body main .journal-tools label :is(input,select) {width:100%;min-width:0;}
+  html body main .idx-toolbar {align-items:stretch;}
+  html body main .idx-toolbar > select {width:100%;max-width:none;}
+  html body main .idx-toolbar > .catalog-views {width:100%;}
+  html body main .idx-toolbar > .catalog-views > button {flex:1 1 0;min-width:0;}
+}

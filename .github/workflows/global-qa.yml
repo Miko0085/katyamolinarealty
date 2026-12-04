@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/global-qa.yml'
+      - 'assets/site.css'
+      - 'assets/molina-design-system.css'
+      - 'tests/global-qa.spec.mjs'
   workflow_dispatch:
 permissions:
   contents: read
