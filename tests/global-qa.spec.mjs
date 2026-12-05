@@ -49,3 +49,6 @@ for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900],[1920,108
  expect(result.gridColumns).toBe(width<=760?2:3);expect(result.card.radius).toBe(8);expect(result.field.radius).toBe(8);expect(result.button.radius).toBeGreaterThanOrEqual(100);expect(result.pageWidth).toBeLessThanOrEqual(width+2);expect(result.advisors).toBe(0);expect(result.outfit).toBe(true);expect(errors).toEqual([]);
  await page.screenshot({path:testInfo.outputPath('home-h.png'),fullPage:true});
 });
+
+/* HOME-H-038: real cover assets and responsive art direction. */
+for(const [width,height,file] of [[390,844,'home-h-mobile-day.webp'],[768,1024,'home-h-mobile-day.webp'],[1440,900,'home-h-desktop-day.webp']])test('Home H cover '+width,async({page})=>{await page.setViewportSize({width,height});await page.goto(base+'preview-home-h.html');const img=page.locator('[data-cover]');await expect(img).toBeVisible();await expect.poll(()=>img.evaluate(el=>({loaded:el.complete&&el.naturalWidth>0,file:el.currentSrc.split('/').pop()}))).toEqual({loaded:true,file});await expect(page.locator('.hs-copy h1')).toBeVisible();});

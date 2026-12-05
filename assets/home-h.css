@@ -42,3 +42,6 @@ html body .hs-h .hp-tile-copy h3{margin:0 0 var(--mol-space-8);overflow-wrap:bre
 html body .hs-h .hp-tile-copy span{margin-top:var(--mol-space-5)}
 .hh-business-grid{grid-template-columns:var(--mol-columns-single)}
 }
+
+/* HOME-H-038 responsive daylight artwork. Existing hero geometry retained. */
+html body .hs-h .hs-image picture{display:block;width:100%;height:100%}
