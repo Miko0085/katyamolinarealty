@@ -78,3 +78,22 @@ for(const lang of ['es','ru'])test('canonical Home H partial localization '+lang
  await expect(page.locator('main.hs-h > .hs-hero')).toBeVisible();
  await expect(page.locator('html')).toHaveAttribute('lang',lang==='es'?'es-419':'ru');
 });
+
+/* FULL-ROUTE-REMEDIATION-001 — relative CSS URL and initialized gallery. */
+for(const route of ['academy.html','buy.html','development-888-brickell.html','investments.html','sell.html'])test('Quick Inquiry valid background '+route,async({page,request})=>{
+ await page.goto(base+route,{waitUntil:'domcontentloaded'});
+ const background=await page.locator('.quick-inquiry[style*="background:"]').first().evaluate(el=>getComputedStyle(el).backgroundImage);
+ const match=background.match(/url\(["']?(https?:[^"')]+)["']?\)/);
+ expect(match,background).not.toBeNull();
+ expect(new URL(match[1]).pathname).toMatch(/^\/assets\/image-[2-9]\.jpg$/);
+ expect((await request.get(match[1])).ok()).toBe(true);
+});
+test('Viceroy gallery initializes and opens first image',async({page})=>{
+ await page.route('https://cdn.lofty.com/**',route=>route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="gray"/></svg>'}));
+ await page.goto(base+'development-viceroy-residences.html',{waitUntil:'domcontentloaded'});
+ const gallery=page.locator('[data-project-gallery]');const first=gallery.locator('.pg-slide').first();const dialog=gallery.locator('.pg-dialog');const image=dialog.locator('img');
+ await expect(image).toHaveAttribute('src',await first.getAttribute('href'));
+ await first.click();await expect(dialog).toBeVisible();await expect.poll(()=>image.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
+ await dialog.locator('.pg-dialog-next').click();await expect(image).toHaveAttribute('src',await gallery.locator('.pg-slide').nth(1).getAttribute('href'));
+ await dialog.locator('.pg-close').click();await expect(dialog).not.toBeVisible();
+});
