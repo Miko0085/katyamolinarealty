@@ -18,3 +18,7 @@ Added ES/RU interface terminology for yacht and property filters, menus and brok
 
 ## HOME-FINALIZATION-001
 Canonical Home H replaces previous English homepage composition. Existing translated terms remain, but the new copy requires full ES/RU translation and review; index is marked partial with a notice after the hero. No other translation content changed.
+
+
+## SERVICE-CONSOLIDATION-001
+Investments, Media & Partnerships and Private Client rewritten in English. Marked partial for ES/RU; existing global translations retained. Five former standalone B2B routes now redirect to the relevant Partnerships section. Complete new service copy translations remain pending.

@@ -2168,7 +2168,7 @@ try { remembered = localStorage.getItem('molina-language'); } catch (_) {}
 const lang = supported.has(params.get('lang')) ? params.get('lang') : supported.has(remembered) ? remembered : 'en';
 try { localStorage.setItem('molina-language',lang); } catch (_) {}
 document.documentElement.lang = locales[lang];
-const partialPages = new Set(['index.html','real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
+const partialPages = new Set(['investments.html','partnerships.html','private-client.html','index.html','real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
 const full = localizedPages.has(page);
 const column = lang === 'es' ? 0 : 1;
 const normalize = s => s.replace(/\s+/g,' ').trim();

@@ -1,0 +1,37 @@
+name: SERVICE-CONSOLIDATION-001 static link cleanup
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/service-links-cleanup.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: service-links-cleanup
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          set -euo pipefail
+          node scripts/sync-service-links.mjs
+          node scripts/sync-service-links.mjs --check
+          node scripts/global-static-qa.mjs
+      - run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          git diff --cached --quiet && exit 0
+          git commit -m "SERVICE-CONSOLIDATION-001: align static navigation with canonical sections"
+          git push origin HEAD:main

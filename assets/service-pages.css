@@ -1,0 +1,33 @@
+/* MOLINA service pages — shared editorial layout, existing design tokens. */
+.mol-service-page{min-width:0}
+.mol-service-page :is(.ms-service,.ms-subservice,.ms-legacy-anchor){scroll-margin-top:calc(var(--header-height,112px) + 24px)}
+.mol-service-page .ms-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,88px);align-items:start;padding:clamp(40px,6vw,88px) 0;border-bottom:var(--mol-divider)}
+.mol-service-page .ms-intro h2,.mol-service-page .ms-intro p{margin:0}
+.mol-service-page .ms-intro h2{color:var(--violet)}
+.mol-service-page .ms-intro p{max-width:64ch;line-height:var(--mol-body-leading)}
+.mol-service-page .ms-service{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,88px);align-items:center;padding:clamp(36px,5.5vw,80px) 0;border-bottom:var(--mol-divider)}
+.mol-service-page .ms-service-copy{min-width:0}
+.mol-service-page .ms-service h2,.mol-service-page .ms-group h2,.mol-service-page .ms-process h2{margin:0 0 var(--mol-space-20);color:var(--violet)}
+.mol-service-page .ms-service p,.mol-service-page .ms-subservice p{max-width:64ch;margin:0 0 var(--mol-space-20);line-height:var(--mol-body-leading)}
+.mol-service-page .ms-service-media img,.mol-service-page .ms-group-aside img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--mol-radius-media)}
+.mol-service-page .ms-reverse .ms-service-media{grid-column:1;grid-row:1}
+.mol-service-page .ms-reverse .ms-service-copy{grid-column:2;grid-row:1}
+.mol-service-page .ms-scope{margin:0;padding:0;list-style:none}
+.mol-service-page .ms-scope li{position:relative;padding:var(--mol-space-12) 0 var(--mol-space-12) var(--mol-space-20);border-top:var(--mol-divider-soft);line-height:var(--mol-body-leading);overflow-wrap:anywhere}
+.mol-service-page .ms-scope li:before{content:"";position:absolute;left:0;top:calc(var(--mol-space-12) + .65em);width:5px;height:5px;border-radius:50%;background:var(--violet)}
+.mol-service-page .ms-group{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start;padding:clamp(40px,6vw,88px) 0;border-bottom:var(--mol-divider)}
+.mol-service-page .ms-group-aside .eyebrow{display:block;color:var(--gray);margin-bottom:var(--mol-space-16)}
+.mol-service-page .ms-group-aside img{margin-top:var(--mol-space-24)}
+.mol-service-page .ms-subservice{padding:0 0 var(--mol-space-32);margin:0 0 var(--mol-space-32);border-bottom:var(--mol-divider);position:relative;min-width:0}
+.mol-service-page .ms-subservice:last-child{padding-bottom:0;margin-bottom:0;border-bottom:0}
+.mol-service-page .ms-subservice h3{margin:0 0 var(--mol-space-16);color:var(--ink)}
+.mol-service-page .ms-legacy-anchor{position:absolute;top:0;left:0}
+.mol-service-page .ms-text-link{display:inline-flex;align-items:center;gap:12px;color:var(--violet);text-decoration:underline;text-underline-offset:4px;font-weight:var(--mol-ui-nav-weight)}
+.mol-service-page .ms-process{padding:clamp(36px,5.5vw,80px) 0;border-bottom:var(--mol-divider)}
+.mol-service-page .ms-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--molina-grid-gap);margin-top:var(--mol-space-32)}
+.mol-service-page .ms-steps>div{border-top:var(--mol-divider);padding-top:var(--mol-space-20);min-width:0}
+.mol-service-page .ms-steps .eyebrow{color:var(--violet)}
+.mol-service-page .ms-steps h3{margin:var(--mol-space-12) 0}
+.mol-service-page .ms-steps p{margin:0;line-height:var(--mol-body-leading)}
+.mol-service-page .ms-disclosure{font-size:var(--mol-body-s-size);color:var(--gray);max-width:100ch;margin:var(--mol-space-24) 0;line-height:var(--mol-body-leading)}
+@media(max-width:760px){.mol-service-page :is(.ms-intro,.ms-service,.ms-group,.ms-steps){grid-template-columns:minmax(0,1fr);gap:var(--mol-space-24)}.mol-service-page .ms-reverse :is(.ms-service-copy,.ms-service-media){grid-column:auto;grid-row:auto}.mol-service-page .ms-service-media img,.mol-service-page .ms-group-aside img{aspect-ratio:16/10}.mol-service-page .ms-group-aside img{margin-top:var(--mol-space-12)}.mol-service-page .ms-steps>div{padding-top:var(--mol-space-16)}}

@@ -28,3 +28,7 @@ Run 47544773600: static inventory PASS; Chromium 424/494 PASS, 70 failures. 34 r
 
 ## NAV-ACADEMY-001 — deferred Academy
 Owner decision: remove public links to Academy from shared navigation, footer and other routes. Keep academy.html, its own content and section links, localization and noindex; direct access is retained. Shared layout templates, key routes and fallback navigation code updated. Full static cleanup workflow removes Academy anchors only; browser QA/deployment pending.
+
+
+## SERVICE-CONSOLIDATION-001
+Three canonical service pages replace sample/example layouts with original service descriptions, shared editorial CSS and one Luxury Portrait form. Five separate B2B pages become redirects to matching sections. Main navigation destinations updated; global static link synchronization and browser QA pending. Existing noindex and no-transmission status retained. English content and service scope are draft for owner review.

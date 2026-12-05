@@ -89,7 +89,7 @@ for(const lang of ['es','ru'])test('canonical Home H partial localization '+lang
 });
 
 /* FULL-ROUTE-REMEDIATION-001 — relative CSS URL and initialized gallery. */
-for(const route of ['academy.html','buy.html','development-888-brickell.html','investments.html','sell.html'])test('Quick Inquiry valid background '+route,async({page,request})=>{
+for(const route of ['academy.html','buy.html','development-888-brickell.html','sell.html'])test('Quick Inquiry valid background '+route,async({page,request})=>{
  await page.goto(base+route,{waitUntil:'domcontentloaded'});
  const background=await page.locator('.quick-inquiry[style*="background:"]').first().evaluate(el=>getComputedStyle(el).backgroundImage);
  const match=background.match(/url\(["']?(https?:[^"')]+)["']?\)/);
@@ -114,3 +114,8 @@ for(const route of ['index.html','about.html','development-viceroy-residences.ht
  if(route==='academy.html'){await expect(page.locator('main h1')).toHaveText('Academy');await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/);}
  else await expect(page.locator('a[href="academy.html"],a[href^="academy.html#"]')).toHaveCount(0);
 });
+
+/* SERVICE-CONSOLIDATION-001: canonical sections and retained legacy redirects. */
+const serviceSections={'investments.html':['land','off-market','joint-ventures'],'partnerships.html':['developer-representation','development-marketing','sales-team-management','realtor-collaborations','luxury-brand-partnerships','content','media-kit'],'private-client.html':['consultations','curated']};
+for(const [route,ids] of Object.entries(serviceSections))for(const width of [390,1440])test('Consolidated services '+route+' '+width,async({page})=>{await page.setViewportSize({width,height:900});await page.goto(base+route,{waitUntil:'domcontentloaded'});await expect(page.locator('main > .photo-hero')).toBeVisible();for(const id of ids)await expect(page.locator('main #'+id)).toBeVisible();await expect(page.locator('main h1')).toHaveCount(1);await expect(page.locator('main .mol-lead-section')).toHaveCount(1);await expect(page.locator('main .demo-label,main .hub-links,main .quick-inquiry')).toHaveCount(0);expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+2);await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/);if(route==='partnerships.html'){await page.locator('[data-service-interest="Media Kit"]').click();await expect(page.locator('[data-lead-field=interest]')).toHaveValue('Media Kit');}});
+for(const [old,id] of Object.entries({"developer-representation.html":"developer-representation","development-marketing.html":"development-marketing","sales-team-management.html":"sales-team-management","realtor-collaborations.html":"realtor-collaborations","luxury-brand-partnerships.html":"luxury-brand-partnerships"}))test('Retired service redirect '+old,async({page})=>{await page.goto(base+old);await expect(page).toHaveURL(base+'partnerships.html#'+id);await expect(page.locator('#'+id)).toBeVisible();});
