@@ -24,3 +24,7 @@ Dedicated CI workflow audits every root HTML route at 390 and 1440 in Chromium a
 
 ## FULL-ROUTE-REMEDIATION-001 — 2026-12-05
 Run 47544773600: static inventory PASS; Chromium 424/494 PASS, 70 failures. 34 routes referenced assets/assets/image-N.jpg through relative custom property --inquiry-image consumed in assets/site.css. Moved the identical background shorthand into the originating HTML style on all 34 affected routes; image choices, gradient and geometry preserved. Viceroy closed gallery dialog now initializes its image from the existing first slide rather than an empty source. Full route QA remains unchanged. Added focused regression tests for computed background URL and gallery behavior with intercepted external imagery. No changes to canonical Home H or noindex. Browser and deployment results pending; external media rights and availability remain unverified.
+
+
+## NAV-ACADEMY-001 — deferred Academy
+Owner decision: remove public links to Academy from shared navigation, footer and other routes. Keep academy.html, its own content and section links, localization and noindex; direct access is retained. Shared layout templates, key routes and fallback navigation code updated. Full static cleanup workflow removes Academy anchors only; browser QA/deployment pending.

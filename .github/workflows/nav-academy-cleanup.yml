@@ -1,0 +1,40 @@
+name: NAV-ACADEMY-001 static link cleanup
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/nav-academy-cleanup.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nav-academy-cleanup
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Remove only Academy discovery links
+        run: |
+          set -euo pipefail
+          node scripts/hide-academy.mjs
+          node scripts/hide-academy.mjs --check
+          git diff --stat
+          node scripts/global-static-qa.mjs
+      - name: Commit only generated HTML
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          git diff --cached --quiet && exit 0
+          git commit -m "NAV-ACADEMY-001: remove remaining static Academy links"
+          git push origin HEAD:main

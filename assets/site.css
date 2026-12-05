@@ -270,3 +270,6 @@ html body main .journal-tools button {height:auto;padding:10px 20px;line-height:
   html body main .idx-toolbar > .catalog-views {width:100%;}
   html body main .idx-toolbar > .catalog-views > button {flex:1 1 0;min-width:0;}
 }
+
+/* NAV-ACADEMY-001: fallback for cached legacy layout markup. */
+.site-header a[href="academy.html"],footer a[href="academy.html"]{display:none!important}

@@ -7,7 +7,7 @@
 /* Retire short-form content site-wide, including legacy shared navigation. */
 (()=>{const retired=new Set(['shorts.html','journal-waterfront-short.html','video-short-waterfront.html','video-short-yacht.html']);if(retired.has(location.pathname.split('/').pop())){location.replace('videos.html');return}document.querySelectorAll('a[href]').forEach(a=>{const target=a.getAttribute('href').split(/[?#]/)[0].split('/').pop();if(retired.has(target)){const card=a.closest('.journal-card,.vcard,.journal-vertical');(card||a).remove()}});document.querySelectorAll('[data-jfilter="Short"],[data-jkind="Short"],.journal-social').forEach(el=>el.remove());})();
 /* Agent directory: shared About submenu. */
-(()=>{const panel=document.getElementById('drop-about');if(!panel||panel.querySelector('a[href="agents.html"]'))return;const link=document.createElement('a');link.href='agents.html';link.textContent='Our team';if(location.pathname.endsWith('/agents.html'))link.setAttribute('aria-current','page');const academy=panel.querySelector('a[href="academy.html"]');panel.insertBefore(link,academy||null)})();
+(()=>{const panel=document.getElementById('drop-about');if(!panel||panel.querySelector('a[href="agents.html"]'))return;const link=document.createElement('a');link.href='agents.html';link.textContent='Our team';if(location.pathname.endsWith('/agents.html'))link.setAttribute('aria-current','page');panel.append(link)})();
 /* ADR-019: label-only navigation, desktop links and mobile disclosure buttons. */
 const nav=document.querySelector('#nav'),menu=document.querySelector('.menu');
 const desktopNav=matchMedia('(min-width:1101px)');
@@ -103,3 +103,6 @@ else return;
 const artwork=({'yachting.html':'hero-yachts.webp','yacht-charter.html':'hero-yachts.webp','aviation.html':'hero-aviation.webp','private-jet-charter.html':'hero-aviation.webp'})[page];if(artwork){const existing=target.querySelector('.photo-hero-image');if(existing){const candidate=new Image();candidate.onload=()=>{existing.src=candidate.src;existing.alt=artwork.includes('yachts')?'Illustrative luxury motor yacht on Miami waters':'Illustrative private jet at sunset';existing.style.objectPosition='65% center'};candidate.src='assets/'+artwork;}}
 document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':scope > .mol-breadcrumb');if(crumb)target.after(crumb);
 })();
+
+/* NAV-ACADEMY-001: retained direct route, excluded from public discovery. */
+(()=>{const onAcademy=location.pathname.split('/').pop()==='academy.html';document.querySelectorAll('a[href]').forEach(a=>{let href;try{href=new URL(a.getAttribute('href'),location.href)}catch{return}if(href.origin!==location.origin||href.pathname.split('/').pop()!=='academy.html')return;if(onAcademy&&!a.closest('header,footer'))return;a.remove()})})();

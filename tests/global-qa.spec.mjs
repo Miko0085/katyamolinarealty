@@ -106,3 +106,11 @@ test('Viceroy gallery initializes and opens first image',async({page})=>{
  await dialog.locator('.pg-dialog-next').click();await expect(image).toHaveAttribute('src',await gallery.locator('.pg-slide').nth(1).getAttribute('href'));
  await dialog.locator('.pg-close').click();await expect(dialog).not.toBeVisible();
 });
+
+/* NAV-ACADEMY-001: Academy remains directly accessible but is not advertised. */
+for(const route of ['index.html','about.html','development-viceroy-residences.html','videos.html','academy.html'])test('Academy hidden from navigation '+route,async({page})=>{
+ await page.goto(base+route,{waitUntil:'domcontentloaded'});
+ await expect(page.locator('header a[href="academy.html"],footer a[href="academy.html"]')).toHaveCount(0);
+ if(route==='academy.html'){await expect(page.locator('main h1')).toHaveText('Academy');await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/);}
+ else await expect(page.locator('a[href="academy.html"],a[href^="academy.html#"]')).toHaveCount(0);
+});
