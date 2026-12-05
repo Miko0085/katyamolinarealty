@@ -1,28 +1,44 @@
-/* Isolated Home H — owner review. */
-html body .hs-h .hs-hero{min-height:clamp(490px,76svh,810px);text-align:center;align-items:center}
-.hs-h .hs-copy{max-width:1120px;margin:auto}.hs-h .hs-copy h1{max-width:1000px;text-wrap:balance;margin:18px auto 22px}.hs-h .hs-copy p{max-width:760px;margin:0 auto 28px;text-wrap:balance}
-.hs-h .hs-hero:after{background:linear-gradient(180deg,#14112688,#14112675 45%,#141126a8)}
-.hh-service-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 0;margin:0 auto 30px;max-width:1050px}
-.hh-service-line a{color:white;font-family:var(--mol-font-sans);font-size:clamp(12px,.9vw,15px);font-weight:400;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;padding:5px 12px;line-height:1.5}
-.hh-service-line a+a{border-left:1px solid #ffffff80}.hh-service-line a:hover,.hh-service-line a:focus-visible{text-decoration:underline}
-.hs-h .hp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.hh-business-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--molina-grid-gap)}
-.hh-business-grid article{min-width:0;background:white;padding:clamp(20px,2.4vw,36px);border-radius:var(--mol-radius-card)}
-.hh-business-grid h3{margin:0 0 16px}.hh-business-grid p{margin:0 0 24px}.hh-business-grid a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-top:1px solid #ddd;color:var(--ink)}.hh-business-grid a span{color:var(--violet)}
-.hh-review{padding:16px var(--molina-gutter);font-size:14px;background:var(--paper)}.hh-review summary{cursor:pointer;color:var(--gray)}
-@media(max-width:760px){html body .hs-h .hs-hero{min-height:clamp(410px,65svh,550px);padding-top:calc(var(--header-height,80px) + 22px);padding-bottom:28px}.hs-h .hs-copy h1{font-size:clamp(36px,8.5vw,48px)!important;margin:14px auto 16px}.hs-h .hs-copy p{font-size:16px;margin-bottom:18px}.hh-service-line{gap:4px 8px;margin-bottom:22px}.hh-service-line a,.hh-service-line a+a{font-size:11px;letter-spacing:.025em;padding:3px 4px;border:0}.hh-service-line a:after{content:" ·";opacity:.65}.hh-service-line a:last-child:after{content:""}.hs-h .hp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hs-h .hp-tile img{aspect-ratio:4/3}.hs-h .hp-tile-copy{padding:12px}.hs-h .hp-tile-copy h3{font-size:clamp(17px,4vw,22px)!important;line-height:1.2;margin:0 0 6px}.hs-h .hp-tile-copy p{font-size:13px}.hs-h .hp-tile-copy span{margin-top:5px}.hh-business-grid{grid-template-columns:1fr}}
-
-/* Home H only: standalone consultation form without duplicate founder portrait. */
-html body .hs-h .hh-form-only .mol-lead-inner{display:block;width:100%;max-width:860px;margin-inline:auto;grid-template-columns:none}
-html body .hs-h .hh-form-only .mol-lead-form{width:100%;max-width:none;box-sizing:border-box}
-
-/* HOME-H-036: full viewport hero and generous centered vertical rhythm. */
-html body .hs-h .hs-hero{box-sizing:border-box;width:auto;min-height:100vh;min-height:100svh;height:auto;max-height:none;align-items:center;text-align:center;padding:calc(var(--header-height,100px) + 32px) var(--molina-gutter) clamp(36px,6vh,80px)}
-html body .hs-h .hs-copy{width:100%;max-width:1160px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:clamp(28px,4.2vh,56px)}
+/* Home H — scoped composition; MOLINA Design System owns typography and UI values. */
+html body.has-photo-hero:has(main.hs-h)>.site-header+.wrap{padding-top:0}
+html body .hs-h .hs-hero{box-sizing:border-box;width:auto;min-height:100vh;min-height:100svh;height:auto;max-height:none;align-items:center;text-align:center;border-radius:var(--mol-radius-none);padding:calc(var(--header-height,100px) + var(--mol-space-32)) var(--molina-gutter) clamp(36px,6vh,80px)}
+html body .hs-h .hs-copy{width:100%;max-width:1160px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:clamp(var(--mol-space-28),4.2vh,56px)}
 html body .hs-h .hs-copy h1,html body .hs-h .hs-copy p,html body .hs-h .hh-service-line{margin:0 auto;text-align:center}
-html body .hs-h .hs-copy h1{max-width:1050px;text-wrap:balance}
-html body .hs-h .hs-copy p{max-width:800px;text-wrap:balance}
-html body .hs-h .hs-copy > .btn{align-self:center;justify-content:center}
+html body .hs-h .hs-copy h1{max-width:1050px;text-wrap:balance;color:white;font-family:var(--mol-font-display)!important;font-size:var(--mol-h1-size)!important;font-weight:var(--mol-h1-weight)!important;line-height:var(--mol-h1-leading)!important;letter-spacing:var(--mol-h1-tracking)!important}
+html body .hs-h .hs-copy p{max-width:800px;text-wrap:balance;color:white;font-family:var(--mol-font-sans);font-size:var(--mol-body-l-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading);letter-spacing:var(--mol-body-tracking)}
+html body .hs-h .hs-copy > .btn{align-self:center;justify-content:center;min-height:var(--mol-control-height);border-radius:var(--mol-radius-button);font-weight:var(--mol-ui-button-weight)}
 html body .hs-h .hs-image img{object-fit:cover;object-position:center}
 html body .hs-h .hs-hero:after{background:linear-gradient(180deg,rgba(16,35,60,.38),rgba(16,35,60,.36) 58%,rgba(16,35,60,.08))}
-@media(max-width:760px){html body .hs-h .hs-hero{min-height:100vh;min-height:100svh;padding-top:calc(var(--header-height,80px) + 24px);padding-bottom:clamp(32px,8vh,72px);align-items:center}html body .hs-h .hs-copy{gap:clamp(22px,3.8vh,40px);text-align:center}html body .hs-h .hs-copy h1{font-size:clamp(34px,8.5vw,48px)!important;line-height:1.08}html body .hs-h .hs-copy p{font-size:16px;line-height:1.55}html body .hs-h .hh-service-line{gap:8px 6px}html body .hs-h .hh-service-line a{line-height:1.6}html body .hs-h .hs-image img{object-position:center bottom}}
+.hh-service-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--mol-space-8) 0;max-width:1050px}
+.hh-service-line a{color:white;font-family:var(--mol-font-sans);font-size:var(--mol-body-s-size);font-weight:var(--mol-ui-nav-weight);letter-spacing:var(--mol-overline-tracking);text-transform:uppercase;text-decoration:none;padding:var(--mol-space-8) var(--mol-space-12);line-height:var(--mol-body-leading)}
+.hh-service-line a+a{border-left:1px solid #ffffff80}
+.hh-service-line a:hover,.hh-service-line a:focus-visible{text-decoration:underline}
+html body .hs-h .hs-hero a:focus-visible{outline:var(--mol-focus-width) solid white;outline-offset:3px}
+html body .hs-h .hp-section{border-bottom:var(--mol-divider)}
+html body .hs-h .hp-grid{grid-template-columns:var(--mol-columns-cards-3);gap:var(--molina-grid-gap)}
+html body .hs-h .hp-tile{border-radius:var(--mol-radius-card)}
+html body .hs-h .hp-tile img{aspect-ratio:var(--mol-aspect-mobile-cover)}
+html body .hs-h .hp-tile-copy h3{margin:0 28px var(--mol-space-8) 0;font-family:var(--mol-font-sans);font-size:var(--mol-subhead2-size);font-weight:var(--mol-subhead2-weight);line-height:var(--mol-subhead2-leading);letter-spacing:var(--mol-subhead2-tracking)}
+html body .hs-h .hp-tile-copy p{font-size:var(--mol-body-m-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading)}
+.hh-business-grid{display:grid;grid-template-columns:var(--mol-columns-cards-3);gap:var(--molina-grid-gap)}
+.hh-business-grid article{min-width:0;background:white;padding:clamp(var(--mol-space-20),2.4vw,var(--mol-space-36));border-radius:var(--mol-radius-card)}
+.hh-business-grid h3{margin:0 0 var(--mol-space-16)}
+.hh-business-grid p{margin:0 0 var(--mol-space-24)}
+.hh-business-grid a{display:flex;justify-content:space-between;align-items:center;gap:var(--mol-space-12);padding:var(--mol-space-14) 0;border-top:var(--mol-divider-soft);color:var(--ink);font-weight:var(--mol-ui-nav-weight)}
+.hh-business-grid a span{color:var(--violet)}
+.hh-review{padding:var(--mol-space-16) var(--molina-gutter);font-size:var(--mol-body-s-size);background:var(--paper)}
+.hh-review summary{cursor:pointer;color:var(--gray)}
+html body .hs-h .hh-form-only .mol-lead-inner{display:block;width:100%;max-width:860px;margin-inline:auto;grid-template-columns:none}
+html body .hs-h .hh-form-only .mol-lead-form{width:100%;max-width:none;box-sizing:border-box}
+@media(max-width:760px){
+html body .hs-h .hs-hero{padding-top:calc(var(--header-height,80px) + var(--mol-space-24));padding-bottom:clamp(var(--mol-space-32),8vh,72px);align-items:center}
+html body .hs-h .hs-copy{gap:clamp(var(--mol-space-24),3.8vh,var(--mol-space-40))}
+html body .hs-h .hs-image img{object-position:center bottom}
+.hh-service-line{gap:var(--mol-space-8) var(--mol-space-4)}
+.hh-service-line a,.hh-service-line a+a{letter-spacing:0;padding:var(--mol-space-4);border:0}
+.hh-service-line a:after{content:" ·";opacity:.65}.hh-service-line a:last-child:after{content:""}
+html body .hs-h .hp-grid{grid-template-columns:var(--mol-columns-cards-2)}
+html body .hs-h .hp-tile-copy{padding:var(--mol-space-12)}
+html body .hs-h .hp-tile-copy h3{margin:0 0 var(--mol-space-8);overflow-wrap:break-word}
+html body .hs-h .hp-tile-copy span{margin-top:var(--mol-space-5)}
+.hh-business-grid{grid-template-columns:var(--mol-columns-single)}
+}

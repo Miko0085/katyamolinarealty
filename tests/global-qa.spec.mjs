@@ -30,3 +30,22 @@ for(const route of ["real-estate.html","developments.html","buy.html","rent.html
 
 for(const route of ['contact.html','development-details.html','development-urban.html'])test('static and rendered H1 '+route,async({page,request})=>{const response=await request.get(base+route);expect((await response.text()).match(/<h1\b/gi)?.length).toBe(1);await page.goto(base+route,{waitUntil:'domcontentloaded'});await expect(page.locator('main h1')).toHaveCount(1);});
 for(const width of [390,1440])test('navigation and yacht routes '+width,async({page})=>{await page.setViewportSize({width,height:900});await page.goto(base+'index.html');const group=page.locator('.nav-group').filter({has:page.locator('#drop-2')});if(width===390){await page.locator('.menu').click();await group.locator('button.drop-toggle').click();}else{await group.locator('.desktop-hub-link').hover();}await expect(group.locator('#drop-2')).toBeVisible();await expect(group.locator('#drop-2 a[href="yachts-for-sale.html"]')).toBeVisible();await expect(group.locator('#drop-2 a[href="yacht-charter.html"]')).toBeVisible();await expect(page.locator('#nav a[href="aviation.html"]')).toHaveCount(0);await group.locator('#drop-2 a[href="yachts-for-sale.html"]').click();await expect(page).toHaveURL(/yachts-for-sale\.html/);});
+
+/* HOME-H-DS: actual computed design-system values and geometry. */
+for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900],[1920,1080]])test('Home H design tokens '+width,async({page},testInfo)=>{
+ await page.setViewportSize({width,height});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'preview-home-h.html',{waitUntil:'domcontentloaded'});await page.evaluate(()=>document.fonts.ready);
+ const result=await page.evaluate(()=>{
+ const root=document.querySelector('main.hs-h'),hero=root.querySelector('.hs-hero'),copy=hero.querySelector('.hs-copy'),grid=root.querySelector('.hp-grid');
+ const metrics=(el)=>{const s=getComputedStyle(el),r=el.getBoundingClientRect();return {size:parseFloat(s.fontSize),weight:s.fontWeight,leading:parseFloat(s.lineHeight),family:s.fontFamily,align:s.textAlign,radius:parseFloat(s.borderRadius),x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}};
+ const pairs=[['h1','h1',''],['.hs-copy p','p','mol-type-body-l'],['#directions h2','h2',''],['.hp-tile h3','h3','mol-type-subhead2'],['.hp-tile p','p','mol-type-body-m'],['.hh-business-grid h3','h3','mol-type-subhead'],['.hh-form-only h2','h2','']];
+ const roles=pairs.map(([selector,tag,cls])=>{const el=root.querySelector(selector),ref=document.createElement(tag);ref.className=cls;ref.style.cssText='position:absolute;visibility:hidden';ref.textContent='Reference';root.append(ref);const a=metrics(el),b=metrics(ref);ref.remove();return {selector,actual:a,expected:b}});
+ return {roles,hero:metrics(hero),copy:metrics(copy),items:[...copy.children].map(metrics),gridColumns:getComputedStyle(grid).gridTemplateColumns.split(' ').length,gridGap:getComputedStyle(grid).columnGap,card:metrics(grid.querySelector('.hp-tile')),field:metrics(root.querySelector('.mol-lead-form input')),button:metrics(root.querySelector('.mol-lead-submit')),pageWidth:document.documentElement.scrollWidth,viewport:innerWidth,viewportHeight:innerHeight,outfit:document.fonts.check('16px Outfit'),advisors:root.querySelectorAll('.mol-lead-advisor').length};
+ });
+ await testInfo.attach('computed-design-system.json',{body:JSON.stringify(result,null,2),contentType:'application/json'});
+ for(const {selector,actual,expected} of result.roles){expect(actual.size,selector).toBeCloseTo(expected.size,1);expect(actual.weight,selector).toBe(expected.weight);expect(actual.leading,selector).toBeCloseTo(expected.leading,1);expect(actual.family,selector).toBe(expected.family);}
+ expect(result.hero.h).toBeGreaterThanOrEqual(height-2);expect(Math.abs(result.hero.x)).toBeLessThanOrEqual(2);expect(Math.abs(result.hero.w-width)).toBeLessThanOrEqual(2);expect(result.copy.align).toBe('center');
+ for(let i=1;i<result.items.length;i++)expect(result.items[i].y-result.items[i-1].bottom).toBeGreaterThanOrEqual(23);
+ expect(result.gridColumns).toBe(width<=760?2:3);expect(result.card.radius).toBe(8);expect(result.field.radius).toBe(8);expect(result.button.radius).toBeGreaterThanOrEqual(100);expect(result.pageWidth).toBeLessThanOrEqual(width+2);expect(result.advisors).toBe(0);expect(result.outfit).toBe(true);expect(errors).toEqual([]);
+ await page.screenshot({path:testInfo.outputPath('home-h.png'),fullPage:true});
+});
