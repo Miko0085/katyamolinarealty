@@ -1,2 +1,4 @@
 # Home H — owner review
 Brand hero, compact linked services line before CTA, six visual categories, Business & Partnerships, About MOLINA Group, Luxury Portrait inquiry, shared Footer. No blog, no valuation teaser, no How can we help, no redundant anchor strip. Mobile two-column category grid. Review-only cover chooser below footer. Existing assets only: generated cover library not uploaded; default yacht photo placeholder. Aviation future only. Existing pages unchanged. Noindex. Static local targets checked; browser and Pages deployment pending.
+
+Home H v36: full viewport minimum height (100svh with 100vh fallback), centered text and CTA, responsive vertical gaps. Existing cover fallback remains until clean approved binary artwork can be uploaded. Local cover chooser retained. Browser QA pending.
