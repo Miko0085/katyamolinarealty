@@ -40,14 +40,23 @@ for(const route of ['index.html','preview-home-h.html'])for(const [width,height]
  const metrics=(el)=>{const s=getComputedStyle(el),r=el.getBoundingClientRect();return {size:parseFloat(s.fontSize),weight:s.fontWeight,leading:parseFloat(s.lineHeight),family:s.fontFamily,align:s.textAlign,radius:parseFloat(s.borderRadius),x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}};
  const pairs=[['h1','h1',''],['.hs-copy p','p','mol-type-body-l'],['#directions h2','h2',''],['.hp-tile h3','h3','mol-type-subhead2'],['.hp-tile p','p','mol-type-body-m'],['.hh-business-grid h3','h3','mol-type-subhead'],['.hh-form-only h2','h2','']];
  const roles=pairs.map(([selector,tag,cls])=>{const el=root.querySelector(selector),ref=document.createElement(tag);ref.className=cls;ref.style.cssText='position:absolute;visibility:hidden';ref.textContent='Reference';root.append(ref);const a=metrics(el),b=metrics(ref);ref.remove();return {selector,actual:a,expected:b}});
- return {roles,hero:metrics(hero),copy:metrics(copy),items:[...copy.children].map(metrics),gridColumns:getComputedStyle(grid).gridTemplateColumns.split(' ').length,gridGap:getComputedStyle(grid).columnGap,card:metrics(grid.querySelector('.hp-tile')),field:metrics(root.querySelector('.mol-lead-form input')),button:metrics(root.querySelector('.mol-lead-submit')),pageWidth:document.documentElement.scrollWidth,viewport:innerWidth,viewportHeight:innerHeight,outfit:document.fonts.check('16px Outfit'),advisors:root.querySelectorAll('.mol-lead-advisor').length};
+ return {roles,hero:metrics(hero),heroMinHeight:parseFloat(getComputedStyle(hero).minHeight),heroOverlay:getComputedStyle(hero,'::after').backgroundImage,heroPadding:parseFloat(getComputedStyle(hero).paddingTop)+parseFloat(getComputedStyle(hero).paddingBottom),copy:metrics(copy),items:[...copy.children].map(metrics),gridColumns:getComputedStyle(grid).gridTemplateColumns.split(' ').length,gridGap:getComputedStyle(grid).columnGap,card:metrics(grid.querySelector('.hp-tile')),field:metrics(root.querySelector('.mol-lead-form input')),button:metrics(root.querySelector('.mol-lead-submit')),pageWidth:document.documentElement.scrollWidth,viewport:innerWidth,viewportHeight:innerHeight,outfit:document.fonts.check('16px Outfit'),advisors:root.querySelectorAll('.mol-lead-advisor').length};
  });
  await testInfo.attach('computed-design-system.json',{body:JSON.stringify(result,null,2),contentType:'application/json'});
  for(const {selector,actual,expected} of result.roles){expect(actual.size,selector).toBeCloseTo(expected.size,1);expect(actual.weight,selector).toBe(expected.weight);expect(actual.leading,selector).toBeCloseTo(expected.leading,1);expect(actual.family,selector).toBe(expected.family);}
- expect(result.hero.h).toBeGreaterThanOrEqual(height-2);expect(Math.abs(result.hero.x)).toBeLessThanOrEqual(2);expect(Math.abs(result.hero.w-width)).toBeLessThanOrEqual(2);expect(result.copy.align).toBe('center');
+ expect(result.hero.h).toBeGreaterThanOrEqual(result.heroMinHeight-2);expect(result.copy.y).toBeGreaterThanOrEqual(result.hero.y);expect(result.copy.bottom).toBeLessThanOrEqual(result.hero.bottom+2);expect(Math.abs(result.hero.x)).toBeLessThanOrEqual(2);expect(Math.abs(result.hero.w-width)).toBeLessThanOrEqual(2);expect(result.copy.align).toBe('center');
  for(let i=1;i<result.items.length;i++)expect(result.items[i].y-result.items[i-1].bottom).toBeGreaterThanOrEqual(23);
  expect(result.gridColumns).toBe(width<=760?2:3);expect(result.card.radius).toBe(8);expect(result.field.radius).toBe(8);expect(result.button.radius).toBeGreaterThanOrEqual(100);expect(result.pageWidth).toBeLessThanOrEqual(width+2);expect(result.advisors).toBe(0);expect(result.outfit).toBe(true);expect(errors).toEqual([]);
  await page.screenshot({path:testInfo.outputPath('home-h.png'),fullPage:true});
+ // HOME-H-039: compare shared hero geometry and overlay to the approved detail reference.
+ await page.goto(base+'development-viceroy-residences.html',{waitUntil:'domcontentloaded'});
+ await page.evaluate(()=>document.fonts.ready);
+ const reference=await page.locator('main > .photo-hero').evaluate(el=>({minHeight:parseFloat(getComputedStyle(el).minHeight),height:el.getBoundingClientRect().height,overlay:getComputedStyle(el,'::after').backgroundImage}));
+ expect(result.heroMinHeight).toBeCloseTo(reference.minHeight,0);
+ expect(result.heroOverlay).toBe(reference.overlay);
+ // Preserve readable service links at short viewports instead of clipping the hero.
+ if(result.copy.h+result.heroPadding<=reference.minHeight+1&&Math.abs(reference.height-reference.minHeight)<=2)expect(Math.abs(result.hero.h-reference.height)).toBeLessThanOrEqual(2);
+ else expect(result.hero.h).toBeGreaterThanOrEqual(reference.minHeight-2);
 });
 
 /* HOME-H-038: real cover assets and responsive art direction. */

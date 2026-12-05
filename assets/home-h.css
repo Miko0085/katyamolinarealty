@@ -1,13 +1,13 @@
 /* Home H — scoped composition; MOLINA Design System owns typography and UI values. */
 html body.has-photo-hero:has(main.hs-h)>.site-header+.wrap{padding-top:0}
-html body .hs-h .hs-hero{box-sizing:border-box;width:auto;min-height:100vh;min-height:100svh;height:auto;max-height:none;align-items:center;text-align:center;border-radius:var(--mol-radius-none);padding:calc(var(--header-height,100px) + var(--mol-space-32)) var(--molina-gutter) clamp(36px,6vh,80px)}
+html body .hs-h .hs-hero{box-sizing:border-box;width:auto;min-height:var(--mol-photo-hero-min-height);height:auto;max-height:none;align-items:center;text-align:center;border-radius:var(--mol-radius-none);padding:calc(var(--header-height,100px) + var(--mol-space-32)) var(--molina-gutter) clamp(36px,6vh,80px)}
 html body .hs-h .hs-copy{width:100%;max-width:1160px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:clamp(var(--mol-space-28),4.2vh,56px)}
 html body .hs-h .hs-copy h1,html body .hs-h .hs-copy p,html body .hs-h .hh-service-line{margin:0 auto;text-align:center}
 html body .hs-h .hs-copy h1{max-width:1050px;text-wrap:balance;color:white;font-family:var(--mol-font-display)!important;font-size:var(--mol-h1-size)!important;font-weight:var(--mol-h1-weight)!important;line-height:var(--mol-h1-leading)!important;letter-spacing:var(--mol-h1-tracking)!important}
 html body .hs-h .hs-copy p{max-width:800px;text-wrap:balance;color:white;font-family:var(--mol-font-sans);font-size:var(--mol-body-l-size);font-weight:var(--mol-body-weight);line-height:var(--mol-body-leading);letter-spacing:var(--mol-body-tracking)}
 html body .hs-h .hs-copy > .btn{align-self:center;justify-content:center;min-height:var(--mol-control-height);border-radius:var(--mol-radius-button);font-weight:var(--mol-ui-button-weight)}
 html body .hs-h .hs-image img{object-fit:cover;object-position:center}
-html body .hs-h .hs-hero:after{background:linear-gradient(180deg,rgba(16,35,60,.38),rgba(16,35,60,.36) 58%,rgba(16,35,60,.08))}
+html body .hs-h .hs-hero:after{background:var(--mol-photo-hero-overlay);pointer-events:none}
 .hh-service-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--mol-space-8) 0;max-width:1050px}
 .hh-service-line a{color:white;font-family:var(--mol-font-sans);font-size:var(--mol-body-s-size);font-weight:var(--mol-ui-nav-weight);letter-spacing:var(--mol-overline-tracking);text-transform:uppercase;text-decoration:none;padding:var(--mol-space-8) var(--mol-space-12);line-height:var(--mol-body-leading)}
 .hh-service-line a+a{border-left:1px solid #ffffff80}
