@@ -32,9 +32,9 @@ for(const route of ['contact.html','development-details.html','development-urban
 for(const width of [390,1440])test('navigation and yacht routes '+width,async({page})=>{await page.setViewportSize({width,height:900});await page.goto(base+'index.html');const group=page.locator('.nav-group').filter({has:page.locator('#drop-2')});if(width===390){await page.locator('.menu').click();await group.locator('button.drop-toggle').click();}else{await group.locator('.desktop-hub-link').hover();}await expect(group.locator('#drop-2')).toBeVisible();await expect(group.locator('#drop-2 a[href="yachts-for-sale.html"]')).toBeVisible();await expect(group.locator('#drop-2 a[href="yacht-charter.html"]')).toBeVisible();await expect(page.locator('#nav a[href="aviation.html"]')).toHaveCount(0);await group.locator('#drop-2 a[href="yachts-for-sale.html"]').click();await expect(page).toHaveURL(/yachts-for-sale\.html/);});
 
 /* HOME-H-DS: actual computed design-system values and geometry. */
-for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900],[1920,1080]])test('Home H design tokens '+width,async({page},testInfo)=>{
+for(const route of ['index.html','preview-home-h.html'])for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900],[1920,1080]])test('Home H design tokens '+route+' '+width,async({page},testInfo)=>{
  await page.setViewportSize({width,height});const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto(base+'preview-home-h.html',{waitUntil:'domcontentloaded'});await page.evaluate(()=>document.fonts.ready);
+ await page.goto(base+route,{waitUntil:'domcontentloaded'});await page.evaluate(()=>document.fonts.ready);
  const result=await page.evaluate(()=>{
  const root=document.querySelector('main.hs-h'),hero=root.querySelector('.hs-hero'),copy=hero.querySelector('.hs-copy'),grid=root.querySelector('.hp-grid');
  const metrics=(el)=>{const s=getComputedStyle(el),r=el.getBoundingClientRect();return {size:parseFloat(s.fontSize),weight:s.fontWeight,leading:parseFloat(s.lineHeight),family:s.fontFamily,align:s.textAlign,radius:parseFloat(s.borderRadius),x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}};
@@ -51,4 +51,30 @@ for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900],[1920,108
 });
 
 /* HOME-H-038: real cover assets and responsive art direction. */
-for(const [width,height,file] of [[390,844,'home-h-mobile-day.webp'],[768,1024,'home-h-mobile-day.webp'],[1440,900,'home-h-desktop-day.webp']])test('Home H cover '+width,async({page})=>{await page.setViewportSize({width,height});await page.goto(base+'preview-home-h.html');const img=page.locator('[data-cover]');await expect(img).toBeVisible();await expect.poll(()=>img.evaluate(el=>({loaded:el.complete&&el.naturalWidth>0,file:el.currentSrc.split('/').pop()}))).toEqual({loaded:true,file});await expect(page.locator('.hs-copy h1')).toBeVisible();});
+for(const route of ['index.html','preview-home-h.html'])for(const [width,height,file] of [[390,844,'home-h-mobile-day.webp'],[768,1024,'home-h-mobile-day.webp'],[1440,900,'home-h-desktop-day.webp']])test('Home H cover '+route+' '+width,async({page})=>{await page.setViewportSize({width,height});await page.goto(base+route);const img=page.locator('[data-cover]');await expect(img).toBeVisible();await expect.poll(()=>img.evaluate(el=>({loaded:el.complete&&el.naturalWidth>0,file:el.currentSrc.split('/').pop()}))).toEqual({loaded:true,file});await expect(page.locator('.hs-copy h1')).toBeVisible();});
+
+/* HOME-FINALIZATION-001: published root, link integrity and demo form safety. */
+test('canonical Home H routes and assets',async({page,request})=>{
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await expect(page.locator('main.hs-h h1')).toHaveText('Your Partner in Luxury & Business.');
+ await expect(page.locator('.hs-copy .btn')).toHaveText('Explore our services');
+ await expect(page.locator('.hh-review,[data-cover-file],script[src*="home-h-cover"]')).toHaveCount(0);
+ await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/);
+ const links=await page.locator('a[href],img[src],script[src],link[rel=stylesheet],source[srcset]').evaluateAll(els=>[...new Set(els.flatMap(e=>e.tagName==='SOURCE'?e.getAttribute('srcset').split(',').map(s=>s.trim().split(/\s+/)[0]):[e.getAttribute('href')||e.getAttribute('src')]).filter(Boolean))]);
+ for(const raw of links){const url=new URL(raw,base);if(url.origin!==new URL(base).origin)continue;const hash=url.hash;url.hash='';const response=await request.get(url.href);expect(response.ok(),raw).toBe(true);if(hash){const body=await response.text();expect(body,raw).toMatch(new RegExp('id=["\\\']'+hash.slice(1)+'["\\\']'));}}
+ await page.locator('.hs-copy .btn').click();await expect(page).toHaveURL(/#directions$/);
+ for(const id of ['home','contact','quick-inquiry','final-enquiry'])await expect(page.locator('#'+id)).toHaveCount(1);
+ const form=page.locator('[data-home-preview-form]');
+ await form.locator('input[autocomplete=name]').fill('QA Test');
+ await form.locator('input[type=email]').fill('qa@example.invalid');
+ await form.locator('select').selectOption({label:'Real Estate'});
+ await form.locator('input[type=checkbox]').check();
+ await form.locator('button[type=submit]').click();
+ await expect(form.locator('[role=status]')).toContainText('No information was collected or sent');
+});
+for(const lang of ['es','ru'])test('canonical Home H partial localization '+lang,async({page})=>{
+ await page.goto(base+'?lang='+lang);
+ await expect(page.locator('.mol-language-notice')).toBeVisible();
+ await expect(page.locator('main.hs-h > .hs-hero')).toBeVisible();
+ await expect(page.locator('html')).toHaveAttribute('lang',lang==='es'?'es-419':'ru');
+});

@@ -2168,7 +2168,7 @@ try { remembered = localStorage.getItem('molina-language'); } catch (_) {}
 const lang = supported.has(params.get('lang')) ? params.get('lang') : supported.has(remembered) ? remembered : 'en';
 try { localStorage.setItem('molina-language',lang); } catch (_) {}
 document.documentElement.lang = locales[lang];
-const partialPages = new Set(['real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
+const partialPages = new Set(['index.html','real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
 const full = localizedPages.has(page);
 const column = lang === 'es' ? 0 : 1;
 const normalize = s => s.replace(/\s+/g,' ').trim();
@@ -2225,7 +2225,7 @@ if(lang!=='en'){
   localize(header); localize(footer); localize(notice);
   if(full && main){
     localize(main);
-    if(partialPages.has(page)){const warning=document.createElement('p');warning.className='mol-language-notice';warning.lang=locales[lang];warning.textContent=lang==='es'?'La interfaz está traducida parcialmente; algunos detalles siguen en inglés.':'Интерфейс частично переведён; некоторые описания остаются на английском.';const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero');if(anchor)anchor.after(warning);else main.prepend(warning);}
+    if(partialPages.has(page)){const warning=document.createElement('p');warning.className='mol-language-notice';warning.lang=locales[lang];warning.textContent=lang==='es'?'La interfaz está traducida parcialmente; algunos detalles siguen en inglés.':'Интерфейс частично переведён; некоторые описания остаются на английском.';const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero, :scope > .hs-hero');if(anchor)anchor.after(warning);else main.prepend(warning);}
     const h1=main.querySelector('h1');if(h1)document.title=h1.textContent.trim()+' | Molina Group';
     // Existing demo filters and forms write new English status text. Localize only status regions.
     main.querySelectorAll('#count,#journal-count,.form-result,[data-yacht-count],.yv-action-status,[data-yv-save] span').forEach(e=>{
@@ -2236,7 +2236,7 @@ if(lang!=='en'){
     main.lang='en-US';
     const status=document.createElement('p');status.className='mol-language-notice';status.lang=locales[lang];
     status.textContent=lang==='es'?'El contenido de esta página todavía está en inglés. La versión en español está en preparación.':'Содержимое этой страницы пока на английском. Русская версия готовится.';
-    const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero');
+    const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero, :scope > .hs-hero');
     if(anchor)anchor.after(status);else main.prepend(status);
   }
 }

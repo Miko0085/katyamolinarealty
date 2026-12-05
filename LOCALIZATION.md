@@ -15,3 +15,6 @@ Translated article bodies, video detail page interface and all three sample yach
 
 ## QA-004 — current navigation and catalogues
 Added ES/RU interface terminology for yacht and property filters, menus and broker actions; updated canonical yacht route list. Partial translation notices remain on changed hubs and yacht pages. Full content translation and browser acceptance are not claimed.
+
+## HOME-FINALIZATION-001
+Canonical Home H replaces previous English homepage composition. Existing translated terms remain, but the new copy requires full ES/RU translation and review; index is marked partial with a notice after the hero. No other translation content changed.

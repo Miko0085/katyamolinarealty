@@ -8,3 +8,6 @@ Removed local H1 and body size/leading overrides, mapped category titles to appr
 
 ## v38 — daylight cover
 Mobile/portrait uses the last approved clean artwork (941×1672); landscape desktop uses the earlier daylight companion artwork (1600×800) to avoid cropping out yacht, aircraft or villa. Both are generated editorial compositions, not verified documentary Miami photography. WebP blobs checked against local Git SHA-1; no embedded text/logos. Existing layout unchanged. Responsive image selection tests added; deployment/browser results pending.
+
+## HOME-FINALIZATION-001 — owner approved
+Home H promoted to canonical index.html. Approved composition, imagery, six service cards, seven hero links, B2B sections, founder and form retained. Removed only the review-only cover chooser and its JS from canonical Home; preview-home-h.html retained for reference. Old #home, #contact and #quick-inquiry fragments resolve to the main section or current inquiry. Noindex and demo no-transmission form remain, not a production launch. Existing EN copy unchanged; partial ES/RU notice is displayed below hero until new homepage translations are completed. Static preflight: 46 unique HTML destinations, 18 local resource paths, 10 explicit anchor targets, zero missing paths. External social/contact availability unverified. Browser QA and deployment pending at commit.
