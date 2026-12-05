@@ -1,0 +1,2 @@
+# Home E–G
+Three isolated simplified navigators. E service-first; F audience-first; G right-aligned hero and direct service links. No blog section. Existing index and A–D unchanged. Existing site photos used by default; local cover preview control allows testing saved images without upload. Generated images not in GitHub; original source photos and real Miami photography required before production. Aviation future only. English review copy. Noindex and demo-only forms retained.
