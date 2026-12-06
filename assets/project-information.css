@@ -13,3 +13,6 @@
 .project-info-related{display:grid;grid-template-columns:var(--mol-columns-equal);gap:var(--molina-grid-gap);margin-bottom:var(--mol-space-24)}
 .project-info-related a{display:block;background:white;padding:var(--mol-space-24);border-radius:var(--mol-radius-card);text-decoration:none;color:var(--ink)}
 @media(max-width:760px){.project-info-facts,.project-info-list,.project-info-video,.project-info-related{grid-template-columns:1fr}.project-information .project-info-section{padding:var(--mol-space-32) 0}}
+
+/* TPL-05: keep the Viceroy split-hero composition when project-specific photography is absent. */
+.project-information .project-hero-placeholder{position:absolute;inset:0;z-index:-2;display:block;min-height:0;background:var(--ink);padding:0}

@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "status": "source-snapshot-review-only",
+  "records": [
+    {
+      "route": "development-72-park-residences.html",
+      "title": "72 Park Residences",
+      "eyebrow": "MOLINA GROUP · Miami Beach",
+      "summary": "Furnished residential options with panoramic views and a substantial indoor-outdoor amenity program.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">72 Park Residences</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "72 Park Residences",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>72 Park Residences</h3><p>Furnished residential options with panoramic views and a substantial indoor-outdoor amenity program.</p><p>Location: Miami Beach</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>22 stories</li><li>470–1,177 sq ft</li><li>Junior 1–3 bedrooms</li><li>Built Form</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>150-foot pool</li><li>Coworking</li><li>Fitness center</li><li>Owners rooftop</li><li>Dining</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><h4>Documents identified on source page</h4><ul><li>Factsheet</li><li>Plans</li></ul><a class=\"btn\" href=\"https://www.katyamolinarealty.com/72-parkresidences\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "72 Park Residences | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-888-brickell.html",
+      "title": "888 Brickell",
+      "eyebrow": "MOLINA GROUP · Brickell",
+      "summary": "Dolce & Gabbana-branded residences with furnished interiors and private outdoor loggias.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">888 Brickell</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "888 Brickell",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>888 Brickell</h3><p>Dolce &amp; Gabbana-branded residences with furnished interiors and private outdoor loggias.</p><p>Location: Brickell</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>259 residences</li><li>90 stories (source figure)</li><li>JDS Development Group</li><li>Studio Sofield</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Indoor padel</li><li>Wellness spa</li><li>Private dining</li><li>Concierge</li><li>Screening room</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/888_brickell\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "888 Brickell | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-armani-casa.html",
+      "title": "Armani Casa",
+      "eyebrow": "MOLINA GROUP · Pompano Beach",
+      "summary": "An oceanfront ARMANI/CASA project at 1550 N Ocean Blvd with single-residence-per-floor layouts.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Armani Casa</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Armani Casa",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Armani Casa</h3><p>An oceanfront ARMANI/CASA project at 1550 N Ocean Blvd with single-residence-per-floor layouts.</p><p>Location: Pompano Beach</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>28 residences</li><li>19 stories (source figure)</li><li>SP Development</li><li>G3 AEC</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Lap pool</li><li>Spa and hammam</li><li>Business lounge</li><li>Fitness studio</li><li>Watersports storage</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/armani_casa\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Armani Casa | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-bentley-residences.html",
+      "title": "Bentley Residences",
+      "eyebrow": "MOLINA GROUP · Sunny Isles Beach",
+      "summary": "Bentley-branded oceanfront residences with vehicle elevators and private sky garages.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Bentley Residences</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Bentley Residences",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Bentley Residences</h3><p>Bentley-branded oceanfront residences with vehicle elevators and private sky garages.</p><p>Location: Sunny Isles Beach</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>63 stories</li><li>216 residences</li><li>Dezer Development</li><li>Sieger Suarez Architects</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private pools</li><li>Cinema</li><li>Restaurant</li><li>Oceanfront pool deck</li><li>Spa</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><h4>Documents identified on source page</h4><ul><li>Factsheet</li><li>Floor plan</li><li>Amenities floor plan</li></ul><a class=\"btn\" href=\"https://www.katyamolinarealty.com/bentleyresidences\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Bentley Residences | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-domus-flats.html",
+      "title": "Domus Flats",
+      "eyebrow": "MOLINA GROUP · Brickell",
+      "summary": "Two boutique residential concepts: Domus Brickell Park and Domus Brickell Center, both presented with hospitality-oriented flexible stays.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Domus Flats</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Domus Flats",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Domus Flats</h3><p>Two boutique residential concepts: Domus Brickell Park and Domus Brickell Center, both presented with hospitality-oriented flexible stays.</p><p>Location: Brickell</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Explore the two Domus concepts",
+          "html": "<h3>Explore the two Domus concepts</h3><p><strong>Domus Brickell Park</strong> — boutique residential stays.</p><p><strong>Domus Brickell Center</strong> — urban residences with flexible hospitality.</p>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/domus\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Domus Flats | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-edge-house.html",
+      "title": "Edge House",
+      "eyebrow": "MOLINA GROUP · Edgewater",
+      "summary": "The source presents a residential project with bay views and rental reservation technology.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Edge House</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Edge House",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Edge House</h3><p>The source presents a residential project with bay views and rental reservation technology.</p><p>Location: Edgewater</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rental reservation system (source excerpt)</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/edgehouse\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Edge House | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-icon-beach-hollywood.html",
+      "title": "Icon Beach Hollywood",
+      "eyebrow": "MOLINA GROUP · Hollywood",
+      "summary": "Waterfront residences with Meyer Davis kitchen design and extensive outdoor amenity space.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Icon Beach Hollywood</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Icon Beach Hollywood",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Icon Beach Hollywood</h3><p>Waterfront residences with Meyer Davis kitchen design and extensive outdoor amenity space.</p><p>Location: Hollywood</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>40,000 sq ft outdoor amenities (source)</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Marina access</li><li>Beach club</li><li>Pool</li><li>Wellness center</li><li>Outdoor cinema</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/icon-miami-beach-hollywood-\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Icon Beach Hollywood | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-jem-residences.html",
+      "title": "Jem Residences",
+      "eyebrow": "MOLINA GROUP · Miami Worldcenter",
+      "summary": "Naftali Group’s residential tower in the downtown Miami Worldcenter district.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Jem Residences</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Jem Residences",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Jem Residences</h3><p>Naftali Group’s residential tower in the downtown Miami Worldcenter district.</p><p>Location: Miami Worldcenter</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>Naftali Group</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Sky lounge</li><li>Pool and cabanas</li><li>Outdoor fitness</li><li>Coworking</li><li>Spa and salt room</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/jem_residences\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Jem Residences | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-mercedes-benz-places.html",
+      "title": "Mercedes-Benz Places",
+      "eyebrow": "MOLINA GROUP · Brickell",
+      "summary": "Mercedes-Benz-branded residential living with integrated technology and wellness spaces.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Mercedes-Benz Places</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Mercedes-Benz Places",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Mercedes-Benz Places</h3><p>Mercedes-Benz-branded residential living with integrated technology and wellness spaces.</p><p>Location: Brickell</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>Woods Bagot kitchen design</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Wellness center</li><li>Race simulator</li><li>Padel</li><li>Recording studio</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><h4>Documents identified on source page</h4><ul><li>Studio plans</li><li>Floorplates</li><li>1 bedroom plans</li><li>2 bedroom plans</li><li>3 bedroom plans</li><li>Factsheet</li></ul><a class=\"btn\" href=\"https://www.katyamolinarealty.com/mercedesbenz\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Mercedes-Benz Places | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-nomad-residences-wynwood.html",
+      "title": "NoMad Residences Wynwood",
+      "eyebrow": "MOLINA GROUP · Wynwood",
+      "summary": "Furnished condominiums in the arts district, with NoMad hospitality and Casa Tua dining.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">NoMad Residences Wynwood</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "NoMad Residences Wynwood",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>NoMad Residences Wynwood</h3><p>Furnished condominiums in the arts district, with NoMad hospitality and Casa Tua dining.</p><p>Location: Wynwood</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>329 residences</li><li>478–911 sq ft</li><li>Studio–2 bedrooms</li><li>Related Group</li><li>Arquitectonica</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop dining</li><li>Pool</li><li>Coworking</li><li>Outdoor cinema</li><li>Fitness</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/nomad-residences-wynwood\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "NoMad Residences Wynwood | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-ora-by-casa-tua.html",
+      "title": "ORA by Casa Tua",
+      "eyebrow": "MOLINA GROUP · Brickell",
+      "summary": "A Casa Tua residential concept integrating dining, social spaces and landscaped environments.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">ORA by Casa Tua</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "ORA by Casa Tua",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>ORA by Casa Tua</h3><p>A Casa Tua residential concept integrating dining, social spaces and landscaped environments.</p><p>Location: Brickell</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>1300 Brickell Ave</li><li>76 stories</li><li>540 units</li><li>Fortune International Group</li><li>Arquitectonica</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Creative workspace</li><li>Casa Tua services</li><li>Dedicated elevators</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/ora-by-casa-tua\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "ORA by Casa Tua | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-pagani.html",
+      "title": "Pagani",
+      "eyebrow": "MOLINA GROUP · North Bay Village",
+      "summary": "Pagani-branded waterfront residences with design involvement from Pagani Arte.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Pagani</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Pagani",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Pagani</h3><p>Pagani-branded waterfront residences with design involvement from Pagani Arte.</p><p>Location: North Bay Village</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>7940 West Drive</li><li>28 stories</li><li>Riviera Horizons</li><li>Revuelta Architecture International</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Private marina</li><li>Wellness facilities</li><li>Coworking</li><li>Concierge</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/pagani\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Pagani | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-rivage-bal-harbour.html",
+      "title": "Rivage Bal Harbour",
+      "eyebrow": "MOLINA GROUP · Bal Harbour",
+      "summary": "Oceanfront homes with architecture by SOM and interiors by Rottet Studio.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Rivage Bal Harbour</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Rivage Bal Harbour",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Rivage Bal Harbour</h3><p>Oceanfront homes with architecture by SOM and interiors by Rottet Studio.</p><p>Location: Bal Harbour</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>25 stories</li><li>56 homes</li><li>3–6 bedrooms</li><li>Approx. 3,300–12,600 sq ft</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private elevator entry</li><li>Two-car garages</li><li>Concierge</li><li>Beachfront amenities</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><h4>Documents identified on source page</h4><ul><li>Factsheet</li><li>Floor plans</li></ul><a class=\"btn\" href=\"https://www.katyamolinarealty.com/rivage-bal-harbour\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Rivage Bal Harbour | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-st-regis-brickell.html",
+      "title": "St Regis Brickell",
+      "eyebrow": "MOLINA GROUP · Brickell",
+      "summary": "The William and Astor towers combine residential living with St. Regis hospitality.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">St Regis Brickell</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "St Regis Brickell",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>St Regis Brickell</h3><p>The William and Astor towers combine residential living with St. Regis hospitality.</p><p>Location: Brickell</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>William: 46 stories / 183 homes</li><li>Astor: 48 stories / 149 homes</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private marina</li><li>Bayfront pool</li><li>Butler service</li><li>Golf simulator</li><li>Sky lounge</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/st-regis-brickell\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "St Regis Brickell | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-st-regis-sunny-isles.html",
+      "title": "St Regis Sunny Isles",
+      "eyebrow": "MOLINA GROUP · Sunny Isles Beach",
+      "summary": "Two residential towers on the oceanfront with St. Regis services.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">St Regis Sunny Isles</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "St Regis Sunny Isles",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>St Regis Sunny Isles</h3><p>Two residential towers on the oceanfront with St. Regis services.</p><p>Location: Sunny Isles Beach</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>18801 Collins Ave</li><li>Arquitectonica</li><li>Fortune International (source)</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Spa</li><li>Oceanfront fitness</li><li>Padel</li><li>Valet</li><li>Concierge</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><h4>Documents identified on source page</h4><ul><li>Factsheet</li><li>Floorplans A</li><li>Floorplans B</li></ul><a class=\"btn\" href=\"https://www.katyamolinarealty.com/st-regis\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "St Regis Sunny Isles | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "title": "The Residences at Mandarin Oriental Miami",
+      "eyebrow": "MOLINA GROUP · Miami waterfront",
+      "summary": "A waterfront residential concept with architecture by KPF and residential interiors by Tristan Auer.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Residences at Mandarin Oriental Miami</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "The Residences at Mandarin Oriental Miami",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>The Residences at Mandarin Oriental Miami</h3><p>A waterfront residential concept with architecture by KPF and residential interiors by Tristan Auer.</p><p>Location: Miami waterfront</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>Kohn Pedersen Fox Associates</li><li>Tristan Auer</li><li>Landscape: Shma</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Infinity pools</li><li>Private cabanas</li><li>Dining facilities</li><li>Spa</li><li>Work lounges</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/mandarin-oriental-residences-miami\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "The Residences at Mandarin Oriental Miami | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-the-rider.html",
+      "title": "The Rider",
+      "eyebrow": "MOLINA GROUP · Wynwood / Midtown",
+      "summary": "Furnished residences designed around flexible stays in Miami’s creative district.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Rider</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "The Rider",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>The Rider</h3><p>Furnished residences designed around flexible stays in Miami’s creative district.</p><p>Location: Wynwood / Midtown</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>146 residences</li><li>12 stories</li><li>Studio–3 bedrooms</li><li>Rilea Group / Ciprés</li><li>Deforma Studio</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Infrared sauna</li><li>Entertainment lounge</li><li>Smart home features</li><li>Pet facilities</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/the_rider_residences\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "The Rider | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-the-well-bay-harbour-islands.html",
+      "title": "The Well Bay Harbour Islands",
+      "eyebrow": "MOLINA GROUP · Bay Harbor Islands",
+      "summary": "Wellness-oriented residences with light-filled layouts and a focus on everyday health rituals.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Well Bay Harbour Islands</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "The Well Bay Harbour Islands",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>The Well Bay Harbour Islands</h3><p>Wellness-oriented residences with light-filled layouts and a focus on everyday health rituals.</p><p>Location: Bay Harbor Islands</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Wellness center</li><li>Private beach club</li><li>Tea lounge</li><li>Electric house car</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/the-well\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "The Well Bay Harbour Islands | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    },
+    {
+      "route": "development-villa-miami.html",
+      "title": "Villa Miami",
+      "eyebrow": "MOLINA GROUP · Edgewater",
+      "summary": "Waterfront residences with a hospitality concept associated with Major Food Group.",
+      "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Villa Miami</li></ol></nav>",
+      "panels": [
+        {
+          "heading": "Villa Miami",
+          "html": "<span class=\"sample\">Project overview · Source summary</span><h3>Villa Miami</h3><p>Waterfront residences with a hospitality concept associated with Major Food Group.</p><p>Location: Edgewater</p><p class=\"demo-label\">Information from the previous Molina website. Current commercial terms and construction status require confirmation.</p>"
+        },
+        {
+          "heading": "Project facts",
+          "html": "<h3>Project facts</h3><ul><li>700 NE 29th St</li><li>55 stories</li><li>70 units</li><li>ODP</li><li>Vicky Charles</li></ul>"
+        },
+        {
+          "heading": "Selected amenities & features",
+          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private gardens</li><li>Thermal spa</li><li>Fitness studios</li><li>Resident club</li><li>Pool deck</li></ul>"
+        },
+        {
+          "heading": "Project photography & documents",
+          "html": "<h3>Project photography &amp; documents</h3><p>Original project imagery is pending authorized local import. View the gallery on the source page.</p><p>Downloadable documents have not been verified for this project.</p><a class=\"btn\" href=\"https://www.katyamolinarealty.com/villa-miami\" rel=\"noopener noreferrer\" target=\"_blank\">Original project materials ↗</a>"
+        }
+      ],
+      "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
+      "sourceNotice": "Information from the previous Molina website. Current commercial terms and construction status require confirmation.",
+      "sourceTitle": "Villa Miami | Molina Group",
+      "sourceSnapshot": "Captured from current working-tree HTML before TPL-05 rollout. Source values remain review-only and are not represented as current offers."
+    }
+  ]
+}

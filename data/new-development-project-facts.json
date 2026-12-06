@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "status": "source-snapshot-review-only",
+  "source": "data/new-development-projects.json",
+  "records": [
+    {
+      "route": "development-72-park-residences.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Miami Beach",
+          "sourceText": "Location: Miami Beach"
+        },
+        {
+          "label": "Stories",
+          "value": "22",
+          "sourceText": "22 stories"
+        },
+        {
+          "label": "Residence sizes",
+          "value": "470–1,177 sq ft",
+          "sourceText": "470–1,177 sq ft"
+        },
+        {
+          "label": "Residence layouts",
+          "value": "Junior 1–3 bedrooms",
+          "sourceText": "Junior 1–3 bedrooms"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Built Form",
+          "sourceText": "Built Form"
+        }
+      ]
+    },
+    {
+      "route": "development-888-brickell.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Brickell",
+          "sourceText": "Location: Brickell"
+        },
+        {
+          "label": "Residences",
+          "value": "259 residences",
+          "sourceText": "259 residences"
+        },
+        {
+          "label": "Stories",
+          "value": "90 (source figure)",
+          "sourceText": "90 stories (source figure)"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "JDS Development Group",
+          "sourceText": "JDS Development Group"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Studio Sofield",
+          "sourceText": "Studio Sofield"
+        }
+      ]
+    },
+    {
+      "route": "development-armani-casa.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Pompano Beach",
+          "sourceText": "Location: Pompano Beach"
+        },
+        {
+          "label": "Residences",
+          "value": "28 residences",
+          "sourceText": "28 residences"
+        },
+        {
+          "label": "Stories",
+          "value": "19 (source figure)",
+          "sourceText": "19 stories (source figure)"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "SP Development",
+          "sourceText": "SP Development"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "G3 AEC",
+          "sourceText": "G3 AEC"
+        }
+      ]
+    },
+    {
+      "route": "development-bentley-residences.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Sunny Isles Beach",
+          "sourceText": "Location: Sunny Isles Beach"
+        },
+        {
+          "label": "Stories",
+          "value": "63",
+          "sourceText": "63 stories"
+        },
+        {
+          "label": "Residences",
+          "value": "216 residences",
+          "sourceText": "216 residences"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Dezer Development",
+          "sourceText": "Dezer Development"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Sieger Suarez Architects",
+          "sourceText": "Sieger Suarez Architects"
+        }
+      ]
+    },
+    {
+      "route": "development-domus-flats.html",
+      "sourcePanel": "Project overview location",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Brickell",
+          "sourceText": "Location: Brickell"
+        }
+      ]
+    },
+    {
+      "route": "development-edge-house.html",
+      "sourcePanel": "Project overview location",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Edgewater",
+          "sourceText": "Location: Edgewater"
+        }
+      ]
+    },
+    {
+      "route": "development-icon-beach-hollywood.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Hollywood",
+          "sourceText": "Location: Hollywood"
+        },
+        {
+          "label": "Outdoor amenity area",
+          "value": "40,000 sq ft outdoor amenities (source)",
+          "sourceText": "40,000 sq ft outdoor amenities (source)"
+        }
+      ]
+    },
+    {
+      "route": "development-jem-residences.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Miami Worldcenter",
+          "sourceText": "Location: Miami Worldcenter"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Naftali Group",
+          "sourceText": "Naftali Group"
+        }
+      ]
+    },
+    {
+      "route": "development-mercedes-benz-places.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Brickell",
+          "sourceText": "Location: Brickell"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Woods Bagot kitchen design",
+          "sourceText": "Woods Bagot kitchen design"
+        }
+      ]
+    },
+    {
+      "route": "development-nomad-residences-wynwood.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Wynwood",
+          "sourceText": "Location: Wynwood"
+        },
+        {
+          "label": "Residences",
+          "value": "329 residences",
+          "sourceText": "329 residences"
+        },
+        {
+          "label": "Residence sizes",
+          "value": "478–911 sq ft",
+          "sourceText": "478–911 sq ft"
+        },
+        {
+          "label": "Residence layouts",
+          "value": "Studio–2 bedrooms",
+          "sourceText": "Studio–2 bedrooms"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Related Group",
+          "sourceText": "Related Group"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Arquitectonica",
+          "sourceText": "Arquitectonica"
+        }
+      ]
+    },
+    {
+      "route": "development-ora-by-casa-tua.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Brickell",
+          "sourceText": "Location: Brickell"
+        },
+        {
+          "label": "Address",
+          "value": "1300 Brickell Ave",
+          "sourceText": "1300 Brickell Ave"
+        },
+        {
+          "label": "Stories",
+          "value": "76",
+          "sourceText": "76 stories"
+        },
+        {
+          "label": "Residences",
+          "value": "540 units",
+          "sourceText": "540 units"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Fortune International Group",
+          "sourceText": "Fortune International Group"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Arquitectonica",
+          "sourceText": "Arquitectonica"
+        }
+      ]
+    },
+    {
+      "route": "development-pagani.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "North Bay Village",
+          "sourceText": "Location: North Bay Village"
+        },
+        {
+          "label": "Address",
+          "value": "7940 West Drive",
+          "sourceText": "7940 West Drive"
+        },
+        {
+          "label": "Stories",
+          "value": "28",
+          "sourceText": "28 stories"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Riviera Horizons",
+          "sourceText": "Riviera Horizons"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Revuelta Architecture International",
+          "sourceText": "Revuelta Architecture International"
+        }
+      ]
+    },
+    {
+      "route": "development-rivage-bal-harbour.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Bal Harbour",
+          "sourceText": "Location: Bal Harbour"
+        },
+        {
+          "label": "Stories",
+          "value": "25",
+          "sourceText": "25 stories"
+        },
+        {
+          "label": "Residences",
+          "value": "56 homes",
+          "sourceText": "56 homes"
+        },
+        {
+          "label": "Residence layouts",
+          "value": "3–6 bedrooms",
+          "sourceText": "3–6 bedrooms"
+        },
+        {
+          "label": "Residence sizes",
+          "value": "Approx. 3,300–12,600 sq ft",
+          "sourceText": "Approx. 3,300–12,600 sq ft"
+        }
+      ]
+    },
+    {
+      "route": "development-st-regis-brickell.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Brickell",
+          "sourceText": "Location: Brickell"
+        },
+        {
+          "label": "Building details",
+          "value": "William: 46 stories / 183 homes",
+          "sourceText": "William: 46 stories / 183 homes"
+        },
+        {
+          "label": "Building details",
+          "value": "Astor: 48 stories / 149 homes",
+          "sourceText": "Astor: 48 stories / 149 homes"
+        }
+      ]
+    },
+    {
+      "route": "development-st-regis-sunny-isles.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Sunny Isles Beach",
+          "sourceText": "Location: Sunny Isles Beach"
+        },
+        {
+          "label": "Address",
+          "value": "18801 Collins Ave",
+          "sourceText": "18801 Collins Ave"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Arquitectonica",
+          "sourceText": "Arquitectonica"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Fortune International (source)",
+          "sourceText": "Fortune International (source)"
+        }
+      ]
+    },
+    {
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Miami waterfront",
+          "sourceText": "Location: Miami waterfront"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Kohn Pedersen Fox Associates",
+          "sourceText": "Kohn Pedersen Fox Associates"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Tristan Auer",
+          "sourceText": "Tristan Auer"
+        },
+        {
+          "label": "Landscape",
+          "value": "Shma",
+          "sourceText": "Landscape: Shma"
+        }
+      ]
+    },
+    {
+      "route": "development-the-rider.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Wynwood / Midtown",
+          "sourceText": "Location: Wynwood / Midtown"
+        },
+        {
+          "label": "Residences",
+          "value": "146 residences",
+          "sourceText": "146 residences"
+        },
+        {
+          "label": "Stories",
+          "value": "12",
+          "sourceText": "12 stories"
+        },
+        {
+          "label": "Residence layouts",
+          "value": "Studio–3 bedrooms",
+          "sourceText": "Studio–3 bedrooms"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Rilea Group / Ciprés",
+          "sourceText": "Rilea Group / Ciprés"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Deforma Studio",
+          "sourceText": "Deforma Studio"
+        }
+      ]
+    },
+    {
+      "route": "development-the-well-bay-harbour-islands.html",
+      "sourcePanel": "Project overview location",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Bay Harbor Islands",
+          "sourceText": "Location: Bay Harbor Islands"
+        }
+      ]
+    },
+    {
+      "route": "development-villa-miami.html",
+      "sourcePanel": "Project facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Edgewater",
+          "sourceText": "Location: Edgewater"
+        },
+        {
+          "label": "Address",
+          "value": "700 NE 29th St",
+          "sourceText": "700 NE 29th St"
+        },
+        {
+          "label": "Stories",
+          "value": "55",
+          "sourceText": "55 stories"
+        },
+        {
+          "label": "Residences",
+          "value": "70 units",
+          "sourceText": "70 units"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "ODP",
+          "sourceText": "ODP"
+        },
+        {
+          "label": "Additional source detail",
+          "value": "Vicky Charles",
+          "sourceText": "Vicky Charles"
+        }
+      ]
+    }
+  ]
+}
