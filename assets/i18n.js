@@ -2158,14 +2158,116 @@ Object.assign(translations, {
   ]
 });
 translations.Overview = ['Descripción general','Обзор'];
+// L10N-001-A pilot copy. This shared source dictionary feeds both the legacy
+// query-string translator and the deterministic static HTML pilot generator.
+Object.assign(translations, {
+  "Your Partner in Luxury & Business.": ["Su aliado en lujo y negocios.", "Ваш партнёр в сфере роскоши и бизнеса."],
+  "MOLINA Group | Luxury & Business Advisory in Miami": ["MOLINA Group | Asesoría de lujo y negocios en Miami", "MOLINA Group | Консалтинг в сфере роскоши и бизнеса в Майами"],
+  "Investments | Molina Group": ["Inversiones inmobiliarias | Molina Group", "Инвестиции в недвижимость | Molina Group"],
+  "Contact | Molina Group": ["Contacto | Molina Group", "Контакты | Molina Group"],
+  "Personal advisory for private clients, investors, developers and business partners.": ["Asesoría personalizada para clientes privados, inversionistas, desarrolladores y socios comerciales.", "Персональное консультирование частных клиентов, инвесторов, девелоперов и деловых партнёров."],
+  "Explore our services": ["Explora nuestros servicios", "Наши направления"],
+  "Explore Our Services": ["Explora nuestros servicios", "Наши направления"],
+  "Buy · Rent · Sell": ["Comprar · Alquilar · Vender", "Покупка · Аренда · Продажа"],
+  "Sales · Charter": ["Venta · Chárter", "Продажа · Чартер"],
+  "Future direction": ["Dirección futura", "Перспективное направление"],
+  "Discover projects": ["Descubre proyectos", "О проектах"],
+  "Explore opportunities": ["Explora oportunidades", "Возможности"],
+  "Personal advisory": ["Asesoría personalizada", "Персональное консультирование"],
+  "Aviation is a future direction shown for concept approval. No live bookings.": ["La aviación se presenta como una posible dirección futura para evaluación conceptual. No se aceptan reservas.", "Авиация представлена как перспективное направление для обсуждения концепции. Бронирование недоступно."],
+  "Business & Partnerships": ["Negocios y alianzas", "Бизнес и партнёрства"],
+  "Working with developers, real estate professionals and luxury brands.": ["Colaboramos con desarrolladores, profesionales inmobiliarios y marcas de lujo.", "Сотрудничаем с девелоперами, специалистами по недвижимости и люксовыми брендами."],
+  "For Developers": ["Para desarrolladores", "Для девелоперов"],
+  "Project representation, marketing and sales support.": ["Representación de proyectos, marketing y apoyo a las ventas.", "Представление проектов, маркетинг и поддержка продаж."],
+  "For Real Estate Professionals": ["Para profesionales inmobiliarios", "Для специалистов по недвижимости"],
+  "Professional collaboration and business relationships.": ["Colaboración profesional y relaciones comerciales.", "Профессиональное сотрудничество и деловые отношения."],
+  "For Brands & Media": ["Para marcas y medios", "Для брендов и медиа"],
+  "Brand collaborations and media partnerships.": ["Colaboraciones con marcas y alianzas con medios.", "Сотрудничество с брендами и медиапартнёрами."],
+  "About MOLINA Group": ["Acerca de MOLINA Group", "О MOLINA Group"],
+  "About MOLINA ↗": ["Acerca de MOLINA ↗", "О MOLINA ↗"],
+  "Meet Katya ↗": ["Conoce a Katya ↗", "Познакомьтесь с Катей ↗"],
+  "Let's explore your next opportunity.": ["Exploremos su próxima oportunidad.", "Обсудим ваши следующие возможности."],
+  "Leave your contact details and tell us what interests you.": ["Déjenos sus datos de contacto y cuéntenos qué le interesa.", "Оставьте контактные данные и расскажите, что вас интересует."],
+  "Let's find your next opportunity.": ["Encontremos su próxima oportunidad.", "Найдём для вас подходящую возможность."],
+  "Leave your contact details and discover opportunities tailored to your needs.": ["Déjenos sus datos de contacto para conocer oportunidades acordes con sus objetivos.", "Оставьте контактные данные, чтобы обсудить возможности с учётом ваших целей."],
+  "A considered approach to real estate investment.": ["Un enfoque reflexivo para invertir en bienes raíces.", "Взвешенный подход к инвестициям в недвижимость."],
+  "Real estate opportunities shaped around your objectives in South Florida.": ["Oportunidades inmobiliarias alineadas con sus objetivos en el sur de Florida.", "Возможности на рынке недвижимости Южной Флориды с учётом ваших целей."],
+  "Discuss your objectives": ["Conversemos sobre sus objetivos", "Обсудить ваши цели"],
+  "Whether you are exploring a site for development, a discreet acquisition or a potential partnership, we begin with your objectives and help you identify the appropriate next steps.": ["Ya sea que esté evaluando un terreno para desarrollar, una adquisición discreta o una posible alianza, comenzamos por sus objetivos y le ayudamos a definir los siguientes pasos.", "Если вы рассматриваете участок под застройку, закрытую сделку или потенциальное партнёрство, мы начинаем с ваших целей и помогаем определить дальнейшие шаги."],
+  "Explore land acquisition and development opportunities with attention to location, intended use and the feasibility of your plans.": ["Explore oportunidades para adquirir terrenos y desarrollar proyectos, teniendo en cuenta la ubicación, el uso previsto y la viabilidad de sus planes.", "Рассматривайте возможности приобретения земли и реализации проектов с учётом расположения, назначения и реализуемости планов."],
+  "Site search and acquisition criteria": ["Búsqueda de terrenos y criterios de adquisición", "Подбор участка и критерии приобретения"],
+  "Location, market and development considerations": ["Ubicación, mercado y aspectos del desarrollo", "Расположение, рынок и параметры проекта"],
+  "Coordination with independent zoning and due diligence specialists where needed": ["Coordinación con especialistas independientes en zonificación y debida diligencia cuando sea necesario", "При необходимости — координация с независимыми специалистами по зонированию и комплексной проверке"],
+  "A discreet approach to sourcing or presenting real estate beyond conventional public listings, subject to availability and owner authorization.": ["Un enfoque discreto para buscar o presentar propiedades fuera de los canales públicos habituales, sujeto a disponibilidad y autorización del propietario.", "Конфиденциальный поиск или представление недвижимости вне общедоступных предложений — при наличии и с разрешения владельца."],
+  "Private acquisition and disposition inquiries": ["Consultas sobre adquisiciones y ventas privadas", "Запросы по закрытым приобретениям и продажам"],
+  "Property criteria and opportunity screening": ["Criterios inmobiliarios y evaluación inicial de oportunidades", "Критерии поиска и предварительная оценка возможностей"],
+  "Introductions and transaction coordination where appropriate": ["Presentaciones y coordinación de operaciones cuando corresponda", "Знакомство сторон и координация сделки, если это уместно"],
+  "Explore potential collaboration between landowners, developers and investors, starting with a clear understanding of each party’s objectives.": ["Explore posibles colaboraciones entre propietarios de terrenos, desarrolladores e inversionistas, partiendo de una comprensión clara de los objetivos de cada parte.", "Рассматривайте возможности сотрудничества владельцев земли, девелоперов и инвесторов, исходя из чёткого понимания целей каждой стороны."],
+  "Project and partner objectives": ["Objetivos del proyecto y de los socios", "Цели проекта и партнёров"],
+  "Potential real estate collaboration opportunities": ["Posibles oportunidades de colaboración inmobiliaria", "Возможности сотрудничества в сфере недвижимости"],
+  "Introductions and coordination with independent legal and financial advisors": ["Presentaciones y coordinación con asesores legales y financieros independientes", "Знакомство с независимыми юридическими и финансовыми консультантами и координация взаимодействия"],
+  "How we work": ["Cómo trabajamos", "Как мы работаем"],
+  "THE FOUNDER": ["LA FUNDADORA", "ОСНОВАТЕЛЬ"],
+  "Understand your objectives": ["Comprender sus objetivos", "Понять ваши цели"],
+  "Clarify the asset type, location, budget and timing.": ["Precisar el tipo de activo, la ubicación, el presupuesto y los plazos.", "Уточнить тип актива, расположение, бюджет и сроки."],
+  "Review the opportunity": ["Analizar la oportunidad", "Оценить возможность"],
+  "Discuss relevant opportunities and information gaps.": ["Analizar las oportunidades pertinentes y la información que aún hace falta.", "Обсудить подходящие возможности и недостающую информацию."],
+  "Coordinate next steps": ["Coordinar los siguientes pasos", "Согласовать дальнейшие шаги"],
+  "Identify the appropriate parties and independent specialists.": ["Identificar a las partes y a los especialistas independientes adecuados.", "Определить подходящих участников и независимых специалистов."],
+  "Real estate advisory and introductions only. Availability and terms are subject to confirmation. No offer of securities, guarantee of returns or legal, tax or investment advice.": ["Servicios limitados a asesoría inmobiliaria y presentaciones. La disponibilidad y las condiciones deben confirmarse. No constituye una oferta de valores, una garantía de rendimiento ni asesoría legal, fiscal o de inversión.", "Только консультации по недвижимости и представление сторон. Наличие и условия требуют подтверждения. Не является предложением ценных бумаг, гарантией доходности или юридической, налоговой либо инвестиционной консультацией."],
+  "Please": ["Por favor,", "Пожалуйста,"],
+  "contact MOLINA Group": ["contacte a MOLINA Group", "свяжитесь с MOLINA Group"],
+  "to discuss your requirements.": ["para conversar sobre sus necesidades.", "чтобы обсудить ваши требования."],
+  "Discuss an investment opportunity.": ["Conversemos sobre una oportunidad de inversión.", "Обсудим инвестиционную возможность."],
+  "Get in touch": ["Contáctenos", "Связаться с нами"],
+  "Our team": ["Nuestro equipo", "Наша команда"],
+  "Real Estate Advisor": ["Asesora inmobiliaria", "Консультант по недвижимости"],
+  "Full name *": ["Nombre completo *", "ФИО *"],
+  "Email *": ["Correo electrónico *", "Электронная почта *"],
+  "Interest *": ["Interés *", "Что вас интересует *"],
+  "I'm interested in *": ["Me interesa *", "Меня интересует *"],
+  "Select an option": ["Seleccione una opción", "Выберите вариант"],
+  "Developer services": ["Servicios para desarrolladores", "Услуги для девелоперов"],
+  "Investment budget": ["Presupuesto de inversión", "Инвестиционный бюджет"],
+  "Buy real estate": ["Comprar una propiedad", "Покупка недвижимости"],
+  "Rent real estate": ["Alquilar una propiedad", "Аренда недвижимости"],
+  "Sell a property": ["Vender una propiedad", "Продажа недвижимости"],
+  "New developments": ["Nuevos proyectos", "Новостройки"],
+  "Business partnerships": ["Alianzas comerciales", "Деловое партнёрство"],
+  "Other": ["Otro", "Другое"],
+  "I agree to the Privacy Policy (preview only; policy pending approval).": ["Acepto la Política de privacidad (solo vista previa; pendiente de aprobación).", "Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр; требуется утверждение)."],
+  "Submit request": ["Enviar solicitud", "Отправить запрос"],
+  "Design preview only. No information is collected or sent.": ["Vista previa del diseño. No se recopila ni se envía información.", "Предварительный просмотр дизайна. Данные не собираются и не отправляются."],
+  "Preview complete. No information was collected or sent.": ["Vista previa completada. No se recopiló ni se envió información.", "Предварительный просмотр завершён. Данные не собирались и не отправлялись."],
+  "Continue with your contact details below.": ["Continúe con sus datos de contacto a continuación.", "Продолжите, указав контактные данные ниже."],
+  "End date must be on or after start date.": ["La fecha de finalización debe ser igual o posterior a la fecha de inicio.", "Дата окончания должна совпадать с датой начала или быть позднее."],
+  "Please fill out this field.": ["Complete este campo.", "Заполните это поле."],
+  "Please enter a valid email address.": ["Ingrese una dirección de correo electrónico válida.", "Введите корректный адрес электронной почты."],
+  "Your name": ["Su nombre", "Ваше имя"],
+  "Email address": ["Correo electrónico", "Электронная почта"],
+  "Tell us about your requirements": ["Cuéntenos qué necesita", "Расскажите, что вам нужно"],
+  "Preferred price range": ["Rango de precio preferido", "Предпочтительный диапазон цены"]
+});
 const supported = new Set(['en','es','ru']);
-const locales = {en:'en-US',es:'es-419',ru:'ru'};
+const locales = {en:'en-US',es:'es-419',ru:'ru-RU'};
 const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yachts-for-sale.html","yacht-charter-details.html"]);
 const page = location.pathname.split('/').pop() || 'index.html';
+const pathParts = location.pathname.split('/').filter(Boolean);
+const staticLocale = pathParts.find(part => part === 'es' || part === 'ru') || null;
 const params = new URLSearchParams(location.search);
+const localizedPilots = new Set(['index.html','investments.html','contact.html']);
+function pilotPath(code){
+  const localeAt=pathParts.findIndex(part=>part==='es'||part==='ru');
+  const prefix=localeAt<0?'':pathParts.slice(0,localeAt).join('/');
+  const base=localeAt<0?location.pathname.slice(0,location.pathname.lastIndexOf('/')+1):(prefix?'/'+prefix+'/':'/');
+  return code==='en'?base+page:base+code+'/'+page;
+}
 let remembered;
 try { remembered = localStorage.getItem('molina-language'); } catch (_) {}
-const lang = supported.has(params.get('lang')) ? params.get('lang') : supported.has(remembered) ? remembered : 'en';
+if(!staticLocale && localizedPilots.has(page) && ['es','ru'].includes(params.get('lang'))){
+  const target=new URL(location.href);target.pathname=pilotPath(params.get('lang'));target.searchParams.delete('lang');location.replace(target.href);return;
+}
+const lang = staticLocale || (supported.has(params.get('lang')) ? params.get('lang') : supported.has(remembered) ? remembered : 'en');
 try { localStorage.setItem('molina-language',lang); } catch (_) {}
 document.documentElement.lang = locales[lang];
 const partialPages = new Set(['investments.html','partnerships.html','private-client.html','index.html','real-estate.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','yacht-details.html','yacht-charter-details.html']);
@@ -2217,6 +2319,16 @@ function localize(root) {
   });
   for(const attr of attrs)if(root.hasAttribute&&root.hasAttribute(attr))root.setAttribute(attr,translate(root.getAttribute(attr)));
 }
+const watchedStatuses = new WeakSet();
+function watchStatus(element) {
+  if (!element || watchedStatuses.has(element)) return;
+  watchedStatuses.add(element);
+  const observer = new MutationObserver(() => {
+    const next = translate(element.textContent);
+    if (next !== element.textContent) element.textContent = next;
+  });
+  observer.observe(element, {childList:true, characterData:true, subtree:true});
+}
 const header=document.querySelector('.site-header header');
 const main=document.querySelector('main');
 const footer=document.querySelector('.mol-footer')||document.querySelector('footer');
@@ -2225,13 +2337,10 @@ if(lang!=='en'){
   localize(header); localize(footer); localize(notice);
   if(full && main){
     localize(main);
-    if(partialPages.has(page)){const warning=document.createElement('p');warning.className='mol-language-notice';warning.lang=locales[lang];warning.textContent=lang==='es'?'La interfaz está traducida parcialmente; algunos detalles siguen en inglés.':'Интерфейс частично переведён; некоторые описания остаются на английском.';const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero, :scope > .hs-hero');if(anchor)anchor.after(warning);else main.prepend(warning);}
+    if(partialPages.has(page) && !staticLocale){const warning=document.createElement('p');warning.className='mol-language-notice';warning.lang=locales[lang];warning.textContent=lang==='es'?'La interfaz está traducida parcialmente; algunos detalles siguen en inglés.':'Интерфейс частично переведён; некоторые описания остаются на английском.';const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero, :scope > .hs-hero');if(anchor)anchor.after(warning);else main.prepend(warning);}
     const h1=main.querySelector('h1');if(h1)document.title=h1.textContent.trim()+' | Molina Group';
     // Existing demo filters and forms write new English status text. Localize only status regions.
-    main.querySelectorAll('#count,#journal-count,.form-result,[data-yacht-count],.yv-action-status,[data-yv-save] span').forEach(e=>{
-      const observer=new MutationObserver(()=>{const next=translate(e.textContent);if(next!==e.textContent)e.textContent=next;});
-      observer.observe(e,{childList:true,characterData:true,subtree:true});
-    });
+    main.querySelectorAll('#count,#journal-count,.form-result,[data-yacht-count],.yv-action-status,[data-yv-save] span').forEach(watchStatus);
   }else if(main){
     main.lang='en-US';
     const status=document.createElement('p');status.className='mol-language-notice';status.lang=locales[lang];
@@ -2239,6 +2348,33 @@ if(lang!=='en'){
     const anchor=main.querySelector(':scope > .mol-breadcrumb, :scope > .photo-hero, :scope > .hs-hero');
     if(anchor)anchor.after(status);else main.prepend(status);
   }
+}
+if (lang !== 'en') {
+  document.addEventListener('invalid', event => {
+    const field = event.target;
+    if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) return;
+    let message = null;
+    if (field.validity.customError) message = translate(field.validationMessage);
+    else if (field.validity.valueMissing) message = translate('Please fill out this field.');
+    else if (field.validity.typeMismatch && field.type === 'email') message = translate('Please enter a valid email address.');
+    if (message && message !== field.validationMessage) field.setCustomValidity(message);
+  }, true);
+  document.addEventListener('input', event => {
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement || event.target instanceof HTMLTextAreaElement) event.target.setCustomValidity('');
+  }, true);
+  document.addEventListener('change', event => {
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement || event.target instanceof HTMLTextAreaElement) event.target.setCustomValidity('');
+  }, true);
+  const dynamicContent = new MutationObserver(records => {
+    for (const node of records.flatMap(record => [...record.addedNodes])) {
+      const root = node.nodeType === Node.ELEMENT_NODE ? node : node.parentElement;
+      if (!root || root.closest('script,style,svg,[data-no-translation]')) continue;
+      localize(root);
+      if (root.matches?.('.form-result,#count,#journal-count,[data-yacht-count],.yv-action-status')) watchStatus(root);
+      root.querySelectorAll?.('.form-result,#count,#journal-count,[data-yacht-count],.yv-action-status,[data-yv-save] span').forEach(watchStatus);
+    }
+  });
+  if (document.body) dynamicContent.observe(document.body, {childList:true,subtree:true});
 }
 if(!header)return;
 const control=document.createElement('details');control.className='mol-language';control.dataset.noTranslation='';
@@ -2250,7 +2386,12 @@ for(const [code,label] of [['en','English (US)'],['es','Español'],['ru','Рус
   button.setAttribute('aria-pressed',String(code===lang));
   button.addEventListener('click',()=>{
     try{localStorage.setItem('molina-language',code);}catch(_){}
-    const url=new URL(location.href);url.searchParams.set('lang',code);location.assign(url.href);
+    const url=new URL(location.href);
+    if(localizedPilots.has(page)){
+      url.pathname=pilotPath(code);
+      url.searchParams.delete('lang');
+    }else url.searchParams.set('lang',code);
+    location.assign(url.href);
   });
   menu.append(button);
 }

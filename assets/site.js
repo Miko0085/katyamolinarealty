@@ -14,6 +14,9 @@
 const nav=document.querySelector('#nav'),menu=document.querySelector('.menu');
 const desktopNav=matchMedia('(min-width:1101px)');
 const hubs={'drop-0':'real-estate.html','drop-1':'developments.html','drop-2':'yachting.html','drop-3':'investments.html','drop-4':'partnerships.html','drop-6':'private-client.html','drop-7':'aviation.html','drop-media':'blog.html','drop-about':'about.html'};
+const localePath=location.pathname.match(/^(.*\/)(?:es|ru)\/(?:[^/]+)?$/);
+const localizedPilots=new Set(['index.html','investments.html','contact.html']);
+const hubHref=href=>localePath&&!localizedPilots.has(href.split(/[?#]/)[0])?'../'+href:href;
 const groups=[];
 function paintNavigation(){document.querySelector('.site-header')?.classList.toggle('menu-active',!!nav?.classList.contains('open')||groups.some(g=>!g.panel.hidden))}
 function setDrop(g,open){g.panel.hidden=!open;g.button.setAttribute('aria-expanded',String(open));g.link.setAttribute('aria-expanded',String(open));paintNavigation()}
@@ -21,7 +24,7 @@ function closeDrops(except){groups.forEach(g=>{if(g!==except)setDrop(g,false)})}
 function closeMobile(){nav?.classList.remove('open');menu?.setAttribute('aria-expanded','false');closeDrops();paintNavigation()}
 if(nav&&menu){
 nav.querySelectorAll('.drop-toggle').forEach(button=>{
- const id=button.getAttribute('aria-controls'),href=hubs[id],panel=document.getElementById(id),group=button.closest('.nav-group');if(!href||!panel||!group)return;
+ const id=button.getAttribute('aria-controls'),href=hubs[id]?hubHref(hubs[id]):null,panel=document.getElementById(id),group=button.closest('.nav-group');if(!href||!panel||!group)return;
  const label=button.textContent.trim(),link=document.createElement('a');
  link.className='hub-nav-link desktop-hub-link';link.href=href;link.textContent=label;link.setAttribute('aria-controls',id);link.setAttribute('aria-expanded','false');
  if(button.getAttribute('aria-current')==='page'||location.pathname.endsWith('/'+href))link.setAttribute('aria-current','page');
