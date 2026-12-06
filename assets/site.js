@@ -108,3 +108,76 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
 
 /* NAV-ACADEMY-001: retained direct route, excluded from public discovery. */
 (()=>{const onAcademy=location.pathname.split('/').pop()==='academy.html';document.querySelectorAll('a[href]').forEach(a=>{let href;try{href=new URL(a.getAttribute('href'),location.href)}catch{return}if(href.origin!==location.origin||href.pathname.split('/').pop()!=='academy.html')return;if(onAcademy&&!a.closest('header,footer'))return;a.remove()})})();
+
+
+/* PHONE-001: shared international phone formatting, including dynamically inserted forms.
+   Country-only IP lookup on first phone interaction; no entered phone data is sent.
+   Preview fallback: US; manual country selection always wins. */
+(()=>{
+  'use strict';
+  const selector='input[type="tel"],input[data-lead-field="phone"],input[name="phone"],input[autocomplete="tel"]';
+  const cdn='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/25.3.2/build/';
+  const prepared=new WeakSet(), instances=new WeakMap(), pending=new WeakSet();
+  let assets, lookup;
+  function country(){
+    if(lookup)return lookup;
+    lookup=(async()=>{
+      try{const cached=sessionStorage.getItem('molina-phone-country');if(/^[a-z]{2}$/.test(cached||''))return cached;}catch(_){}
+      const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3000);
+      try{
+        const response=await fetch('https://ipapi.co/country/',{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+        if(!response.ok)throw Error('Country lookup unavailable');
+        const code=(await response.text()).trim().toLowerCase();
+        if(!/^[a-z]{2}$/.test(code))throw Error('Invalid country');
+        try{sessionStorage.setItem('molina-phone-country',code);}catch(_){}
+        return code;
+      }catch(_){return null;}finally{clearTimeout(timer);}
+    })();
+    return lookup;
+  }
+  function load(){
+    if(assets)return assets;
+    assets=new Promise((resolve,reject)=>{
+      const css=document.createElement('link');css.rel='stylesheet';css.href=cdn+'css/intlTelInput.css';css.referrerPolicy='no-referrer';
+      const script=document.createElement('script');script.src=cdn+'js/intlTelInputWithUtils.min.js';script.referrerPolicy='no-referrer';script.async=true;
+      const timeout=setTimeout(()=>reject(Error('Phone assets timeout')),8000);
+      let ready=0;const done=()=>{if(++ready===2){clearTimeout(timeout);typeof window.intlTelInput==='function'?resolve():reject(Error('Phone library unavailable'));}};
+      const fail=()=>{clearTimeout(timeout);reject(Error('Phone assets unavailable'));};
+      css.onload=done;script.onload=done;css.onerror=fail;script.onerror=fail;
+      const style=document.createElement('style');style.textContent='html body form .iti{display:block;width:100%;min-width:0;--iti-border-color:var(--gray,#54565a);--iti-hover-color:#f5f5f5}html body form .iti input.iti__tel-input{width:100%;min-width:0;box-sizing:border-box;padding-left:var(--iti-input-padding,90px)}html body form .iti .iti__selected-country{width:auto;min-width:0;margin:0;border:0;border-radius:0;background:transparent;color:inherit;padding:0 6px;box-shadow:none}html body .iti__dropdown-content{font-family:var(--mol-font-sans,inherit);max-width:calc(100vw - 24px);z-index:10001}html body .iti__country-list{max-height:240px}';
+      document.head.append(css,style,script);
+    });
+    return assets;
+  }
+  function enhance(input){
+    if(pending.has(input)||instances.has(input)||!input.isConnected)return;
+    pending.add(input);
+    let touched=!!input.value;
+    const mark=()=>{touched=true;};
+    input.addEventListener('input',mark);
+    const geo=country();
+    load().then(()=>{
+      if(!input.isConnected)return;
+      const iti=window.intlTelInput(input,{initialCountry:'us',separateDialCode:true,nationalMode:true,formatAsYouType:true,formatOnDisplay:true,autoPlaceholder:'aggressive',allowDropdown:true,dropdownContainer:document.body});
+      instances.set(input,iti);
+      input.addEventListener('countrychange',mark);
+      geo.then(code=>{
+        if(!code||touched||input.value||!input.isConnected)return;
+        if(window.intlTelInput.getCountryData().some(c=>c.iso2===code))iti.setCountry(code);
+      });
+      input.form?.addEventListener('reset',()=>setTimeout(()=>{if(input.isConnected)iti.setNumber('');},0));
+    }).catch(()=>{if(!input.value)input.placeholder='+1 (201) 555-0123';}).finally(()=>pending.delete(input));
+  }
+  function scan(){
+    document.querySelectorAll(selector).forEach(input=>{
+      if(prepared.has(input)||!input.closest('form'))return;
+      prepared.add(input);input.type='tel';input.inputMode='tel';input.autocomplete='tel';
+      if(!input.value)input.placeholder='+1 (201) 555-0123';
+      // Initialise on approach or focus; no IP lookup on unrelated page visits.
+      input.addEventListener('focus',()=>enhance(input));
+      input.addEventListener('pointerenter',()=>enhance(input),{once:true});
+    });
+  }
+  const start=()=>{scan();let queued=false;new MutationObserver(records=>{if(queued||!records.some(r=>r.addedNodes.length))return;queued=true;queueMicrotask(()=>{queued=false;scan();});}).observe(document.body,{childList:true,subtree:true});};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
