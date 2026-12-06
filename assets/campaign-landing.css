@@ -133,9 +133,9 @@ body.campaign{background:var(--paper);padding-top:0}
 }
 .campaign .hero-message h1 { text-wrap: balance; overflow-wrap: break-word; }
 .campaign .hero-message p { margin-inline: auto; max-width: 860px; text-wrap: balance; }
-.campaign .hero-message .btn { background: transparent; color: white; border: 1px solid white; }
+.campaign .hero-message .btn,
 .campaign .hero-message .btn:hover,
-.campaign .hero-message .btn:focus-visible { background: white; color: var(--violet); }
+.campaign .hero-message .btn:focus-visible { background: var(--paper); color: var(--violet); border-color: var(--paper); }
 .campaign .hero-layout:has(> .hero-message:only-child) { grid-template-columns: minmax(0, 1fr); justify-items: center; }
 .campaign .campaign-hero::after { background: linear-gradient(180deg,rgba(15,14,24,.68),rgba(15,14,24,.48) 34%,rgba(15,14,24,.48) 72%,rgba(15,14,24,.54)); }
 .campaign .hero-layout { padding-top: max(70px, calc(var(--header-height, 96px) + 32px)); }

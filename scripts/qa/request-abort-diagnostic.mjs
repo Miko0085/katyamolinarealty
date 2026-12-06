@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+import server from './static-server.mjs';
+const browser = await chromium.launch({ headless: true });
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+await page.route('https://**', (route) => route.abort());
+const failed = [];
+page.on('requestfailed', (request) => failed.push({ url: request.url(), type: request.resourceType(), failure: request.failure()?.errorText }));
+await page.goto('http://127.0.0.1:4175/agent-digital.html', { waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(40);
+await page.goto('http://127.0.0.1:4175/agent-hybrid.html', { waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(40);
+console.log(JSON.stringify(failed, null, 2));
+await browser.close();
+await new Promise((resolve) => server.close(resolve));

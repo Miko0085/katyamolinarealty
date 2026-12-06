@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+import server from './static-server.mjs';
+import fs from 'node:fs';
+const browser = await chromium.launch({ headless: true });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+const failed = [];
+const statuses = [];
+page.on('requestfailed', (request) => failed.push({ url: request.url(), error: request.failure()?.errorText }));
+page.on('response', (response) => { if (response.request().resourceType() === 'image') statuses.push({ url: response.url(), status: response.status() }); });
+await page.goto('http://127.0.0.1:4175/development-viceroy-residences.html', { waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(3000);
+const images = await page.locator('main img').evaluateAll((els) => els.map((img) => ({ src: img.currentSrc || img.src, complete: img.complete, width: img.naturalWidth, loading: img.loading })));
+const result = { images, imageResponses: statuses, failedRequests: failed };
+fs.writeFileSync('artifacts/qa/MOLINA-GLOBAL-AUDIT-001/external-media-smoke.json', `${JSON.stringify(result, null, 2)}\n`);
+console.log(JSON.stringify(result, null, 2));
+await browser.close();
+await new Promise((resolve) => server.close(resolve));

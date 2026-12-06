@@ -88,14 +88,14 @@ for(const lang of ['es','ru'])test('canonical Home H partial localization '+lang
  await expect(page.locator('html')).toHaveAttribute('lang',lang==='es'?'es-419':'ru');
 });
 
-/* FULL-ROUTE-REMEDIATION-001 — relative CSS URL and initialized gallery. */
-for(const route of ['academy.html','buy.html','development-888-brickell.html','sell.html'])test('Quick Inquiry valid background '+route,async({page,request})=>{
+/* FULL-ROUTE-REMEDIATION-001 — shared inquiry section replaces legacy inline Quick Inquiry. */
+for(const route of ['academy.html','buy.html','development-888-brickell.html','sell.html'])test('shared inquiry section '+route,async({page})=>{
  await page.goto(base+route,{waitUntil:'domcontentloaded'});
- const background=await page.locator('.quick-inquiry[style*="background:"]').first().evaluate(el=>getComputedStyle(el).backgroundImage);
- const match=background.match(/url\(["']?(https?:[^"')]+)["']?\)/);
- expect(match,background).not.toBeNull();
- expect(new URL(match[1]).pathname).toMatch(/^\/assets\/image-[2-9]\.jpg$/);
- expect((await request.get(match[1])).ok()).toBe(true);
+  const section=page.locator('main .mol-lead-section');
+  await expect(section).toHaveCount(1);
+  await expect(section.locator('[data-mol-lead-form]')).toBeVisible();
+  await expect(section.locator('.mol-lead-status')).toContainText('No information is collected or sent');
+  await expect(section).not.toHaveAttribute('style',/background/i);
 });
 test('Viceroy gallery initializes and opens first image',async({page})=>{
  await page.route('https://cdn.lofty.com/**',route=>route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="gray"/></svg>'}));

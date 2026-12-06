@@ -389,3 +389,8 @@ html body main :is(h3,.mol-type-h3):not(.mol-type-h1,.mol-type-h2,.mol-type-subh
 
 /* FILTER-001: prevent page-specific catalog CSS from restoring horizontal mobile field layout. */
 @media(max-width:760px){html body .property-catalog .idx-controls .idx-row:first-child input[type=search]{flex:0 0 auto;width:100%;}}
+
+/* Latest owner override: every Photo Hero CTA is a light filled capsule, including hover/focus. */
+html body.has-photo-hero .photo-hero .btn,
+html body.has-photo-hero .photo-hero .btn:hover,
+html body.has-photo-hero .photo-hero .btn:focus-visible { background:var(--paper); color:var(--violet); border:1px solid var(--paper); }
