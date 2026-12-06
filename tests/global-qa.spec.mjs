@@ -81,12 +81,26 @@ test('canonical Home H routes and assets',async({page,request})=>{
  await form.locator('button[type=submit]').click();
  await expect(form.locator('[role=status]')).toContainText('No information was collected or sent');
 });
-for(const lang of ['es','ru'])test('canonical Home H partial localization '+lang,async({page})=>{
- await page.goto(base+'?lang='+lang);
- await expect(page.locator('.mol-language-notice')).toBeVisible();
- await expect(page.locator('main.hs-h > .hs-hero')).toBeVisible();
- await expect(page.locator('html')).toHaveAttribute('lang',lang==='es'?'es-419':'ru');
-});
+const homeLanguagePilots={
+ es:{route:'es/index.html',htmlLang:'es-419',heading:'Su aliado en lujo y negocios.'},
+ ru:{route:'ru/index.html',htmlLang:'ru-RU',heading:'Ваш партнёр в сфере роскоши и бизнеса.'},
+};
+for(const [lang,pilot] of Object.entries(homeLanguagePilots)){
+ test('canonical Home H static localization '+lang,async({page})=>{
+  await page.goto(base+pilot.route,{waitUntil:'domcontentloaded'});
+  await expect(page).toHaveURL(base+pilot.route);
+  await expect(page.locator('html')).toHaveAttribute('lang',pilot.htmlLang);
+  await expect(page.locator('.mol-language-notice')).toHaveCount(0);
+  await expect(page.locator('main.hs-h > .hs-hero')).toBeVisible();
+  await expect(page.locator('main.hs-h h1')).toHaveText(pilot.heading);
+ });
+ test('legacy Home H language query routes to static '+lang,async({page})=>{
+  await page.goto(base+'?lang='+lang,{waitUntil:'domcontentloaded'});
+  await expect(page).toHaveURL(base+pilot.route);
+  await expect(page.locator('html')).toHaveAttribute('lang',pilot.htmlLang);
+  await expect(page.locator('main.hs-h h1')).toHaveText(pilot.heading);
+ });
+}
 
 /* FULL-ROUTE-REMEDIATION-001 — shared inquiry section replaces legacy inline Quick Inquiry. */
 for(const route of ['academy.html','buy.html','development-888-brickell.html','sell.html'])test('shared inquiry section '+route,async({page})=>{

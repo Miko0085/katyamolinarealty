@@ -2,6 +2,30 @@ import fs from 'node:fs';
 import {test,expect} from '@playwright/test';
 const base='http://127.0.0.1:4173/';
 const routes=fs.readdirSync('.').filter(p=>p.endsWith('.html')).sort();
+async function brokenLocalImages(page){
+ return page.evaluate(()=>{
+  const same=u=>{try{return new URL(u,location.href).origin===location.origin}catch{return false}};
+  return [...document.images].filter(image=>same(image.currentSrc||image.src)).map(image=>({src:image.currentSrc||image.src,loaded:image.complete&&image.naturalWidth>0})).filter(image=>!image.loaded);
+ });
+}
+test('image audit still identifies a genuinely broken local image',async({page})=>{
+ await page.goto(base+'index.html',{waitUntil:'domcontentloaded'});
+ const src='/__qa_intentionally_missing_image__.png';
+ await page.evaluate(source=>{const image=document.createElement('img');image.alt='Negative test fixture';image.src=source;document.body.append(image);},src);
+ await page.waitForFunction(source=>{const image=[...document.images].find(item=>item.getAttribute('src')===source);return image?.complete&&image.naturalWidth===0;},src);
+ const failures=await brokenLocalImages(page);
+ const finding=failures.find(image=>image.src.includes(src));
+ expect(finding?.loaded).toBe(false);
+});
+test('TPL-05 gallery empty state contains no image placeholder',async({page})=>{
+ const manifest=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
+ for(const {route} of manifest.records){
+  await page.goto(base+route,{waitUntil:'domcontentloaded'});
+  const gallery=page.locator('[data-template-component="gallery"] [data-project-gallery]');
+  await expect(gallery.locator('.pg-empty-state')).toBeVisible();
+  await expect(gallery.locator('img')).toHaveCount(0);
+ }
+});
 for(const width of [390,1440]) for(const route of routes) test('route audit '+width+' '+route,async({page},info)=>{
  test.setTimeout(30000);
  const errors=[],failed=[],bad=[];
@@ -18,9 +42,9 @@ for(const width of [390,1440]) for(const route of routes) test('route audit '+wi
  await page.evaluate(async()=>{await document.fonts.ready; const imgs=[...document.images];for(const im of imgs)if(im.loading==='lazy')im.loading='eager';await Promise.race([Promise.all(imgs.filter(i=>i.currentSrc.startsWith(location.origin)||i.src.startsWith(location.origin)).map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,3500))]);});
  const result=await page.evaluate(()=>{
  const same=u=>{try{return new URL(u,location.href).origin===location.origin}catch{return false}};
- const imgs=[...document.images].filter(i=>same(i.currentSrc||i.src)).map(i=>({src:i.currentSrc||i.src,loaded:i.complete&&i.naturalWidth>0}));
- return {url:location.href,title:document.title,h1:document.querySelectorAll('main h1').length,overflow:document.documentElement.scrollWidth-innerWidth,images:imgs.filter(i=>!i.loaded),anchors:[...document.querySelectorAll('a[href]')].map(a=>a.href).filter(same),external:[...new Set([...document.querySelectorAll('a[href],img[src],iframe[src],script[src],link[href]')].map(e=>e.href||e.src).filter(u=>/^https?:/.test(u)&&!same(u)))],placeholderSignals:(document.querySelector('main')?.innerText||'').match(/(?:placeholder|demo listing|sample catalog|not live inventory|future direction|design preview only)/gi)||[]};
+ return {url:location.href,title:document.title,h1:document.querySelectorAll('main h1').length,overflow:document.documentElement.scrollWidth-innerWidth,anchors:[...document.querySelectorAll('a[href]')].map(a=>a.href).filter(same),external:[...new Set([...document.querySelectorAll('a[href],img[src],iframe[src],script[src],link[href]')].map(e=>e.href||e.src).filter(u=>/^https?:/.test(u)&&!same(u)))],placeholderSignals:(document.querySelector('main')?.innerText||'').match(/(?:placeholder|demo listing|sample catalog|not live inventory|future direction|design preview only)/gi)||[]};
  });
+ result.images=await brokenLocalImages(page);
  const record={route,width,redirect,status:response?.status(),...result,errors,failed,bad};
  fs.mkdirSync('artifacts/qa/routes',{recursive:true});fs.writeFileSync('artifacts/qa/routes/'+width+'-'+route+'.json',JSON.stringify(record,null,2));
  await info.attach('route-audit',{body:JSON.stringify(record),contentType:'application/json'});
