@@ -125,9 +125,12 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
       try{const cached=sessionStorage.getItem('molina-phone-country');if(/^[a-z]{2}$/.test(cached||''))return cached;}catch(_){}
       const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3000);
       try{
-        const response=await fetch('https://ipapi.co/country/',{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+        // Country code only; no phone or form data is sent to the provider.
+        const response=await fetch('https://ipwho.is/?fields=success,country_code',{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'});
         if(!response.ok)throw Error('Country lookup unavailable');
-        const code=(await response.text()).trim().toLowerCase();
+        const result=await response.json();
+        const code=String(result?.country_code||'').toLowerCase();
+        if(result?.success!==true)throw Error('Country lookup unavailable');
         if(!/^[a-z]{2}$/.test(code))throw Error('Invalid country');
         try{sessionStorage.setItem('molina-phone-country',code);}catch(_){}
         return code;

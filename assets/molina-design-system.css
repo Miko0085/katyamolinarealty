@@ -306,6 +306,7 @@ html body.has-photo-hero .photo-hero :is(h1,p) { text-wrap: balance; }
 /* Owner correction: a single vertical rhythm after direct page breadcrumbs. */
 :root{--mol-breadcrumb-gap:32px;--mol-breadcrumb-inset:24px;--mol-breadcrumb-rule-gap:12px}
 html body main > .mol-breadcrumb{margin-block:0 var(--mol-breadcrumb-gap);padding-block:0 var(--mol-breadcrumb-rule-gap);font-size:var(--mol-body-s-size);line-height:1.6}
+html body.has-photo-hero main > .mol-breadcrumb{margin-bottom:var(--mol-breadcrumb-gap)}
 html body.has-photo-hero main > .photo-hero:has(+ .mol-breadcrumb){margin-bottom:var(--mol-breadcrumb-inset)}
 html body main > .mol-breadcrumb + :is(section,article,header,div){margin-top:0;padding-top:0}
 html body main > .mol-breadcrumb + :is(section,article,header,div) > :is(.intro,.media-detail-head,.idx-top,.dev-page,.detail-v5){margin-top:0;padding-top:0}
@@ -389,6 +390,9 @@ html body main :is(h3,.mol-type-h3):not(.mol-type-h1,.mol-type-h2,.mol-type-subh
 
 /* FILTER-001: prevent page-specific catalog CSS from restoring horizontal mobile field layout. */
 @media(max-width:760px){html body .property-catalog .idx-controls .idx-row:first-child input[type=search]{flex:0 0 auto;width:100%;}}
+
+/* DS-004: legacy search-filter borders must use the approved field-border token. */
+html body main .filters :is(input,select,textarea){border:var(--mol-field-border);}
 
 /* Latest owner override: every Photo Hero CTA is a light filled capsule, including hover/focus. */
 html body.has-photo-hero .photo-hero .btn,
