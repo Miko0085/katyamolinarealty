@@ -2235,7 +2235,7 @@ Object.assign(translations, {
   "New developments": ["Nuevos proyectos", "Новостройки"],
   "Business partnerships": ["Alianzas comerciales", "Деловое партнёрство"],
   "Other": ["Otro", "Другое"],
-  "I agree to the Privacy Policy (preview only; policy pending approval).": ["Acepto la Política de privacidad (solo vista previa; pendiente de aprobación).", "Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр; требуется утверждение)."],
+  "I agree to the Privacy Policy (preview only).": ["Acepto la Política de privacidad (solo vista previa).", "Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр)."],
   "Submit request": ["Enviar solicitud", "Отправить запрос"],
   "Design preview only. No information is collected or sent.": ["Vista previa del diseño. No se recopila ni se envía información.", "Предварительный просмотр дизайна. Данные не собираются и не отправляются."],
   "Preview complete. No information was collected or sent.": ["Vista previa completada. No se recopiló ni se envió información.", "Предварительный просмотр завершён. Данные не собирались и не отправлялись."],
