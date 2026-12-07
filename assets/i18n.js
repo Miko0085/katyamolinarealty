@@ -1,3 +1,56 @@
+/* ROUTING-001 route-resolver:start
+   Hosting-independent route resolution for the MOLINA static site. Resolves the current page the same way on
+   GitHub Pages (/repo/contact.html, /repo/), Cloudflare Pages (/contact, /) and any static host, including the
+   /es/ and /ru/ locale directories. It never changes the browser URL. Defined once (idempotent); every consumer
+   script carries this prelude so load order does not matter. */
+(function (w) {
+  if (w.MolinaRoute) return;
+  var LOCALES = ['es', 'ru'];
+  function pathOf(input) {
+    var p = input && typeof input === 'object' && 'pathname' in input ? input.pathname : String(input == null ? '' : input);
+    var cut = p.search(/[?#]/);
+    if (cut >= 0) p = p.slice(0, cut);
+    try { p = decodeURIComponent(p); } catch (e) { /* keep the raw path */ }
+    return p;
+  }
+  /* "contact" -> "contact.html", "contact.html" -> "contact.html", "" (directory) -> "index.html" */
+  function pageOf(input) {
+    var p = pathOf(input), s = p.slice(p.lastIndexOf('/') + 1);
+    if (!s) return 'index.html';
+    return s.indexOf('.') < 0 ? s + '.html' : s;
+  }
+  function dirOf(input) {
+    var p = pathOf(input);
+    return p.slice(0, p.lastIndexOf('/') + 1);
+  }
+  function localeOf(input) {
+    var parts = dirOf(input).split('/');
+    for (var i = 0; i < parts.length; i++) if (LOCALES.indexOf(parts[i]) >= 0) return parts[i];
+    return null;
+  }
+  function resolve(href) {
+    try { return new URL(href, w.location.href); } catch (e) { return null; }
+  }
+  var route = {
+    version: 'ROUTING-001',
+    get page() { return pageOf(w.location.pathname); },
+    get dir() { return dirOf(w.location.pathname); },
+    get locale() { return localeOf(w.location.pathname); },
+    pageOf: pageOf,
+    dirOf: dirOf,
+    localeOf: localeOf,
+    /* true when the current page is the given page name or relative href ("contact.html", "contact", "x.html#a") */
+    is: function (name) { return pageOf(w.location.pathname) === pageOf(name); },
+    /* true when href points at the current document (same origin, same directory, same page; query/hash ignored) */
+    same: function (href) {
+      var u = resolve(href);
+      return !!u && u.origin === w.location.origin && dirOf(u) === dirOf(w.location.pathname) && pageOf(u) === pageOf(w.location.pathname);
+    }
+  };
+  try { Object.defineProperty(w, 'MolinaRoute', { value: route, configurable: false, writable: false }); }
+  catch (e) { w.MolinaRoute = route; }
+})(window);
+/* ROUTING-001 route-resolver:end */
 /* Molina prototype localization: curated translations, no external translation service. */
 (() => {
 'use strict';
@@ -2931,7 +2984,7 @@ const supported = new Set(['en','es','ru']);
 const locales = {en:'en-US',es:'es-419',ru:'ru-RU'};
 const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yachts-for-sale.html","yacht-charter-details.html"]);
 catalogLocalizedRoutes.forEach(route => localizedPages.add(route));
-const page = location.pathname.split('/').pop() || 'index.html';
+const page = MolinaRoute.page;
 const pathParts = location.pathname.split('/').filter(Boolean);
 const staticLocale = pathParts.find(part => part === 'es' || part === 'ru') || null;
 const params = new URLSearchParams(location.search);

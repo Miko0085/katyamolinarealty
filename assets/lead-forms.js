@@ -1,8 +1,61 @@
+/* ROUTING-001 route-resolver:start
+   Hosting-independent route resolution for the MOLINA static site. Resolves the current page the same way on
+   GitHub Pages (/repo/contact.html, /repo/), Cloudflare Pages (/contact, /) and any static host, including the
+   /es/ and /ru/ locale directories. It never changes the browser URL. Defined once (idempotent); every consumer
+   script carries this prelude so load order does not matter. */
+(function (w) {
+  if (w.MolinaRoute) return;
+  var LOCALES = ['es', 'ru'];
+  function pathOf(input) {
+    var p = input && typeof input === 'object' && 'pathname' in input ? input.pathname : String(input == null ? '' : input);
+    var cut = p.search(/[?#]/);
+    if (cut >= 0) p = p.slice(0, cut);
+    try { p = decodeURIComponent(p); } catch (e) { /* keep the raw path */ }
+    return p;
+  }
+  /* "contact" -> "contact.html", "contact.html" -> "contact.html", "" (directory) -> "index.html" */
+  function pageOf(input) {
+    var p = pathOf(input), s = p.slice(p.lastIndexOf('/') + 1);
+    if (!s) return 'index.html';
+    return s.indexOf('.') < 0 ? s + '.html' : s;
+  }
+  function dirOf(input) {
+    var p = pathOf(input);
+    return p.slice(0, p.lastIndexOf('/') + 1);
+  }
+  function localeOf(input) {
+    var parts = dirOf(input).split('/');
+    for (var i = 0; i < parts.length; i++) if (LOCALES.indexOf(parts[i]) >= 0) return parts[i];
+    return null;
+  }
+  function resolve(href) {
+    try { return new URL(href, w.location.href); } catch (e) { return null; }
+  }
+  var route = {
+    version: 'ROUTING-001',
+    get page() { return pageOf(w.location.pathname); },
+    get dir() { return dirOf(w.location.pathname); },
+    get locale() { return localeOf(w.location.pathname); },
+    pageOf: pageOf,
+    dirOf: dirOf,
+    localeOf: localeOf,
+    /* true when the current page is the given page name or relative href ("contact.html", "contact", "x.html#a") */
+    is: function (name) { return pageOf(w.location.pathname) === pageOf(name); },
+    /* true when href points at the current document (same origin, same directory, same page; query/hash ignored) */
+    same: function (href) {
+      var u = resolve(href);
+      return !!u && u.origin === w.location.origin && dirOf(u) === dirOf(w.location.pathname) && pageOf(u) === pageOf(w.location.pathname);
+    }
+  };
+  try { Object.defineProperty(w, 'MolinaRoute', { value: route, configurable: false, writable: false }); }
+  catch (e) { w.MolinaRoute = route; }
+})(window);
+/* ROUTING-001 route-resolver:end */
 /* Global Lead Forms — approved MOLINA composition. Prototype: no transmission or storage. */
 (()=>{
 'use strict';
 const main=document.querySelector('main');if(!main)return;
-const page=location.pathname.split('/').pop()||'index.html';
+const page=MolinaRoute.page;
 const portraitUrl=new URL('../assets/image-9.jpg',document.currentScript.src).href;
 const yachtMode=main.dataset.yachtMode;
 const isProperty=/^property-.*\.html$/.test(page);

@@ -1,0 +1,25 @@
+gh-patched  routes=31 dom_equal=31 url_unchanged=31
+cf-patched  routes=31 dom_equal=30 url_unchanged=31
+cf-base     routes=31 dom_equal=4 url_unchanged=31
+gh-base     contact + language switch                PASS  /katyamolinarealty/es/contact.html
+gh-patched  contact + language switch                PASS  /katyamolinarealty/es/contact.html
+cf-patched  contact + language switch                PASS  /es/contact
+cf-base     contact + language switch                PASS  /es/contact
+gh-base     es/contact + language switch             PASS  /katyamolinarealty/contact.html
+gh-patched  es/contact + language switch             PASS  /katyamolinarealty/contact.html
+cf-patched  es/contact + language switch             PASS  /contact
+cf-base     es/contact + language switch             PASS  /contact
+gh-base     developments + language switch           FAIL  /katyamolinarealty/ru/developments.html
+gh-patched  developments + language switch           FAIL  /katyamolinarealty/ru/developments.html
+cf-patched  developments + language switch           FAIL  /ru/developments
+cf-base     developments + language switch           FAIL  /ru/developments
+gh-base     shorts (retired page)                    PASS  /katyamolinarealty/videos.html
+gh-patched  shorts (retired page)                    PASS  /katyamolinarealty/videos.html
+cf-patched  shorts (retired page)                    PASS  /videos
+cf-base     shorts (retired page)                    PASS  /videos
+cf-base differences (what breaks without ROUTING-001): ['about', 'agent-hybrid', 'agents', 'articles', 'blog', 'buy', 'contact', 'development-st-regis-sunny-isles', 'development-viceroy-residences', 'developments', 'es/contact', 'investments', 'partnerships', 'privacy-policy', 'private-client', 'property-details', 'real-estate', 'rent', 'ru/contact', 'ru/investments', 'sell', 'terms-of-service', 'videos', 'yacht-charter', 'yacht-details', 'yachting', 'yachts-for-sale']
+FAILURES 4
+{"route": "development-viceroy-residences", "env": "cf-patched", "status": 200, "dom_equal_to_reference": false, "url_unchanged": true, "path": "/development-viceroy-residences", "aria_current": ["page:development-viceroy-residences.html", "page:Viceroy Residences"], "ref_aria_current": ["page:development-viceroy-residences.html", "page:Viceroy Residences"], "errors": [], "diff": ["-<section class=\"page-hero project-info-hero photo-hero\">", "+<section class=\"page-hero project-info-hero photo-hero\" data-media-state=\"project-image\">"]}
+{"interaction": "developments + language switch", "env": "gh-base", "path": "/katyamolinarealty/ru/developments.html", "search": "", "lang": "ru-RU", "expected": "/katyamolinarealty/developments.html?lang=ru", "pass": false}
+{"interaction": "developments + language switch", "env": "gh-patched", "path": "/katyamolinarealty/ru/developments.html", "search": "", "lang": "ru-RU", "expected": "/katyamolinarealty/developments.html?lang=ru", "pass": false}
+{"interaction": "developments + language switch", "env": "cf-patched", "path": "/ru/developments", "search": "", "lang": "ru-RU", "expected": "/developments?lang=ru", "pass": false}

@@ -1,0 +1,2187 @@
+{
+ "results": [
+  {
+   "route": "index",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "index",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "index",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/contact.html",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Get in touch ↗",
+    "+<a class=\"btn light\" href=\"#contact-inquiry\">Get in touch ↗",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\" data-previous-id=\"contact-inquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Let's find your next opportunity.",
+    "+<section class=\"section\" id=\"contact-inquiry\">",
+    "+<h2>Exceptional living starts here.",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "about",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/about.html",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "errors": []
+  },
+  {
+   "route": "about",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/about",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "errors": []
+  },
+  {
+   "route": "about",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/about",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:About"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Get in touch ↗",
+    "-</a>",
+    "-</div>",
+    "-<img alt=\"Editorial brand imagery\" src=\"assets/image-9.jpg\" class=\"photo-hero-image\" style=\"object-position: center 30%;\">",
+    "+<a class=\"btn light\" href=\"contact.html\">Get in touch ↗",
+    "+</a>",
+    "+</div>",
+    "+<img alt=\"Editorial brand imagery\" src=\"assets/image-9.jpg\" class=\"photo-hero-image\">",
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Contact us ↗",
+    "-</a>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">"
+   ]
+  },
+  {
+   "route": "buy",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/buy.html",
+   "aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "ref_aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "errors": []
+  },
+  {
+   "route": "buy",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/buy",
+   "aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "ref_aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "errors": []
+  },
+  {
+   "route": "buy",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/buy",
+   "aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "ref_aria_current": [
+    "page:buy.html",
+    "page:Buy"
+   ],
+   "errors": [],
+   "diff": [
+    "+<section class=\"quick-inquiry\" id=\"quick-inquiry\" style=\"background:linear-gradient(#15151a99,#15151abb),url(assets/image-3.jpg) center/cover\">",
+    "+<div class=\"inquiry-inner\">",
+    "+<span class=\"eyebrow\">MOLINA GROUP · PERSONAL ADVISORY",
+    "+</span>",
+    "+<h2>Find your next home",
+    "+</h2>",
+    "+<form class=\"demo quick-form\">",
+    "+<label class=\"sr-only\" for=\"quick-input\">Location or property preferences",
+    "+</label>",
+    "+<div class=\"quick-row\">",
+    "+<input id=\"quick-input\" placeholder=\"Location or property preferences\" required=\"\">",
+    "+<button class=\"btn\" type=\"submit\">Submit ↗"
+   ]
+  },
+  {
+   "route": "rent",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/rent.html",
+   "aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "ref_aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "errors": []
+  },
+  {
+   "route": "rent",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/rent",
+   "aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "ref_aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "errors": []
+  },
+  {
+   "route": "rent",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/rent",
+   "aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "ref_aria_current": [
+    "page:rent.html",
+    "page:Rent"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Contact us ↗",
+    "-</a>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Find your next rental.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "sell",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/sell.html",
+   "aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "ref_aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "errors": []
+  },
+  {
+   "route": "sell",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/sell",
+   "aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "ref_aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "errors": []
+  },
+  {
+   "route": "sell",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/sell",
+   "aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "ref_aria_current": [
+    "page:sell.html",
+    "page:Sell"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Request a consultation ↗",
+    "+<a class=\"btn light\" href=\"#quick-inquiry\">Request a consultation ↗",
+    "+<section class=\"quick-inquiry\" id=\"quick-inquiry\" style=\"background:linear-gradient(#15151a99,#15151abb),url(assets/image-3.jpg) center/cover\">",
+    "+<div class=\"inquiry-inner\">",
+    "+<span class=\"eyebrow\">MOLINA GROUP · PERSONAL ADVISORY",
+    "+</span>",
+    "+<h2>Sell My Home",
+    "+</h2>",
+    "+<form class=\"demo quick-form\">",
+    "+<label class=\"sr-only\" for=\"quick-input\">Enter your street address",
+    "+</label>",
+    "+<div class=\"quick-row\">"
+   ]
+  },
+  {
+   "route": "real-estate",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/real-estate.html",
+   "aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "ref_aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "errors": []
+  },
+  {
+   "route": "real-estate",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/real-estate",
+   "aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "ref_aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "errors": []
+  },
+  {
+   "route": "real-estate",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/real-estate",
+   "aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "ref_aria_current": [
+    "page:real-estate.html",
+    "page:real-estate.html",
+    "page:Real Estate"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Get in touch ↗",
+    "+<a class=\"btn light\" href=\"contact.html\">Get in touch ↗",
+    "+<section class=\"quick-inquiry\" id=\"quick-inquiry\" style=\"background:linear-gradient(#15151a99,#15151abb),url(assets/image-3.jpg) center/cover\">",
+    "+<div class=\"inquiry-inner\">",
+    "+<span class=\"eyebrow\">MOLINA GROUP · PERSONAL ADVISORY",
+    "+</span>",
+    "+<h2>Find your next property",
+    "+</h2>",
+    "+<form class=\"demo quick-form\">",
+    "+<label class=\"sr-only\" for=\"quick-input\">Location or property address",
+    "+</label>",
+    "+<div class=\"quick-row\">"
+   ]
+  },
+  {
+   "route": "developments",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/developments.html",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "developments",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/developments",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "developments",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/developments",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Get in touch ↗",
+    "+<a class=\"btn light\" href=\"contact.html\">Get in touch ↗",
+    "+<section class=\"quick-inquiry\" id=\"quick-inquiry\" style=\"background:linear-gradient(#15151a99,#15151abb),url(assets/image-4.jpg) center/cover\">",
+    "+<div class=\"inquiry-inner\">",
+    "+<span class=\"eyebrow\">MOLINA GROUP · PERSONAL ADVISORY",
+    "+</span>",
+    "+<h2>Explore new developments",
+    "+</h2>",
+    "+<form class=\"demo quick-form\">",
+    "+<label class=\"sr-only\" for=\"quick-input\">Project or preferred location",
+    "+</label>",
+    "+<div class=\"quick-row\">"
+   ]
+  },
+  {
+   "route": "development-viceroy-residences",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/development-viceroy-residences.html",
+   "aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "ref_aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "errors": []
+  },
+  {
+   "route": "development-viceroy-residences",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/development-viceroy-residences",
+   "aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "ref_aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"page-hero project-info-hero photo-hero\">",
+    "+<section class=\"page-hero project-info-hero photo-hero\" data-media-state=\"project-image\">"
+   ]
+  },
+  {
+   "route": "development-viceroy-residences",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/development-viceroy-residences",
+   "aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "ref_aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"page-hero project-info-hero photo-hero\">",
+    "+<section class=\"page-hero project-info-hero photo-hero\" data-media-state=\"project-image\">",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Explore new developments.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "development-st-regis-sunny-isles",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/development-st-regis-sunny-isles.html",
+   "aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "ref_aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "errors": []
+  },
+  {
+   "route": "development-st-regis-sunny-isles",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/development-st-regis-sunny-isles",
+   "aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "ref_aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "errors": []
+  },
+  {
+   "route": "development-st-regis-sunny-isles",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/development-st-regis-sunny-isles",
+   "aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "ref_aria_current": [
+    "page:development-st-regis-sunny-isles.html",
+    "page:St Regis Sunny Isles"
+   ],
+   "errors": [],
+   "diff": [
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Explore new developments.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>"
+   ]
+  },
+  {
+   "route": "blog",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/blog.html",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "errors": []
+  },
+  {
+   "route": "blog",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/blog",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "errors": []
+  },
+  {
+   "route": "blog",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/blog",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Blog"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Let's find your next opportunity.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "articles",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/articles.html",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "articles",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/articles",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "articles",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/articles",
+   "aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "ref_aria_current": [
+    "page:blog.html",
+    "page:blog.html",
+    "page:articles.html",
+    "page:Articles",
+    "page:articles.html"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Let's find your next opportunity.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "videos",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/videos.html",
+   "aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "ref_aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "videos",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/videos",
+   "aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "ref_aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "videos",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/videos",
+   "aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "ref_aria_current": [
+    "page:videos.html",
+    "page:YouTube videos",
+    "page:videos.html"
+   ],
+   "errors": [],
+   "diff": [
+    "-<p id=\"journal-count\" role=\"status\">143 videos",
+    "+<p id=\"journal-count\" role=\"status\">143 stories",
+    "-</div>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Let's find your next opportunity.",
+    "-</h2>"
+   ]
+  },
+  {
+   "route": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+   "aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "ref_aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "errors": []
+  },
+  {
+   "route": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami",
+   "aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "ref_aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "errors": []
+  },
+  {
+   "route": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami",
+   "aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "ref_aria_current": [
+    "page:619 Brickell: The Ultimate Nob",
+    "true:?t=0"
+   ],
+   "errors": []
+  },
+  {
+   "route": "journal-branded-residences-guide",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/journal-branded-residences-guide.html",
+   "aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "ref_aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "errors": []
+  },
+  {
+   "route": "journal-branded-residences-guide",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/journal-branded-residences-guide",
+   "aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "ref_aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "errors": []
+  },
+  {
+   "route": "journal-branded-residences-guide",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/journal-branded-residences-guide",
+   "aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "ref_aria_current": [
+    "page:What to look for in a branded "
+   ],
+   "errors": []
+  },
+  {
+   "route": "agents",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/agents.html",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "errors": []
+  },
+  {
+   "route": "agents",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/agents",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "errors": []
+  },
+  {
+   "route": "agents",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/agents",
+   "aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "ref_aria_current": [
+    "page:about.html",
+    "page:about.html",
+    "page:agents.html",
+    "page:Our team"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Contact us ↗",
+    "-</a>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Let's find your next opportunity.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "agent-hybrid",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/agent-hybrid.html",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "agent-hybrid",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/agent-hybrid",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "agent-hybrid",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/agent-hybrid",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Speak with Katya Molina.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "investments",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/investments.html",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "investments",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/investments",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "investments",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/investments",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Investments"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Discuss an investment opportunity.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "partnerships",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/partnerships.html",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": []
+  },
+  {
+   "route": "partnerships",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/partnerships",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": []
+  },
+  {
+   "route": "partnerships",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/partnerships",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": [],
+   "diff": [
+    "-</div>",
+    "-</div>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Discuss a partnership.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "private-client",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/private-client.html",
+   "aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "ref_aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "errors": []
+  },
+  {
+   "route": "private-client",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/private-client",
+   "aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "ref_aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "errors": []
+  },
+  {
+   "route": "private-client",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/private-client",
+   "aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "ref_aria_current": [
+    "page:private-client.html",
+    "page:private-client.html",
+    "page:Private Client"
+   ],
+   "errors": [],
+   "diff": [
+    "-</div>",
+    "-</div>",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Request a private consultation.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "yachting",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/yachting.html",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yachting",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/yachting",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yachting",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/yachting",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:Yachts"
+   ],
+   "errors": [],
+   "diff": [
+    "-<img src=\"ORIGIN/assets/hero-yachts.webp\" alt=\"Illustrative luxury motor yacht on Miami waters\" class=\"photo-hero-image\" style=\"object-position: 65% center;\">",
+    "+<img src=\"assets/hero-yachts.webp\" alt=\"Editorial yachting imagery\" class=\"photo-hero-image\">",
+    "-</section>",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Explore your next yacht.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs."
+   ]
+  },
+  {
+   "route": "yacht-charter",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/yacht-charter.html",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yacht-charter",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/yacht-charter",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yacht-charter",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/yacht-charter",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yacht-charter.html",
+    "page:Yacht Charter"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Plan your time on the water.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "yachts-for-sale",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/yachts-for-sale.html",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yachts-for-sale",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/yachts-for-sale",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yachts-for-sale",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/yachts-for-sale",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:yachts-for-sale.html",
+    "page:Yachts for Sale"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Explore your next yacht.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "yacht-details",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/yacht-details.html",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yacht-details",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/yacht-details",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "errors": []
+  },
+  {
+   "route": "yacht-details",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/yacht-details",
+   "aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "ref_aria_current": [
+    "page:yachting.html",
+    "page:yachting.html",
+    "page:VANISH"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Discuss your next yacht.",
+    "-</h2>",
+    "-<p>Leave your contact details and discover opportunities tailored to your needs.",
+    "-</p>",
+    "-</div>",
+    "-<p class=\"mol-lead-context\">VANISH"
+   ]
+  },
+  {
+   "route": "property-details",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/property-details.html",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "property-details",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/property-details",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "property-details",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/property-details",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\" data-previous-id=\"contact\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">PERSONAL ADVISORY",
+    "-</span>",
+    "-<h2>Discuss this property.",
+    "+<section class=\"campaign-section\" id=\"contact\">",
+    "+<div class=\"campaign-inner\">",
+    "+<div class=\"campaign-split property-contact\"> ",
+    "+<div>",
+    "+<span class=\"eyebrow\">Personal advisory"
+   ]
+  },
+  {
+   "route": "privacy-policy",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/privacy-policy.html",
+   "aria_current": [
+    "page:Privacy Policy",
+    "page:http://127.0.0.1:8852/katyamolinarealty/privacy-policy.html"
+   ],
+   "ref_aria_current": [
+    "page:Privacy Policy",
+    "page:http://127.0.0.1:8851/katyamolinarealty/privacy-policy.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "privacy-policy",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/privacy-policy",
+   "aria_current": [
+    "page:Privacy Policy",
+    "page:http://127.0.0.1:8853/privacy-policy.html"
+   ],
+   "ref_aria_current": [
+    "page:Privacy Policy",
+    "page:http://127.0.0.1:8851/katyamolinarealty/privacy-policy.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "privacy-policy",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/privacy-policy",
+   "aria_current": [
+    "page:Privacy Policy"
+   ],
+   "ref_aria_current": [
+    "page:Privacy Policy",
+    "page:http://127.0.0.1:8851/katyamolinarealty/privacy-policy.html"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a href=\"ORIGIN/privacy-policy.html\" aria-current=\"page\">Privacy Policy",
+    "+<a href=\"ORIGIN/privacy-policy.html\">Privacy Policy"
+   ]
+  },
+  {
+   "route": "terms-of-service",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/terms-of-service.html",
+   "aria_current": [
+    "page:Terms of Service",
+    "page:http://127.0.0.1:8852/katyamolinarealty/terms-of-service.html"
+   ],
+   "ref_aria_current": [
+    "page:Terms of Service",
+    "page:http://127.0.0.1:8851/katyamolinarealty/terms-of-service.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "terms-of-service",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/terms-of-service",
+   "aria_current": [
+    "page:Terms of Service",
+    "page:http://127.0.0.1:8853/terms-of-service.html"
+   ],
+   "ref_aria_current": [
+    "page:Terms of Service",
+    "page:http://127.0.0.1:8851/katyamolinarealty/terms-of-service.html"
+   ],
+   "errors": []
+  },
+  {
+   "route": "terms-of-service",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/terms-of-service",
+   "aria_current": [
+    "page:Terms of Service"
+   ],
+   "ref_aria_current": [
+    "page:Terms of Service",
+    "page:http://127.0.0.1:8851/katyamolinarealty/terms-of-service.html"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a href=\"ORIGIN/terms-of-service.html\" aria-current=\"page\">Terms of Service",
+    "+<a href=\"ORIGIN/terms-of-service.html\">Terms of Service"
+   ]
+  },
+  {
+   "route": "es/index",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/es/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "es/index",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/es/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "es/index",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/es/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/es/contact.html",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/es/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/es/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Contáctenos ↗",
+    "+<a class=\"btn light\" href=\"#contact-inquiry\">Contáctenos ↗",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\" data-previous-id=\"contact-inquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">ASESORÍA PERSONALIZADA",
+    "-</span>",
+    "-<h2>Encontremos su próxima oportunidad.",
+    "+<section class=\"section\" id=\"contact-inquiry\">",
+    "+<h2>Una vida excepcional comienza aquí.",
+    "-<p>Déjenos sus datos de contacto para conocer oportunidades acordes con sus objetivos."
+   ]
+  },
+  {
+   "route": "ru/investments",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/ru/investments.html",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "errors": []
+  },
+  {
+   "route": "ru/investments",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/ru/investments",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "errors": []
+  },
+  {
+   "route": "ru/investments",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/ru/investments",
+   "aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "ref_aria_current": [
+    "page:investments.html",
+    "page:investments.html",
+    "page:Инвестиции"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">ПЕРСОНАЛЬНЫЕ КОНСУЛЬТАЦИИ",
+    "-</span>",
+    "-<h2>Обсудим инвестиционную возможность.",
+    "-</h2>",
+    "-<p>Оставьте контактные данные, чтобы обсудить возможности с учётом ваших целей.",
+    "-</p>",
+    "-</div>",
+    "-<div class=\"mol-lead-fields\">"
+   ]
+  },
+  {
+   "route": "ru/contact",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/ru/contact.html",
+   "aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "errors": []
+  },
+  {
+   "route": "ru/contact",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/ru/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "errors": []
+  },
+  {
+   "route": "ru/contact",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/ru/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Контакты"
+   ],
+   "errors": [],
+   "diff": [
+    "-<a class=\"btn light\" href=\"#final-enquiry\">Связаться с нами ↗",
+    "+<a class=\"btn light\" href=\"#contact-inquiry\">Связаться с нами ↗",
+    "-<section class=\"mol-lead-section mol-lead-luxury\" id=\"final-enquiry\" data-previous-id=\"contact-inquiry\">",
+    "-<div class=\"mol-lead-inner\">",
+    "-<form class=\"mol-lead-form\" id=\"final-enquiry-form\" data-mol-lead-form=\"\">",
+    "-<div class=\"mol-lead-luxury-intro\">",
+    "-<span class=\"eyebrow\">ПЕРСОНАЛЬНЫЕ КОНСУЛЬТАЦИИ",
+    "-</span>",
+    "-<h2>Найдём для вас подходящую возможность.",
+    "+<section class=\"section\" id=\"contact-inquiry\">",
+    "+<h2>Исключительный образ жизни начинается здесь.",
+    "-<p>Оставьте контактные данные, чтобы обсудить возможности с учётом ваших целей."
+   ]
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/es/contact.html",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/katyamolinarealty/es/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/es/contact.html",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/katyamolinarealty/es/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "cf-patched",
+   "path": "/es/contact",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/es/contact",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "cf-base",
+   "path": "/es/contact",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/es/contact",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/contact.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/contact.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "cf-patched",
+   "path": "/contact",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/contact",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "cf-base",
+   "path": "/contact",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/contact",
+   "pass": true
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/developments.html?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/developments.html?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "cf-patched",
+   "path": "/ru/developments",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/developments?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "cf-base",
+   "path": "/ru/developments",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/developments?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/videos.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/videos.html",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/videos.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/videos.html",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "cf-patched",
+   "path": "/videos",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/videos",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "cf-base",
+   "path": "/videos",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/videos",
+   "pass": true
+  }
+ ],
+ "failures": [
+  {
+   "route": "development-viceroy-residences",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": false,
+   "url_unchanged": true,
+   "path": "/development-viceroy-residences",
+   "aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "ref_aria_current": [
+    "page:development-viceroy-residences.html",
+    "page:Viceroy Residences"
+   ],
+   "errors": [],
+   "diff": [
+    "-<section class=\"page-hero project-info-hero photo-hero\">",
+    "+<section class=\"page-hero project-info-hero photo-hero\" data-media-state=\"project-image\">"
+   ]
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/developments.html?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/developments.html?lang=ru",
+   "pass": false
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "cf-patched",
+   "path": "/ru/developments",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/developments?lang=ru",
+   "pass": false
+  }
+ ]
+}

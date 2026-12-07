@@ -1,15 +1,68 @@
+/* ROUTING-001 route-resolver:start
+   Hosting-independent route resolution for the MOLINA static site. Resolves the current page the same way on
+   GitHub Pages (/repo/contact.html, /repo/), Cloudflare Pages (/contact, /) and any static host, including the
+   /es/ and /ru/ locale directories. It never changes the browser URL. Defined once (idempotent); every consumer
+   script carries this prelude so load order does not matter. */
+(function (w) {
+  if (w.MolinaRoute) return;
+  var LOCALES = ['es', 'ru'];
+  function pathOf(input) {
+    var p = input && typeof input === 'object' && 'pathname' in input ? input.pathname : String(input == null ? '' : input);
+    var cut = p.search(/[?#]/);
+    if (cut >= 0) p = p.slice(0, cut);
+    try { p = decodeURIComponent(p); } catch (e) { /* keep the raw path */ }
+    return p;
+  }
+  /* "contact" -> "contact.html", "contact.html" -> "contact.html", "" (directory) -> "index.html" */
+  function pageOf(input) {
+    var p = pathOf(input), s = p.slice(p.lastIndexOf('/') + 1);
+    if (!s) return 'index.html';
+    return s.indexOf('.') < 0 ? s + '.html' : s;
+  }
+  function dirOf(input) {
+    var p = pathOf(input);
+    return p.slice(0, p.lastIndexOf('/') + 1);
+  }
+  function localeOf(input) {
+    var parts = dirOf(input).split('/');
+    for (var i = 0; i < parts.length; i++) if (LOCALES.indexOf(parts[i]) >= 0) return parts[i];
+    return null;
+  }
+  function resolve(href) {
+    try { return new URL(href, w.location.href); } catch (e) { return null; }
+  }
+  var route = {
+    version: 'ROUTING-001',
+    get page() { return pageOf(w.location.pathname); },
+    get dir() { return dirOf(w.location.pathname); },
+    get locale() { return localeOf(w.location.pathname); },
+    pageOf: pageOf,
+    dirOf: dirOf,
+    localeOf: localeOf,
+    /* true when the current page is the given page name or relative href ("contact.html", "contact", "x.html#a") */
+    is: function (name) { return pageOf(w.location.pathname) === pageOf(name); },
+    /* true when href points at the current document (same origin, same directory, same page; query/hash ignored) */
+    same: function (href) {
+      var u = resolve(href);
+      return !!u && u.origin === w.location.origin && dirOf(u) === dirOf(w.location.pathname) && pageOf(u) === pageOf(w.location.pathname);
+    }
+  };
+  try { Object.defineProperty(w, 'MolinaRoute', { value: route, configurable: false, writable: false }); }
+  catch (e) { w.MolinaRoute = route; }
+})(window);
+/* ROUTING-001 route-resolver:end */
 /* Load locale module after all initial page scripts, preserving existing routes. */
 (()=>{const url=new URL('i18n.js?v=32',document.currentScript.src);const load=()=>{const script=document.createElement('script');script.src=url.href;document.head.append(script)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load,{once:true});else load()})();
 /* Shared Yachts and Aviation navigation. */
-(()=>{document.querySelectorAll('a,button,.mol-breadcrumb li,h1,h2,h3').forEach(el=>{if(el.children.length===0&&el.textContent.trim()==='Yachting')el.textContent='Yachts';if(el.getAttribute('aria-label')==='Yachting submenu')el.setAttribute('aria-label','Yachts submenu')});document.title=document.title.replace(/Yachting/g,'Yachts');for(const [id,href,label] of [['drop-2','yacht-charter.html','Yacht Charter'],['drop-7','private-jet-charter.html','Private Jet Charter']]){const menu=document.getElementById(id);if(!menu)continue;if(id==='drop-2'){const b=menu.querySelector('a[href="yachting.html#brands"]');if(b)b.textContent='Brands & Partners'}else{const b=menu.querySelector('a[href="aviation.html#future"]');if(b)b.textContent='Aircraft Sales · Brands & Partners'}if(!menu.querySelector('a[href="'+href+'"]')){const link=document.createElement('a');link.href=href;link.textContent=label;if(location.pathname.endsWith('/'+href))link.setAttribute('aria-current','page');menu.append(link)}}})();
+(()=>{document.querySelectorAll('a,button,.mol-breadcrumb li,h1,h2,h3').forEach(el=>{if(el.children.length===0&&el.textContent.trim()==='Yachting')el.textContent='Yachts';if(el.getAttribute('aria-label')==='Yachting submenu')el.setAttribute('aria-label','Yachts submenu')});document.title=document.title.replace(/Yachting/g,'Yachts');for(const [id,href,label] of [['drop-2','yacht-charter.html','Yacht Charter'],['drop-7','private-jet-charter.html','Private Jet Charter']]){const menu=document.getElementById(id);if(!menu)continue;if(id==='drop-2'){const b=menu.querySelector('a[href="yachting.html#brands"]');if(b)b.textContent='Brands & Partners'}else{const b=menu.querySelector('a[href="aviation.html#future"]');if(b)b.textContent='Aircraft Sales · Brands & Partners'}if(!menu.querySelector('a[href="'+href+'"]')){const link=document.createElement('a');link.href=href;link.textContent=label;if(MolinaRoute.is(href))link.setAttribute('aria-current','page');menu.append(link)}}})();
 /* Shared Blog navigation labels and article destination. */
 (()=>{const names={'Insights & Media':'Blog','Journal & Articles':'Articles','Video Library':'YouTube videos','Explore Video Library ↗':'Explore YouTube videos ↗'};document.querySelectorAll('a,button,.mol-breadcrumb li,h1,h2,h3').forEach(el=>{if(el.children.length===0){const t=el.textContent.trim();if(names[t])el.textContent=names[t]}if(el.matches('a[href="blog.html"]')&&el.textContent.trim()==='Articles')el.setAttribute('href','articles.html');if(el.getAttribute('aria-label')==='Insights & Media submenu')el.setAttribute('aria-label','Blog submenu')});document.title=document.title.replace(/Insights & Media/g,'Blog').replace(/Video Library/g,'YouTube videos');})();
 /* Retire short-form content site-wide, including legacy shared navigation. */
-(()=>{const retired=new Set(['shorts.html','journal-waterfront-short.html','video-short-waterfront.html','video-short-yacht.html']);if(retired.has(location.pathname.split('/').pop())){location.replace('videos.html');return}document.querySelectorAll('a[href]').forEach(a=>{const target=a.getAttribute('href').split(/[?#]/)[0].split('/').pop();if(retired.has(target)){const card=a.closest('.journal-card,.vcard,.journal-vertical');(card||a).remove()}});document.querySelectorAll('[data-jfilter="Short"],[data-jkind="Short"],.journal-social').forEach(el=>el.remove());})();
+(()=>{const retired=new Set(['shorts.html','journal-waterfront-short.html','video-short-waterfront.html','video-short-yacht.html']);if(retired.has(MolinaRoute.page)){location.replace('videos.html');return}document.querySelectorAll('a[href]').forEach(a=>{const target=a.getAttribute('href').split(/[?#]/)[0].split('/').pop();if(retired.has(target)){const card=a.closest('.journal-card,.vcard,.journal-vertical');(card||a).remove()}});document.querySelectorAll('[data-jfilter="Short"],[data-jkind="Short"],.journal-social').forEach(el=>el.remove());})();
 /* Agent directory: shared About submenu. */
-(()=>{const panel=document.getElementById('drop-about');if(!panel||panel.querySelector('a[href="agents.html"]'))return;const link=document.createElement('a');link.href='agents.html';link.textContent='Our team';if(location.pathname.endsWith('/agents.html'))link.setAttribute('aria-current','page');panel.append(link)})();
+(()=>{const panel=document.getElementById('drop-about');if(!panel||panel.querySelector('a[href="agents.html"]'))return;const link=document.createElement('a');link.href='agents.html';link.textContent='Our team';if(MolinaRoute.is('agents.html'))link.setAttribute('aria-current','page');panel.append(link)})();
 /* SERVICE-CONSOLIDATION-001: route previous service links to their canonical sections. */
-(()=>{const sections={"developer-representation.html":"developer-representation","development-marketing.html":"development-marketing","sales-team-management.html":"sales-team-management","realtor-collaborations.html":"realtor-collaborations","luxury-brand-partnerships.html":"luxury-brand-partnerships"};document.querySelectorAll('a[href]').forEach(a=>{let u;try{u=new URL(a.getAttribute('href'),location.href)}catch{return}const key=u.pathname.split('/').pop();if(u.origin===location.origin&&sections[key])a.setAttribute('href','partnerships.html#'+sections[key]);})})();
+(()=>{const sections={"developer-representation.html":"developer-representation","development-marketing.html":"development-marketing","sales-team-management.html":"sales-team-management","realtor-collaborations.html":"realtor-collaborations","luxury-brand-partnerships.html":"luxury-brand-partnerships"};document.querySelectorAll('a[href]').forEach(a=>{let u;try{u=new URL(a.getAttribute('href'),location.href)}catch{return}const key=MolinaRoute.pageOf(u);if(u.origin===location.origin&&sections[key])a.setAttribute('href','partnerships.html#'+sections[key]);})})();
 /* ADR-019: label-only navigation, desktop links and mobile disclosure buttons. */
 const nav=document.querySelector('#nav'),menu=document.querySelector('.menu');
 const desktopNav=matchMedia('(min-width:1101px)');
@@ -27,7 +80,7 @@ nav.querySelectorAll('.drop-toggle').forEach(button=>{
  const id=button.getAttribute('aria-controls'),href=hubs[id]?hubHref(hubs[id]):null,panel=document.getElementById(id),group=button.closest('.nav-group');if(!href||!panel||!group)return;
  const label=button.textContent.trim(),link=document.createElement('a');
  link.className='hub-nav-link desktop-hub-link';link.href=href;link.textContent=label;link.setAttribute('aria-controls',id);link.setAttribute('aria-expanded','false');
- if(button.getAttribute('aria-current')==='page'||location.pathname.endsWith('/'+href))link.setAttribute('aria-current','page');
+ if(button.getAttribute('aria-current')==='page'||MolinaRoute.is(href))link.setAttribute('aria-current','page');
  button.removeAttribute('aria-current');button.before(link);button.classList.add('mobile-hub-label');button.textContent=label;button.removeAttribute('aria-label');
  panel.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')===href)a.remove()});
  const overview=document.createElement('a');overview.className='mobile-overview';overview.href=href;overview.textContent='Overview';panel.prepend(overview);
@@ -50,13 +103,13 @@ const f=document.querySelector('form.filters');if(f&&f.elements.search&&document
 document.querySelectorAll('form.demo').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.form-result').textContent='Demo only — no information has been sent.'}));
 // v8 navigation: measured height, solid after scrolling, accessible mobile menu.
 const stickyHeader=document.querySelector('.site-header');if(stickyHeader){const measure=()=>document.documentElement.style.setProperty('--header-height',stickyHeader.offsetHeight+'px');const paint=()=>{stickyHeader.classList.toggle('scrolled',window.scrollY>32);stickyHeader.classList.toggle('menu-active',!!nav?.classList.contains('open')||groups.some(g=>!g.panel.hidden))};measure();paint();window.addEventListener('scroll',paint,{passive:true});window.addEventListener('resize',measure);if(window.ResizeObserver)new ResizeObserver(measure).observe(stickyHeader);document.addEventListener('click',paint);document.addEventListener('keydown',paint)}
-const journalGrid=document.querySelector('#journal-grid');if(journalGrid){let kind='All';const topic=document.querySelector('#journal-topic'),search=document.querySelector('#journal-search');const update=()=>{let n=0;journalGrid.querySelectorAll('[data-jkind]').forEach(c=>{const ok=(kind==='All'||kind===c.dataset.jkind)&&(topic.value==='All'||topic.value===c.dataset.jcat)&&c.textContent.toLowerCase().includes(search.value.toLowerCase());c.hidden=!ok;if(ok)n++});document.querySelector('#journal-count').textContent=n+(location.pathname.split('/').pop()==='videos.html'?' videos':' stories');const empty=document.querySelector('#media-empty');if(empty)empty.hidden=n!==0};document.querySelectorAll('[data-jfilter]').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.jfilter;document.querySelectorAll('[data-jfilter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));topic.addEventListener('change',update);search.addEventListener('input',update);update()}
+const journalGrid=document.querySelector('#journal-grid');if(journalGrid){let kind='All';const topic=document.querySelector('#journal-topic'),search=document.querySelector('#journal-search');const update=()=>{let n=0;journalGrid.querySelectorAll('[data-jkind]').forEach(c=>{const ok=(kind==='All'||kind===c.dataset.jkind)&&(topic.value==='All'||topic.value===c.dataset.jcat)&&c.textContent.toLowerCase().includes(search.value.toLowerCase());c.hidden=!ok;if(ok)n++});document.querySelector('#journal-count').textContent=n+(MolinaRoute.page==='videos.html'?' videos':' stories');const empty=document.querySelector('#media-empty');if(empty)empty.hidden=n!==0};document.querySelectorAll('[data-jfilter]').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.jfilter;document.querySelectorAll('[data-jfilter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));topic.addEventListener('change',update);search.addEventListener('input',update);update()}
 document.querySelectorAll('.video-load').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.video;if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';f.title='External YouTube video';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';b.replaceWith(f)}));
 
 /* Development editorial presentation, shared by all named project pages. */
 (function(){
 const hero=document.querySelector('.project-placeholder');if(!hero)return;
-const section=hero.parentElement, slug=location.pathname.split('/').pop().replace(/^development-/,'').replace(/\.html$/,'');
+const section=hero.parentElement, slug=MolinaRoute.page.replace(/^development-/,'').replace(/\.html$/,'');
 const base='https://cdn.lofty.com/image/fs/844749470647585/website/93101/sitebuild/mls-listing/';
 const media={
 'viceroy-residences':['20250526/w600_7aceaf88-6606-43ec-ae06-c3d52e71bd35.jpg','20250526/w600_d187106e-2ca4-4fa3-9201-71fbeb48926f.jpg','20250526/w600_16f8269e-d4e8-4a44-a92a-e59a7ee6b5d6.jpg','20250526/w600_2ef3145f-28fe-471e-903d-14c28f1ea1f9.jpg','20250526/w600_eeeadad2-552b-4a23-a2dd-3eb6583a6ac4.jpg','20250526/w600_6781e281-8025-4382-8e31-d453dfb2d39b.jpg','20250526/w600_c9b0a3fd-2bbb-472b-bede-3a11e3a2d3f6.jpg','20250526/w600_6782d1af-58f2-4bb7-9038-2397ecd97288.jpg'],
@@ -97,7 +150,7 @@ document.head.append(style);
 })();
 
 /* Full-width photographic hero on section landing pages. */
-(()=>{const assetBase=new URL('.',document.currentScript?.src||location.href);const assetUrl=file=>new URL(file,assetBase).href;const main=document.querySelector('main');if(!main)return;const page=location.pathname.split('/').pop()||'index.html';const hero=main.querySelector(':scope > .hero, :scope > .page-hero, :scope > .sell-hero, :scope > .future-hero');let target=hero;
+(()=>{const assetBase=new URL('.',document.currentScript?.src||location.href);const assetUrl=file=>new URL(file,assetBase).href;const main=document.querySelector('main');if(!main)return;const page=MolinaRoute.page;const hero=main.querySelector(':scope > .hero, :scope > .page-hero, :scope > .sell-hero, :scope > .future-hero');let target=hero;
 if(!target&&page==='contact.html'){target=document.createElement('section');target.className='page-hero';target.innerHTML='<div class="hero-copy"><span class="eyebrow">MOLINA GROUP · SOUTH FLORIDA</span><h1>Contact</h1><p>Exceptional living starts here.</p><a class="btn light" href="#contact-inquiry">Get in touch ↗</a></div><img src="assets/image-2.jpg" alt="South Florida editorial architecture">';const content=main.querySelector(':scope > .section');if(content){content.id='contact-inquiry';main.insertBefore(target,content)}else return}
 if(!target)return;
 const photo=target.querySelector('.hero-image img, :scope > img');if(photo){target.classList.add('photo-hero');photo.classList.add('photo-hero-image');if(page==='about.html')photo.style.objectPosition='center 30%';}
@@ -110,7 +163,7 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
 })();
 
 /* NAV-ACADEMY-001: retained direct route, excluded from public discovery. */
-(()=>{const onAcademy=location.pathname.split('/').pop()==='academy.html';document.querySelectorAll('a[href]').forEach(a=>{let href;try{href=new URL(a.getAttribute('href'),location.href)}catch{return}if(href.origin!==location.origin||href.pathname.split('/').pop()!=='academy.html')return;if(onAcademy&&!a.closest('header,footer'))return;a.remove()})})();
+(()=>{const onAcademy=MolinaRoute.page==='academy.html';document.querySelectorAll('a[href]').forEach(a=>{let href;try{href=new URL(a.getAttribute('href'),location.href)}catch{return}if(href.origin!==location.origin||MolinaRoute.pageOf(href)!=='academy.html')return;if(onAcademy&&!a.closest('header,footer'))return;a.remove()})})();
 
 
 /* PHONE-001: shared international phone formatting, including dynamically inserted forms.
@@ -189,4 +242,4 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
 })();
 
 /* LEGAL-001: English legal pages, shared across every locale. */
-(()=>{const base=new URL('../',document.currentScript.src);for(const footer of document.querySelectorAll('footer.mol-footer, footer.footer')){if(footer.querySelector('[data-legal-links]'))continue;const links=document.createElement('nav');links.setAttribute('aria-label','Legal');links.setAttribute('lang','en');links.dataset.legalLinks='';links.dataset.noTranslation='';links.style.cssText='display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px';for(const [path,label] of [['privacy-policy.html','Privacy Policy'],['terms-of-service.html','Terms of Service']]){const a=document.createElement('a');a.href=new URL(path,base).href;a.textContent=label;if(location.pathname===new URL(a.href).pathname)a.setAttribute('aria-current','page');links.append(a)}footer.append(links)}})();
+(()=>{const base=new URL('../',document.currentScript.src);for(const footer of document.querySelectorAll('footer.mol-footer, footer.footer')){if(footer.querySelector('[data-legal-links]'))continue;const links=document.createElement('nav');links.setAttribute('aria-label','Legal');links.setAttribute('lang','en');links.dataset.legalLinks='';links.dataset.noTranslation='';links.style.cssText='display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px';for(const [path,label] of [['privacy-policy.html','Privacy Policy'],['terms-of-service.html','Terms of Service']]){const a=document.createElement('a');a.href=new URL(path,base).href;a.textContent=label;if(MolinaRoute.same(a.href))a.setAttribute('aria-current','page');links.append(a)}footer.append(links)}})();
