@@ -97,15 +97,15 @@ document.head.append(style);
 })();
 
 /* Full-width photographic hero on section landing pages. */
-(()=>{const main=document.querySelector('main');if(!main)return;const page=location.pathname.split('/').pop()||'index.html';const hero=main.querySelector(':scope > .hero, :scope > .page-hero, :scope > .sell-hero, :scope > .future-hero');let target=hero;
+(()=>{const assetBase=new URL('.',document.currentScript?.src||location.href);const assetUrl=file=>new URL(file,assetBase).href;const main=document.querySelector('main');if(!main)return;const page=location.pathname.split('/').pop()||'index.html';const hero=main.querySelector(':scope > .hero, :scope > .page-hero, :scope > .sell-hero, :scope > .future-hero');let target=hero;
 if(!target&&page==='contact.html'){target=document.createElement('section');target.className='page-hero';target.innerHTML='<div class="hero-copy"><span class="eyebrow">MOLINA GROUP · SOUTH FLORIDA</span><h1>Contact</h1><p>Exceptional living starts here.</p><a class="btn light" href="#contact-inquiry">Get in touch ↗</a></div><img src="assets/image-2.jpg" alt="South Florida editorial architecture">';const content=main.querySelector(':scope > .section');if(content){content.id='contact-inquiry';main.insertBefore(target,content)}else return}
 if(!target)return;
 const photo=target.querySelector('.hero-image img, :scope > img');if(photo){target.classList.add('photo-hero');photo.classList.add('photo-hero-image');if(page==='about.html')photo.style.objectPosition='center 30%';}
 else if(target.classList.contains('sell-hero')){target.classList.add('photo-hero','photo-hero-sell')}
-else if(target.classList.contains('future-hero')){target.classList.add('photo-hero','photo-hero-future');const picture=document.createElement('img');picture.src=['aviation.html','private-jet-charter.html'].includes(page)?'assets/hero-aviation.webp':'assets/image-2.jpg';picture.alt='South Florida editorial waterfront imagery';picture.className='photo-hero-image';target.prepend(picture)}
+else if(target.classList.contains('future-hero')){target.classList.add('photo-hero','photo-hero-future');const picture=document.createElement('img');picture.src=assetUrl(['aviation.html','private-jet-charter.html'].includes(page)?'hero-aviation.webp':'image-2.jpg');picture.alt='South Florida editorial waterfront imagery';picture.className='photo-hero-image';target.prepend(picture)}
 else return;
 /* Local WebP artwork, with current editorial image as fallback until the assets are uploaded. */
-const artwork=({'yachting.html':'hero-yachts.webp','yacht-charter.html':'hero-yachts.webp','aviation.html':'hero-aviation.webp','private-jet-charter.html':'hero-aviation.webp'})[page];if(artwork){const existing=target.querySelector('.photo-hero-image');if(existing){const candidate=new Image();candidate.onload=()=>{existing.src=candidate.src;existing.alt=artwork.includes('yachts')?'Illustrative luxury motor yacht on Miami waters':'Illustrative private jet at sunset';existing.style.objectPosition='65% center'};candidate.src='assets/'+artwork;}}
+const artwork=({'yachting.html':'hero-yachts.webp','yacht-charter.html':'hero-yachts.webp','aviation.html':'hero-aviation.webp','private-jet-charter.html':'hero-aviation.webp'})[page];if(artwork){const existing=target.querySelector('.photo-hero-image');if(existing){const candidate=new Image();candidate.onload=()=>{existing.src=candidate.src;existing.alt=artwork.includes('yachts')?'Illustrative luxury motor yacht on Miami waters':'Illustrative private jet at sunset';existing.style.objectPosition='65% center'};candidate.src=assetUrl(artwork);}}
 document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':scope > .mol-breadcrumb');if(crumb)target.after(crumb);
 })();
 

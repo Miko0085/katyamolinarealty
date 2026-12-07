@@ -1,0 +1,18 @@
+{
+  "group": "D2",
+  "status": "PASS",
+  "routes": 7,
+  "localeVariants": 14,
+  "viewportsPx": [1440, 390],
+  "checks": {
+    "http": 200,
+    "htmlLang": "PASS",
+    "noindex": "PASS",
+    "mainHeading": "PASS",
+    "localStylesheets": "PASS",
+    "horizontalOverflow": false,
+    "javascriptErrors": 0
+  },
+  "runner": "scripts/qa-localized-d-group.mjs with local Node server and playwright-core",
+  "externalRequests": "blocked during local smoke test"
+}

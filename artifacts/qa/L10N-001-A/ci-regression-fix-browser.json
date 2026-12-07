@@ -1,0 +1,83 @@
+{
+  "task": "L10N-001-A-CI-REGRESSION-FIX",
+  "classification": "LOCAL_REAL_E2E_PASS",
+  "tpl05": {
+    "routes": 19,
+    "viewports": 38,
+    "emptyGalleryPass": 38,
+    "brokenImages": [],
+    "emptyStateVisibilityChecks": 38
+  },
+  "language": {
+    "es": {
+      "url": "/es/index.html",
+      "lang": "es-419",
+      "heading": "Su aliado en lujo y negocios.",
+      "notice": 0,
+      "queryRoute": "/es/index.html"
+    },
+    "ru": {
+      "url": "/ru/index.html",
+      "lang": "ru-RU",
+      "heading": "Ваш партнёр в сфере роскоши и бизнеса.",
+      "notice": 0,
+      "queryRoute": "/ru/index.html"
+    },
+    "untranslatedRoute": {
+      "lang": "ru-RU",
+      "notice": 1
+    }
+  },
+  "forms": {
+    "en": {
+      "lang": "en-US",
+      "labels": [
+        "Full name *",
+        "Email *",
+        "Phone",
+        "I'm interested in *\nSelect an option\nBuy real estate\nRent real estate\nSell a property\nNew developments\nYachts\nInvestments\nPrivate consultation\nBusiness partnerships\nOther",
+        "Message",
+        "I agree to the Privacy Policy (preview only; policy pending approval)."
+      ],
+      "noindex": true,
+      "action": null,
+      "localized": true,
+      "previewMessage": "Preview complete. No information was collected or sent."
+    },
+    "es": {
+      "lang": "es-419",
+      "labels": [
+        "Nombre completo *",
+        "Correo electrónico *",
+        "Teléfono",
+        "Me interesa *\nSeleccione una opción\nComprar una propiedad\nAlquilar una propiedad\nVender una propiedad\nNuevos proyectos\nYates\nInversiones\nConsulta privada\nAlianzas comerciales\nOtro",
+        "Mensaje",
+        "Acepto la Política de privacidad (solo vista previa; pendiente de aprobación)."
+      ],
+      "noindex": true,
+      "action": null,
+      "localized": true,
+      "previewMessage": "Vista previa completada. No se recopiló ni se envió información."
+    },
+    "ru": {
+      "lang": "ru-RU",
+      "labels": [
+        "ФИО *",
+        "Электронная почта *",
+        "Телефон",
+        "Меня интересует *\nВыберите вариант\nПокупка недвижимости\nАренда недвижимости\nПродажа недвижимости\nНовостройки\nЯхты\nИнвестиции\nПерсональная консультация\nДеловое партнёрство\nДругое",
+        "Сообщение",
+        "Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр; требуется утверждение)."
+      ],
+      "noindex": true,
+      "action": null,
+      "localized": true,
+      "previewMessage": "Предварительный просмотр завершён. Данные не собирались и не отправлялись."
+    },
+    "status": "PASS"
+  },
+  "negativeImageAudit": true,
+  "jsErrors": [],
+  "posts": [],
+  "status": "PASS"
+}

@@ -1,0 +1,1499 @@
+{
+  "task": "L10N-001-D",
+  "translation_method": "Native authored translation; no translation API. D3 from translation-drafts/videos (143 files) via scripts/l10n-d3-native.mjs; D4 hubs via the shared i18n catalog and native card titles.",
+  "updated": "2026-12-07",
+  "groups": {
+    "D1": {
+      "status": "COMPLETE",
+      "routes": [
+        {
+          "routeId": "journal-miami-buyers-guide.html",
+          "sourceHash": "7f8a467567db92a361e2d1e174f56bb3e4e822b13d7837c8c7cfe7fdcadc0f86",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "journal-branded-residences-guide.html",
+          "sourceHash": "de4aac87d690a6dfa9f0fec938a103f7bde0b91e3a9a25386665e0b6cbd76f7e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "journal-yacht-acquisition-guide.html",
+          "sourceHash": "a87602c73e0e47449732a4d43400ea26780c2dce098bfab13d81cd4e12cf4043",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "journal-investment-checklist.html",
+          "sourceHash": "4658781f157d7bfe60821be287265c6bd98cf4e39d0b2bd7562518e82b71925a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        }
+      ]
+    },
+    "D2": {
+      "status": "COMPLETE",
+      "routes": [
+        {
+          "routeId": "agents.html",
+          "sourceHash": "e4348ee68796aab47618cc16a8cc4b8684cecbf19867bd93ff0e61fb36d4bf9d",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "agent-digital.html",
+          "sourceHash": "60ceb02902e1bd895ec56b4fcf4c63987943ce4c72de7958ae4afd069520a40f",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "agent-hybrid.html",
+          "sourceHash": "1ae26aaef9a6eb2f9b3ae8f49989368d416674c5902a562d2197f55d81fbf5ec",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "agent-luxury.html",
+          "sourceHash": "4b175467bf6c4543c752d28b7d365962e4f749ba45704377ddb6b09c4f0618ac",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "landing-viceroy-conversion.html",
+          "sourceHash": "50a62d77547602bc748c203d56618f112bbe5b9a737d2bc187f2bc91d99d67d0",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "landing-viceroy-editorial.html",
+          "sourceHash": "77fd02fab55148b38c1e6dbd3dc3ef80d700d75c3c2f9be0564dc3f0aa0724dd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "landing-viceroy-information.html",
+          "sourceHash": "7413902dd80d4c85581600bea0bbe859d80f7e1f69a5c32c20cfea82a382f766",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        }
+      ]
+    },
+    "D3": {
+      "status": "COMPLETE",
+      "batchSize": "10-15",
+      "routes": [
+        {
+          "routeId": "video-1-apartment-3-doors-miamis-craziest-new-real-estate-secret-the-rider-wynwood-miami.html",
+          "sourceHash": "da26822646dcc223ec7a59cd4e3abee451cb4516dde400aa3e0ce33fe67b48fd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-20-essential-questions-to-ask-before-selling-your-home-in-miami.html",
+          "sourceHash": "55d44620f4a78f75e822c0f07c6d51412e8632fdfaa5e24964dc29bb283ff838",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-3-5m-starting-price-is-mandarin-oriental-the-ultimate-south-florida-investment.html",
+          "sourceHash": "164c2d286c0b6193f1cc68cb409dd84760886e8e9ffa72684410d3f6e8e9c167",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-5-types-of-homes-to-avoid-when-buying-in-miami-real-estate-tips.html",
+          "sourceHash": "e1aac36f37a9942a2a1b68432d492811a55be92bb257ebcc1d9fde65c4c2fc22",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+          "sourceHash": "bcacab2ba77c5deb6472947ebea46f94279dbc9fce4fcbd1d7da40dbfaf7a4dd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-7200-collins-miami-condo-luxury-oceanfront-residences-investment-guide.html",
+          "sourceHash": "81a2abb2c1e591b05c66f4b5410b189af81d19892de6a71fcbd7e9679c6b9585",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-airbnb-approved-in-miami-these-new-developments-have-flexible-rental-rules.html",
+          "sourceHash": "36d56528dbf20fbae0c82268afb7339e007518412934dc569d2ce37c0e185478",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-aman-miami-beach-residences-most-exclusive-address.html",
+          "sourceHash": "b81b7c4396e3720dbf6a239de2c4f3b64b74f7f3f384019b5a3c34d5a063db1a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-bentley-tower-residences-miami.html",
+          "sourceHash": "0806203e3cfbd6e01163b5851feb0cac90c87667cf29f53e8161fb51cbe7ce6a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-best-luxury-hotels-in-miami-2024.html",
+          "sourceHash": "be500534e9e3b178c369c5fbb9d4a3ed70e40f6d4b239b5c400d1df003c981a5",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-best-new-construction-condo-the-perigon-miami-beach.html",
+          "sourceHash": "48066394b765a2f4fcd6bb106db30368eb688db4de5192cb33f7dfc8197d761c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-best-places-to-retire-in-usa-2024-real-estate-in-miami-for-retirees.html",
+          "sourceHash": "7c9a03b2c18a6961a936c29736ab9228a2946cacef354bfb4d73cce5fae7f4b8",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-buying-a-house-in-miami-will-get-more-expensive.html",
+          "sourceHash": "65531ebc10d0820945f03272f191af2a40e5094937ae89b5fba21743d92ba313",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-cipriani-residences-brickell-brickell-miami-living-in-miami-new-development.html",
+          "sourceHash": "a9eec9bbc912577e3ffadb6035a1a850037814163619dcefd39349e36c351e2a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-cost-of-living-in-miami-2024-can-you-afford-living-in-miami.html",
+          "sourceHash": "ec8070c9770dc003be1dba3c01fc3e67b9fbdb88d95edf6b464f8556cef3d20e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-cost-of-living-in-miami-2024-how-much-does-living-in-miami-really-cost.html",
+          "sourceHash": "3fbc4e598ba87baa4d5af082f2c7f8920d9880622ad504d0a12442bc65e463cf",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-discover-alba-palm-beach-luxurious-waterfront-living-experience.html",
+          "sourceHash": "0a779e73896a2118a61ce9a06a6267712c05c0b1edff8952eca6f2c09b521d96",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-discover-italian-passion-888-brickell-by-dolce-and-gabbana-miami.html",
+          "sourceHash": "5d38a065d95d01b00a7e64089274661323b8504583ad9d259c97d9fad68a9aed",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-discover-miami-best-kept-secret-restaurants.html",
+          "sourceHash": "99a007295fb794821c0989179fbbbbbbf65386313ff8b95be0db106255a70ea8",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-discover-miamis-most-exclusive-residences-jean-georges-miami-tropic-residences.html",
+          "sourceHash": "520701e7158b7bce0cfe99e993f541afb3fbc605eb8bd66a21610a8afbbe6d2e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-discover-the-ultimate-luxury-living-in-north-bay-village-miami-hottest-new-developments.html",
+          "sourceHash": "9a57c67547615cfc5babe91150056b204dc5e831aa859a0731ca8518882d61de",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-domus-luxury-living-in-the-heart-of-brickell.html",
+          "sourceHash": "eed684922594337a5dcd75525dd73812f9c5473e128d4c488bfd47b513df8eac",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-eb-5-visa-loophole-invest-in-miami-bring-your-family-to-america.html",
+          "sourceHash": "5e22def2b4525ee7ae8988345f3a9a51a28c9b83389e834b68a879070b770985",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-eb5-visa-program-explained-top-6-miami-real-estate-projects.html",
+          "sourceHash": "bc25ff25ee0f48c1cd51149f8fd613e132f14af7b5ba1c4791482f5c881b0673",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-edition-residences-miami-edgewater-full-tour-pricing-floor-plans-2026.html",
+          "sourceHash": "9f30691f3303bde5b7982906e606e9bc2a340e44159d7419c996495d770ddfa3",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-elle-residences-edgewater-premium-miami-condo-green-card-eligibility.html",
+          "sourceHash": "69f3691dff70f928846731b9b5326b11cf1dc97e24d69aad775bbd49f6b546a7",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-escaping-the-ordinary-st-regis-residences-sunny-isles.html",
+          "sourceHash": "8866772e448868bd75381799758cb77a8819baa0e31c28d9a1bfee5538f5b0de",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-eturna-beachside-tour-luxury-beachfront-condos-in-south-florida.html",
+          "sourceHash": "6c0f348cc47687e536d621b0984bd4d3781ab695e725ef5bf77b09ca1af32d0e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-exclusive-house-for-20-million-in-miami-291-costanera-rd-1.html",
+          "sourceHash": "085cafc7712c1df07963227a3ed0ce4a7ea57f6fa3e152799e35256bda2dc829",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-exclusive-luxury-residences-for-sale-the-village-at-coral-gables.html",
+          "sourceHash": "7985879173620f85c66a7c5eeb280fa4778a2f2db6781c47824eebd90c706c30",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-exclusive-peek-inside-miamis-1428-brickell-residences.html",
+          "sourceHash": "247b0aa0b524ea18d35326d72379e830567f05c4c363220dce655bfb203d6766",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-explore-jem-by-fendi-luxury-living-in-downtown-miami.html",
+          "sourceHash": "7fd16fbbd59878dbab8530e9f420c9e4113fbf4d9daba4a6b6ad3e8673c6b2e1",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-fendi-casa-aventura-miami-luxury-condo-tour-exclusive-development.html",
+          "sourceHash": "d2d1a2886b044be6f4ba4155b41c14c009417a23008459f63881c0e3753bffda",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-florida-property-taxes-in-2024-explained-what-you-need-to-know.html",
+          "sourceHash": "2d9daaf644433f9f630749c72cffb5dce4950370cd70488af36d97e5dace33c5",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-forget-south-beach-this-is-miamis-new-luxury-secret-72-carlyle.html",
+          "sourceHash": "110b6f65c9510bff892977c829adc882b08d6b5f6cccbc3902c65f309e62883c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-fort-lauderdale-hidden-gem-property.html",
+          "sourceHash": "a98d73e581899faa24f1187e5ba43e28c0427237e64df4c77504378f13d7d0ed",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-fouquets-residences-miami-design-district-prices-floor-plans-full-tour-2026.html",
+          "sourceHash": "f2e710273512b3765f4448cdf009f670a6170117cadb62f6160cfa934ed92963",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-four-car-elevator-bentley-residences-miami.html",
+          "sourceHash": "54e823bce9d35d18a548c43187d258eb6bb7c8d3c47d35b4b94b84ff9c725c98",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-house-of-wellness-brickell-where-fitness-meets-luxury.html",
+          "sourceHash": "2e9bfa7e7763c5380749b72218afa038b81a72b8bf36c51293936f2a62c75d5b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-does-the-mortgage-application-process-works-first-time-buyer-secrets-step-by-step.html",
+          "sourceHash": "c2e1b46b201f7c83d69b65f683f8b60aa509852d40c995c51fe78c420f16127a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-much-is-an-apartment-in-miami-in-2024-real-estate-search-platforms-tips.html",
+          "sourceHash": "16488eea1f13bff91df42fc7b737943a9bec34c3ec9d424b1a6cd2790304ec45",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-avoid-paying-taxes-when-selling-a-house.html",
+          "sourceHash": "7225827a15d55437f3f35e57cc04eee3d2799f8c1111b023d945059d28472520",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-buy-an-airbnb-property-in-miami.html",
+          "sourceHash": "b7b27a4f31882e3794069d4e6ce0a29c00044afdef3413827a4ef5de1d2248ea",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-check-the-legality-of-the-transaction-when-buying-real-estate-in-miami.html",
+          "sourceHash": "85fec830e1c381222c1e09e549ab0f72f35611fc995b6ba017c6b1da0699f690",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-choose-the-ideal-real-estate-agent.html",
+          "sourceHash": "772931c039f59f26542d427d45fe85110551d10da57f63db6e32ef40a576e521",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-evaluate-a-property-for-investment-potential.html",
+          "sourceHash": "812bdf2a00bbc09f9aad238b4047565276e94f95ddc196a45de18568a145a06c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-find-an-apartment-in-miami-step-by-step-guide.html",
+          "sourceHash": "28d4dfe3da2ad3f6f34b4faa4cb0a34595bc3518dacc74643ac3d5a81f83acb0",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-how-to-get-a-loan-for-non-us-citizens-a-step-by-step-real-estate-tips.html",
+          "sourceHash": "0a443ca508ef701b0428d1b2faf0688eb5a1a2fca78c01bb934a94566a97cc15",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-i-found-a-new-coral-gables-condo-from-634k-worth-it.html",
+          "sourceHash": "fd956c2cda8b51dbf82f0fed1f7ed3e22759fec69326f1c3892c635a9ee0b96d",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-icon-beach-ultra-luxury-development-in-hollywood-miami.html",
+          "sourceHash": "d6b0cb5de0840b9de8da8073dd8083f8b653d02c54b260546490c10b8c615986",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-im-a-miami-real-estate-expert-and-im-shook-by-this-21-million-listing.html",
+          "sourceHash": "ec0dab0321d0694cabd687fba10cc746aad472d2a21503b85189076000fa4b40",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-a-3-million-luxury-mansion-in-ecuador-breathtaking-views-unique-design.html",
+          "sourceHash": "4bd76724d55e3760efc908f4a9f9881f3aa499fa997b8d7d4e45aa7f62a328cd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-a-8-5-million-award-winning-mansion-in-ecuador-home-of-diego-guayasamin.html",
+          "sourceHash": "ebf08f42200e6b1d196114fb88a9b9f09d695eb7dedcbb07a7d0b7bd35221049",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-an-exclusive-sky-duplex-tour-porsche-design.html",
+          "sourceHash": "c38e11d6145fcbc63a0b2bb00b0822c4f7eb3eadf4291f479e810b653766cd1b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-e11even-luxury-residences-beyond-best-new-construction-miami.html",
+          "sourceHash": "206cf2329a39130ea9044ac7b7fb70e8f8c02d4c01d7bd479ef4527f85568775",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-miamis-hottest-waterfront-luxury-project-st-regis-residences.html",
+          "sourceHash": "0ee3b3aa13b7372ea3e88f62e4fbecec4846e7a84fd4d6526205d34102dfaa90",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-miamis-most-exciting-new-tower-14-roc-miami-luxury-residences-in-downtown-info-pricing.html",
+          "sourceHash": "42980b78255b1fdd3e6a21706faf1c56a2766e83b12f5c20d3cfd3dbe90d498b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-inside-smart-brickell-the-future-of-luxury-living-in-miami.html",
+          "sourceHash": "9092bdacdb2eaaf4cc14cec20df765ff4a747f1f13627408cb6c213ba9b3452d",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-a-50m-miami-penthouse-worth-it-brickell-vs-brickell-key-vs-miami-river.html",
+          "sourceHash": "b2df2d7b2ad607094ef6859385cc6dbe11562e2a18c7df6914d07504cfd3e350",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-edge-house-the-smartest-investment-you-can-make-in-miami-real-estate.html",
+          "sourceHash": "5c232a7b042eaedd027099e1c8ff80d75b7018c2eb522c4e0f36e1515567c671",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-ella-miami-beach-the-best-oceanfront-investment-pros-cons-numbers.html",
+          "sourceHash": "0a2036da381bc0b936756b2411eb41416f8d10f8e429a255a3d9f44eacba65f1",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-it-worth-investing-mercedes-benz-residences-miami.html",
+          "sourceHash": "f34f6344f44fce1ed9378e546d639d9e988c954d60db5d9f4075daad9df91cd6",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-miami-real-estate-expensive-how-to-estimate-real-estate-value-in-miami.html",
+          "sourceHash": "32a64b760f55bae94e4e7d6841b4f332b8144c910a22a66672b58a0758ccdec9",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-this-4m-faena-miami-river-condo-actually-worth-it.html",
+          "sourceHash": "6a4d423b4cd018c775d0774730753d547f66cb252e96316b5d99161dd6f906ca",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-this-miamis-coolest-new-building-ora-by-casa-tua-brickell-miami.html",
+          "sourceHash": "6277cbf76e7cbd78c59391b12b60f7de91c6a4c2f131c0f881c865ac6146c18c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-this-miamis-hottest-new-condo-investment-viceroy-brickell-the-residences.html",
+          "sourceHash": "fe4134158401641532d93ad68f888f3182c4d86b9b8139e9c947bed35c6a712d",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-is-this-the-most-stylish-condo-in-miami-what-luxury-homes-will-look-like-in-2025-with-armani-casa.html",
+          "sourceHash": "328c45be07de07d95059175f0d3b028eefb580fa9d282a7232194f1fc19b6930",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-kempinski-residences-miami-is-this-the-best-investment-in-the-city.html",
+          "sourceHash": "c87c1987c91a70a430ab28678a2574ca73213c881eb93beebdb40d7c87053d45",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-kygo-is-building-a-skyscraper-in-miami-and-you-can-buy-in-palm-tree-residences-miami.html",
+          "sourceHash": "2c89635d6ea26a758ae095e604415c738c74acce5da3af14820c463e90a712a8",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-living-in-wynwood-miami-the-truth.html",
+          "sourceHash": "66b60a7f97c2915ee9d6258a2568c54a93626a3ff0cecf9306f1a5347c77552a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-los-angeles-wildfires-threaten-miamis-real-estate-boom.html",
+          "sourceHash": "404f9db2be4bffbc30b03b983316f9c1a4d3d1c9b7f2fba41107fc63a528b978",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-luxury-living-in-miami-5-pre-construction-condos-you-need-to-see.html",
+          "sourceHash": "ad95e75d3c54d40b63f52729ad71cd594a5b2d1a61f560372567fecc968a57ff",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-luxury-living-on-a-private-island-miami-vita-at-grove-isle-in-coconut-grove-new-development.html",
+          "sourceHash": "b5391478f4e314557170bb56422b80ecc37fef2551bdf1d8e11f02c7f4ec0c11",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miami-beachs-top-5-pre-construction-projects.html",
+          "sourceHash": "7acd2dedb4a1c7436a2a76d76078a83fe3921de7f9c1ab3e3b85d09f846807cd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miami-downtowns-newest-gem-elser-hotel-residences.html",
+          "sourceHash": "99aa02f69b4f7338d7e6470a553a779df955834fc29efe123dc9f55b9f2c4f69",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miami-housing-market-2024-is-market-crash-inevitable.html",
+          "sourceHash": "3dc690384023b9e3401cf6add6604916c695d6fcf88807cff0b47576eace64d5",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miami-pre-construction-condos-explained-deposits-timelines-exit-options.html",
+          "sourceHash": "18d60408b8b531ded8ff7bb3283ec9893dea034909c3eaa58b549b89a0f51ba2",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miamis-top-5-new-luxury-condos-ultimate-guide-to-premier-living.html",
+          "sourceHash": "b6774fa368ffc17e6d4028669c83ab93d700805ea32b88d55f88a079594843f6",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-miamis-ultimate-luxury-experience-pagani-residences.html",
+          "sourceHash": "ee961e884803c9103ace3ed77da43aa0d5269e424688c563631e12f7de5fab5c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-midtown-park-by-proper-miami-pre-construction-real-estate-tour.html",
+          "sourceHash": "cad2d050419455945571a6a282b31b711ee5d2c9cf8a9c3d594a2424e5cad703",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-moving-to-miami-florida-how-much-real-estate-in-miami-best-place-to-live-in-miami-2023.html",
+          "sourceHash": "01c07bc1e38d5ac55f49326f90ac1a830d4e8a864dab6e823551da24f8eec6a7",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-new-construction-alert-the-standard-residences-miami-tour.html",
+          "sourceHash": "eebcd63348a953cbe4a7af30d50928f015a0079e0fd17876328a4ba0633e4f3e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-new-york-vs-miami-which-place-is-better-to-live-pros-cons-of-each.html",
+          "sourceHash": "136b7ef0a016b445efeebe1d7c22ded029b9727ad579d033c2d5b3d2f3259e0d",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-nexo-residence-miami-new-development-in-miami.html",
+          "sourceHash": "720e47f996c414a221edc314b9f00b30a69985fa6e63ffa41d5a5318f2f72bd1",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-nobe-park-miami-beach-review-north-beach-condos-airbnb.html",
+          "sourceHash": "22873d1c7ee281ef0fe8f728ad7bb9c2dadef8eb0d813068312bd11bff565647",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-nomad-residences-wynwood-new-development-in-miami.html",
+          "sourceHash": "125b8086fa4d16db735588a1ffcd6684bc8fe335e449ba003834d2b86e0236fc",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-ocean-terrace-residences-luxury-living-in-miami-beach.html",
+          "sourceHash": "c78cb3adee07684593593e6b3d2f2c1d592ca5bb3283125453d6cd0ef7804b6e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-oceanfront-in-south-florida-for-1-6m-heres-the-catch.html",
+          "sourceHash": "b3eb87bcac4dec959555c1fdc44ecd702b9866fdf9063049c0f9486199230623",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-oceanfront-opulence-waldorf-astoria-pompano-beach-now-selling.html",
+          "sourceHash": "b681386b4deb002a3bc140542b8e5fa0a293bc4e28c9e7af2c46bed2528e1d21",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-one-twenty-brickell-residences-miamis-ultimate-luxury-living-experience.html",
+          "sourceHash": "0d3497af560d167e3a4872b351c5cf6961337938557136a066a3dee4521f021a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-origin-residences-is-this-miamis-most-exclusive-waterfront-project.html",
+          "sourceHash": "6e6c132a3577e329a154fa6c56a95093474c5bfa9fb8f763ea503917fd0d65ac",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-ponce-park-residences-the-new-standard-of-luxury-living-in-coral-gables.html",
+          "sourceHash": "e656d80e1455ec8f89ce4c64d089f333161b8cf0b91a43a1794035ce612079f8",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-shoma-bay-north-bay-village-miami-luxury-condos-review-pricing.html",
+          "sourceHash": "523a835d7d1f7e44f19f8d710c1949eacf4b35603e301e1309d17ffa813202b5",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-should-you-invest-in-vacation-rental-properties.html",
+          "sourceHash": "ef4f933ef86a115cf5fcdb4313f615bcb462fda4bd1a9729312087b233c82f63",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-south-flagler-house-luxury-gold-coast-living.html",
+          "sourceHash": "26ad90f3510ae41320ebed8303d0a2e18374309925db92cc0a9c581db72a36eb",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-st-regis-miami-top-new-development.html",
+          "sourceHash": "1290ba1f28a3ab9ba6eb337e91cf9c1ab15814d6bb463d9cf586017a7072b5d7",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-st-regis-residences-sunny-isles-beach-miami-penthouse-oceanfront-new-development.html",
+          "sourceHash": "a44cb180b54c9abb7a1de629646ca2cf3a4d17404c92622b06e274f4f753abb9",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-stop-dont-buy-in-miami-until-you-see-this-building-cove.html",
+          "sourceHash": "a2561e3845a644fc14cc178496e53635a784be83fb3f68656afd055c3c1063f2",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-best-casinos-in-miami-florida-where-to-gamble-in-miami.html",
+          "sourceHash": "22dfa46b786698911226946fe8a4c3d1d85ec96c339bb33150265f708cbec041",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-billionaires-floating-city-ulysia-superyacht-residences.html",
+          "sourceHash": "547767ac564e15c480247616dd38c8cd452eec5fd0cf9779205f32262b2c020b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-first-airbnb-approved-luxury-condo-in-miami-72-park-residences.html",
+          "sourceHash": "75522a7ce0a87d6b7d89ccfbdf119b0c7400ef2afe586b2c8da46acd8d6b05d6",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-first-integrated-wellness-development-the-well.html",
+          "sourceHash": "9427e80f18bbf552dee2abfd17de2f8cabc93d17db9ae59acb815ce41ec6ab2b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-four-seasons-building-miami-keeps-secret-exclusive-waterfront-luxury.html",
+          "sourceHash": "d2e4ab19817b8fe969407862e2312ce129b7c806d325bfaaa7e77091febd5566",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-height-of-miami-living-the-residences-at-mandarin-oriental.html",
+          "sourceHash": "7b0206b451724cff8b9ea62e5c5b5687dd64ccf564e108841a398c2722d03a65",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-luxurious-residences-at-1428-brickell-miamis-premier-development.html",
+          "sourceHash": "f7f2f6ecda754fbdf56b07d0fbc017507554844b4935820cfa498d0b790e3bd1",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-most-exclusive-development-in-the-world-the-raleigh-miami.html",
+          "sourceHash": "9daf6d37d33c42aaec8bf82116f4f07c40a58b0c4582ab073a9093314ac1f9df",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-most-exclusive-waterfront-address-in-miami-tula-residences-north-bay-village.html",
+          "sourceHash": "52a229e5da95b835165a35e9227934372197c18fc437514257f57e6a15f87e09",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-most-talked-about-miami-development-right-now-frida-kahlo-wynwood.html",
+          "sourceHash": "698890fd0e3338430db36cd7e8e9e0d9cd21e4fe079edd0ebce43dbd8abe2a84",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-the-top-5-metrics-you-need-to-know-for-real-estate-investing.html",
+          "sourceHash": "bc35093133bf10efc4c810b87204306cc97bf91d0d724d548fc92a3c92a35e3a",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-these-miami-luxury-projects-are-about-to-explode-in-value.html",
+          "sourceHash": "6847c501d01a8a90c2ea8bde97d789e68b4edabb702372742b635203a4f28c39",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-this-300k-miami-investment-has-zero-rental-restrictions-heres-why.html",
+          "sourceHash": "95358b14bc12e7f91a149519b5e84609db16482194d90ce28ccf59f6b89b0aaa",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-this-miami-building-is-a-money-machine-vida-residences-edgewater.html",
+          "sourceHash": "1d73ba41990fc36b745480ac7992541a70890c4892c10c327ebdb6e469bc242b",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-this-new-miami-tower-is-everything-waldorf-astoria-residences-deep-dive.html",
+          "sourceHash": "5d30eb934dd349dda37c6fe1364bb0073ec67765a93363949665a6b54923f752",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-10-best-restaurants-in-miami-2023-florida-living-in-miami.html",
+          "sourceHash": "37d8fa132e3f1412f8c6943fe4b3fe4be4a7f9e0a64569e9629a92ea3b8ad4cd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-10-fastest-growing-real-estate-neighborhoods-in-miami.html",
+          "sourceHash": "6c39db52c35669e35679861db227bf35e2442803deb8e22d67f45443b500ec48",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-5-luxury-condos-in-sunny-isles-miami-real-estate-tips.html",
+          "sourceHash": "03809f9dfe710dc852369b54d737d07789f595a29b99fefc37ffd49ea29b6c44",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-brickell-developments-a-guide-to-miamis-premier-luxury-residences.html",
+          "sourceHash": "19d8a085d33da1a112020be4811887b80bc7188a0abc24d17eaf6e794b72d121",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-new-developments-in-tulum-real-estate-mexico.html",
+          "sourceHash": "d24f8572f7f550537fb003ca1bfb608cb4ca59bdaa252a4d97aaa5746ee23598",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-top-things-to-do-in-miami-2024-food-art-adventure-and-nightlife.html",
+          "sourceHash": "9978f8d9b2367fb777b6dd3dc56207f3400a7ae3e322f584ffe301e500f3722e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-ultimate-luxury-at-lofty-brickell-new-development-in-miami.html",
+          "sourceHash": "9a4b132673df632fb72930f616ecec7b99b739360f4b3ebcd7f9f5919c5a6007",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-ultra-private-waterfront-mansions-miamis-escape-from-high-rise-living.html",
+          "sourceHash": "4f8bcfaaee127c7c929eaf8d74eb1f89babe21dc288a0b183eb16df40dfaf120",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-us-top-5-coolest-neighbourhood-is-in-miami.html",
+          "sourceHash": "12eb641461cc98593bce6e19a65cf6ee14a854b1a6ccd6a3760a994a72f37ff1",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-viceroy-fort-lauderdale-is-this-the-best-view-in-the-city.html",
+          "sourceHash": "72bc9b74f82737631cf27b0e1a3d45c7c5bb80a3c70fe285f50d1bfff1557aeb",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-viceroy-residences-aventura-miamis-most-anticipated-new-development-in-a-decade.html",
+          "sourceHash": "aca799b1c3718c7949fb4f08779e8b9f04568aa862ae61f56cbe3fcf303487fc",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-villa-miami-the-most-luxurious-waterfront-residences-in-edgewater-new-development.html",
+          "sourceHash": "6e49ccfa4096ac6aa7a74813a71234d707cfef2070420262a19740230cf40ec8",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-what-documents-do-foreigners-need-to-buy-real-estate-in-miami.html",
+          "sourceHash": "5cbaaf5aacd8c8f699d8b90b631c4ac5a802dad6d6e079da6fdd51fc180081f4",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-what-does-a-real-estate-agent-do.html",
+          "sourceHash": "247f49a5a41fee07db62e6e67c0294c14ec53c44d9a41893a177706f5931f573",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-what-is-a-1031-exchange-the-basics-for-real-estate-investors-rules-and-strategies.html",
+          "sourceHash": "023f9e19a50ef3004cde440c8377660b70261bea0aaaaa54203e6cdf44dd31d2",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-what-its-like-to-be-a-top-real-estate-agent-in-miami.html",
+          "sourceHash": "17e51a5add94826f392bc9d80349871d86ba6c871e8e83290d160e4538d00a16",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-what-kind-of-apartments-can-you-get-for-450k-10m-and-40m-in-miami.html",
+          "sourceHash": "e57df2a4a8f6d33049adf96302838d4ed4e4e2c9307a2adac1713d8c1d0ecb3c",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-whats-inside-the-house-for-15-900-000-in-miami.html",
+          "sourceHash": "05ebbc3436a08e53625a45b20cb53ee5429a35611e6b1f9644869b36f7f3b0fd",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-where-is-the-best-place-for-students-to-live-in-miami.html",
+          "sourceHash": "466bb8d2962c73643aaefa9f64e338a86644e4922c2aa18c47a6522ff2c359a0",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-which-miami-neighbourhoods-are-the-most-promising.html",
+          "sourceHash": "fbbaac9f9556f30f292c4e67d1bf81f7466d11ab174f4c3093e686537539cf77",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-billionaire-brands-are-taking-over-brickell-miami-top-7-new-luxury-developments.html",
+          "sourceHash": "76efad1afea01360c0847ccdb3dd0bbe3b605cbad046068d1c5d2ca919cf66ae",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-billionaires-are-buying-into-delano-residences-miami.html",
+          "sourceHash": "e8a5483164242467348475df27295075d2ff617428d59339d8263e387eaf279f",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-billionaires-are-secretly-fleeing-miami-for-this-florida-coast-ritz-carlton-residences.html",
+          "sourceHash": "e1d50a82882f38fba8aec51b2e05cd6e1401a402a94a30e1332d6cd5f03431f7",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-buying-in-miami-design-district-could-be-a-3-7m-mistake.html",
+          "sourceHash": "7f0e32a293eb62341836897a5273741a0ef9fc1e3fdaac6b16261122a23f8de6",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-miami-is-perfect-for-business-owners.html",
+          "sourceHash": "6ae31c638007549d89d5e9881f9a5c4cca21afb7759f8209b1dcc6f21c895e48",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-miamis-newest-luxury-tower-is-not-for-everyone-anantara-residences.html",
+          "sourceHash": "b57184644da80a8472269e8f38290f42f15572c36050f8822f549536de641e78",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-why-smart-investors-are-quitting-miami-beach-for-coral-gables.html",
+          "sourceHash": "61e1f613464bacf57234698753c65002dab78611336547ab20e7aba1a3de9731",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-would-you-live-in-this-24-million-mansion.html",
+          "sourceHash": "d95ea91a96d209f669758a48b1aee63f823d9e33d204afcb045e9cb8cb3d382e",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-would-you-pay-5-million-for-this-beach-condo-armani-casa-residences-in-pompano-beach.html",
+          "sourceHash": "1f5b3bec764ad1ac93e21d285e9e0bd8a8acb92dcae9ab2736a53c1c58fbfc17",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        },
+        {
+          "routeId": "video-your-smartest-investment-right-now-continuum-club-residences-north-bay-village.html",
+          "sourceHash": "4da0c90795478cad90379c0b2b8b6ca7f46823ece71c944db0a77dd6d1e30d51",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS"
+        }
+      ]
+    },
+    "D4": {
+      "status": "COMPLETE",
+      "routes": [
+        {
+          "routeId": "blog.html",
+          "sourceHash": "0fb5355fc939f3e7e4696463563e056dabcc0a08508da067845e11b7921db6a2",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS",
+          "method": "Shared i18n catalog (assets/i18n.js) + native card titles from D1-D3"
+        },
+        {
+          "routeId": "articles.html",
+          "sourceHash": "b66274ad2c043cfcfc35c52fdc0dd9b336e86ff6cfd8308a0e32c5cdba275272",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS",
+          "method": "Shared i18n catalog (assets/i18n.js) + native card titles from D1-D3"
+        },
+        {
+          "routeId": "videos.html",
+          "sourceHash": "3b30785ed432ded9798e5b040d7a75f9a0de0f4731fa820c9dabddc43e93e266",
+          "es": "COMPLETE",
+          "ru": "COMPLETE",
+          "validation": "PASS",
+          "method": "Shared i18n catalog (assets/i18n.js) + native card titles from D1-D3"
+        }
+      ]
+    }
+  },
+  "generated": [
+    "es/agent-digital.html",
+    "es/agent-hybrid.html",
+    "es/agent-luxury.html",
+    "es/agents.html",
+    "es/articles.html",
+    "es/blog.html",
+    "es/journal-branded-residences-guide.html",
+    "es/journal-investment-checklist.html",
+    "es/journal-miami-buyers-guide.html",
+    "es/journal-yacht-acquisition-guide.html",
+    "es/landing-viceroy-conversion.html",
+    "es/landing-viceroy-editorial.html",
+    "es/landing-viceroy-information.html",
+    "es/video-1-apartment-3-doors-miamis-craziest-new-real-estate-secret-the-rider-wynwood-miami.html",
+    "es/video-20-essential-questions-to-ask-before-selling-your-home-in-miami.html",
+    "es/video-3-5m-starting-price-is-mandarin-oriental-the-ultimate-south-florida-investment.html",
+    "es/video-5-types-of-homes-to-avoid-when-buying-in-miami-real-estate-tips.html",
+    "es/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+    "es/video-7200-collins-miami-condo-luxury-oceanfront-residences-investment-guide.html",
+    "es/video-airbnb-approved-in-miami-these-new-developments-have-flexible-rental-rules.html",
+    "es/video-aman-miami-beach-residences-most-exclusive-address.html",
+    "es/video-bentley-tower-residences-miami.html",
+    "es/video-best-luxury-hotels-in-miami-2024.html",
+    "es/video-best-new-construction-condo-the-perigon-miami-beach.html",
+    "es/video-best-places-to-retire-in-usa-2024-real-estate-in-miami-for-retirees.html",
+    "es/video-buying-a-house-in-miami-will-get-more-expensive.html",
+    "es/video-cipriani-residences-brickell-brickell-miami-living-in-miami-new-development.html",
+    "es/video-cost-of-living-in-miami-2024-can-you-afford-living-in-miami.html",
+    "es/video-cost-of-living-in-miami-2024-how-much-does-living-in-miami-really-cost.html",
+    "es/video-discover-alba-palm-beach-luxurious-waterfront-living-experience.html",
+    "es/video-discover-italian-passion-888-brickell-by-dolce-and-gabbana-miami.html",
+    "es/video-discover-miami-best-kept-secret-restaurants.html",
+    "es/video-discover-miamis-most-exclusive-residences-jean-georges-miami-tropic-residences.html",
+    "es/video-discover-the-ultimate-luxury-living-in-north-bay-village-miami-hottest-new-developments.html",
+    "es/video-domus-luxury-living-in-the-heart-of-brickell.html",
+    "es/video-eb-5-visa-loophole-invest-in-miami-bring-your-family-to-america.html",
+    "es/video-eb5-visa-program-explained-top-6-miami-real-estate-projects.html",
+    "es/video-edition-residences-miami-edgewater-full-tour-pricing-floor-plans-2026.html",
+    "es/video-elle-residences-edgewater-premium-miami-condo-green-card-eligibility.html",
+    "es/video-escaping-the-ordinary-st-regis-residences-sunny-isles.html",
+    "es/video-eturna-beachside-tour-luxury-beachfront-condos-in-south-florida.html",
+    "es/video-exclusive-house-for-20-million-in-miami-291-costanera-rd-1.html",
+    "es/video-exclusive-luxury-residences-for-sale-the-village-at-coral-gables.html",
+    "es/video-exclusive-peek-inside-miamis-1428-brickell-residences.html",
+    "es/video-explore-jem-by-fendi-luxury-living-in-downtown-miami.html",
+    "es/video-fendi-casa-aventura-miami-luxury-condo-tour-exclusive-development.html",
+    "es/video-florida-property-taxes-in-2024-explained-what-you-need-to-know.html",
+    "es/video-forget-south-beach-this-is-miamis-new-luxury-secret-72-carlyle.html",
+    "es/video-fort-lauderdale-hidden-gem-property.html",
+    "es/video-fouquets-residences-miami-design-district-prices-floor-plans-full-tour-2026.html",
+    "es/video-four-car-elevator-bentley-residences-miami.html",
+    "es/video-house-of-wellness-brickell-where-fitness-meets-luxury.html",
+    "es/video-how-does-the-mortgage-application-process-works-first-time-buyer-secrets-step-by-step.html",
+    "es/video-how-much-is-an-apartment-in-miami-in-2024-real-estate-search-platforms-tips.html",
+    "es/video-how-to-avoid-paying-taxes-when-selling-a-house.html",
+    "es/video-how-to-buy-an-airbnb-property-in-miami.html",
+    "es/video-how-to-check-the-legality-of-the-transaction-when-buying-real-estate-in-miami.html",
+    "es/video-how-to-choose-the-ideal-real-estate-agent.html",
+    "es/video-how-to-evaluate-a-property-for-investment-potential.html",
+    "es/video-how-to-find-an-apartment-in-miami-step-by-step-guide.html",
+    "es/video-how-to-get-a-loan-for-non-us-citizens-a-step-by-step-real-estate-tips.html",
+    "es/video-i-found-a-new-coral-gables-condo-from-634k-worth-it.html",
+    "es/video-icon-beach-ultra-luxury-development-in-hollywood-miami.html",
+    "es/video-im-a-miami-real-estate-expert-and-im-shook-by-this-21-million-listing.html",
+    "es/video-inside-a-3-million-luxury-mansion-in-ecuador-breathtaking-views-unique-design.html",
+    "es/video-inside-a-8-5-million-award-winning-mansion-in-ecuador-home-of-diego-guayasamin.html",
+    "es/video-inside-an-exclusive-sky-duplex-tour-porsche-design.html",
+    "es/video-inside-e11even-luxury-residences-beyond-best-new-construction-miami.html",
+    "es/video-inside-miamis-hottest-waterfront-luxury-project-st-regis-residences.html",
+    "es/video-inside-miamis-most-exciting-new-tower-14-roc-miami-luxury-residences-in-downtown-info-pricing.html",
+    "es/video-inside-smart-brickell-the-future-of-luxury-living-in-miami.html",
+    "es/video-is-a-50m-miami-penthouse-worth-it-brickell-vs-brickell-key-vs-miami-river.html",
+    "es/video-is-edge-house-the-smartest-investment-you-can-make-in-miami-real-estate.html",
+    "es/video-is-ella-miami-beach-the-best-oceanfront-investment-pros-cons-numbers.html",
+    "es/video-is-it-worth-investing-mercedes-benz-residences-miami.html",
+    "es/video-is-miami-real-estate-expensive-how-to-estimate-real-estate-value-in-miami.html",
+    "es/video-is-this-4m-faena-miami-river-condo-actually-worth-it.html",
+    "es/video-is-this-miamis-coolest-new-building-ora-by-casa-tua-brickell-miami.html",
+    "es/video-is-this-miamis-hottest-new-condo-investment-viceroy-brickell-the-residences.html",
+    "es/video-is-this-the-most-stylish-condo-in-miami-what-luxury-homes-will-look-like-in-2025-with-armani-casa.html",
+    "es/video-kempinski-residences-miami-is-this-the-best-investment-in-the-city.html",
+    "es/video-kygo-is-building-a-skyscraper-in-miami-and-you-can-buy-in-palm-tree-residences-miami.html",
+    "es/video-living-in-wynwood-miami-the-truth.html",
+    "es/video-los-angeles-wildfires-threaten-miamis-real-estate-boom.html",
+    "es/video-luxury-living-in-miami-5-pre-construction-condos-you-need-to-see.html",
+    "es/video-luxury-living-on-a-private-island-miami-vita-at-grove-isle-in-coconut-grove-new-development.html",
+    "es/video-miami-beachs-top-5-pre-construction-projects.html",
+    "es/video-miami-downtowns-newest-gem-elser-hotel-residences.html",
+    "es/video-miami-housing-market-2024-is-market-crash-inevitable.html",
+    "es/video-miami-pre-construction-condos-explained-deposits-timelines-exit-options.html",
+    "es/video-miamis-top-5-new-luxury-condos-ultimate-guide-to-premier-living.html",
+    "es/video-miamis-ultimate-luxury-experience-pagani-residences.html",
+    "es/video-midtown-park-by-proper-miami-pre-construction-real-estate-tour.html",
+    "es/video-moving-to-miami-florida-how-much-real-estate-in-miami-best-place-to-live-in-miami-2023.html",
+    "es/video-new-construction-alert-the-standard-residences-miami-tour.html",
+    "es/video-new-york-vs-miami-which-place-is-better-to-live-pros-cons-of-each.html",
+    "es/video-nexo-residence-miami-new-development-in-miami.html",
+    "es/video-nobe-park-miami-beach-review-north-beach-condos-airbnb.html",
+    "es/video-nomad-residences-wynwood-new-development-in-miami.html",
+    "es/video-ocean-terrace-residences-luxury-living-in-miami-beach.html",
+    "es/video-oceanfront-in-south-florida-for-1-6m-heres-the-catch.html",
+    "es/video-oceanfront-opulence-waldorf-astoria-pompano-beach-now-selling.html",
+    "es/video-one-twenty-brickell-residences-miamis-ultimate-luxury-living-experience.html",
+    "es/video-origin-residences-is-this-miamis-most-exclusive-waterfront-project.html",
+    "es/video-ponce-park-residences-the-new-standard-of-luxury-living-in-coral-gables.html",
+    "es/video-shoma-bay-north-bay-village-miami-luxury-condos-review-pricing.html",
+    "es/video-should-you-invest-in-vacation-rental-properties.html",
+    "es/video-south-flagler-house-luxury-gold-coast-living.html",
+    "es/video-st-regis-miami-top-new-development.html",
+    "es/video-st-regis-residences-sunny-isles-beach-miami-penthouse-oceanfront-new-development.html",
+    "es/video-stop-dont-buy-in-miami-until-you-see-this-building-cove.html",
+    "es/video-the-best-casinos-in-miami-florida-where-to-gamble-in-miami.html",
+    "es/video-the-billionaires-floating-city-ulysia-superyacht-residences.html",
+    "es/video-the-first-airbnb-approved-luxury-condo-in-miami-72-park-residences.html",
+    "es/video-the-first-integrated-wellness-development-the-well.html",
+    "es/video-the-four-seasons-building-miami-keeps-secret-exclusive-waterfront-luxury.html",
+    "es/video-the-height-of-miami-living-the-residences-at-mandarin-oriental.html",
+    "es/video-the-luxurious-residences-at-1428-brickell-miamis-premier-development.html",
+    "es/video-the-most-exclusive-development-in-the-world-the-raleigh-miami.html",
+    "es/video-the-most-exclusive-waterfront-address-in-miami-tula-residences-north-bay-village.html",
+    "es/video-the-most-talked-about-miami-development-right-now-frida-kahlo-wynwood.html",
+    "es/video-the-top-5-metrics-you-need-to-know-for-real-estate-investing.html",
+    "es/video-these-miami-luxury-projects-are-about-to-explode-in-value.html",
+    "es/video-this-300k-miami-investment-has-zero-rental-restrictions-heres-why.html",
+    "es/video-this-miami-building-is-a-money-machine-vida-residences-edgewater.html",
+    "es/video-this-new-miami-tower-is-everything-waldorf-astoria-residences-deep-dive.html",
+    "es/video-top-10-best-restaurants-in-miami-2023-florida-living-in-miami.html",
+    "es/video-top-10-fastest-growing-real-estate-neighborhoods-in-miami.html",
+    "es/video-top-5-luxury-condos-in-sunny-isles-miami-real-estate-tips.html",
+    "es/video-top-brickell-developments-a-guide-to-miamis-premier-luxury-residences.html",
+    "es/video-top-new-developments-in-tulum-real-estate-mexico.html",
+    "es/video-top-things-to-do-in-miami-2024-food-art-adventure-and-nightlife.html",
+    "es/video-ultimate-luxury-at-lofty-brickell-new-development-in-miami.html",
+    "es/video-ultra-private-waterfront-mansions-miamis-escape-from-high-rise-living.html",
+    "es/video-us-top-5-coolest-neighbourhood-is-in-miami.html",
+    "es/video-viceroy-fort-lauderdale-is-this-the-best-view-in-the-city.html",
+    "es/video-viceroy-residences-aventura-miamis-most-anticipated-new-development-in-a-decade.html",
+    "es/video-villa-miami-the-most-luxurious-waterfront-residences-in-edgewater-new-development.html",
+    "es/video-what-documents-do-foreigners-need-to-buy-real-estate-in-miami.html",
+    "es/video-what-does-a-real-estate-agent-do.html",
+    "es/video-what-is-a-1031-exchange-the-basics-for-real-estate-investors-rules-and-strategies.html",
+    "es/video-what-its-like-to-be-a-top-real-estate-agent-in-miami.html",
+    "es/video-what-kind-of-apartments-can-you-get-for-450k-10m-and-40m-in-miami.html",
+    "es/video-whats-inside-the-house-for-15-900-000-in-miami.html",
+    "es/video-where-is-the-best-place-for-students-to-live-in-miami.html",
+    "es/video-which-miami-neighbourhoods-are-the-most-promising.html",
+    "es/video-why-billionaire-brands-are-taking-over-brickell-miami-top-7-new-luxury-developments.html",
+    "es/video-why-billionaires-are-buying-into-delano-residences-miami.html",
+    "es/video-why-billionaires-are-secretly-fleeing-miami-for-this-florida-coast-ritz-carlton-residences.html",
+    "es/video-why-buying-in-miami-design-district-could-be-a-3-7m-mistake.html",
+    "es/video-why-miami-is-perfect-for-business-owners.html",
+    "es/video-why-miamis-newest-luxury-tower-is-not-for-everyone-anantara-residences.html",
+    "es/video-why-smart-investors-are-quitting-miami-beach-for-coral-gables.html",
+    "es/video-would-you-live-in-this-24-million-mansion.html",
+    "es/video-would-you-pay-5-million-for-this-beach-condo-armani-casa-residences-in-pompano-beach.html",
+    "es/video-your-smartest-investment-right-now-continuum-club-residences-north-bay-village.html",
+    "es/videos.html",
+    "ru/agent-digital.html",
+    "ru/agent-hybrid.html",
+    "ru/agent-luxury.html",
+    "ru/agents.html",
+    "ru/articles.html",
+    "ru/blog.html",
+    "ru/journal-branded-residences-guide.html",
+    "ru/journal-investment-checklist.html",
+    "ru/journal-miami-buyers-guide.html",
+    "ru/journal-yacht-acquisition-guide.html",
+    "ru/landing-viceroy-conversion.html",
+    "ru/landing-viceroy-editorial.html",
+    "ru/landing-viceroy-information.html",
+    "ru/video-1-apartment-3-doors-miamis-craziest-new-real-estate-secret-the-rider-wynwood-miami.html",
+    "ru/video-20-essential-questions-to-ask-before-selling-your-home-in-miami.html",
+    "ru/video-3-5m-starting-price-is-mandarin-oriental-the-ultimate-south-florida-investment.html",
+    "ru/video-5-types-of-homes-to-avoid-when-buying-in-miami-real-estate-tips.html",
+    "ru/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+    "ru/video-7200-collins-miami-condo-luxury-oceanfront-residences-investment-guide.html",
+    "ru/video-airbnb-approved-in-miami-these-new-developments-have-flexible-rental-rules.html",
+    "ru/video-aman-miami-beach-residences-most-exclusive-address.html",
+    "ru/video-bentley-tower-residences-miami.html",
+    "ru/video-best-luxury-hotels-in-miami-2024.html",
+    "ru/video-best-new-construction-condo-the-perigon-miami-beach.html",
+    "ru/video-best-places-to-retire-in-usa-2024-real-estate-in-miami-for-retirees.html",
+    "ru/video-buying-a-house-in-miami-will-get-more-expensive.html",
+    "ru/video-cipriani-residences-brickell-brickell-miami-living-in-miami-new-development.html",
+    "ru/video-cost-of-living-in-miami-2024-can-you-afford-living-in-miami.html",
+    "ru/video-cost-of-living-in-miami-2024-how-much-does-living-in-miami-really-cost.html",
+    "ru/video-discover-alba-palm-beach-luxurious-waterfront-living-experience.html",
+    "ru/video-discover-italian-passion-888-brickell-by-dolce-and-gabbana-miami.html",
+    "ru/video-discover-miami-best-kept-secret-restaurants.html",
+    "ru/video-discover-miamis-most-exclusive-residences-jean-georges-miami-tropic-residences.html",
+    "ru/video-discover-the-ultimate-luxury-living-in-north-bay-village-miami-hottest-new-developments.html",
+    "ru/video-domus-luxury-living-in-the-heart-of-brickell.html",
+    "ru/video-eb-5-visa-loophole-invest-in-miami-bring-your-family-to-america.html",
+    "ru/video-eb5-visa-program-explained-top-6-miami-real-estate-projects.html",
+    "ru/video-edition-residences-miami-edgewater-full-tour-pricing-floor-plans-2026.html",
+    "ru/video-elle-residences-edgewater-premium-miami-condo-green-card-eligibility.html",
+    "ru/video-escaping-the-ordinary-st-regis-residences-sunny-isles.html",
+    "ru/video-eturna-beachside-tour-luxury-beachfront-condos-in-south-florida.html",
+    "ru/video-exclusive-house-for-20-million-in-miami-291-costanera-rd-1.html",
+    "ru/video-exclusive-luxury-residences-for-sale-the-village-at-coral-gables.html",
+    "ru/video-exclusive-peek-inside-miamis-1428-brickell-residences.html",
+    "ru/video-explore-jem-by-fendi-luxury-living-in-downtown-miami.html",
+    "ru/video-fendi-casa-aventura-miami-luxury-condo-tour-exclusive-development.html",
+    "ru/video-florida-property-taxes-in-2024-explained-what-you-need-to-know.html",
+    "ru/video-forget-south-beach-this-is-miamis-new-luxury-secret-72-carlyle.html",
+    "ru/video-fort-lauderdale-hidden-gem-property.html",
+    "ru/video-fouquets-residences-miami-design-district-prices-floor-plans-full-tour-2026.html",
+    "ru/video-four-car-elevator-bentley-residences-miami.html",
+    "ru/video-house-of-wellness-brickell-where-fitness-meets-luxury.html",
+    "ru/video-how-does-the-mortgage-application-process-works-first-time-buyer-secrets-step-by-step.html",
+    "ru/video-how-much-is-an-apartment-in-miami-in-2024-real-estate-search-platforms-tips.html",
+    "ru/video-how-to-avoid-paying-taxes-when-selling-a-house.html",
+    "ru/video-how-to-buy-an-airbnb-property-in-miami.html",
+    "ru/video-how-to-check-the-legality-of-the-transaction-when-buying-real-estate-in-miami.html",
+    "ru/video-how-to-choose-the-ideal-real-estate-agent.html",
+    "ru/video-how-to-evaluate-a-property-for-investment-potential.html",
+    "ru/video-how-to-find-an-apartment-in-miami-step-by-step-guide.html",
+    "ru/video-how-to-get-a-loan-for-non-us-citizens-a-step-by-step-real-estate-tips.html",
+    "ru/video-i-found-a-new-coral-gables-condo-from-634k-worth-it.html",
+    "ru/video-icon-beach-ultra-luxury-development-in-hollywood-miami.html",
+    "ru/video-im-a-miami-real-estate-expert-and-im-shook-by-this-21-million-listing.html",
+    "ru/video-inside-a-3-million-luxury-mansion-in-ecuador-breathtaking-views-unique-design.html",
+    "ru/video-inside-a-8-5-million-award-winning-mansion-in-ecuador-home-of-diego-guayasamin.html",
+    "ru/video-inside-an-exclusive-sky-duplex-tour-porsche-design.html",
+    "ru/video-inside-e11even-luxury-residences-beyond-best-new-construction-miami.html",
+    "ru/video-inside-miamis-hottest-waterfront-luxury-project-st-regis-residences.html",
+    "ru/video-inside-miamis-most-exciting-new-tower-14-roc-miami-luxury-residences-in-downtown-info-pricing.html",
+    "ru/video-inside-smart-brickell-the-future-of-luxury-living-in-miami.html",
+    "ru/video-is-a-50m-miami-penthouse-worth-it-brickell-vs-brickell-key-vs-miami-river.html",
+    "ru/video-is-edge-house-the-smartest-investment-you-can-make-in-miami-real-estate.html",
+    "ru/video-is-ella-miami-beach-the-best-oceanfront-investment-pros-cons-numbers.html",
+    "ru/video-is-it-worth-investing-mercedes-benz-residences-miami.html",
+    "ru/video-is-miami-real-estate-expensive-how-to-estimate-real-estate-value-in-miami.html",
+    "ru/video-is-this-4m-faena-miami-river-condo-actually-worth-it.html",
+    "ru/video-is-this-miamis-coolest-new-building-ora-by-casa-tua-brickell-miami.html",
+    "ru/video-is-this-miamis-hottest-new-condo-investment-viceroy-brickell-the-residences.html",
+    "ru/video-is-this-the-most-stylish-condo-in-miami-what-luxury-homes-will-look-like-in-2025-with-armani-casa.html",
+    "ru/video-kempinski-residences-miami-is-this-the-best-investment-in-the-city.html",
+    "ru/video-kygo-is-building-a-skyscraper-in-miami-and-you-can-buy-in-palm-tree-residences-miami.html",
+    "ru/video-living-in-wynwood-miami-the-truth.html",
+    "ru/video-los-angeles-wildfires-threaten-miamis-real-estate-boom.html",
+    "ru/video-luxury-living-in-miami-5-pre-construction-condos-you-need-to-see.html",
+    "ru/video-luxury-living-on-a-private-island-miami-vita-at-grove-isle-in-coconut-grove-new-development.html",
+    "ru/video-miami-beachs-top-5-pre-construction-projects.html",
+    "ru/video-miami-downtowns-newest-gem-elser-hotel-residences.html",
+    "ru/video-miami-housing-market-2024-is-market-crash-inevitable.html",
+    "ru/video-miami-pre-construction-condos-explained-deposits-timelines-exit-options.html",
+    "ru/video-miamis-top-5-new-luxury-condos-ultimate-guide-to-premier-living.html",
+    "ru/video-miamis-ultimate-luxury-experience-pagani-residences.html",
+    "ru/video-midtown-park-by-proper-miami-pre-construction-real-estate-tour.html",
+    "ru/video-moving-to-miami-florida-how-much-real-estate-in-miami-best-place-to-live-in-miami-2023.html",
+    "ru/video-new-construction-alert-the-standard-residences-miami-tour.html",
+    "ru/video-new-york-vs-miami-which-place-is-better-to-live-pros-cons-of-each.html",
+    "ru/video-nexo-residence-miami-new-development-in-miami.html",
+    "ru/video-nobe-park-miami-beach-review-north-beach-condos-airbnb.html",
+    "ru/video-nomad-residences-wynwood-new-development-in-miami.html",
+    "ru/video-ocean-terrace-residences-luxury-living-in-miami-beach.html",
+    "ru/video-oceanfront-in-south-florida-for-1-6m-heres-the-catch.html",
+    "ru/video-oceanfront-opulence-waldorf-astoria-pompano-beach-now-selling.html",
+    "ru/video-one-twenty-brickell-residences-miamis-ultimate-luxury-living-experience.html",
+    "ru/video-origin-residences-is-this-miamis-most-exclusive-waterfront-project.html",
+    "ru/video-ponce-park-residences-the-new-standard-of-luxury-living-in-coral-gables.html",
+    "ru/video-shoma-bay-north-bay-village-miami-luxury-condos-review-pricing.html",
+    "ru/video-should-you-invest-in-vacation-rental-properties.html",
+    "ru/video-south-flagler-house-luxury-gold-coast-living.html",
+    "ru/video-st-regis-miami-top-new-development.html",
+    "ru/video-st-regis-residences-sunny-isles-beach-miami-penthouse-oceanfront-new-development.html",
+    "ru/video-stop-dont-buy-in-miami-until-you-see-this-building-cove.html",
+    "ru/video-the-best-casinos-in-miami-florida-where-to-gamble-in-miami.html",
+    "ru/video-the-billionaires-floating-city-ulysia-superyacht-residences.html",
+    "ru/video-the-first-airbnb-approved-luxury-condo-in-miami-72-park-residences.html",
+    "ru/video-the-first-integrated-wellness-development-the-well.html",
+    "ru/video-the-four-seasons-building-miami-keeps-secret-exclusive-waterfront-luxury.html",
+    "ru/video-the-height-of-miami-living-the-residences-at-mandarin-oriental.html",
+    "ru/video-the-luxurious-residences-at-1428-brickell-miamis-premier-development.html",
+    "ru/video-the-most-exclusive-development-in-the-world-the-raleigh-miami.html",
+    "ru/video-the-most-exclusive-waterfront-address-in-miami-tula-residences-north-bay-village.html",
+    "ru/video-the-most-talked-about-miami-development-right-now-frida-kahlo-wynwood.html",
+    "ru/video-the-top-5-metrics-you-need-to-know-for-real-estate-investing.html",
+    "ru/video-these-miami-luxury-projects-are-about-to-explode-in-value.html",
+    "ru/video-this-300k-miami-investment-has-zero-rental-restrictions-heres-why.html",
+    "ru/video-this-miami-building-is-a-money-machine-vida-residences-edgewater.html",
+    "ru/video-this-new-miami-tower-is-everything-waldorf-astoria-residences-deep-dive.html",
+    "ru/video-top-10-best-restaurants-in-miami-2023-florida-living-in-miami.html",
+    "ru/video-top-10-fastest-growing-real-estate-neighborhoods-in-miami.html",
+    "ru/video-top-5-luxury-condos-in-sunny-isles-miami-real-estate-tips.html",
+    "ru/video-top-brickell-developments-a-guide-to-miamis-premier-luxury-residences.html",
+    "ru/video-top-new-developments-in-tulum-real-estate-mexico.html",
+    "ru/video-top-things-to-do-in-miami-2024-food-art-adventure-and-nightlife.html",
+    "ru/video-ultimate-luxury-at-lofty-brickell-new-development-in-miami.html",
+    "ru/video-ultra-private-waterfront-mansions-miamis-escape-from-high-rise-living.html",
+    "ru/video-us-top-5-coolest-neighbourhood-is-in-miami.html",
+    "ru/video-viceroy-fort-lauderdale-is-this-the-best-view-in-the-city.html",
+    "ru/video-viceroy-residences-aventura-miamis-most-anticipated-new-development-in-a-decade.html",
+    "ru/video-villa-miami-the-most-luxurious-waterfront-residences-in-edgewater-new-development.html",
+    "ru/video-what-documents-do-foreigners-need-to-buy-real-estate-in-miami.html",
+    "ru/video-what-does-a-real-estate-agent-do.html",
+    "ru/video-what-is-a-1031-exchange-the-basics-for-real-estate-investors-rules-and-strategies.html",
+    "ru/video-what-its-like-to-be-a-top-real-estate-agent-in-miami.html",
+    "ru/video-what-kind-of-apartments-can-you-get-for-450k-10m-and-40m-in-miami.html",
+    "ru/video-whats-inside-the-house-for-15-900-000-in-miami.html",
+    "ru/video-where-is-the-best-place-for-students-to-live-in-miami.html",
+    "ru/video-which-miami-neighbourhoods-are-the-most-promising.html",
+    "ru/video-why-billionaire-brands-are-taking-over-brickell-miami-top-7-new-luxury-developments.html",
+    "ru/video-why-billionaires-are-buying-into-delano-residences-miami.html",
+    "ru/video-why-billionaires-are-secretly-fleeing-miami-for-this-florida-coast-ritz-carlton-residences.html",
+    "ru/video-why-buying-in-miami-design-district-could-be-a-3-7m-mistake.html",
+    "ru/video-why-miami-is-perfect-for-business-owners.html",
+    "ru/video-why-miamis-newest-luxury-tower-is-not-for-everyone-anantara-residences.html",
+    "ru/video-why-smart-investors-are-quitting-miami-beach-for-coral-gables.html",
+    "ru/video-would-you-live-in-this-24-million-mansion.html",
+    "ru/video-would-you-pay-5-million-for-this-beach-condo-armani-casa-residences-in-pompano-beach.html",
+    "ru/video-your-smartest-investment-right-now-continuum-club-residences-north-bay-village.html",
+    "ru/videos.html"
+  ],
+  "validationEvidence": {
+    "d3DraftValidation": "PASS (node scripts/l10n-d3-native.mjs --check)",
+    "catalogSourceHashes": "PASS (node scripts/translate-localized-content.mjs; 154 routes)",
+    "generatorReproducibility": "PASS (node scripts/build-localized-pilots.mjs --check)",
+    "staticQa": {
+      "status": "PASS",
+      "localePages": 418,
+      "variants": 627,
+      "internalLinks": 35422,
+      "videoPagesYoutubeAndChapterParity": 286,
+      "report": "artifacts/qa/L10N-001-D/final-static-qa.json"
+    },
+    "playwrightApi": {
+      "status": "PASS",
+      "localePages": 418,
+      "viewportChecks": 836,
+      "viewportsPx": [
+        1440,
+        390
+      ],
+      "checks": "HTTP 200, runtime lang, noindex, main h1, stylesheets, overflow, JS errors, local 404, no English-content notice",
+      "languageSwitcherRoundTrips": 6,
+      "report": "artifacts/qa/L10N-001-D/final-browser-qa.json"
+    },
+    "commandRunner": "local Node.js + playwright-core; no GitHub Actions"
+  },
+  "limitations": [
+    "Spanish and Russian copy is native-authored draft content and still requires owner/native-speaker review; legal/MLS wording remains subject to approval.",
+    "Static <head> <title> and meta description of D pages remain English in the HTML (as in D1/D2); the visible document title is localized at runtime from the page h1.",
+    "Global header submenu aria-labels (\"... submenu\") remain English on all locale pages, as in the accepted B/C pages.",
+    "D1/D2 authored content keeps a few English image alt texts and aria labels (e.g. \"Illustrative editorial cover\", \"Phone number\", Viceroy landing hero alt).",
+    "LEGAL-001 pages privacy-policy.html and terms-of-service.html exist only in origin/main and are English-only; they are outside the L10N-001 scope and must be preserved during integration.",
+    "No SEO-002, MEDIA-001, WordPress work, merge, push or publication was performed."
+  ],
+  "coverage": {
+    "sourceRoutes": 209,
+    "esPages": 209,
+    "ruPages": 209,
+    "variants": 627,
+    "target": 627,
+    "status": "COMPLETE"
+  },
+  "d3Integration": {
+    "drafts": 143,
+    "uniqueYoutubeIds": 143,
+    "routes": 143,
+    "errors": 0,
+    "warnings": 130,
+    "encodingRepairs": "1875 sequences in 112 drafts",
+    "emojiAlignments": 12,
+    "integrationCorrections": 6,
+    "report": "artifacts/qa/L10N-001-D/d3-draft-validation.json"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "task": "L10N-001-A",
+  "classification": "LOCAL_REAL_E2E_PASS_WITH_EXTERNAL_INTEGRATION_NOT_TESTED",
+  "preview_origin": "http://127.0.0.1:4174",
+  "routes": [
+    "/es/",
+    "/ru/",
+    "/es/investments.html",
+    "/ru/investments.html",
+    "/es/contact.html",
+    "/ru/contact.html"
+  ],
+  "results": {
+    "nested_first_party_css_js_images_fonts": "PASS; no failed first-party requests, no 4xx, no broken images, and no /es/assets or /ru/assets URL resolution",
+    "noindex": "PASS on all six localized routes",
+    "header_footer_navigation": "PASS; ES/RU translated labels, mobile menu and disclosure tested at 390px",
+    "dynamic_forms": "PASS; labels, placeholders, select options, consent, required-field and invalid-email messages, and status messages translated",
+    "preview_submission": "PASS; synthetic EN/ES/RU pilot submissions produced zero POST requests",
+    "language_route_switch": "PASS; same Contact page preserved across EN/ES/RU; campaign query and contact fragment retained; legacy ?lang=es|ru route requests resolved to locale pilots",
+    "untranslated_route_transition": "PASS; RU Contact hub link opened root Real Estate (HTTP 200), kept RU interface and displayed translated notice",
+    "mobile_navigation": "PASS at 390px in ES/RU; menu opened and first disclosure group expanded",
+    "generator": "PASS; node scripts/build-localized-pilots.mjs --check",
+    "browser_errors": "PASS; none on six pilot routes"
+  },
+  "phone_002": {
+    "intl_tel_input": "PASS; real library initialized in EN/ES/RU",
+    "manual_country_selection": "PASS; CA remained selected after country lookup completed or timed out in all locales",
+    "phone_data_disclosure": "PASS; synthetic number was not present in outbound request URLs or bodies",
+    "live_ip_provider": "NOT_VERIFIED; ipwho.is returned HTTP 429 on the three locale-specific attempts"
+  },
+  "excluded_from_git_candidate": true,
+  "screenshots": "Not captured; excluded by task scope"
+}

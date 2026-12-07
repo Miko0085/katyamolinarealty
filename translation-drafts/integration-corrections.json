@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "note": "Integration corrections applied by scripts/l10n-d3-native.mjs after the encoding repair. The 143 draft files are left unchanged. Each entry aligns a translation with the current assets/videos-data.json source without re-translating: it reuses an existing translation, rebuilds a paragraph from already translated fields, or corrects a label that came from a damaged source copy.",
+  "corrections": {
+    "pIcMA6EWf-g": {
+      "acknowledgeSourceDrift": "The draft's copy of the English source omits the standard introduction paragraph that the current description contains.",
+      "es": [
+        {
+          "op": "insertParagraph",
+          "index": 2,
+          "reason": "Reuses the existing translation of the identical English paragraph (used in 4 other drafts).",
+          "text": "⚡ Hola, soy Katya Molina. Soy asesora inmobiliaria, inversionista y creadora de contenido en Miami. Si deseas comprar, vender o alquilar en Miami, será un gusto ayudarte.\nPrefiero ofrecer un trato personalizado, profesional y creativo."
+        }
+      ],
+      "ru": [
+        {
+          "op": "insertParagraph",
+          "index": 2,
+          "reason": "Reuses the existing translation of the identical English paragraph (used in 4 other drafts).",
+          "text": "⚡ Здравствуйте, я Катя Молина — консультант по недвижимости, инвестор и автор контента в Майами. Буду рада помочь с покупкой, продажей или арендой недвижимости в Майами.\nЯ предпочитаю индивидуальный, профессиональный и творческий подход."
+        }
+      ]
+    },
+    "kvmf1C5UNXg": {
+      "es": [
+        {
+          "op": "insertChapterParagraph",
+          "index": 1,
+          "reason": "The description omitted the chapter list. It is rebuilt from the already translated chapter titles with the source timecodes."
+        }
+      ],
+      "ru": [
+        {
+          "op": "insertChapterParagraph",
+          "index": 1,
+          "reason": "The description omitted the chapter list. It is rebuilt from the already translated chapter titles with the source timecodes."
+        }
+      ]
+    },
+    "FpPpDE_OLfc": {
+      "acknowledgeSourceDrift": "The source label is set in Unicode mathematical bold ('Call me for more Information'), which was lost in the draft's copy and translated as 'WhatsApp'.",
+      "es": [
+        {
+          "op": "replace",
+          "find": " WhatsApp +1 917 675-9832",
+          "with": " Llámame para más información: +1 917 675-9832",
+          "reason": "Restores the source call-to-action label (the emoji is restored separately by the emoji alignment)."
+        }
+      ],
+      "ru": [
+        {
+          "op": "replace",
+          "find": " WhatsApp +1 917 675-9832",
+          "with": " Позвоните мне, чтобы узнать подробнее: +1 917 675-9832",
+          "reason": "Restores the source call-to-action label (the emoji is restored separately by the emoji alignment)."
+        }
+      ]
+    },
+    "FGvkHojw9ME": {
+      "acknowledgeSourceDrift": "The draft's copy of the English source adds the article 'a' ('I am a Real Estate Advisor'). The translation is unaffected."
+    }
+  }
+}

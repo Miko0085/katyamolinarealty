@@ -1,0 +1,1181 @@
+{
+  "task": "L10N-001-D3",
+  "drafts": 143,
+  "sourceVideos": 143,
+  "uniqueIds": 143,
+  "routesMatched": 143,
+  "appliedCorrections": [
+    {
+      "youtubeId": "FpPpDE_OLfc",
+      "locale": "es",
+      "op": "replace",
+      "reason": "Restores the source call-to-action label (the emoji is restored separately by the emoji alignment)."
+    },
+    {
+      "youtubeId": "FpPpDE_OLfc",
+      "locale": "ru",
+      "op": "replace",
+      "reason": "Restores the source call-to-action label (the emoji is restored separately by the emoji alignment)."
+    },
+    {
+      "youtubeId": "kvmf1C5UNXg",
+      "locale": "es",
+      "op": "insertChapterParagraph",
+      "reason": "The description omitted the chapter list. It is rebuilt from the already translated chapter titles with the source timecodes."
+    },
+    {
+      "youtubeId": "kvmf1C5UNXg",
+      "locale": "ru",
+      "op": "insertChapterParagraph",
+      "reason": "The description omitted the chapter list. It is rebuilt from the already translated chapter titles with the source timecodes."
+    },
+    {
+      "youtubeId": "pIcMA6EWf-g",
+      "locale": "es",
+      "op": "insertParagraph",
+      "reason": "Reuses the existing translation of the identical English paragraph (used in 4 other drafts)."
+    },
+    {
+      "youtubeId": "pIcMA6EWf-g",
+      "locale": "ru",
+      "op": "insertParagraph",
+      "reason": "Reuses the existing translation of the identical English paragraph (used in 4 other drafts)."
+    }
+  ],
+  "emojiAlignments": {
+    "2ELxn7bXOi4": 4,
+    "5xIKY24qVI4": 2,
+    "FpPpDE_OLfc": 2,
+    "YL7rgs-kBak": 4
+  },
+  "encodingRepairs": {
+    "drafts": 112,
+    "sequences": 1875,
+    "byId": {
+      "0NoKhw_YVzg": 7,
+      "1COeRB1U15M": 5,
+      "1rJcXOYSk4M": 24,
+      "28d36tjToNc": 7,
+      "2ELxn7bXOi4": 10,
+      "2MpDOeP4F6E": 24,
+      "2p-tyNBeEcs": 27,
+      "5JUW62FxSNQ": 7,
+      "5U5E6LYbrZE": 26,
+      "5exUxx7Xp3g": 24,
+      "5heHJ4AGo98": 26,
+      "5luLhxY5FqQ": 7,
+      "5r3La2gg8rs": 7,
+      "5xIKY24qVI4": 7,
+      "62EuMV888Fg": 6,
+      "65VVgLSHHHU": 7,
+      "77krGOiSXXY": 27,
+      "7GsgOvO7-mw": 45,
+      "7tfZOi9QWfw": 24,
+      "8jlC1UMW9ho": 26,
+      "9E192qNbbek": 7,
+      "9HF9u7eSdXM": 7,
+      "9K4DfSB4XMw": 24,
+      "9UIoK8xFe6A": 7,
+      "CJ-tc164aCU": 27,
+      "DQcKIvwfqCI": 7,
+      "DoCttNCDclE": 24,
+      "ERWjnIdpqIg": 7,
+      "El2gl3AnX3g": 8,
+      "F-xFSDWwxnU": 5,
+      "FEjEK84NAwA": 7,
+      "FGfhlFOA7ss": 7,
+      "FGvkHojw9ME": 7,
+      "FcQrTGWq_cI": 24,
+      "FpPpDE_OLfc": 7,
+      "Hsi4vTH7kMU": 7,
+      "IqRmPiaRsNg": 24,
+      "JaMu3FTontY": 24,
+      "JjnN86_D3bA": 7,
+      "JqSXlforqgY": 9,
+      "Lv75nBpzGd8": 8,
+      "MaOLGia1rug": 7,
+      "N2JgISNbUaU": 24,
+      "NMB5iuDpelM": 7,
+      "O2Mti9adHPM": 24,
+      "P5uZaek0KLo": 27,
+      "PRZMVk8PHMg": 7,
+      "Qh5ijP8UGl4": 7,
+      "RhugwZ7P0rY": 24,
+      "S22aybhj4Ho": 7,
+      "UKZLvibdx1E": 7,
+      "Uh_N2pzRgmA": 7,
+      "UlIFqGYjsMc": 7,
+      "UzTplxp29m0": 7,
+      "Vb8Hw1k9FCM": 7,
+      "Vu9J09Q-tT0": 24,
+      "Vy0Fd2YYwE4": 24,
+      "XO30fK1bjNY": 7,
+      "Y6qRs2Yv5pc": 7,
+      "YB4KlgZryQc": 7,
+      "YL7rgs-kBak": 17,
+      "YMf0mq0f3iA": 54,
+      "Yh4LUlsvNL8": 24,
+      "YthTWhvRA8Q": 7,
+      "Z-npm1piDlg": 7,
+      "_13fAcMfwXc": 24,
+      "_OSLijEtHso": 7,
+      "_tjoP5H0jo4": 7,
+      "a3j0qDVVlTA": 30,
+      "amryakh92ls": 28,
+      "apvqlv2-J80": 31,
+      "azHSQDbMPM0": 24,
+      "b_uhuHVPZgc": 7,
+      "beIJZcPoVb4": 36,
+      "cFIpXZTGwQw": 7,
+      "cSrrbyMhpeo": 24,
+      "caO_6GBiWp0": 7,
+      "d6lLbpDVt10": 25,
+      "dM7PXyIpBT4": 24,
+      "ePT7wv5o6Js": 7,
+      "edQEszE8aKU": 24,
+      "fuXpbKDWSnc": 27,
+      "hcT5fPL2QWA": 26,
+      "jGDdq-qOc0g": 24,
+      "jJXSnzMp7QQ": 24,
+      "kvmf1C5UNXg": 10,
+      "lEOvgcHgnNc": 24,
+      "lJS0u9r3dDM": 45,
+      "lRAl-ESyYQA": 7,
+      "mX07GM_mMGg": 24,
+      "mjoj4ewrP88": 27,
+      "n9aJgV6UgkY": 7,
+      "nZxok7Pg6Mk": 24,
+      "ng8fGXP9fbI": 7,
+      "ntqzCPjJ-eg": 7,
+      "nzD4GKPMePY": 24,
+      "orcNy78TMMU": 7,
+      "pIcMA6EWf-g": 21,
+      "prJnuaeHpeE": 24,
+      "rBUBgy4jJmA": 7,
+      "rzW_6mrKgIs": 24,
+      "sLgmxs5C8mw": 7,
+      "sfchYbhiIKY": 7,
+      "v-bkVGrqppk": 25,
+      "vH_W_BV1wTs": 7,
+      "x9rUpL7eBdQ": 24,
+      "y6RDxgNyakU": 66,
+      "yBDkiCZWdc0": 7,
+      "yaJGJEPoE7I": 24,
+      "yjKvwnf-POE": 7,
+      "yrKMq4ht_9w": 25,
+      "zrWxCXsS86E": 30
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "0NoKhw_YVzg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "1COeRB1U15M: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "28d36tjToNc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "2ELxn7bXOi4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "5JUW62FxSNQ: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "5U5E6LYbrZE: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "5luLhxY5FqQ: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "5r3La2gg8rs: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "5xIKY24qVI4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "65VVgLSHHHU: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "77krGOiSXXY es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "77krGOiSXXY ru: category \"Market Insights\" translated as \"Аналитика рынка\" (elsewhere \"Обзор рынка\")",
+    "7GsgOvO7-mw: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "7tfZOi9QWfw: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "7tfZOi9QWfw: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "9E192qNbbek: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "9HF9u7eSdXM: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "9UIoK8xFe6A: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "DQcKIvwfqCI: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "ERWjnIdpqIg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "El2gl3AnX3g: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "F-xFSDWwxnU: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "F-xFSDWwxnU es: category \"Property Tours\" translated as \"Recorridos de propiedades\" (elsewhere \"Recorridos por propiedades\")",
+    "FEjEK84NAwA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "FGfhlFOA7ss: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "FGvkHojw9ME: source.description wording differs (acknowledged: The draft's copy of the English source adds the article 'a' ('I am a Real Estate Advisor'). The translation is unaffected.)",
+    "FcQrTGWq_cI: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "FcQrTGWq_cI: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "FpPpDE_OLfc: source.description wording differs (acknowledged: The source label is set in Unicode mathematical bold ('Call me for more Information'), which was lost in the draft's copy and translated as 'WhatsApp'.)",
+    "Hsi4vTH7kMU: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "IqRmPiaRsNg: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "IqRmPiaRsNg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "JjnN86_D3bA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "JqSXlforqgY: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "JqSXlforqgY es: title identical to English source (proper name)",
+    "JqSXlforqgY ru: title identical to English source (proper name)",
+    "Lv75nBpzGd8: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "MaOLGia1rug: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "NMB5iuDpelM: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "PRZMVk8PHMg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "Qh5ijP8UGl4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "S22aybhj4Ho: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "S22aybhj4Ho es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "TWlKgB7xRjA es: description timecode format normalized (same time values)",
+    "TWlKgB7xRjA ru: description timecode format normalized (same time values)",
+    "UKZLvibdx1E: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "UKZLvibdx1E ru: numbers not found verbatim: 24",
+    "Uh_N2pzRgmA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "UhdVEEGdTtc es: description timecode format normalized (same time values)",
+    "UhdVEEGdTtc es: category \"Property Tours\" translated as \"Recorridos de propiedades\" (elsewhere \"Recorridos por propiedades\")",
+    "UhdVEEGdTtc ru: description timecode format normalized (same time values)",
+    "UlIFqGYjsMc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "UzTplxp29m0: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "UzTplxp29m0 es: category \"Property Tours\" translated as \"Recorridos de propiedades\" (elsewhere \"Recorridos por propiedades\")",
+    "Vb8Hw1k9FCM: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "Vb8Hw1k9FCM: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "Vy0Fd2YYwE4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "Vy0Fd2YYwE4 es: numbers not found verbatim: 1950",
+    "Vy0Fd2YYwE4 ru: category \"Miami Lifestyle\" translated as \"Образ жизни в Майами\" (elsewhere \"Стиль жизни в Майами\")",
+    "XO30fK1bjNY: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "XO30fK1bjNY es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "Y6qRs2Yv5pc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "YB4KlgZryQc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "YMf0mq0f3iA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "YthTWhvRA8Q: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "YthTWhvRA8Q es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "Z-npm1piDlg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "Z3OZ2jdgcEM: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "_OSLijEtHso: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "_tjoP5H0jo4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "amryakh92ls es: numbers not found verbatim: 100",
+    "amryakh92ls es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "amryakh92ls ru: numbers not found verbatim: 100",
+    "amryakh92ls ru: category \"Market Insights\" translated as \"Аналитика рынка\" (elsewhere \"Обзор рынка\")",
+    "apvqlv2-J80: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "azHSQDbMPM0: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "b_uhuHVPZgc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "beIJZcPoVb4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "cFIpXZTGwQw: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "cSrrbyMhpeo: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "caO_6GBiWp0: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "d6lLbpDVt10: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "d6lLbpDVt10: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "dM7PXyIpBT4: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "ePT7wv5o6Js: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "edQEszE8aKU: source.title differs from videos-data.json only in case/punctuation/whitespace",
+    "edQEszE8aKU: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "gM4rEiAAGUY es: category \"Property Tours\" translated as \"Recorridos de propiedades\" (elsewhere \"Recorridos por propiedades\")",
+    "hcT5fPL2QWA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "hcT5fPL2QWA es: emoji in title differ from source",
+    "hcT5fPL2QWA ru: emoji in title differ from source",
+    "jGDdq-qOc0g: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "jJXSnzMp7QQ: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "jJXSnzMp7QQ es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "jJXSnzMp7QQ ru: category \"Market Insights\" translated as \"Аналитика рынка\" (elsewhere \"Обзор рынка\")",
+    "kvmf1C5UNXg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "kvmf1C5UNXg es: description timecode format normalized (same time values)",
+    "kvmf1C5UNXg ru: description timecode format normalized (same time values)",
+    "lEOvgcHgnNc: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "lRAl-ESyYQA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "mjoj4ewrP88: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "n9aJgV6UgkY: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "nJtpdqnFLGg es: description timecode format normalized (same time values)",
+    "nJtpdqnFLGg ru: description timecode format normalized (same time values)",
+    "ng8fGXP9fbI: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "ntqzCPjJ-eg: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "ntqzCPjJ-eg es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "orcNy78TMMU: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "orcNy78TMMU es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "pIcMA6EWf-g: source.description wording differs (acknowledged: The draft's copy of the English source omits the standard introduction paragraph that the current description contains.)",
+    "prJnuaeHpeE: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "rBUBgy4jJmA: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "rzW_6mrKgIs: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "sLgmxs5C8mw: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "sfchYbhiIKY: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "vH_W_BV1wTs: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "wf_wu5oP1g8 es: description timecode format normalized (same time values)",
+    "wf_wu5oP1g8 es: category \"Property Tours\" translated as \"Recorridos de propiedades\" (elsewhere \"Recorridos por propiedades\")",
+    "wf_wu5oP1g8 ru: description timecode format normalized (same time values)",
+    "x9rUpL7eBdQ: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "x9rUpL7eBdQ es: category \"Market Insights\" translated as \"Análisis del mercado\" (elsewhere \"Perspectivas del mercado\")",
+    "x9rUpL7eBdQ ru: category \"Market Insights\" translated as \"Аналитика рынка\" (elsewhere \"Обзор рынка\")",
+    "y3I8lIzSBqU: source.chapters count 6 differs from videos-data.json (4); chapters are matched by time",
+    "y3I8lIzSBqU es: 2 extra chapter(s) beyond assets/videos-data.json; the page shows 4",
+    "y3I8lIzSBqU ru: 2 extra chapter(s) beyond assets/videos-data.json; the page shows 4",
+    "y3I8lIzSBqU ru: numbers not found verbatim: 24",
+    "yBDkiCZWdc0: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "yaJGJEPoE7I: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "yjKvwnf-POE: source.description differs from videos-data.json only in case/punctuation/whitespace",
+    "yrKMq4ht_9w: source.description differs from videos-data.json only in case/punctuation/whitespace"
+  ],
+  "categoryTranslations": {
+    "es": {
+      "New Developments": "Nuevos desarrollos",
+      "Property Tours": "Recorridos por propiedades",
+      "Market Insights": "Perspectivas del mercado",
+      "Miami Lifestyle": "Estilo de vida en Miami",
+      "Investments": "Inversiones",
+      "Real Estate": "Bienes raíces"
+    },
+    "ru": {
+      "New Developments": "Новые проекты",
+      "Property Tours": "Обзоры недвижимости",
+      "Market Insights": "Обзор рынка",
+      "Miami Lifestyle": "Стиль жизни в Майами",
+      "Investments": "Инвестиции",
+      "Real Estate": "Недвижимость"
+    }
+  },
+  "result": "PASS",
+  "routes": [
+    {
+      "route": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+      "youtubeId": "-B_Zqm5Leys",
+      "sourceHash": "bcacab2ba77c5deb6472947ebea46f94279dbc9fce4fcbd1d7da40dbfaf7a4dd",
+      "draftSha256": "7e404690c48b891072aa593ea3a830d8226bf4313230ddf2375187b0fa0f931f"
+    },
+    {
+      "route": "video-icon-beach-ultra-luxury-development-in-hollywood-miami.html",
+      "youtubeId": "0NoKhw_YVzg",
+      "sourceHash": "d6b0cb5de0840b9de8da8073dd8083f8b653d02c54b260546490c10b8c615986",
+      "draftSha256": "87fcd12dea0a034b973309f438450d36bc497f9fc856d79c40bafc017a4294c3"
+    },
+    {
+      "route": "video-best-new-construction-condo-the-perigon-miami-beach.html",
+      "youtubeId": "1COeRB1U15M",
+      "sourceHash": "48066394b765a2f4fcd6bb106db30368eb688db4de5192cb33f7dfc8197d761c",
+      "draftSha256": "dfc2b7bca3fb41ea1070eea5429c2b4301b5b5caaddf951f2c730f65e629e59b"
+    },
+    {
+      "route": "video-the-billionaires-floating-city-ulysia-superyacht-residences.html",
+      "youtubeId": "1rJcXOYSk4M",
+      "sourceHash": "547767ac564e15c480247616dd38c8cd452eec5fd0cf9779205f32262b2c020b",
+      "draftSha256": "1c6d8dde284dfe860727dfe23d106e02760244711c45b15f0448c1ace11c150b"
+    },
+    {
+      "route": "video-the-first-airbnb-approved-luxury-condo-in-miami-72-park-residences.html",
+      "youtubeId": "28d36tjToNc",
+      "sourceHash": "75522a7ce0a87d6b7d89ccfbdf119b0c7400ef2afe586b2c8da46acd8d6b05d6",
+      "draftSha256": "18851947c1781e04154883d292ae9e01bc0ff35bb0c52cd64dc367535fd5eb7e"
+    },
+    {
+      "route": "video-top-5-luxury-condos-in-sunny-isles-miami-real-estate-tips.html",
+      "youtubeId": "2ELxn7bXOi4",
+      "sourceHash": "03809f9dfe710dc852369b54d737d07789f595a29b99fefc37ffd49ea29b6c44",
+      "draftSha256": "69cada0f062023fe2c9745179e42b83c7216261bae769c71fadd4db9ab996994"
+    },
+    {
+      "route": "video-exclusive-house-for-20-million-in-miami-291-costanera-rd-1.html",
+      "youtubeId": "2MpDOeP4F6E",
+      "sourceHash": "085cafc7712c1df07963227a3ed0ce4a7ea57f6fa3e152799e35256bda2dc829",
+      "draftSha256": "5dedf9eecabb02dfe663e1fa7577e8a005f87a7a71ab9a5980c8f18650cb89cd"
+    },
+    {
+      "route": "video-inside-an-exclusive-sky-duplex-tour-porsche-design.html",
+      "youtubeId": "2p-tyNBeEcs",
+      "sourceHash": "c38e11d6145fcbc63a0b2bb00b0822c4f7eb3eadf4291f479e810b653766cd1b",
+      "draftSha256": "46df7ccb11c0394ce634da678a5d92095485da917aaefa88a4330e58a74f37a9"
+    },
+    {
+      "route": "video-why-buying-in-miami-design-district-could-be-a-3-7m-mistake.html",
+      "youtubeId": "3a7KZawTHwE",
+      "sourceHash": "7f0e32a293eb62341836897a5273741a0ef9fc1e3fdaac6b16261122a23f8de6",
+      "draftSha256": "29de8627748bdd387a6c116483e1d0667d790524d38d078fa9e9fc73292686be"
+    },
+    {
+      "route": "video-four-car-elevator-bentley-residences-miami.html",
+      "youtubeId": "5JUW62FxSNQ",
+      "sourceHash": "54e823bce9d35d18a548c43187d258eb6bb7c8d3c47d35b4b94b84ff9c725c98",
+      "draftSha256": "aa9d647e34ad429522ba5afccdb911ee110f5ebfe5db0da6a3101eb470665e72"
+    },
+    {
+      "route": "video-is-ella-miami-beach-the-best-oceanfront-investment-pros-cons-numbers.html",
+      "youtubeId": "5U5E6LYbrZE",
+      "sourceHash": "0a2036da381bc0b936756b2411eb41416f8d10f8e429a255a3d9f44eacba65f1",
+      "draftSha256": "430d30022512c2d253d9932dc70579984bcefcb8b9522fb9406e7011a4ee3db6"
+    },
+    {
+      "route": "video-the-most-talked-about-miami-development-right-now-frida-kahlo-wynwood.html",
+      "youtubeId": "5exUxx7Xp3g",
+      "sourceHash": "698890fd0e3338430db36cd7e8e9e0d9cd21e4fe079edd0ebce43dbd8abe2a84",
+      "draftSha256": "dc7c0addd039643ad30ce0be78abbcadf1a70f731b579c9704d815f6ea62ca85"
+    },
+    {
+      "route": "video-is-this-the-most-stylish-condo-in-miami-what-luxury-homes-will-look-like-in-2025-with-armani-casa.html",
+      "youtubeId": "5heHJ4AGo98",
+      "sourceHash": "328c45be07de07d95059175f0d3b028eefb580fa9d282a7232194f1fc19b6930",
+      "draftSha256": "66c440a2db9c1f0c9363d71619e4bea9ab37ced11d882c0b1e5899dfbed4d72c"
+    },
+    {
+      "route": "video-luxury-living-on-a-private-island-miami-vita-at-grove-isle-in-coconut-grove-new-development.html",
+      "youtubeId": "5luLhxY5FqQ",
+      "sourceHash": "b5391478f4e314557170bb56422b80ecc37fef2551bdf1d8e11f02c7f4ec0c11",
+      "draftSha256": "26101b4eb90cde4b7aaa0326d39ca12e2b2bceec30845d61028e05c0f18e136c"
+    },
+    {
+      "route": "video-where-is-the-best-place-for-students-to-live-in-miami.html",
+      "youtubeId": "5r3La2gg8rs",
+      "sourceHash": "466bb8d2962c73643aaefa9f64e338a86644e4922c2aa18c47a6522ff2c359a0",
+      "draftSha256": "a3fde607a11950de83a1791e454d41ed41019febd0a2cdbd0c33fb84517bbd61"
+    },
+    {
+      "route": "video-ultimate-luxury-at-lofty-brickell-new-development-in-miami.html",
+      "youtubeId": "5xIKY24qVI4",
+      "sourceHash": "9a4b132673df632fb72930f616ecec7b99b739360f4b3ebcd7f9f5919c5a6007",
+      "draftSha256": "bb821520f802d4456c5cbd03f21d5b5a4eab9b7dd45d58f3218e70fa1f684dc1"
+    },
+    {
+      "route": "video-the-top-5-metrics-you-need-to-know-for-real-estate-investing.html",
+      "youtubeId": "62EuMV888Fg",
+      "sourceHash": "bc35093133bf10efc4c810b87204306cc97bf91d0d724d548fc92a3c92a35e3a",
+      "draftSha256": "cec8d008b0dc34f99822ebb2b445424de1b988e1171f245dbe1c44f87657364e"
+    },
+    {
+      "route": "video-how-to-find-an-apartment-in-miami-step-by-step-guide.html",
+      "youtubeId": "65VVgLSHHHU",
+      "sourceHash": "28d4dfe3da2ad3f6f34b4faa4cb0a34595bc3518dacc74643ac3d5a81f83acb0",
+      "draftSha256": "af075227050150a0e8ca097725e0f0574e5f78dce8b101e1654cec296d165b19"
+    },
+    {
+      "route": "video-south-flagler-house-luxury-gold-coast-living.html",
+      "youtubeId": "6Vl3TMmgnso",
+      "sourceHash": "26ad90f3510ae41320ebed8303d0a2e18374309925db92cc0a9c581db72a36eb",
+      "draftSha256": "37984722a50d155b9cc7e3891e2bcacd3d7c3f30d9f2cc5bc92215d116eebcf5"
+    },
+    {
+      "route": "video-los-angeles-wildfires-threaten-miamis-real-estate-boom.html",
+      "youtubeId": "77krGOiSXXY",
+      "sourceHash": "404f9db2be4bffbc30b03b983316f9c1a4d3d1c9b7f2fba41107fc63a528b978",
+      "draftSha256": "d0acb76fa71b430dd4dce586b06cdeb1f2ff7d9f0fdebf114fd3422c1c6e4e0c"
+    },
+    {
+      "route": "video-i-found-a-new-coral-gables-condo-from-634k-worth-it.html",
+      "youtubeId": "7E3SPd0AmwE",
+      "sourceHash": "fd956c2cda8b51dbf82f0fed1f7ed3e22759fec69326f1c3892c635a9ee0b96d",
+      "draftSha256": "73a12d02e3edca0ad55bb0369627a5fcbec23db440b7b2f3261645359cf2981f"
+    },
+    {
+      "route": "video-inside-miamis-most-exciting-new-tower-14-roc-miami-luxury-residences-in-downtown-info-pricing.html",
+      "youtubeId": "7GsgOvO7-mw",
+      "sourceHash": "42980b78255b1fdd3e6a21706faf1c56a2766e83b12f5c20d3cfd3dbe90d498b",
+      "draftSha256": "883cc8c4f2a6bff544589eb8e54f345f78f7888586346b35c74cebb7c48380da"
+    },
+    {
+      "route": "video-miamis-top-5-new-luxury-condos-ultimate-guide-to-premier-living.html",
+      "youtubeId": "7tfZOi9QWfw",
+      "sourceHash": "b6774fa368ffc17e6d4028669c83ab93d700805ea32b88d55f88a079594843f6",
+      "draftSha256": "c04e7b2029cea185f91aea65b147babaac10a47a282d6cabaea1e649eaf57a60"
+    },
+    {
+      "route": "video-stop-dont-buy-in-miami-until-you-see-this-building-cove.html",
+      "youtubeId": "8jlC1UMW9ho",
+      "sourceHash": "a2561e3845a644fc14cc178496e53635a784be83fb3f68656afd055c3c1063f2",
+      "draftSha256": "230d77aa5dcca3ffc227e63cb3e8a8512ea42c79cc3ed04fffe677e4065c1a18"
+    },
+    {
+      "route": "video-why-miamis-newest-luxury-tower-is-not-for-everyone-anantara-residences.html",
+      "youtubeId": "8mqsQ0QeN0o",
+      "sourceHash": "b57184644da80a8472269e8f38290f42f15572c36050f8822f549536de641e78",
+      "draftSha256": "27d41531f97b1b86750032eb78160d3791da8c868efb9e7dab8b6a77a5912d21"
+    },
+    {
+      "route": "video-shoma-bay-north-bay-village-miami-luxury-condos-review-pricing.html",
+      "youtubeId": "8vAHR4CS7YQ",
+      "sourceHash": "523a835d7d1f7e44f19f8d710c1949eacf4b35603e301e1309d17ffa813202b5",
+      "draftSha256": "be8006180a81f280ec62f1036410ec1ab470c49969432ff47af0a13203497d04"
+    },
+    {
+      "route": "video-the-most-exclusive-development-in-the-world-the-raleigh-miami.html",
+      "youtubeId": "9E192qNbbek",
+      "sourceHash": "9daf6d37d33c42aaec8bf82116f4f07c40a58b0c4582ab073a9093314ac1f9df",
+      "draftSha256": "ef772df21fbbf638e018d215b263211663e8d93d4b42862a8df60863bf0d1808"
+    },
+    {
+      "route": "video-st-regis-miami-top-new-development.html",
+      "youtubeId": "9HF9u7eSdXM",
+      "sourceHash": "1290ba1f28a3ab9ba6eb337e91cf9c1ab15814d6bb463d9cf586017a7072b5d7",
+      "draftSha256": "a1009a13753a8ddc7137f7cc7e96a6d3a61beb36bc05e2112c0639e18b985ccf"
+    },
+    {
+      "route": "video-discover-the-ultimate-luxury-living-in-north-bay-village-miami-hottest-new-developments.html",
+      "youtubeId": "9K4DfSB4XMw",
+      "sourceHash": "9a57c67547615cfc5babe91150056b204dc5e831aa859a0731ca8518882d61de",
+      "draftSha256": "333e134971c3823396a4114e90bd1167616e59cce65c7c981f85b735427b7198"
+    },
+    {
+      "route": "video-st-regis-residences-sunny-isles-beach-miami-penthouse-oceanfront-new-development.html",
+      "youtubeId": "9UIoK8xFe6A",
+      "sourceHash": "a44cb180b54c9abb7a1de629646ca2cf3a4d17404c92622b06e274f4f753abb9",
+      "draftSha256": "35bc77b469307810569333688b7c62f3d866f035c5b5f82aeaf9b7e839f6a1fa"
+    },
+    {
+      "route": "video-why-billionaires-are-secretly-fleeing-miami-for-this-florida-coast-ritz-carlton-residences.html",
+      "youtubeId": "BlTnYKGI7rQ",
+      "sourceHash": "e1d50a82882f38fba8aec51b2e05cd6e1401a402a94a30e1332d6cd5f03431f7",
+      "draftSha256": "78aeb52a06e0b9ad5a978b900dba1b12c3745608607b690c089b946de79e4bf8"
+    },
+    {
+      "route": "video-ponce-park-residences-the-new-standard-of-luxury-living-in-coral-gables.html",
+      "youtubeId": "CJ-tc164aCU",
+      "sourceHash": "e656d80e1455ec8f89ce4c64d089f333161b8cf0b91a43a1794035ce612079f8",
+      "draftSha256": "871a2b02c9a09c1fdea00b5b38a09037b97006631e3cd5726cd33eacc5957a7a"
+    },
+    {
+      "route": "video-cipriani-residences-brickell-brickell-miami-living-in-miami-new-development.html",
+      "youtubeId": "DQcKIvwfqCI",
+      "sourceHash": "a9eec9bbc912577e3ffadb6035a1a850037814163619dcefd39349e36c351e2a",
+      "draftSha256": "9dc64f8141989a875c7a993f0622f8c2e08afd19d7dc24d4cce2f6b396fb7e86"
+    },
+    {
+      "route": "video-inside-miamis-hottest-waterfront-luxury-project-st-regis-residences.html",
+      "youtubeId": "DoCttNCDclE",
+      "sourceHash": "0ee3b3aa13b7372ea3e88f62e4fbecec4846e7a84fd4d6526205d34102dfaa90",
+      "draftSha256": "16561382e459b9f0f7b665debd7364ae92daf70d899289b9e39972d96674f3c8"
+    },
+    {
+      "route": "video-top-10-best-restaurants-in-miami-2023-florida-living-in-miami.html",
+      "youtubeId": "ERWjnIdpqIg",
+      "sourceHash": "37d8fa132e3f1412f8c6943fe4b3fe4be4a7f9e0a64569e9629a92ea3b8ad4cd",
+      "draftSha256": "a623409b3e5aa488bfc3434a2b34f69134e613f1ff8da71d441908c2023706cf"
+    },
+    {
+      "route": "video-edition-residences-miami-edgewater-full-tour-pricing-floor-plans-2026.html",
+      "youtubeId": "EibnlMsf2XA",
+      "sourceHash": "9f30691f3303bde5b7982906e606e9bc2a340e44159d7419c996495d770ddfa3",
+      "draftSha256": "3dc67850cbfdf2e6b2223ed47fcaf6a8b9c5f748de992879be368f6e3c9ed11d"
+    },
+    {
+      "route": "video-nexo-residence-miami-new-development-in-miami.html",
+      "youtubeId": "El2gl3AnX3g",
+      "sourceHash": "720e47f996c414a221edc314b9f00b30a69985fa6e63ffa41d5a5318f2f72bd1",
+      "draftSha256": "23cb56b69bd257476864a45e1618b6b7e1a3a34b9a96e09bc4dd02f0fb76ecbd"
+    },
+    {
+      "route": "video-whats-inside-the-house-for-15-900-000-in-miami.html",
+      "youtubeId": "F-xFSDWwxnU",
+      "sourceHash": "05ebbc3436a08e53625a45b20cb53ee5429a35611e6b1f9644869b36f7f3b0fd",
+      "draftSha256": "f42adebda74eeaa94b60cde6e90e723d96f3c1b657d27f216090678bfdcff615"
+    },
+    {
+      "route": "video-miami-downtowns-newest-gem-elser-hotel-residences.html",
+      "youtubeId": "FEjEK84NAwA",
+      "sourceHash": "99aa02f69b4f7338d7e6470a553a779df955834fc29efe123dc9f55b9f2c4f69",
+      "draftSha256": "0c2ce6f17a4d1e24eecd0818500522f4a73a6d8424bfda1678c91a92cdb91156"
+    },
+    {
+      "route": "video-should-you-invest-in-vacation-rental-properties.html",
+      "youtubeId": "FGfhlFOA7ss",
+      "sourceHash": "ef4f933ef86a115cf5fcdb4313f615bcb462fda4bd1a9729312087b233c82f63",
+      "draftSha256": "1cbd4deb87e0d5999195a482a6333272fcb9cc84f86e1e3610cea71c19b25380"
+    },
+    {
+      "route": "video-discover-alba-palm-beach-luxurious-waterfront-living-experience.html",
+      "youtubeId": "FGvkHojw9ME",
+      "sourceHash": "0a779e73896a2118a61ce9a06a6267712c05c0b1edff8952eca6f2c09b521d96",
+      "draftSha256": "e456a817f8e239f09669a2dcfd60a2170fcbda97a1df34208e0d0c874e3e6b0c"
+    },
+    {
+      "route": "video-is-this-miamis-coolest-new-building-ora-by-casa-tua-brickell-miami.html",
+      "youtubeId": "FcQrTGWq_cI",
+      "sourceHash": "6277cbf76e7cbd78c59391b12b60f7de91c6a4c2f131c0f881c865ac6146c18c",
+      "draftSha256": "b7047a1b3cf155b9772693b4b065e30dc51444c226c1cf47c5a8de690b1c2129"
+    },
+    {
+      "route": "video-top-new-developments-in-tulum-real-estate-mexico.html",
+      "youtubeId": "FpPpDE_OLfc",
+      "sourceHash": "d24f8572f7f550537fb003ca1bfb608cb4ca59bdaa252a4d97aaa5746ee23598",
+      "draftSha256": "6354699713b2778df596b4b8c44c309c9d7edb3520e1c6aeb5b058ed0224e991"
+    },
+    {
+      "route": "video-inside-smart-brickell-the-future-of-luxury-living-in-miami.html",
+      "youtubeId": "Hsi4vTH7kMU",
+      "sourceHash": "9092bdacdb2eaaf4cc14cec20df765ff4a747f1f13627408cb6c213ba9b3452d",
+      "draftSha256": "0210412423f629db6742b4f4f3616526c5679ac674aec7db1ab88966c641f021"
+    },
+    {
+      "route": "video-viceroy-fort-lauderdale-is-this-the-best-view-in-the-city.html",
+      "youtubeId": "Ie8IyViLDEU",
+      "sourceHash": "72bc9b74f82737631cf27b0e1a3d45c7c5bb80a3c70fe285f50d1bfff1557aeb",
+      "draftSha256": "f52e1a5e4a08aec91cca36f5c66cc17d7e6995e10cb9c4b2fe1878600029fcb1"
+    },
+    {
+      "route": "video-miamis-ultimate-luxury-experience-pagani-residences.html",
+      "youtubeId": "IqRmPiaRsNg",
+      "sourceHash": "ee961e884803c9103ace3ed77da43aa0d5269e424688c563631e12f7de5fab5c",
+      "draftSha256": "859d7d6aacb86983139c671e19fc6264ae3c9fdb7ef24de9b68ce5cb3bdf2295"
+    },
+    {
+      "route": "video-airbnb-approved-in-miami-these-new-developments-have-flexible-rental-rules.html",
+      "youtubeId": "JaMu3FTontY",
+      "sourceHash": "36d56528dbf20fbae0c82268afb7339e007518412934dc569d2ce37c0e185478",
+      "draftSha256": "84b77b193b22f2337b6bc8a632310087b6b03767b136b0fbc39544e8685e4181"
+    },
+    {
+      "route": "video-why-miami-is-perfect-for-business-owners.html",
+      "youtubeId": "JjnN86_D3bA",
+      "sourceHash": "6ae31c638007549d89d5e9881f9a5c4cca21afb7759f8209b1dcc6f21c895e48",
+      "draftSha256": "870f8428354745760a39ce16b1b03ce80da4b003448d3b5496678e53abd38ca2"
+    },
+    {
+      "route": "video-bentley-tower-residences-miami.html",
+      "youtubeId": "JqSXlforqgY",
+      "sourceHash": "0806203e3cfbd6e01163b5851feb0cac90c87667cf29f53e8161fb51cbe7ce6a",
+      "draftSha256": "8e51feff75b6326298f19edeabeba231d2f5acfa1ce226f2b8b13910c516fcc1"
+    },
+    {
+      "route": "video-exclusive-peek-inside-miamis-1428-brickell-residences.html",
+      "youtubeId": "Lv75nBpzGd8",
+      "sourceHash": "247b0aa0b524ea18d35326d72379e830567f05c4c363220dce655bfb203d6766",
+      "draftSha256": "b6bc7c8278e1611faf29227271dc7abf481ae980cb5b771383a8c265c2abb44d"
+    },
+    {
+      "route": "video-new-york-vs-miami-which-place-is-better-to-live-pros-cons-of-each.html",
+      "youtubeId": "MaOLGia1rug",
+      "sourceHash": "136b7ef0a016b445efeebe1d7c22ded029b9727ad579d033c2d5b3d2f3259e0d",
+      "draftSha256": "e6c66713e6dca5aa81bbd3cb7cbb16f74ddd0ea0f5eb83f10c6d527265428a4b"
+    },
+    {
+      "route": "video-would-you-pay-5-million-for-this-beach-condo-armani-casa-residences-in-pompano-beach.html",
+      "youtubeId": "N2JgISNbUaU",
+      "sourceHash": "1f5b3bec764ad1ac93e21d285e9e0bd8a8acb92dcae9ab2736a53c1c58fbfc17",
+      "draftSha256": "3b437f8bf6fbc1427ff3a7f584c6b791b1ff88f92bcd18c10fd9add6c9dae461"
+    },
+    {
+      "route": "video-what-is-a-1031-exchange-the-basics-for-real-estate-investors-rules-and-strategies.html",
+      "youtubeId": "NMB5iuDpelM",
+      "sourceHash": "023f9e19a50ef3004cde440c8377660b70261bea0aaaaa54203e6cdf44dd31d2",
+      "draftSha256": "e3a1eb79231bd354e2f2825a5bd19eead49eea5fe8e3cc9a19bd984317c5bcdd"
+    },
+    {
+      "route": "video-would-you-live-in-this-24-million-mansion.html",
+      "youtubeId": "O2Mti9adHPM",
+      "sourceHash": "d95ea91a96d209f669758a48b1aee63f823d9e33d204afcb045e9cb8cb3d382e",
+      "draftSha256": "07ba2fb060e007be5f8daf1fcf41b03d6de1221ca6e95b81306bc8a5d3da7b59"
+    },
+    {
+      "route": "video-this-300k-miami-investment-has-zero-rental-restrictions-heres-why.html",
+      "youtubeId": "OeRpEguH5aQ",
+      "sourceHash": "95358b14bc12e7f91a149519b5e84609db16482194d90ce28ccf59f6b89b0aaa",
+      "draftSha256": "d208dd4d962c7956dc034d1ad64646da4c8ba4ea6030eeecf40e32e27b791afb"
+    },
+    {
+      "route": "video-forget-south-beach-this-is-miamis-new-luxury-secret-72-carlyle.html",
+      "youtubeId": "P5uZaek0KLo",
+      "sourceHash": "110b6f65c9510bff892977c829adc882b08d6b5f6cccbc3902c65f309e62883c",
+      "draftSha256": "1b1a671c2a5d03f8dfc9f9fd245ce3655f9287d542975673f0f4c05f8880c042"
+    },
+    {
+      "route": "video-how-to-buy-an-airbnb-property-in-miami.html",
+      "youtubeId": "PRZMVk8PHMg",
+      "sourceHash": "b7b27a4f31882e3794069d4e6ce0a29c00044afdef3413827a4ef5de1d2248ea",
+      "draftSha256": "c9cae6ebcaff94076e4558ef0efbe8104f96efec6dd21e35b59cc1731592f3ff"
+    },
+    {
+      "route": "video-aman-miami-beach-residences-most-exclusive-address.html",
+      "youtubeId": "QVFOuSXDaCQ",
+      "sourceHash": "b81b7c4396e3720dbf6a239de2c4f3b64b74f7f3f384019b5a3c34d5a063db1a",
+      "draftSha256": "be2bb94f0274d3482549054828dc751170c7e1a50732f3224e7f89c823709739"
+    },
+    {
+      "route": "video-moving-to-miami-florida-how-much-real-estate-in-miami-best-place-to-live-in-miami-2023.html",
+      "youtubeId": "Qh5ijP8UGl4",
+      "sourceHash": "01c07bc1e38d5ac55f49326f90ac1a830d4e8a864dab6e823551da24f8eec6a7",
+      "draftSha256": "6b29eb23da856fc3c2af19e0aa8c2959a35adf8bc7d75feb6250307e93b2b6b3"
+    },
+    {
+      "route": "video-discover-miamis-most-exclusive-residences-jean-georges-miami-tropic-residences.html",
+      "youtubeId": "RhugwZ7P0rY",
+      "sourceHash": "520701e7158b7bce0cfe99e993f541afb3fbc605eb8bd66a21610a8afbbe6d2e",
+      "draftSha256": "083234fbfb9090a62cb5eae0700662c810db4fc725c6847fbd85c2d1719c88d9"
+    },
+    {
+      "route": "video-miami-housing-market-2024-is-market-crash-inevitable.html",
+      "youtubeId": "S22aybhj4Ho",
+      "sourceHash": "3dc690384023b9e3401cf6add6604916c695d6fcf88807cff0b47576eace64d5",
+      "draftSha256": "818a8730f87f1cfc7d20bee79de6f05474c7a5264e3fa1ca4ddb1ecb8db46717"
+    },
+    {
+      "route": "video-midtown-park-by-proper-miami-pre-construction-real-estate-tour.html",
+      "youtubeId": "TWlKgB7xRjA",
+      "sourceHash": "cad2d050419455945571a6a282b31b711ee5d2c9cf8a9c3d594a2424e5cad703",
+      "draftSha256": "5b28c7d451b08a08e196afadc9dc681f906a7541e2619aadc4792ad64870eb07"
+    },
+    {
+      "route": "video-nomad-residences-wynwood-new-development-in-miami.html",
+      "youtubeId": "UKZLvibdx1E",
+      "sourceHash": "125b8086fa4d16db735588a1ffcd6684bc8fe335e449ba003834d2b86e0236fc",
+      "draftSha256": "6290cd4003627a08b15b88fb7a64c619020a3611effb514d5efd780079d29bd2"
+    },
+    {
+      "route": "video-kempinski-residences-miami-is-this-the-best-investment-in-the-city.html",
+      "youtubeId": "UXeY8ByspAU",
+      "sourceHash": "c87c1987c91a70a430ab28678a2574ca73213c881eb93beebdb40d7c87053d45",
+      "draftSha256": "6c72b09f7f9f2d4f536b27b91a1f6d7a5b92b7b7d8d889daa5fbd715756750db"
+    },
+    {
+      "route": "video-cost-of-living-in-miami-2024-can-you-afford-living-in-miami.html",
+      "youtubeId": "Uh_N2pzRgmA",
+      "sourceHash": "ec8070c9770dc003be1dba3c01fc3e67b9fbdb88d95edf6b464f8556cef3d20e",
+      "draftSha256": "5496f636870c9fe8bb5f54040779c09d5cfd8d20e4ada00b71697214e9f3dbfd"
+    },
+    {
+      "route": "video-oceanfront-in-south-florida-for-1-6m-heres-the-catch.html",
+      "youtubeId": "UhdVEEGdTtc",
+      "sourceHash": "b3eb87bcac4dec959555c1fdc44ecd702b9866fdf9063049c0f9486199230623",
+      "draftSha256": "9701a8017feec48ca87f0ef15f9f8fd1fafa1501de6e0a3737b1c184b185b8f8"
+    },
+    {
+      "route": "video-best-places-to-retire-in-usa-2024-real-estate-in-miami-for-retirees.html",
+      "youtubeId": "UlIFqGYjsMc",
+      "sourceHash": "7c9a03b2c18a6961a936c29736ab9228a2946cacef354bfb4d73cce5fae7f4b8",
+      "draftSha256": "56c200bdad2667d89290bdc2d6f3d8f4cf2c78f3789607481e82bd8180980471"
+    },
+    {
+      "route": "video-im-a-miami-real-estate-expert-and-im-shook-by-this-21-million-listing.html",
+      "youtubeId": "UzTplxp29m0",
+      "sourceHash": "ec0dab0321d0694cabd687fba10cc746aad472d2a21503b85189076000fa4b40",
+      "draftSha256": "8841aa1702da76f81fab2efdd13d5aae68e67ada7c85c128507dd1dd3fe0dc2e"
+    },
+    {
+      "route": "video-how-does-the-mortgage-application-process-works-first-time-buyer-secrets-step-by-step.html",
+      "youtubeId": "Vb8Hw1k9FCM",
+      "sourceHash": "c2e1b46b201f7c83d69b65f683f8b60aa509852d40c995c51fe78c420f16127a",
+      "draftSha256": "6296924e324594daea199364e2924d0dff6f9d97d6a87cc3ef6164739e2695d9"
+    },
+    {
+      "route": "video-fort-lauderdale-hidden-gem-property.html",
+      "youtubeId": "Vu9J09Q-tT0",
+      "sourceHash": "a98d73e581899faa24f1187e5ba43e28c0427237e64df4c77504378f13d7d0ed",
+      "draftSha256": "201f279245902eba7e4b1e741278d061b4d9c3b713db0e83d45a98949399e87a"
+    },
+    {
+      "route": "video-discover-miami-best-kept-secret-restaurants.html",
+      "youtubeId": "Vy0Fd2YYwE4",
+      "sourceHash": "99a007295fb794821c0989179fbbbbbbf65386313ff8b95be0db106255a70ea8",
+      "draftSha256": "fb614d04c99cbca6b05e6d41e2b978c8ed409549a1cf46ea05c023777aa505af"
+    },
+    {
+      "route": "video-how-much-is-an-apartment-in-miami-in-2024-real-estate-search-platforms-tips.html",
+      "youtubeId": "XO30fK1bjNY",
+      "sourceHash": "16488eea1f13bff91df42fc7b737943a9bec34c3ec9d424b1a6cd2790304ec45",
+      "draftSha256": "630551795222197318d6d9758830455a2f4e6fd663fea84cb9d28556405f8aea"
+    },
+    {
+      "route": "video-1-apartment-3-doors-miamis-craziest-new-real-estate-secret-the-rider-wynwood-miami.html",
+      "youtubeId": "Y21_3yMtSLk",
+      "sourceHash": "da26822646dcc223ec7a59cd4e3abee451cb4516dde400aa3e0ce33fe67b48fd",
+      "draftSha256": "da5ed2a8ed032219dfdab020821263bf6616fc437ab37330b42b60c7ef67ebe1"
+    },
+    {
+      "route": "video-how-to-get-a-loan-for-non-us-citizens-a-step-by-step-real-estate-tips.html",
+      "youtubeId": "Y6qRs2Yv5pc",
+      "sourceHash": "0a443ca508ef701b0428d1b2faf0688eb5a1a2fca78c01bb934a94566a97cc15",
+      "draftSha256": "e7733d15d4f4aee19b2fde75a82624dd9fb9b6fb1032a2a60acc5e2b68430497"
+    },
+    {
+      "route": "video-how-to-evaluate-a-property-for-investment-potential.html",
+      "youtubeId": "YB4KlgZryQc",
+      "sourceHash": "812bdf2a00bbc09f9aad238b4047565276e94f95ddc196a45de18568a145a06c",
+      "draftSha256": "24284d02cd74329c3d15c3951e2579b0d30e53ad1d29ab324ddddc4c4e040c62"
+    },
+    {
+      "route": "video-best-luxury-hotels-in-miami-2024.html",
+      "youtubeId": "YL7rgs-kBak",
+      "sourceHash": "be500534e9e3b178c369c5fbb9d4a3ed70e40f6d4b239b5c400d1df003c981a5",
+      "draftSha256": "750453c92af1f6091850b60f2474f9a3ec79c05eae5f5889cfa8e4bafc7f409e"
+    },
+    {
+      "route": "video-eb-5-visa-loophole-invest-in-miami-bring-your-family-to-america.html",
+      "youtubeId": "YMf0mq0f3iA",
+      "sourceHash": "5e22def2b4525ee7ae8988345f3a9a51a28c9b83389e834b68a879070b770985",
+      "draftSha256": "c7a8ce7e7374ce37810986f181aeda6110c52dd25914f73b52c533ae64749431"
+    },
+    {
+      "route": "video-eb5-visa-program-explained-top-6-miami-real-estate-projects.html",
+      "youtubeId": "YQek9Vlso9k",
+      "sourceHash": "bc25ff25ee0f48c1cd51149f8fd613e132f14af7b5ba1c4791482f5c881b0673",
+      "draftSha256": "55709a011bbc2bdcf5b4660f49598d6d32e29b0d8e3f929a6b4c76d00d39fa7a"
+    },
+    {
+      "route": "video-your-smartest-investment-right-now-continuum-club-residences-north-bay-village.html",
+      "youtubeId": "Yh4LUlsvNL8",
+      "sourceHash": "4da0c90795478cad90379c0b2b8b6ca7f46823ece71c944db0a77dd6d1e30d51",
+      "draftSha256": "56c24df062e21e5d123832a8a3dd876a9b3c17c147c433fb37cf8fe509982b89"
+    },
+    {
+      "route": "video-buying-a-house-in-miami-will-get-more-expensive.html",
+      "youtubeId": "YthTWhvRA8Q",
+      "sourceHash": "65531ebc10d0820945f03272f191af2a40e5094937ae89b5fba21743d92ba313",
+      "draftSha256": "3a7915c4338106cf8c6de6927b201115a8fd9b14ff1bad872ce6c19f77cc1619"
+    },
+    {
+      "route": "video-the-first-integrated-wellness-development-the-well.html",
+      "youtubeId": "Z-npm1piDlg",
+      "sourceHash": "9427e80f18bbf552dee2abfd17de2f8cabc93d17db9ae59acb815ce41ec6ab2b",
+      "draftSha256": "e911dfdb46b6332df9f9b76424934cbf702df86edb037c93ebb2abe8e2fa56bd"
+    },
+    {
+      "route": "video-the-four-seasons-building-miami-keeps-secret-exclusive-waterfront-luxury.html",
+      "youtubeId": "Z3OZ2jdgcEM",
+      "sourceHash": "d2e4ab19817b8fe969407862e2312ce129b7c806d325bfaaa7e77091febd5566",
+      "draftSha256": "fd0088721775f2cb03eeb55feaf733025244fdf2031096aa0323b197c86d0248"
+    },
+    {
+      "route": "video-miami-beachs-top-5-pre-construction-projects.html",
+      "youtubeId": "_13fAcMfwXc",
+      "sourceHash": "7acd2dedb4a1c7436a2a76d76078a83fe3921de7f9c1ab3e3b85d09f846807cd",
+      "draftSha256": "73b263c9bc67a38c3b2e6d0132b76e245e00e6027b767fa296fb337ce4d2e311"
+    },
+    {
+      "route": "video-how-to-check-the-legality-of-the-transaction-when-buying-real-estate-in-miami.html",
+      "youtubeId": "_OSLijEtHso",
+      "sourceHash": "85fec830e1c381222c1e09e549ab0f72f35611fc995b6ba017c6b1da0699f690",
+      "draftSha256": "547c8e273051f36aa1a91ac37d0cb457a368d1c7be94e881e25cda55e782f0c9"
+    },
+    {
+      "route": "video-escaping-the-ordinary-st-regis-residences-sunny-isles.html",
+      "youtubeId": "_tjoP5H0jo4",
+      "sourceHash": "8866772e448868bd75381799758cb77a8819baa0e31c28d9a1bfee5538f5b0de",
+      "draftSha256": "ed41a7d2b2f6f496e2a20dd4f712d24f79f76685210e89e7e7acc56d44e8dbb8"
+    },
+    {
+      "route": "video-discover-italian-passion-888-brickell-by-dolce-and-gabbana-miami.html",
+      "youtubeId": "a3j0qDVVlTA",
+      "sourceHash": "5d38a065d95d01b00a7e64089274661323b8504583ad9d259c97d9fad68a9aed",
+      "draftSha256": "e7ac0cdf34d0d441ddbb29efe5dbb749da51c94b260edf3cb8fcc011fb1490b9"
+    },
+    {
+      "route": "video-why-smart-investors-are-quitting-miami-beach-for-coral-gables.html",
+      "youtubeId": "amryakh92ls",
+      "sourceHash": "61e1f613464bacf57234698753c65002dab78611336547ab20e7aba1a3de9731",
+      "draftSha256": "119f76bd3f74654c5efd2939e4f430c73c69d44fa74ec2c976085cdf57e44891"
+    },
+    {
+      "route": "video-villa-miami-the-most-luxurious-waterfront-residences-in-edgewater-new-development.html",
+      "youtubeId": "apvqlv2-J80",
+      "sourceHash": "6e49ccfa4096ac6aa7a74813a71234d707cfef2070420262a19740230cf40ec8",
+      "draftSha256": "ac73eb40ed4c9b382e15bf85eab6940d036419a4d9c3c6991b5205276131ef77"
+    },
+    {
+      "route": "video-this-miami-building-is-a-money-machine-vida-residences-edgewater.html",
+      "youtubeId": "azHSQDbMPM0",
+      "sourceHash": "1d73ba41990fc36b745480ac7992541a70890c4892c10c327ebdb6e469bc242b",
+      "draftSha256": "a53889b2c04751060defcf850a1616e2b4a87d196a189eb20bca9236c97b6891"
+    },
+    {
+      "route": "video-how-to-avoid-paying-taxes-when-selling-a-house.html",
+      "youtubeId": "b_uhuHVPZgc",
+      "sourceHash": "7225827a15d55437f3f35e57cc04eee3d2799f8c1111b023d945059d28472520",
+      "draftSha256": "ccd634d81b942db5b2a5f2fc8447106e7c4e44e716c89eb4ca427cc64edf6bd3"
+    },
+    {
+      "route": "video-is-edge-house-the-smartest-investment-you-can-make-in-miami-real-estate.html",
+      "youtubeId": "beIJZcPoVb4",
+      "sourceHash": "5c232a7b042eaedd027099e1c8ff80d75b7018c2eb522c4e0f36e1515567c671",
+      "draftSha256": "77ca40f547bebdee4a38741f883636d0493d9fb265a871094746d2b186d0b3f7"
+    },
+    {
+      "route": "video-what-its-like-to-be-a-top-real-estate-agent-in-miami.html",
+      "youtubeId": "cFIpXZTGwQw",
+      "sourceHash": "17e51a5add94826f392bc9d80349871d86ba6c871e8e83290d160e4538d00a16",
+      "draftSha256": "31a683f358f974e12252a3cba5e8d47e236230a06823a7143c2a3f89717e2b34"
+    },
+    {
+      "route": "video-7200-collins-miami-condo-luxury-oceanfront-residences-investment-guide.html",
+      "youtubeId": "cSrrbyMhpeo",
+      "sourceHash": "81a2abb2c1e591b05c66f4b5410b189af81d19892de6a71fcbd7e9679c6b9585",
+      "draftSha256": "954a14aae1199751760c02e8de9d2c66b2f6f01c9f45695857bc41a4c1f07f51"
+    },
+    {
+      "route": "video-origin-residences-is-this-miamis-most-exclusive-waterfront-project.html",
+      "youtubeId": "caO_6GBiWp0",
+      "sourceHash": "6e6c132a3577e329a154fa6c56a95093474c5bfa9fb8f763ea503917fd0d65ac",
+      "draftSha256": "8187adfea39f4db8e9197d551bbfcfe0e368a536cdf019a5c6471b5bc21c9832"
+    },
+    {
+      "route": "video-one-twenty-brickell-residences-miamis-ultimate-luxury-living-experience.html",
+      "youtubeId": "d6lLbpDVt10",
+      "sourceHash": "0d3497af560d167e3a4872b351c5cf6961337938557136a066a3dee4521f021a",
+      "draftSha256": "0ad891bf2023bb222a4ba38876dcf11625878255920c2bd313c5cccee9d05481"
+    },
+    {
+      "route": "video-elle-residences-edgewater-premium-miami-condo-green-card-eligibility.html",
+      "youtubeId": "dBJXYAkW3Ng",
+      "sourceHash": "69f3691dff70f928846731b9b5326b11cf1dc97e24d69aad775bbd49f6b546a7",
+      "draftSha256": "206778d7044b04718e4244c7afd484a6fb76262d34c4c1628edf5413cfdf8200"
+    },
+    {
+      "route": "video-what-kind-of-apartments-can-you-get-for-450k-10m-and-40m-in-miami.html",
+      "youtubeId": "dM7PXyIpBT4",
+      "sourceHash": "e57df2a4a8f6d33049adf96302838d4ed4e4e2c9307a2adac1713d8c1d0ecb3c",
+      "draftSha256": "f7ea73ba1c5371e14c7c97e6aaefa1168bf99eca343cad869ca40b09bb627aac"
+    },
+    {
+      "route": "video-3-5m-starting-price-is-mandarin-oriental-the-ultimate-south-florida-investment.html",
+      "youtubeId": "eDyTmBF3HCY",
+      "sourceHash": "164c2d286c0b6193f1cc68cb409dd84760886e8e9ffa72684410d3f6e8e9c167",
+      "draftSha256": "709069ca36b29b822d7c3cde557cd351f60a4a15fc598b3001313c48c0a471b8"
+    },
+    {
+      "route": "video-is-it-worth-investing-mercedes-benz-residences-miami.html",
+      "youtubeId": "ePT7wv5o6Js",
+      "sourceHash": "f34f6344f44fce1ed9378e546d639d9e988c954d60db5d9f4075daad9df91cd6",
+      "draftSha256": "0832d5ba4b10f9fa09c0aed0858ccdc50ae70e6aec3c6e34037eb3656f6bec41"
+    },
+    {
+      "route": "video-is-this-miamis-hottest-new-condo-investment-viceroy-brickell-the-residences.html",
+      "youtubeId": "edQEszE8aKU",
+      "sourceHash": "fe4134158401641532d93ad68f888f3182c4d86b9b8139e9c947bed35c6a712d",
+      "draftSha256": "f9e36152a698fc268c4ff6cf89afd7b7001ecb1353848201860020bf8cafcf35"
+    },
+    {
+      "route": "video-inside-a-3-million-luxury-mansion-in-ecuador-breathtaking-views-unique-design.html",
+      "youtubeId": "fuXpbKDWSnc",
+      "sourceHash": "4bd76724d55e3760efc908f4a9f9881f3aa499fa997b8d7d4e45aa7f62a328cd",
+      "draftSha256": "ea19c0865d4f41855e0c7f4fd2cc9026ef2ae958d269531fe72e05ef44d11942"
+    },
+    {
+      "route": "video-ultra-private-waterfront-mansions-miamis-escape-from-high-rise-living.html",
+      "youtubeId": "gM4rEiAAGUY",
+      "sourceHash": "4f8bcfaaee127c7c929eaf8d74eb1f89babe21dc288a0b183eb16df40dfaf120",
+      "draftSha256": "046b8a9a8380529c73609cc718346e8e22800dd84bc55b84780055184c2ee6c2"
+    },
+    {
+      "route": "video-eturna-beachside-tour-luxury-beachfront-condos-in-south-florida.html",
+      "youtubeId": "gPiDuolRqH0",
+      "sourceHash": "6c0f348cc47687e536d621b0984bd4d3781ab695e725ef5bf77b09ca1af32d0e",
+      "draftSha256": "c5151028344f144427f30dbc95758ef03dc465d46c881810b47b3ffaa8473a6a"
+    },
+    {
+      "route": "video-house-of-wellness-brickell-where-fitness-meets-luxury.html",
+      "youtubeId": "hKwMSdpUtE0",
+      "sourceHash": "2e9bfa7e7763c5380749b72218afa038b81a72b8bf36c51293936f2a62c75d5b",
+      "draftSha256": "a8867d52dcbdae093f5a308463a3235f41b67d48feb58528ff6efd3691b29328"
+    },
+    {
+      "route": "video-why-billionaire-brands-are-taking-over-brickell-miami-top-7-new-luxury-developments.html",
+      "youtubeId": "hcT5fPL2QWA",
+      "sourceHash": "76efad1afea01360c0847ccdb3dd0bbe3b605cbad046068d1c5d2ca919cf66ae",
+      "draftSha256": "c3577771dae20a77f471fe008d7139b49293c428c659508d18880e65f72dbe84"
+    },
+    {
+      "route": "video-ocean-terrace-residences-luxury-living-in-miami-beach.html",
+      "youtubeId": "iK1ERZgqAdU",
+      "sourceHash": "c78cb3adee07684593593e6b3d2f2c1d592ca5bb3283125453d6cd0ef7804b6e",
+      "draftSha256": "d9f3eece80ad3187b8bc0f3e5581e5a16392cf84d4a72d83d7bf451e0ccc9c17"
+    },
+    {
+      "route": "video-miami-pre-construction-condos-explained-deposits-timelines-exit-options.html",
+      "youtubeId": "jGDdq-qOc0g",
+      "sourceHash": "18d60408b8b531ded8ff7bb3283ec9893dea034909c3eaa58b549b89a0f51ba2",
+      "draftSha256": "beb8ebf7b72834da8574537dd94c5f5a5e8d28b2a2f971e43546a3a6ecd2ff1d"
+    },
+    {
+      "route": "video-these-miami-luxury-projects-are-about-to-explode-in-value.html",
+      "youtubeId": "jJXSnzMp7QQ",
+      "sourceHash": "6847c501d01a8a90c2ea8bde97d789e68b4edabb702372742b635203a4f28c39",
+      "draftSha256": "2f46d65b43ba9c556427408c1ab66de0ab8081182947aa463efbfa3171da2dab"
+    },
+    {
+      "route": "video-what-does-a-real-estate-agent-do.html",
+      "youtubeId": "kvmf1C5UNXg",
+      "sourceHash": "247f49a5a41fee07db62e6e67c0294c14ec53c44d9a41893a177706f5931f573",
+      "draftSha256": "4bfadb57715dec938a681891f71f3004b2b55f7b39ca52a17aeb26fa21490c88"
+    },
+    {
+      "route": "video-5-types-of-homes-to-avoid-when-buying-in-miami-real-estate-tips.html",
+      "youtubeId": "lEOvgcHgnNc",
+      "sourceHash": "e1aac36f37a9942a2a1b68432d492811a55be92bb257ebcc1d9fde65c4c2fc22",
+      "draftSha256": "28f56ed1dbf61510d9e311d5ba1bb906fe273ff0de802aae85a545be8a014c12"
+    },
+    {
+      "route": "video-this-new-miami-tower-is-everything-waldorf-astoria-residences-deep-dive.html",
+      "youtubeId": "lJS0u9r3dDM",
+      "sourceHash": "5d30eb934dd349dda37c6fe1364bb0073ec67765a93363949665a6b54923f752",
+      "draftSha256": "89925d554a672089cccf0de454f70e62d6caed86e4ba6a2571886e21d719bb53"
+    },
+    {
+      "route": "video-new-construction-alert-the-standard-residences-miami-tour.html",
+      "youtubeId": "lJrb8ZC-iho",
+      "sourceHash": "eebcd63348a953cbe4a7af30d50928f015a0079e0fd17876328a4ba0633e4f3e",
+      "draftSha256": "c76f614063e6ee34fff201a4b177b55dec3aa5adbff868eebd34219a2f57d658"
+    },
+    {
+      "route": "video-cost-of-living-in-miami-2024-how-much-does-living-in-miami-really-cost.html",
+      "youtubeId": "lRAl-ESyYQA",
+      "sourceHash": "3fbc4e598ba87baa4d5af082f2c7f8920d9880622ad504d0a12442bc65e463cf",
+      "draftSha256": "047aa9985ae5533c9a7b04a1894732f7f33217bdbcf43c855d81c400df01a45d"
+    },
+    {
+      "route": "video-the-most-exclusive-waterfront-address-in-miami-tula-residences-north-bay-village.html",
+      "youtubeId": "lZbyaOM-Z2Y",
+      "sourceHash": "52a229e5da95b835165a35e9227934372197c18fc437514257f57e6a15f87e09",
+      "draftSha256": "865d1bcb23f6ae916572aabdbbbfe524106427b7a25f829dd078984ffd2cc66d"
+    },
+    {
+      "route": "video-the-luxurious-residences-at-1428-brickell-miamis-premier-development.html",
+      "youtubeId": "mX07GM_mMGg",
+      "sourceHash": "f7f2f6ecda754fbdf56b07d0fbc017507554844b4935820cfa498d0b790e3bd1",
+      "draftSha256": "182b194a84ccb541b5f3b7016739f3a8200d5c236b1481f053b9b49a05919834"
+    },
+    {
+      "route": "video-viceroy-residences-aventura-miamis-most-anticipated-new-development-in-a-decade.html",
+      "youtubeId": "mjoj4ewrP88",
+      "sourceHash": "aca799b1c3718c7949fb4f08779e8b9f04568aa862ae61f56cbe3fcf303487fc",
+      "draftSha256": "17e116f8b5db3c1d20602da238dd24c63a1dc6eb21266f1502c54c7c69ca0698"
+    },
+    {
+      "route": "video-living-in-wynwood-miami-the-truth.html",
+      "youtubeId": "n9aJgV6UgkY",
+      "sourceHash": "66b60a7f97c2915ee9d6258a2568c54a93626a3ff0cecf9306f1a5347c77552a",
+      "draftSha256": "b24e1a6a6f7e5fac81dc12fd04882b1bbb1ef265184cea8e9911725591e93e5e"
+    },
+    {
+      "route": "video-fouquets-residences-miami-design-district-prices-floor-plans-full-tour-2026.html",
+      "youtubeId": "nJtpdqnFLGg",
+      "sourceHash": "f2e710273512b3765f4448cdf009f670a6170117cadb62f6160cfa934ed92963",
+      "draftSha256": "848a6f453a465edb69af337215f908c11780a58dd4d24bd0f1a4fc7b01e6c8ef"
+    },
+    {
+      "route": "video-explore-jem-by-fendi-luxury-living-in-downtown-miami.html",
+      "youtubeId": "nZxok7Pg6Mk",
+      "sourceHash": "7fd16fbbd59878dbab8530e9f420c9e4113fbf4d9daba4a6b6ad3e8673c6b2e1",
+      "draftSha256": "9eae896eb7b102d05cf538dc4ac160e9a63edf41991aec8cf349086ca2892917"
+    },
+    {
+      "route": "video-exclusive-luxury-residences-for-sale-the-village-at-coral-gables.html",
+      "youtubeId": "ng8fGXP9fbI",
+      "sourceHash": "7985879173620f85c66a7c5eeb280fa4778a2f2db6781c47824eebd90c706c30",
+      "draftSha256": "2e4e8294de57c5c21fbf94db5c7d4ba025486925a16a53b05fb4ce6cc74b6e5d"
+    },
+    {
+      "route": "video-which-miami-neighbourhoods-are-the-most-promising.html",
+      "youtubeId": "ntqzCPjJ-eg",
+      "sourceHash": "fbbaac9f9556f30f292c4e67d1bf81f7466d11ab174f4c3093e686537539cf77",
+      "draftSha256": "b10cd3b01a5d6820d0777b81489c14d0229438ed7e1e943f8fbf690a05f62de1"
+    },
+    {
+      "route": "video-the-height-of-miami-living-the-residences-at-mandarin-oriental.html",
+      "youtubeId": "nzD4GKPMePY",
+      "sourceHash": "7b0206b451724cff8b9ea62e5c5b5687dd64ccf564e108841a398c2722d03a65",
+      "draftSha256": "076225d8cde652be81d0c70cd6bcfeb68a7d3597b11194bb384dec1ac9da8ec1"
+    },
+    {
+      "route": "video-kygo-is-building-a-skyscraper-in-miami-and-you-can-buy-in-palm-tree-residences-miami.html",
+      "youtubeId": "o2utSeQRbmk",
+      "sourceHash": "2c89635d6ea26a758ae095e604415c738c74acce5da3af14820c463e90a712a8",
+      "draftSha256": "06b641876560dbdf71009ced4e40f1e8979b571092ea7da88ce27d1e875d0115"
+    },
+    {
+      "route": "video-is-miami-real-estate-expensive-how-to-estimate-real-estate-value-in-miami.html",
+      "youtubeId": "orcNy78TMMU",
+      "sourceHash": "32a64b760f55bae94e4e7d6841b4f332b8144c910a22a66672b58a0758ccdec9",
+      "draftSha256": "a709fae45aea13985ac5a237391307a9fc10537e5de8154feac8095d2bcbce94"
+    },
+    {
+      "route": "video-20-essential-questions-to-ask-before-selling-your-home-in-miami.html",
+      "youtubeId": "pIcMA6EWf-g",
+      "sourceHash": "55d44620f4a78f75e822c0f07c6d51412e8632fdfaa5e24964dc29bb283ff838",
+      "draftSha256": "c862988c3182dcf791fc32075e555f8b27611663ce24ef8aa9f1444a4f3bb74e"
+    },
+    {
+      "route": "video-top-brickell-developments-a-guide-to-miamis-premier-luxury-residences.html",
+      "youtubeId": "prJnuaeHpeE",
+      "sourceHash": "19d8a085d33da1a112020be4811887b80bc7188a0abc24d17eaf6e794b72d121",
+      "draftSha256": "46365787f6951c34d3230341e3fa98b46c56007812ac04c297609b1a920d10b6"
+    },
+    {
+      "route": "video-us-top-5-coolest-neighbourhood-is-in-miami.html",
+      "youtubeId": "rBUBgy4jJmA",
+      "sourceHash": "12eb641461cc98593bce6e19a65cf6ee14a854b1a6ccd6a3760a994a72f37ff1",
+      "draftSha256": "99a2c600fc4f1b0a586e9d810a4b8503bdd04ceb90c07f586445cd662a94fd5b"
+    },
+    {
+      "route": "video-fendi-casa-aventura-miami-luxury-condo-tour-exclusive-development.html",
+      "youtubeId": "rzW_6mrKgIs",
+      "sourceHash": "d2d1a2886b044be6f4ba4155b41c14c009417a23008459f63881c0e3753bffda",
+      "draftSha256": "1067b46e570e3a543a462f70c212626730bf8a951bae6e85868c77dabc415320"
+    },
+    {
+      "route": "video-the-best-casinos-in-miami-florida-where-to-gamble-in-miami.html",
+      "youtubeId": "sLgmxs5C8mw",
+      "sourceHash": "22dfa46b786698911226946fe8a4c3d1d85ec96c339bb33150265f708cbec041",
+      "draftSha256": "43146c221b216fdb7b9e08d3768b6411b6b7c6f34cc50aff6d53c73df2e0754e"
+    },
+    {
+      "route": "video-top-things-to-do-in-miami-2024-food-art-adventure-and-nightlife.html",
+      "youtubeId": "sfchYbhiIKY",
+      "sourceHash": "9978f8d9b2367fb777b6dd3dc56207f3400a7ae3e322f584ffe301e500f3722e",
+      "draftSha256": "928ab1cfda64488beeb2afe88269025926b21565616490456d1ea1f0850ef313"
+    },
+    {
+      "route": "video-nobe-park-miami-beach-review-north-beach-condos-airbnb.html",
+      "youtubeId": "tSW-I9pNFck",
+      "sourceHash": "22873d1c7ee281ef0fe8f728ad7bb9c2dadef8eb0d813068312bd11bff565647",
+      "draftSha256": "5b0c6174b2f819f90a4c74fafbc3252847dd50a6f58d829e2922dc9c1d7db477"
+    },
+    {
+      "route": "video-oceanfront-opulence-waldorf-astoria-pompano-beach-now-selling.html",
+      "youtubeId": "v-bkVGrqppk",
+      "sourceHash": "b681386b4deb002a3bc140542b8e5fa0a293bc4e28c9e7af2c46bed2528e1d21",
+      "draftSha256": "7320621347cfbd90bb3fb4a8624994b207a4f2a2d71002de3141fc1c88e4495a"
+    },
+    {
+      "route": "video-how-to-choose-the-ideal-real-estate-agent.html",
+      "youtubeId": "vH_W_BV1wTs",
+      "sourceHash": "772931c039f59f26542d427d45fe85110551d10da57f63db6e32ef40a576e521",
+      "draftSha256": "d882dc008d916001def0700d7439ae291a62850ec07729b002a75749ed1fe747"
+    },
+    {
+      "route": "video-is-this-4m-faena-miami-river-condo-actually-worth-it.html",
+      "youtubeId": "wAZ4pprJ5GQ",
+      "sourceHash": "6a4d423b4cd018c775d0774730753d547f66cb252e96316b5d99161dd6f906ca",
+      "draftSha256": "2bf9f99ebb47a523f3c71251b340cbd72da3d64378e4781cd7b3612376e12243"
+    },
+    {
+      "route": "video-is-a-50m-miami-penthouse-worth-it-brickell-vs-brickell-key-vs-miami-river.html",
+      "youtubeId": "wf_wu5oP1g8",
+      "sourceHash": "b2df2d7b2ad607094ef6859385cc6dbe11562e2a18c7df6914d07504cfd3e350",
+      "draftSha256": "0bf3473f868b265083032e8b087f2968571c1b0bf050d883353870d268e0aba7"
+    },
+    {
+      "route": "video-top-10-fastest-growing-real-estate-neighborhoods-in-miami.html",
+      "youtubeId": "x9rUpL7eBdQ",
+      "sourceHash": "6c39db52c35669e35679861db227bf35e2442803deb8e22d67f45443b500ec48",
+      "draftSha256": "cf64b4a2bd026bad66c4c06ab6fbc2ab45b5406ce4d2fe3aa114a034ff169473"
+    },
+    {
+      "route": "video-why-billionaires-are-buying-into-delano-residences-miami.html",
+      "youtubeId": "y3I8lIzSBqU",
+      "sourceHash": "e8a5483164242467348475df27295075d2ff617428d59339d8263e387eaf279f",
+      "draftSha256": "852dcb8b1178867ef36b0eb174e6d59b8e577fd26dad1f0f6645230ac0d18d28"
+    },
+    {
+      "route": "video-luxury-living-in-miami-5-pre-construction-condos-you-need-to-see.html",
+      "youtubeId": "y6RDxgNyakU",
+      "sourceHash": "ad95e75d3c54d40b63f52729ad71cd594a5b2d1a61f560372567fecc968a57ff",
+      "draftSha256": "fe3a218f1589e06a6bf5d45b3226d883f9714e61ae594087d46aea2e95f8bb3a"
+    },
+    {
+      "route": "video-florida-property-taxes-in-2024-explained-what-you-need-to-know.html",
+      "youtubeId": "yBDkiCZWdc0",
+      "sourceHash": "2d9daaf644433f9f630749c72cffb5dce4950370cd70488af36d97e5dace33c5",
+      "draftSha256": "04b7b4a301f58e3295a8c2a1ba1b6ae0f19548d725bdeb823f3845bd8551a7aa"
+    },
+    {
+      "route": "video-domus-luxury-living-in-the-heart-of-brickell.html",
+      "youtubeId": "yaJGJEPoE7I",
+      "sourceHash": "eed684922594337a5dcd75525dd73812f9c5473e128d4c488bfd47b513df8eac",
+      "draftSha256": "b91f50ec3ae21483f6a8d486fe501bed518ee5ef5e965961be07dcb3fa51a66a"
+    },
+    {
+      "route": "video-what-documents-do-foreigners-need-to-buy-real-estate-in-miami.html",
+      "youtubeId": "yjKvwnf-POE",
+      "sourceHash": "5cbaaf5aacd8c8f699d8b90b631c4ac5a802dad6d6e079da6fdd51fc180081f4",
+      "draftSha256": "3637e5281f8efd7a0ffdf71681ad6b55640e1bcffcd2b63a3456248fff0a4905"
+    },
+    {
+      "route": "video-inside-e11even-luxury-residences-beyond-best-new-construction-miami.html",
+      "youtubeId": "yrKMq4ht_9w",
+      "sourceHash": "206cf2329a39130ea9044ac7b7fb70e8f8c02d4c01d7bd479ef4527f85568775",
+      "draftSha256": "257ba19d5e522d7521bb72d08c02c0cfc023175b71b89ca5c2dbb57bd22e4800"
+    },
+    {
+      "route": "video-inside-a-8-5-million-award-winning-mansion-in-ecuador-home-of-diego-guayasamin.html",
+      "youtubeId": "zrWxCXsS86E",
+      "sourceHash": "ebf08f42200e6b1d196114fb88a9b9f09d695eb7dedcbb07a7d0b7bd35221049",
+      "draftSha256": "f87343bb975989ef7799b07779fe229638e5e63c8a40ce81b4f7872d6c277e0a"
+    }
+  ]
+}
