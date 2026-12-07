@@ -187,3 +187,6 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
   const start=()=>{scan();let queued=false;new MutationObserver(records=>{if(queued||!records.some(r=>r.addedNodes.length))return;queued=true;queueMicrotask(()=>{queued=false;scan();});}).observe(document.body,{childList:true,subtree:true});};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
+
+/* LEGAL-001: English legal pages, shared across every locale. */
+(()=>{const base=new URL('../',document.currentScript.src);for(const footer of document.querySelectorAll('footer.mol-footer, footer.footer')){if(footer.querySelector('[data-legal-links]'))continue;const links=document.createElement('nav');links.setAttribute('aria-label','Legal');links.setAttribute('lang','en');links.dataset.legalLinks='';links.dataset.noTranslation='';links.style.cssText='display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px';for(const [path,label] of [['privacy-policy.html','Privacy Policy'],['terms-of-service.html','Terms of Service']]){const a=document.createElement('a');a.href=new URL(path,base).href;a.textContent=label;if(location.pathname===new URL(a.href).pathname)a.setAttribute('aria-current','page');links.append(a)}footer.append(links)}})();
