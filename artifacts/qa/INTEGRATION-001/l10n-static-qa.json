@@ -1,0 +1,16 @@
+{
+  "task": "L10N-001 final static QA",
+  "checkedAt": "2026-12-07T16:54:02.102Z",
+  "sourceRoutes": 209,
+  "localePages": 418,
+  "linksChecked": 34036,
+  "videoPagesChecked": 286,
+  "expected": {
+    "sourceRoutes": 209,
+    "localePages": 418,
+    "variants": 627
+  },
+  "variants": 627,
+  "failures": [],
+  "result": "PASS"
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "molina-media-url-map/1",
+  "publicBaseUrl": "https://media.molinagroup.co",
+  "note": "Deterministic mapping existing local path -> R2 object key -> public URL. Apply only after the object is VERIFIED.",
+  "entries": [
+    {
+      "localPath": "assets/hero-yachts.webp",
+      "objectKey": "shared/hero-yachts.2b908693faa88230.webp",
+      "publicUrl": "https://media.molinagroup.co/shared/hero-yachts.2b908693faa88230.webp",
+      "mediaId": "med_2b908693faa88230f75b",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/home-h-desktop-day.webp",
+      "objectKey": "website/home/home-hero-desktop-day.b55212df2f1b65b7.webp",
+      "publicUrl": "https://media.molinagroup.co/website/home/home-hero-desktop-day.b55212df2f1b65b7.webp",
+      "mediaId": "med_b55212df2f1b65b78ff8",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/home-h-mobile-day.webp",
+      "objectKey": "website/home/home-hero-mobile-day.664a4a6558274115.webp",
+      "publicUrl": "https://media.molinagroup.co/website/home/home-hero-mobile-day.664a4a6558274115.webp",
+      "mediaId": "med_664a4a65582741153ea3",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-0.svg",
+      "objectKey": "branding/logos/molina-group-logo.ba39c647a079b934.svg",
+      "publicUrl": "https://media.molinagroup.co/branding/logos/molina-group-logo.ba39c647a079b934.svg",
+      "mediaId": "med_ba39c647a079b9342083",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-11.svg",
+      "objectKey": "branding/logos/molina-group-logo.ba39c647a079b934.svg",
+      "publicUrl": "https://media.molinagroup.co/branding/logos/molina-group-logo.ba39c647a079b934.svg",
+      "mediaId": "med_ba39c647a079b9342083",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-2.jpg",
+      "objectKey": "shared/editorial-image-2.6e5d4434c62ec71c.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-2.6e5d4434c62ec71c.jpg",
+      "mediaId": "med_6e5d4434c62ec71c055c",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-3.jpg",
+      "objectKey": "shared/editorial-image-3.ee5ea9bad2244c58.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-3.ee5ea9bad2244c58.jpg",
+      "mediaId": "med_ee5ea9bad2244c58f839",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-4.jpg",
+      "objectKey": "shared/editorial-image-4.1a3e1fac84fa8557.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-4.1a3e1fac84fa8557.jpg",
+      "mediaId": "med_1a3e1fac84fa8557ec09",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-5.jpg",
+      "objectKey": "shared/editorial-image-5.d4e6cbb4f6539a8c.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-5.d4e6cbb4f6539a8c.jpg",
+      "mediaId": "med_d4e6cbb4f6539a8c0860",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-6.jpg",
+      "objectKey": "shared/editorial-image-6.15895baac81b0157.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-6.15895baac81b0157.jpg",
+      "mediaId": "med_15895baac81b01571bd5",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-7.jpg",
+      "objectKey": "shared/editorial-image-7.4b57e92ea22744a9.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-7.4b57e92ea22744a9.jpg",
+      "mediaId": "med_4b57e92ea22744a96e7d",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-8.jpg",
+      "objectKey": "shared/editorial-image-8.2ea3713c2c147dc3.jpg",
+      "publicUrl": "https://media.molinagroup.co/shared/editorial-image-8.2ea3713c2c147dc3.jpg",
+      "mediaId": "med_2ea3713c2c147dc3d600",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/image-9.jpg",
+      "objectKey": "agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg",
+      "publicUrl": "https://media.molinagroup.co/agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg",
+      "mediaId": "med_d2b877ed10241791f662",
+      "uploadStatus": "VERIFIED"
+    },
+    {
+      "localPath": "assets/map-demo.svg",
+      "objectKey": "website/real-estate/map-demo.5ebf7ca96985d39f.svg",
+      "publicUrl": "https://media.molinagroup.co/website/real-estate/map-demo.5ebf7ca96985d39f.svg",
+      "mediaId": "med_5ebf7ca96985d39f5432",
+      "uploadStatus": "VERIFIED"
+    }
+  ]
+}

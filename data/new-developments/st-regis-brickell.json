@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-st-regis-brickell",
+  "slug": "st-regis-brickell",
+  "route": "development-st-regis-brickell.html",
+  "language": "en",
+  "content_status": "official-sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "The St. Regis Residences, Miami",
+    "configuration": "Single current residential project; legacy William/Astor two-tower marketing facts are excluded.",
+    "address": "1809 Brickell Avenue, Miami, FL 33129",
+    "location": "South Brickell, Miami",
+    "status": "Now under construction",
+    "stories": 48,
+    "residences": 154,
+    "residence_types": ["Residences", "Sky villas", "Penthouses"],
+    "architect": "Robert A.M. Stern Architects (RAMSA)",
+    "interior_architect": "Rockwell Group",
+    "landscape_architect": "Enea Garden Design",
+    "developers": ["Related Group", "Integra Investments"],
+    "amenity_space": "50,000 SF of interior and exterior amenity space"
+  },
+  "source_urls": [
+    "https://miamisrr.com/",
+    "https://miamisrr.com/residences/",
+    "https://miamisrr.com/amenities/",
+    "https://miamisrr.com/team/",
+    "https://relatedgroup.com/properties/st-regis-residences-miami/",
+    "https://www.integrafl.com/properties/st-regis-residences/"
+  ],
+  "content_hash": "771a82e62334880e2b46228fb4ce97674f8e3d59289138c37f907a3dc835f6cc",
+  "translatable_fields": {
+    "title": "The St. Regis Residences, Miami",
+    "summary": "A bayfront residential tower under construction at 1809 Brickell Avenue, pairing RAMSA architecture and Rockwell Group interiors with St. Regis residential service.",
+    "source_notice": "Current project facts were checked against official developer and co-developer sources on December 7, 2026. Availability and commercial terms require direct confirmation.",
+    "amenities": [
+      "50,000 SF of interior and exterior amenity space",
+      "Private marina",
+      "Bayfront infinity pool and indoor lap pool",
+      "St. Regis butler and concierge service",
+      "Sky lounge, drawing room and cognac room"
+    ]
+  },
+  "media_urls": [
+    {
+      "url": "https://miamisrr.com/gallery/",
+      "role": "official gallery source page",
+      "rights_status": "review_required",
+      "download_status": "blocked_pending_documented_authorization"
+    },
+    {
+      "url": "https://miamisrr.com/residences/",
+      "role": "official residence imagery source page",
+      "rights_status": "review_required",
+      "download_status": "blocked_pending_documented_authorization"
+    }
+  ],
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

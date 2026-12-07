@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-rivage-bal-harbour",
+  "slug": "rivage-bal-harbour",
+  "route": "development-rivage-bal-harbour.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Rivage Bal Harbour",
+    "location": "Bal Harbour",
+    "address": "10245 Collins Avenue, Bal Harbour, FL",
+    "status": "Under construction",
+    "stories": 25,
+    "residences": 56,
+    "developers": [
+      "Related Group",
+      "Two Roads Development",
+      "Rockpoint"
+    ],
+    "architect": "Skidmore, Owings & Merrill (SOM)",
+    "interior_architect": "Rottet Studio"
+  },
+  "source_urls": [
+    "https://www.som.com/projects/rivage-bal-harbour/",
+    "https://www.citybiz.co/article/872441/miami-beach-bal-harbours-only-new-construction-condominium-achieves-250-million-in-sales-in-90-days/"
+  ],
+  "content_hash": "ab578ff0ff05af36631c0f35396182f843df7e9183c75849783f056c802ebbe7",
+  "translatable_fields": {
+    "title": "Rivage Bal Harbour",
+    "summary": "A 25-story oceanfront building under construction at 10245 Collins Avenue with 56 residences, architecture by SOM and interiors by Rottet Studio.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [
+      "3–6 bedroom layouts and 3,300–12,600 sq ft range (not confirmed in current sources)"
+    ],
+    "missing_data": [
+      "current residence sizes and layouts",
+      "completion date"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

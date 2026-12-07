@@ -1,0 +1,1655 @@
+{
+  "task": "INTEGRATION-001 targeted QA",
+  "checkedAt": "2026-12-07T17:07:11.959Z",
+  "summary": {
+    "project-consistency": {
+      "checks": 208,
+      "passed": 208
+    },
+    "aviation": {
+      "checks": 19,
+      "passed": 19
+    },
+    "anchors": {
+      "checks": 1,
+      "passed": 1
+    },
+    "agent-assets": {
+      "checks": 19,
+      "passed": 19
+    },
+    "r2": {
+      "checks": 15,
+      "passed": 15
+    },
+    "legal": {
+      "checks": 23,
+      "passed": 23
+    },
+    "legacy-urls": {
+      "checks": 5,
+      "passed": 5
+    },
+    "filters": {
+      "checks": 9,
+      "passed": 9
+    },
+    "catalogs": {
+      "checks": 9,
+      "passed": 9
+    },
+    "forms": {
+      "checks": 9,
+      "passed": 9
+    }
+  },
+  "failures": [],
+  "results": {
+    "project-consistency": [
+      {
+        "name": "development-72-park-residences.html verified address",
+        "pass": true,
+        "detail": "580 72nd Street, Miami Beach, FL 33141"
+      },
+      {
+        "name": "es/development-72-park-residences.html verified address",
+        "pass": true,
+        "detail": "580 72nd Street, Miami Beach, FL 33141"
+      },
+      {
+        "name": "ru/development-72-park-residences.html verified address",
+        "pass": true,
+        "detail": "580 72nd Street, Miami Beach, FL 33141"
+      },
+      {
+        "name": "es/development-72-park-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-72-park-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-72-park-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-72-park-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-72-park-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-72-park-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-72-park-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-72-park-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-888-brickell.html verified address",
+        "pass": true,
+        "detail": "888 Brickell Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-888-brickell.html verified address",
+        "pass": true,
+        "detail": "888 Brickell Avenue, Miami, FL"
+      },
+      {
+        "name": "ru/development-888-brickell.html verified address",
+        "pass": true,
+        "detail": "888 Brickell Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-888-brickell.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-888-brickell.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-888-brickell.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-888-brickell.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-888-brickell.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-888-brickell.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-888-brickell.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-888-brickell.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-armani-casa.html verified address",
+        "pass": true,
+        "detail": "1550 N Ocean Boulevard, Pompano Beach, FL"
+      },
+      {
+        "name": "es/development-armani-casa.html verified address",
+        "pass": true,
+        "detail": "1550 N Ocean Boulevard, Pompano Beach, FL"
+      },
+      {
+        "name": "ru/development-armani-casa.html verified address",
+        "pass": true,
+        "detail": "1550 N Ocean Boulevard, Pompano Beach, FL"
+      },
+      {
+        "name": "es/development-armani-casa.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-armani-casa.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-armani-casa.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-armani-casa.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-armani-casa.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-armani-casa.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-armani-casa.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-armani-casa.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-bentley-residences.html verified address",
+        "pass": true,
+        "detail": "18401 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "es/development-bentley-residences.html verified address",
+        "pass": true,
+        "detail": "18401 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "ru/development-bentley-residences.html verified address",
+        "pass": true,
+        "detail": "18401 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "es/development-bentley-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-bentley-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-bentley-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-bentley-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-bentley-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-bentley-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-bentley-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-bentley-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-domus-flats.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-domus-flats.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-domus-flats.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-domus-flats.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-domus-flats.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-domus-flats.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-domus-flats.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-domus-flats.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-edge-house.html verified address",
+        "pass": true,
+        "detail": "1837 NE 4th Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-edge-house.html verified address",
+        "pass": true,
+        "detail": "1837 NE 4th Avenue, Miami, FL"
+      },
+      {
+        "name": "ru/development-edge-house.html verified address",
+        "pass": true,
+        "detail": "1837 NE 4th Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-edge-house.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-edge-house.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-edge-house.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-edge-house.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-edge-house.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-edge-house.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-edge-house.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-edge-house.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-icon-beach-hollywood.html verified address",
+        "pass": true,
+        "detail": "3724 South Ocean Drive, Hollywood, FL"
+      },
+      {
+        "name": "es/development-icon-beach-hollywood.html verified address",
+        "pass": true,
+        "detail": "3724 South Ocean Drive, Hollywood, FL"
+      },
+      {
+        "name": "ru/development-icon-beach-hollywood.html verified address",
+        "pass": true,
+        "detail": "3724 South Ocean Drive, Hollywood, FL"
+      },
+      {
+        "name": "es/development-icon-beach-hollywood.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-icon-beach-hollywood.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-icon-beach-hollywood.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-icon-beach-hollywood.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-icon-beach-hollywood.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-icon-beach-hollywood.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-icon-beach-hollywood.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-icon-beach-hollywood.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-jem-residences.html verified address",
+        "pass": true,
+        "detail": "1016 NE 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-jem-residences.html verified address",
+        "pass": true,
+        "detail": "1016 NE 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "ru/development-jem-residences.html verified address",
+        "pass": true,
+        "detail": "1016 NE 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-jem-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-jem-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-jem-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-jem-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-jem-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-jem-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-jem-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-jem-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-mercedes-benz-places.html verified address",
+        "pass": true,
+        "detail": "191 SW 12th Street, Miami, FL"
+      },
+      {
+        "name": "es/development-mercedes-benz-places.html verified address",
+        "pass": true,
+        "detail": "191 SW 12th Street, Miami, FL"
+      },
+      {
+        "name": "ru/development-mercedes-benz-places.html verified address",
+        "pass": true,
+        "detail": "191 SW 12th Street, Miami, FL"
+      },
+      {
+        "name": "es/development-mercedes-benz-places.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-mercedes-benz-places.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-mercedes-benz-places.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-mercedes-benz-places.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-mercedes-benz-places.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-mercedes-benz-places.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-mercedes-benz-places.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-mercedes-benz-places.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-nomad-residences-wynwood.html verified address",
+        "pass": true,
+        "detail": "2700 NW 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-nomad-residences-wynwood.html verified address",
+        "pass": true,
+        "detail": "2700 NW 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "ru/development-nomad-residences-wynwood.html verified address",
+        "pass": true,
+        "detail": "2700 NW 2nd Avenue, Miami, FL"
+      },
+      {
+        "name": "es/development-nomad-residences-wynwood.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-nomad-residences-wynwood.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-nomad-residences-wynwood.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-nomad-residences-wynwood.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-nomad-residences-wynwood.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-nomad-residences-wynwood.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-nomad-residences-wynwood.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-nomad-residences-wynwood.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-ora-by-casa-tua.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-ora-by-casa-tua.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-ora-by-casa-tua.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-ora-by-casa-tua.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-ora-by-casa-tua.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-ora-by-casa-tua.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-ora-by-casa-tua.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-ora-by-casa-tua.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-pagani.html verified address",
+        "pass": true,
+        "detail": "7940 West Drive, North Bay Village, FL 33141"
+      },
+      {
+        "name": "es/development-pagani.html verified address",
+        "pass": true,
+        "detail": "7940 West Drive, North Bay Village, FL 33141"
+      },
+      {
+        "name": "ru/development-pagani.html verified address",
+        "pass": true,
+        "detail": "7940 West Drive, North Bay Village, FL 33141"
+      },
+      {
+        "name": "es/development-pagani.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-pagani.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-pagani.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-pagani.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-pagani.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-pagani.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-pagani.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-pagani.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-rivage-bal-harbour.html verified address",
+        "pass": true,
+        "detail": "10245 Collins Avenue, Bal Harbour, FL"
+      },
+      {
+        "name": "es/development-rivage-bal-harbour.html verified address",
+        "pass": true,
+        "detail": "10245 Collins Avenue, Bal Harbour, FL"
+      },
+      {
+        "name": "ru/development-rivage-bal-harbour.html verified address",
+        "pass": true,
+        "detail": "10245 Collins Avenue, Bal Harbour, FL"
+      },
+      {
+        "name": "es/development-rivage-bal-harbour.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-rivage-bal-harbour.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-rivage-bal-harbour.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-rivage-bal-harbour.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-rivage-bal-harbour.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-rivage-bal-harbour.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-rivage-bal-harbour.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-rivage-bal-harbour.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-st-regis-brickell.html verified address",
+        "pass": true,
+        "detail": "1809 Brickell Avenue, Miami, FL 33129"
+      },
+      {
+        "name": "es/development-st-regis-brickell.html verified address",
+        "pass": true,
+        "detail": "1809 Brickell Avenue, Miami, FL 33129"
+      },
+      {
+        "name": "ru/development-st-regis-brickell.html verified address",
+        "pass": true,
+        "detail": "1809 Brickell Avenue, Miami, FL 33129"
+      },
+      {
+        "name": "es/development-st-regis-brickell.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-brickell.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-brickell.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-brickell.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-brickell.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-brickell.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-brickell.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-brickell.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-st-regis-sunny-isles.html verified address",
+        "pass": true,
+        "detail": "18801 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "es/development-st-regis-sunny-isles.html verified address",
+        "pass": true,
+        "detail": "18801 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "ru/development-st-regis-sunny-isles.html verified address",
+        "pass": true,
+        "detail": "18801 Collins Avenue, Sunny Isles Beach, FL"
+      },
+      {
+        "name": "es/development-st-regis-sunny-isles.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-sunny-isles.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-sunny-isles.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-st-regis-sunny-isles.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-sunny-isles.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-sunny-isles.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-sunny-isles.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-st-regis-sunny-isles.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-residences-at-mandarin-oriental-miami.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-residences-at-mandarin-oriental-miami.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-residences-at-mandarin-oriental-miami.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-residences-at-mandarin-oriental-miami.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-residences-at-mandarin-oriental-miami.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-residences-at-mandarin-oriental-miami.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-residences-at-mandarin-oriental-miami.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-residences-at-mandarin-oriental-miami.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-the-rider.html verified address",
+        "pass": true,
+        "detail": "94 NE 29th Street, Miami, FL"
+      },
+      {
+        "name": "es/development-the-rider.html verified address",
+        "pass": true,
+        "detail": "94 NE 29th Street, Miami, FL"
+      },
+      {
+        "name": "ru/development-the-rider.html verified address",
+        "pass": true,
+        "detail": "94 NE 29th Street, Miami, FL"
+      },
+      {
+        "name": "es/development-the-rider.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-rider.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-rider.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-rider.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-rider.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-rider.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-rider.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-rider.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-the-well-bay-harbour-islands.html verified address",
+        "pass": true,
+        "detail": "1177 Kane Concourse, Bay Harbor Islands, FL"
+      },
+      {
+        "name": "es/development-the-well-bay-harbour-islands.html verified address",
+        "pass": true,
+        "detail": "1177 Kane Concourse, Bay Harbor Islands, FL"
+      },
+      {
+        "name": "ru/development-the-well-bay-harbour-islands.html verified address",
+        "pass": true,
+        "detail": "1177 Kane Concourse, Bay Harbor Islands, FL"
+      },
+      {
+        "name": "es/development-the-well-bay-harbour-islands.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-well-bay-harbour-islands.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-well-bay-harbour-islands.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-the-well-bay-harbour-islands.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-well-bay-harbour-islands.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-well-bay-harbour-islands.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-well-bay-harbour-islands.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-the-well-bay-harbour-islands.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "development-villa-miami.html verified address",
+        "pass": true,
+        "detail": "710 NE 29th Street, Miami, FL 33137"
+      },
+      {
+        "name": "es/development-villa-miami.html verified address",
+        "pass": true,
+        "detail": "710 NE 29th Street, Miami, FL 33137"
+      },
+      {
+        "name": "ru/development-villa-miami.html verified address",
+        "pass": true,
+        "detail": "710 NE 29th Street, Miami, FL 33137"
+      },
+      {
+        "name": "es/development-villa-miami.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-villa-miami.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-villa-miami.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-villa-miami.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-villa-miami.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-villa-miami.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-villa-miami.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-villa-miami.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-viceroy-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-viceroy-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-viceroy-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "es/development-viceroy-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-viceroy-residences.html imgs",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-viceroy-residences.html map",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-viceroy-residences.html status",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "ru/development-viceroy-residences.html numbers",
+        "pass": true,
+        "detail": ""
+      }
+    ],
+    "aviation": [
+      {
+        "name": "no Aviation home note or form option on public pages",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "index.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/index.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/index.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "real-estate.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/real-estate.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/real-estate.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "private-client.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/private-client.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/private-client.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "partnerships.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/partnerships.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/partnerships.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "yachting.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/yachting.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/yachting.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "contact.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "es/contact.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      },
+      {
+        "name": "ru/contact.html has no visible Aviation link",
+        "pass": true,
+        "detail": "0 visible"
+      }
+    ],
+    "anchors": [
+      {
+        "name": "in-page and cross-page fragments resolve to an id",
+        "pass": true,
+        "detail": "0 unresolved; e.g. "
+      }
+    ],
+    "agent-assets": [
+      {
+        "name": "katya-molina.vcf present",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "agent-digital.html vCard link resolves",
+        "pass": true,
+        "detail": "katya-molina.vcf"
+      },
+      {
+        "name": "agent-hybrid.html vCard link resolves",
+        "pass": true,
+        "detail": "katya-molina.vcf"
+      },
+      {
+        "name": "agent-luxury.html vCard link resolves",
+        "pass": true,
+        "detail": "katya-molina.vcf"
+      },
+      {
+        "name": "es/agent-digital.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "es/agent-hybrid.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "es/agent-luxury.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "ru/agent-digital.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "ru/agent-hybrid.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "ru/agent-luxury.html vCard link resolves",
+        "pass": true,
+        "detail": "../katya-molina.vcf"
+      },
+      {
+        "name": "agent-hybrid.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "agent-digital.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "agent-luxury.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "es/agent-hybrid.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "es/agent-digital.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "es/agent-luxury.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "ru/agent-hybrid.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "ru/agent-digital.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      },
+      {
+        "name": "ru/agent-luxury.html portrait/QR/vCard",
+        "pass": true,
+        "detail": "{\"portrait\":true,\"qr\":true,\"vcfStatus\":200}"
+      }
+    ],
+    "r2": [
+      {
+        "name": "every R2 URL used by the site is a registered object",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "name": "agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 200197"
+      },
+      {
+        "name": "branding/logos/molina-group-logo.ba39c647a079b934.svg",
+        "pass": true,
+        "detail": "200 image/svg+xml 10482"
+      },
+      {
+        "name": "shared/editorial-image-2.6e5d4434c62ec71c.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 229673"
+      },
+      {
+        "name": "shared/editorial-image-3.ee5ea9bad2244c58.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 255828"
+      },
+      {
+        "name": "shared/editorial-image-4.1a3e1fac84fa8557.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 237526"
+      },
+      {
+        "name": "shared/editorial-image-5.d4e6cbb4f6539a8c.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 140946"
+      },
+      {
+        "name": "shared/editorial-image-6.15895baac81b0157.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 163147"
+      },
+      {
+        "name": "shared/editorial-image-7.4b57e92ea22744a9.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 249466"
+      },
+      {
+        "name": "shared/editorial-image-8.2ea3713c2c147dc3.jpg",
+        "pass": true,
+        "detail": "200 image/jpeg 355913"
+      },
+      {
+        "name": "shared/hero-yachts.2b908693faa88230.webp",
+        "pass": true,
+        "detail": "200 image/webp 143406"
+      },
+      {
+        "name": "website/home/home-hero-desktop-day.b55212df2f1b65b7.webp",
+        "pass": true,
+        "detail": "200 image/webp 192930"
+      },
+      {
+        "name": "website/home/home-hero-mobile-day.664a4a6558274115.webp",
+        "pass": true,
+        "detail": "200 image/webp 127842"
+      },
+      {
+        "name": "website/real-estate/map-demo.5ebf7ca96985d39f.svg",
+        "pass": true,
+        "detail": "200 image/svg+xml 4475"
+      },
+      {
+        "name": "registry objects verified",
+        "pass": true,
+        "detail": "13 objects"
+      }
+    ],
+    "legal": [
+      {
+        "name": "index.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/index.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/index.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "contact.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/contact.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/contact.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "developments.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/developments.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/developments.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "development-the-rider.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/development-the-rider.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/development-the-rider.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "videos.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/videos.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/videos.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "agent-hybrid.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "es/agent-hybrid.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "ru/agent-hybrid.html footer legal links",
+        "pass": true,
+        "detail": "{\"count\":2,\"paths\":[\"/privacy-policy.html\",\"/terms-of-service.html\"],\"statuses\":[200,200]}"
+      },
+      {
+        "name": "privacy-policy.html renders",
+        "pass": true,
+        "detail": "{\"h1\":1,\"errors\":0,\"legal\":2}"
+      },
+      {
+        "name": "terms-of-service.html renders",
+        "pass": true,
+        "detail": "{\"h1\":1,\"errors\":0,\"legal\":2}"
+      }
+    ],
+    "legacy-urls": [
+      {
+        "name": "real-estate.html?lang=es",
+        "pass": true,
+        "detail": "{\"path\":\"/es/real-estate.html\",\"search\":\"\"}"
+      },
+      {
+        "name": "contact.html?lang=ru",
+        "pass": true,
+        "detail": "{\"path\":\"/ru/contact.html\",\"search\":\"\"}"
+      },
+      {
+        "name": "videos.html?lang=es",
+        "pass": true,
+        "detail": "{\"path\":\"/es/videos.html\",\"search\":\"\"}"
+      },
+      {
+        "name": "development-the-rider.html?lang=ru",
+        "pass": true,
+        "detail": "{\"path\":\"/ru/development-the-rider.html\",\"search\":\"\"}"
+      },
+      {
+        "name": "shorts.html",
+        "pass": true,
+        "detail": "{\"path\":\"/videos.html\",\"search\":\"\"}"
+      }
+    ],
+    "filters": [
+      {
+        "name": "real-estate.html Rent + Commercial",
+        "pass": true,
+        "detail": "1 visible"
+      },
+      {
+        "name": "yachts-for-sale.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      },
+      {
+        "name": "yacht-charter.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      },
+      {
+        "name": "es/real-estate.html Rent + Commercial",
+        "pass": true,
+        "detail": "1 visible"
+      },
+      {
+        "name": "es/yachts-for-sale.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      },
+      {
+        "name": "es/yacht-charter.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      },
+      {
+        "name": "ru/real-estate.html Rent + Commercial",
+        "pass": true,
+        "detail": "1 visible"
+      },
+      {
+        "name": "ru/yachts-for-sale.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      },
+      {
+        "name": "ru/yacht-charter.html search/reset",
+        "pass": true,
+        "detail": "{\"none\":0,\"after\":1}"
+      }
+    ],
+    "catalogs": [
+      {
+        "name": "blog.html",
+        "pass": true,
+        "detail": "{\"cards\":147,\"empty\":0,\"filtered\":86,\"errors\":0}"
+      },
+      {
+        "name": "articles.html",
+        "pass": true,
+        "detail": "{\"cards\":4,\"empty\":0,\"filtered\":1,\"errors\":0}"
+      },
+      {
+        "name": "videos.html",
+        "pass": true,
+        "detail": "{\"cards\":143,\"empty\":0,\"filtered\":85,\"errors\":0}"
+      },
+      {
+        "name": "es/blog.html",
+        "pass": true,
+        "detail": "{\"cards\":147,\"empty\":0,\"filtered\":86,\"errors\":0}"
+      },
+      {
+        "name": "es/articles.html",
+        "pass": true,
+        "detail": "{\"cards\":4,\"empty\":0,\"filtered\":1,\"errors\":0}"
+      },
+      {
+        "name": "es/videos.html",
+        "pass": true,
+        "detail": "{\"cards\":143,\"empty\":0,\"filtered\":85,\"errors\":0}"
+      },
+      {
+        "name": "ru/blog.html",
+        "pass": true,
+        "detail": "{\"cards\":147,\"empty\":0,\"filtered\":86,\"errors\":0}"
+      },
+      {
+        "name": "ru/articles.html",
+        "pass": true,
+        "detail": "{\"cards\":4,\"empty\":0,\"filtered\":1,\"errors\":0}"
+      },
+      {
+        "name": "ru/videos.html",
+        "pass": true,
+        "detail": "{\"cards\":143,\"empty\":0,\"filtered\":85,\"errors\":0}"
+      }
+    ],
+    "forms": [
+      {
+        "name": "yacht-details.html",
+        "pass": true,
+        "detail": "{\"label\":\"I agree to the Privacy Policy (preview only).\",\"status\":\"Preview complete. No information was collected or sent.\",\"posts\":0}"
+      },
+      {
+        "name": "contact.html",
+        "pass": true,
+        "detail": "{\"label\":\"I agree to the Privacy Policy (preview only).\",\"status\":\"Preview complete. No information was collected or sent.\",\"posts\":0}"
+      },
+      {
+        "name": "development-the-rider.html",
+        "pass": true,
+        "detail": "{\"label\":\"I agree to the Privacy Policy (preview only).\",\"status\":\"Preview complete. No information was collected or sent.\",\"posts\":0}"
+      },
+      {
+        "name": "es/yacht-details.html",
+        "pass": true,
+        "detail": "{\"label\":\"Acepto la Política de privacidad (solo vista previa).\",\"status\":\"Vista previa completada. No se recopiló ni se envió información.\",\"posts\":0}"
+      },
+      {
+        "name": "es/contact.html",
+        "pass": true,
+        "detail": "{\"label\":\"Acepto la Política de privacidad (solo vista previa).\",\"status\":\"Vista previa completada. No se recopiló ni se envió información.\",\"posts\":0}"
+      },
+      {
+        "name": "es/development-the-rider.html",
+        "pass": true,
+        "detail": "{\"label\":\"Acepto la Política de privacidad (solo vista previa).\",\"status\":\"Vista previa completada. No se recopiló ni se envió información.\",\"posts\":0}"
+      },
+      {
+        "name": "ru/yacht-details.html",
+        "pass": true,
+        "detail": "{\"label\":\"Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр).\",\"status\":\"Предварительный просмотр завершён. Данные не собирались и не отправлялись.\",\"posts\":0}"
+      },
+      {
+        "name": "ru/contact.html",
+        "pass": true,
+        "detail": "{\"label\":\"Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр).\",\"status\":\"Предварительный просмотр завершён. Данные не собирались и не отправлялись.\",\"posts\":0}"
+      },
+      {
+        "name": "ru/development-the-rider.html",
+        "pass": true,
+        "detail": "{\"label\":\"Я согласен(-на) с Политикой конфиденциальности (предварительный просмотр).\",\"status\":\"Предварительный просмотр завершён. Данные не собирались и не отправлялись.\",\"posts\":0}"
+      }
+    ]
+  },
+  "result": "PASS"
+}

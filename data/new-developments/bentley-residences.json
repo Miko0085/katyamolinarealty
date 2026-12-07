@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-bentley-residences",
+  "slug": "bentley-residences",
+  "route": "development-bentley-residences.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Bentley Residences Miami",
+    "location": "Sunny Isles Beach",
+    "address": "18401 Collins Avenue, Sunny Isles Beach, FL",
+    "status": "Under construction",
+    "residences": 216,
+    "developers": [
+      "Dezer Development (with Bentley Motors)"
+    ],
+    "architect": "Sieger Suarez Architects"
+  },
+  "source_urls": [
+    "https://www.e-architect.com/miami/bentley-residences-sunny-isles-beach",
+    "https://www.dezeen.com/?p=1974262"
+  ],
+  "content_hash": "6ac72d62cee8a2f373d7f8447f1ed03795b141a5dc1decb990ecf1332d3af80f",
+  "translatable_fields": {
+    "title": "Bentley Residences",
+    "summary": "A Bentley-branded oceanfront tower under construction at 18401 Collins Avenue by Dezer Development, with 216 residences and Sieger Suarez architecture.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "story count (sources give 60–63)",
+      "completion date"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

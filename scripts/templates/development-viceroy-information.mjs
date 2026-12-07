@@ -140,6 +140,9 @@ export function annotateReferenceMain(html) {
   return next;
 }
 
+// official-sources-verified: checked on the developer's own sites; sources-verified: developer, architect and trade-press sources.
+export const VERIFIED_STATUSES = new Set(['official-sources-verified', 'sources-verified']);
+
 export function renderDevelopmentMain(originalHtml, record) {
   const originalMain = originalHtml.match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0];
   if (!originalMain) throw new Error(`Main element missing in ${record.route}`);
@@ -151,16 +154,18 @@ export function renderDevelopmentMain(originalHtml, record) {
   const team = findPanel(record, /developer|design|architect/i);
   const related = findPanel(record, /related developments|similar projects/i);
   const location = locationFromSource(record, overview);
+  const contentState = record.contentStatus || 'source-summary-review';
+  const isVerifiedCurrent = VERIFIED_STATUSES.has(contentState);
 
   const hero = `<section class="page-hero project-info-hero photo-hero" data-template-component="photo-hero" data-media-state="neutral-placeholder"><div class="hero-image project-hero-placeholder" aria-hidden="true"></div><div class="hero-copy"><span class="eyebrow">${escapeHtml(record.eyebrow)}</span><h1>${escapeHtml(record.title)}</h1><p>${escapeHtml(record.summary)}</p><a class="btn light" href="#final-enquiry">Request information <span aria-hidden="true">→</span></a></div></section>`;
   const breadcrumb = record.breadcrumbHtml || `<nav aria-label="Breadcrumb" class="mol-breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="developments.html">New Developments</a></li><li aria-current="page">${escapeHtml(record.title)}</li></ol></nav>`;
 
   const parts = [hero, breadcrumb];
   const overviewBody = `<p>${escapeHtml(record.summary)}</p>${location ? `<p>Location: ${escapeHtml(location)}</p>` : ''}<p class="project-info-note">${escapeHtml(record.sourceNotice || 'Source information is retained for review.')}</p>`;
-  parts.push(section('overview', 'overview', escapeHtml(record.title), overviewBody, 'source-summary-review'));
+  parts.push(section('overview', 'overview', escapeHtml(record.title), overviewBody, contentState));
   const structuredFacts = record.structuredFacts || deriveProjectFacts(facts, location);
-  parts.push(section('information', 'project-facts', 'Project facts', renderFacts(structuredFacts), 'source-review'));
-  parts.push(section('gallery', 'gallery', 'Gallery', emptyGallery(), 'source-media-review'));
+  parts.push(section('information', 'project-facts', 'Project facts', renderFacts(structuredFacts), isVerifiedCurrent ? contentState : 'source-review'));
+  parts.push(section('gallery', 'gallery', 'Gallery', emptyGallery(), isVerifiedCurrent ? 'media-rights-review' : 'source-media-review'));
   if (features) parts.push(section('features', 'residence-features', 'Residence features', renderProjectList(features), 'source-review'));
   if (amenities) parts.push(section('amenities', 'amenities', 'Amenities', renderProjectList(amenities), 'source-review'));
   if (team) {
@@ -176,7 +181,7 @@ export function renderDevelopmentMain(originalHtml, record) {
   }
   if (related) parts.push(section('similar-projects', 'related-developments', 'Other South Florida developments', renderRelated(related), 'source-review'));
 
-  const nextMain = `<main class="inner-page project-information" data-template-id="${TEMPLATE_ID}" data-template-version="${TEMPLATE_VERSION}" data-project-status="source-summary-review" data-source-route="${escapeHtml(record.route)}">${parts.filter(Boolean).join('')}</main>`;
+  const nextMain = `<main class="inner-page project-information" data-template-id="${TEMPLATE_ID}" data-template-version="${TEMPLATE_VERSION}" data-project-status="${escapeHtml(contentState)}" data-source-route="${escapeHtml(record.route)}">${parts.filter(Boolean).join('')}</main>`;
   let next = originalHtml.replace(originalMain, nextMain);
   next = next.replace(/<body([^>]*)>/i, (match, attrs) => {
     const current = attrs.match(/\bclass="([^"]*)"/i);

@@ -41,28 +41,28 @@
       "routes": [
         {
           "routeId": "agents.html",
-          "sourceHash": "e4348ee68796aab47618cc16a8cc4b8684cecbf19867bd93ff0e61fb36d4bf9d",
+          "sourceHash": "c47c4157b3f9ce992f80e204cd642bce9a793dc11942541794704a6fd0eeea8c",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS"
         },
         {
           "routeId": "agent-digital.html",
-          "sourceHash": "60ceb02902e1bd895ec56b4fcf4c63987943ce4c72de7958ae4afd069520a40f",
+          "sourceHash": "2d1f27053981028d482d627fbe4b40df40638e968276c821fa95485746371bb6",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS"
         },
         {
           "routeId": "agent-hybrid.html",
-          "sourceHash": "1ae26aaef9a6eb2f9b3ae8f49989368d416674c5902a562d2197f55d81fbf5ec",
+          "sourceHash": "de8847e2c470b9a0b92e5815b5a01bdd13f76f4e404bf515c2e29a7bb48f04ef",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS"
         },
         {
           "routeId": "agent-luxury.html",
-          "sourceHash": "4b175467bf6c4543c752d28b7d365962e4f749ba45704377ddb6b09c4f0618ac",
+          "sourceHash": "975f9f1ee96137ab4bb467a1648687a3f2d0d25232d324c4c648f712105aa493",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS"
@@ -1102,7 +1102,7 @@
       "routes": [
         {
           "routeId": "blog.html",
-          "sourceHash": "0fb5355fc939f3e7e4696463563e056dabcc0a08508da067845e11b7921db6a2",
+          "sourceHash": "269e20389e89a9c467433d4d3556d70947840289cbe58ef6e721d73405c941bf",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS",
@@ -1110,7 +1110,7 @@
         },
         {
           "routeId": "articles.html",
-          "sourceHash": "b66274ad2c043cfcfc35c52fdc0dd9b336e86ff6cfd8308a0e32c5cdba275272",
+          "sourceHash": "dfa1acab114e2852d2b8cf54bd881f8031c48fc855520fd2a1e6b7a9a3a34d1e",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS",
@@ -1118,7 +1118,7 @@
         },
         {
           "routeId": "videos.html",
-          "sourceHash": "3b30785ed432ded9798e5b040d7a75f9a0de0f4731fa820c9dabddc43e93e266",
+          "sourceHash": "788f3dbdf8f96b3526b1e121b08dbb5a114d2e050a4c55e87e7f014c272f7fdc",
           "es": "COMPLETE",
           "ru": "COMPLETE",
           "validation": "PASS",

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-pagani",
+  "slug": "pagani",
+  "route": "development-pagani.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Pagani Residences",
+    "location": "North Bay Village",
+    "address": "7940 West Drive, North Bay Village, FL 33141",
+    "status": "Under construction (2026)",
+    "developers": [
+      "Riviera Horizons"
+    ],
+    "architect": "Revuelta Architecture International",
+    "interior_architect": "Curated with Pagani Arte"
+  },
+  "source_urls": [
+    "https://floridayimby.com/2026/05/construction-begins-on-30-story-pagani-residences-at-7940-west-drive-in-north-bay-village.html",
+    "https://hauteliving.com/realestate/new-developments/pagani-residences"
+  ],
+  "content_hash": "7856987e884ff2d9ac13be2716fb3d5b8218b67b3e4fa60e806824e999d71d77",
+  "translatable_fields": {
+    "title": "Pagani",
+    "summary": "The first Pagani residential project, under construction at 7940 West Drive in North Bay Village by Riviera Horizons, with design curated with Pagani Arte.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [
+      "28 stories (sources give 28, 29 or 30)"
+    ],
+    "missing_data": [
+      "story count (sources disagree)",
+      "residence count (one source only)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

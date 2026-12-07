@@ -1,0 +1,167 @@
+{
+  "task": "L10N-001 final browser QA",
+  "checkedAt": "2026-12-07T17:00:12.875Z",
+  "localePages": 418,
+  "viewportChecks": 836,
+  "passed": 836,
+  "switcher": [
+    {
+      "route": "index.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/index.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/index.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/index.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "route": "developments.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/developments.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/developments.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/developments.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "route": "journal-miami-buyers-guide.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/journal-miami-buyers-guide.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/journal-miami-buyers-guide.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/journal-miami-buyers-guide.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "route": "agents.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/agents.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/agents.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/agents.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "route": "video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/video-619-brickell-the-ultimate-nobu-lifestyle-in-miami.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "route": "videos.html",
+      "steps": [
+        {
+          "to": "es",
+          "path": "/es/videos.html",
+          "search": "",
+          "lang": "es-419",
+          "pass": true
+        },
+        {
+          "to": "ru",
+          "path": "/ru/videos.html",
+          "search": "",
+          "lang": "ru-RU",
+          "pass": true
+        },
+        {
+          "to": "en",
+          "path": "/videos.html",
+          "search": "",
+          "lang": "en-US",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "result": "PASS"
+}

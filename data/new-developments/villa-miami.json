@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-villa-miami",
+  "slug": "villa-miami",
+  "route": "development-villa-miami.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Villa Miami",
+    "location": "Edgewater",
+    "address": "710 NE 29th Street, Miami, FL 33137",
+    "status": "Under construction",
+    "developers": [
+      "Terra",
+      "One Thousand Group",
+      "Major Food Group"
+    ],
+    "architect": "ODP Architecture & Design",
+    "interior_architect": "Charles & Co. (Vicky Charles)"
+  },
+  "source_urls": [
+    "https://terragroup.com/projects/villa-miami",
+    "https://hospitalitydesign.com/news/villa-edgewater-miami/148977"
+  ],
+  "content_hash": "d2ccd33efdce230bc8054e9c2fe1b6632b80d18861d57052fc5ebf8c67863fae",
+  "translatable_fields": {
+    "title": "Villa Miami",
+    "summary": "A bayfront Edgewater tower at 710 NE 29th Street by Terra, One Thousand Group and Major Food Group, with ODP architecture and Charles & Co. interiors.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [
+      "Address 710 NE 29th Street (previously 700 NE 29th St)"
+    ],
+    "removed": [
+      "55 stories and 70 units (sources give 55–58 stories and 50–72 residences)"
+    ],
+    "missing_data": [
+      "story and residence counts"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

@@ -58,6 +58,12 @@ All previously generated B/C/D1/D2 pages changed only in links, apart from 12 D2
 
 Evidence: `artifacts/qa/L10N-001-D/` (`d3-draft-validation.json`, `final-static-qa.json`, `final-browser-qa.json`, `native-translation-checkpoint.json`).
 
+### INTEGRATION-001 (2026-12-07)
+
+- **Development content delta.** The 19 updated existing projects (NEW-DEVELOPMENTS-BULK-UPDATE-001) introduced 132 new English strings. 98 have native ES/RU translations in `translation-drafts/integration-001-development-delta.json`, merged into `assets/i18n.js` by `scripts/l10n-integration-delta.mjs` (an idempotent marked block that never overrides existing keys). The generator rule "Map — <project>" covers the map titles. The remaining 18 are street addresses and place names, kept verbatim. No earlier translation was changed.
+- **Filter fix.** `<option>` elements without a `value` now keep their English text as the value, with a translated label. Before this, the ES/RU property filters (e.g. Rent + Commercial on `real-estate.html`) returned no results.
+- **Hash refresh.** The R2 media URL migration also rewrote the image URLs inside the authored `mainHtml`. For 8 D1/D2 routes, `scripts/r2/rehash-catalog-after-migration.mjs` proved that the only change to the English source was the migration, then refreshed their source hashes.
+
 ### Limitations
 
 - Spanish and Russian copy is native-authored draft content and still needs owner or native-speaker review. Legal and MLS wording remains subject to approval.

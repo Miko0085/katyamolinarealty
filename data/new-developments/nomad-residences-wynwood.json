@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-nomad-residences-wynwood",
+  "slug": "nomad-residences-wynwood",
+  "route": "development-nomad-residences-wynwood.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "NoMad Residences Wynwood",
+    "location": "Wynwood",
+    "address": "2700 NW 2nd Avenue, Miami, FL",
+    "status": "Completed and open",
+    "stories": 9,
+    "residences": 329,
+    "residence_types": "Studio to two bedrooms",
+    "developers": [
+      "Related Group",
+      "Tricap",
+      "Sydell Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "DesignAgency",
+    "landscape_architect": "Naturalficial"
+  },
+  "source_urls": [
+    "https://hospitalitydesign.com/news/nomad-residences-wynwood-miami/630239",
+    "https://arquitectonica.com/architecture/?p=17307"
+  ],
+  "content_hash": "277e7435b7d136c9765090fe8e8063c1548d0dc24f628950f24920c5e63ef632",
+  "translatable_fields": {
+    "title": "NoMad Residences Wynwood",
+    "summary": "A completed nine-story NoMad-branded condominium at 2700 NW 2nd Avenue next to the Wynwood Walls, with 329 studio to two-bedroom residences and a Casa Tua Cucina.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+    "amenities": [
+      "Casa Tua Cucina on the ground floor"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": []
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

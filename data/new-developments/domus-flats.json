@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-domus-flats",
+  "slug": "domus-flats",
+  "route": "development-domus-flats.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Domus FLATS",
+    "location": "Brickell",
+    "configuration": "Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center",
+    "developers": [
+      "North Development (Oak Capital and Edifica joint venture)"
+    ]
+  },
+  "source_urls": [
+    "https://profilemiamire.com/miamirealestate/2024/3/4/domus-brickell-park-now-over-50-sold-as-developer-converts-contracts-to-reservations",
+    "https://www.miamicondoinvestments.com/wp-content/uploads/2023/03/Domus-Brickell-Park-Fact-Sheet-English.pdf"
+  ],
+  "content_hash": "3b356110e25ae5a91c95b7b1125ef8553ca172afb4b6c51615f5211a72da32fe",
+  "translatable_fields": {
+    "title": "Domus Flats",
+    "summary": "Domus FLATS by North Development: furnished, flexible-stay residences in Brickell, presented as Domus Brickell Park and Domus Brickell Center.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "per-building address, stories and residence counts (sources disagree)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

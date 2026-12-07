@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-mercedes-benz-places",
+  "slug": "mercedes-benz-places",
+  "route": "development-mercedes-benz-places.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Mercedes-Benz Places | Miami",
+    "location": "Brickell",
+    "address": "191 SW 12th Street, Miami, FL",
+    "stories": 67,
+    "developers": [
+      "JDS Development Group"
+    ],
+    "architect": "SHoP Architects with ODP",
+    "interior_architect": "Woods Bagot",
+    "landscape_architect": "Field Operations"
+  },
+  "source_urls": [
+    "https://jdsdevelopment.com/portfolio/mercedes-benz-places-miami",
+    "https://woodsbagot.com/global-studio/news/progress/mercedes-benz-places-in-miami-presents-a-first-look-inside"
+  ],
+  "content_hash": "b10242f4058cf1b88c7829a1bb453a199612fbc4fbaf09bed0cd22d15ae04f4d",
+  "translatable_fields": {
+    "title": "Mercedes-Benz Places",
+    "summary": "A 67-story Mercedes-Benz-branded tower at 191 SW 12th Street in Brickell by JDS Development Group, designed by SHoP Architects with Woods Bagot interiors.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [
+      "Woods Bagot credited for residential interiors (previously \"kitchen design\")"
+    ],
+    "removed": [],
+    "missing_data": [
+      "residence count (791 vs 821 across sources)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

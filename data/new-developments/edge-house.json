@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-edge-house",
+  "slug": "edge-house",
+  "route": "development-edge-house.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Edge House Miami",
+    "location": "Edgewater",
+    "address": "1837 NE 4th Avenue, Miami, FL",
+    "status": "Under construction",
+    "stories": 57,
+    "developers": [
+      "Grupo T&C"
+    ],
+    "architect": "Kobi Karp",
+    "interior_architect": "Adriana Hoyos Design Studio"
+  },
+  "source_urls": [
+    "https://floridayimby.com/2025/04/57-story-edge-house-miami-breaks-ground-at-1837-ne-4th-avenue-in-edgewater-miami.html",
+    "https://profilemiamire.com/miamirealestate/2025/3/28/grupo-tampc-breaks-ground-on-edge-house-miami-in-edgewater"
+  ],
+  "content_hash": "b6683691c4275ad305dfe91f75f9dcc2c8c820c1c93fae9b58487089de65d6ab",
+  "translatable_fields": {
+    "title": "Edge House",
+    "summary": "A 57-story Edgewater tower under construction at 1837 NE 4th Avenue by Grupo T&C, with Kobi Karp architecture and furnished, home-sharing-friendly residences.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "residence count (592–608 across sources)",
+      "completion date"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

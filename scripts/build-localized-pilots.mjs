@@ -198,6 +198,11 @@ function translate(value, column) {
       translated = `${date[2]} ${month} ${date[3]}${column === 1 ? ' г.' : ''}${date[4] ?? ''}`;
     }
   }
+  if (translated == null) {
+    // INTEGRATION-001: TPL-05 map titles, "Map — <project name>" (the project name is preserved).
+    const map = key.match(/^Map — (.+)$/);
+    if (map) translated = `${column === 0 ? 'Mapa' : 'Карта'} — ${map[1]}`;
+  }
   if (translated == null && key === '| License ID: 3388141') translated = column === 0 ? '| Licencia n.º 3388141' : '| Лицензия № 3388141';
   if (translated == null) return value;
   const leading = value.match(/^\s*/)?.[0] ?? '';
@@ -257,7 +262,16 @@ function transformTag(rawTag, locale, page) {
   });
   return output;
 }
+// Options without an explicit value submit their text. Filters compare that value with English data attributes,
+// so the English text is pinned as the value before the label is translated (INTEGRATION-001 filter fix).
+function pinOptionValues(html) {
+  return html.replace(/<option\b(?![^>]*\bvalue=)([^>]*)>([^<]*)<\/option>/gi, (whole, attrs, text) => {
+    const value = decodeEntities(text).replace(/\s+/g, ' ').trim();
+    return value ? `<option${attrs} value="${encodeAttribute(value, '"')}">${text}</option>` : whole;
+  });
+}
 function localizeHtml(html, locale, page) {
+  html = pinOptionValues(html);
   let output = '';
   let cursor = 0;
   let skipDepth = 0;

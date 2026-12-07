@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-the-residences-at-mandarin-oriental-miami",
+  "slug": "the-residences-at-mandarin-oriental-miami",
+  "route": "development-the-residences-at-mandarin-oriental-miami.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "The Residences at Mandarin Oriental, Miami",
+    "location": "Brickell Key",
+    "configuration": "Two towers combining a Mandarin Oriental hotel and private residences",
+    "developers": [
+      "Swire Properties (with Mandarin Oriental Hotel Group)"
+    ],
+    "architect": "Kohn Pedersen Fox (KPF)",
+    "interior_architect": "Tristan Auer (residences)"
+  },
+  "source_urls": [
+    "https://www.kpf.com/project/rmomia",
+    "https://www.hospitalitynet.org/announcement/41015211/mandarin-oriental-marks-groundbreaking-of-mandarin-oriental-miami-hotel-and-residences"
+  ],
+  "content_hash": "fc1fd62494882c04e568dadff3dd99963497f7142c237f9cbc5a30f09ffc178a",
+  "translatable_fields": {
+    "title": "The Residences at Mandarin Oriental Miami",
+    "summary": "Two KPF-designed towers on Brickell Key by Swire Properties with Mandarin Oriental, combining a hotel with private residences.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [
+      "Location narrowed from \"Miami waterfront\" to Brickell Key"
+    ],
+    "removed": [
+      "Shma landscape credit (not confirmed in current sources)"
+    ],
+    "missing_data": [
+      "stories and residence counts",
+      "completion date (2029–2030 across sources)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

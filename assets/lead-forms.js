@@ -56,7 +56,7 @@
 'use strict';
 const main=document.querySelector('main');if(!main)return;
 const page=MolinaRoute.page;
-const portraitUrl=new URL('../assets/image-9.jpg',document.currentScript.src).href;
+const portraitUrl=new URL('https://media.molinagroup.co/agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg',document.currentScript.src).href;
 const yachtMode=main.dataset.yachtMode;
 const isProperty=/^property-.*\.html$/.test(page);
 const isProject=/^development-.*\.html$/.test(page)&&!['development-marketing.html'].includes(page);

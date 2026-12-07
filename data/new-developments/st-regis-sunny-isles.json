@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-st-regis-sunny-isles",
+  "slug": "st-regis-sunny-isles",
+  "route": "development-st-regis-sunny-isles.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "The St. Regis Residences, Sunny Isles Beach",
+    "location": "Sunny Isles Beach",
+    "address": "18801 Collins Avenue, Sunny Isles Beach, FL",
+    "status": "Under construction",
+    "configuration": "Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage",
+    "developers": [
+      "Fortune International Group",
+      "Château Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Anastassiadis",
+    "landscape_architect": "EDSA"
+  },
+  "source_urls": [
+    "https://www.citybiz.co/?p=779592",
+    "https://therealdeal.com/miami/2025/12/02/st-regis-sunny-isles-developers-boost-construction-loan/"
+  ],
+  "content_hash": "fcdef5544b3d0cdc3e30937a5a43d5813e3486f3a00655215016c523bf15add0",
+  "translatable_fields": {
+    "title": "St Regis Sunny Isles",
+    "summary": "Two oceanfront towers under construction at 18801 Collins Avenue by Fortune International Group and Château Group, designed by Arquitectonica on a 4.7-acre site.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "story and residence counts (sources disagree)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

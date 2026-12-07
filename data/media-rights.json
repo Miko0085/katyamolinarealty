@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "molina-media-rights/1",
+  "evidence": {
+    "DEPLOY-001-OWNER-IMAGE-RIGHTS": "Owner decision recorded in DEPLOY-001 release status (PRODUCTION-DEPLOYMENT/RELEASE-STATUS.md): image rights for the ASSET-LICENSING-REGISTER.md groups marked OWNER CONFIRMATION REQUIRED are confirmed for publication on molinagroup.co (image-0/1/10/11.svg, molina-group-original.svg, home-h-desktop-day.webp, home-h-mobile-day.webp, image-2..9.jpg, hero-yachts.webp, hero-aviation.webp, map-demo.svg, yacht-concept-0..2.svg). YouTube thumbnails stay external.",
+    "OFL-FONT": "Outfit variable font, SIL OFL 1.1 (MOLINA_DESIGN_SYSTEM.md). Fonts stay in site assets and are not moved to R2.",
+    "MLS-LISTING-PHOTOS": "Lofty CDN MLS listing photos (cdn.lofty.com/.../mls-listing/). Owner decision covers only local assets; MLS photo reuse rights are not documented. Kept as remote references, not downloaded or rehosted.",
+    "THIRD-PARTY-BROKER": "Third-party broker imagery (burgessyachts.com). No documented reuse authorization. Kept as a remote reference, not downloaded or rehosted.",
+    "YOUTUBE-THUMBNAILS": "YouTube thumbnail endpoints for embedded videos. Kept external per owner decision; not downloaded or rehosted."
+  },
+  "local": {
+    "assets/image-0.svg": {
+      "prefix": "branding/logos/",
+      "name": "molina-group-logo",
+      "entityType": "brand",
+      "entityId": "molina-group",
+      "role": "logo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-11.svg": {
+      "prefix": "branding/logos/",
+      "name": "molina-group-logo",
+      "entityType": "brand",
+      "entityId": "molina-group",
+      "role": "logo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-1.svg": {
+      "prefix": "branding/graphics/",
+      "name": "molina-group-emblem",
+      "entityType": "brand",
+      "entityId": "molina-group",
+      "role": "graphic",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-10.svg": {
+      "prefix": "branding/graphics/",
+      "name": "molina-group-emblem",
+      "entityType": "brand",
+      "entityId": "molina-group",
+      "role": "graphic",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/molina-group-original.svg": {
+      "prefix": "branding/logos/",
+      "name": "molina-group-logo-original",
+      "entityType": "brand",
+      "entityId": "molina-group",
+      "role": "logo-master",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/home-h-desktop-day.webp": {
+      "prefix": "website/home/",
+      "name": "home-hero-desktop-day",
+      "entityType": "page",
+      "entityId": "home",
+      "role": "hero",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/home-h-mobile-day.webp": {
+      "prefix": "website/home/",
+      "name": "home-hero-mobile-day",
+      "entityType": "page",
+      "entityId": "home",
+      "role": "hero-mobile",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/hero-yachts.webp": {
+      "prefix": "shared/",
+      "name": "hero-yachts",
+      "entityType": "shared",
+      "entityId": "yachting",
+      "role": "hero",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/hero-aviation.webp": {
+      "prefix": "shared/",
+      "name": "hero-aviation",
+      "entityType": "shared",
+      "entityId": "aviation",
+      "role": "hero",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS",
+      "reviewOnly": "Used only by aviation.html, private-jet-charter.html and preview-* concepts, none of which are published (owner: Aviation hidden)."
+    },
+    "assets/map-demo.svg": {
+      "prefix": "website/real-estate/",
+      "name": "map-demo",
+      "entityType": "page",
+      "entityId": "real-estate",
+      "role": "map-placeholder",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-2.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-2",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-3.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-3",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-4.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-4",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-5.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-5",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-6.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-6",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-7.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-7",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-8.jpg": {
+      "prefix": "shared/",
+      "name": "editorial-image-8",
+      "entityType": "shared",
+      "entityId": "editorial",
+      "role": "photo",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/image-9.jpg": {
+      "prefix": "agents/katya-molina/",
+      "name": "katya-molina-portrait",
+      "entityType": "agent",
+      "entityId": "katya-molina",
+      "role": "portrait",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/yacht-concept-0.svg": {
+      "prefix": "shared/",
+      "name": "yacht-concept-0",
+      "entityType": "shared",
+      "entityId": "yachting",
+      "role": "illustration",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/yacht-concept-1.svg": {
+      "prefix": "shared/",
+      "name": "yacht-concept-1",
+      "entityType": "shared",
+      "entityId": "yachting",
+      "role": "illustration",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/yacht-concept-2.svg": {
+      "prefix": "shared/",
+      "name": "yacht-concept-2",
+      "entityType": "shared",
+      "entityId": "yachting",
+      "role": "illustration",
+      "rights": "DEPLOY-001-OWNER-IMAGE-RIGHTS"
+    },
+    "assets/fonts/Outfit-VariableFont_wght.ttf": {
+      "notMedia": "Font: stays in site assets.",
+      "rights": "OFL-FONT"
+    }
+  },
+  "remoteHosts": {
+    "i.ytimg.com": {
+      "classification": "EXTERNAL_EMBED",
+      "rights": "YOUTUBE-THUMBNAILS"
+    },
+    "img.youtube.com": {
+      "classification": "EXTERNAL_EMBED",
+      "rights": "YOUTUBE-THUMBNAILS"
+    },
+    "cdn.lofty.com": {
+      "classification": "RIGHTS_CONFIRMATION_REQUIRED",
+      "rights": "MLS-LISTING-PHOTOS"
+    },
+    "www.burgessyachts.com": {
+      "classification": "RIGHTS_CONFIRMATION_REQUIRED",
+      "rights": "THIRD-PARTY-BROKER"
+    }
+  },
+  "selfHosts": [
+    "miko0085.github.io/katyamolinarealty/",
+    "molinagroup.co/",
+    "www.molinagroup.co/"
+  ],
+  "projectManifests": [
+    {
+      "projectSlug": "72-park-residences",
+      "path": "D:/Katya Molina/Developments/72-park-residences/media-manifest.json"
+    },
+    {
+      "projectSlug": "888-brickell",
+      "path": "D:/Katya Molina/Developments/888-brickell/media-manifest.json"
+    },
+    {
+      "projectSlug": "armani-casa",
+      "path": "D:/Katya Molina/Developments/armani-casa/media-manifest.json"
+    },
+    {
+      "projectSlug": "bentley-residences",
+      "path": "D:/Katya Molina/Developments/bentley-residences/media-manifest.json"
+    },
+    {
+      "projectSlug": "domus-flats",
+      "path": "D:/Katya Molina/Developments/domus-flats/media-manifest.json"
+    },
+    {
+      "projectSlug": "edge-house",
+      "path": "D:/Katya Molina/Developments/edge-house/media-manifest.json"
+    },
+    {
+      "projectSlug": "icon-beach-hollywood",
+      "path": "D:/Katya Molina/Developments/icon-beach-hollywood/media-manifest.json"
+    },
+    {
+      "projectSlug": "jem-residences",
+      "path": "D:/Katya Molina/Developments/jem-residences/media-manifest.json"
+    },
+    {
+      "projectSlug": "mercedes-benz-places",
+      "path": "D:/Katya Molina/Developments/mercedes-benz-places/media-manifest.json"
+    },
+    {
+      "projectSlug": "nomad-residences-wynwood",
+      "path": "D:/Katya Molina/Developments/nomad-residences-wynwood/media-manifest.json"
+    },
+    {
+      "projectSlug": "ora-by-casa-tua",
+      "path": "D:/Katya Molina/Developments/ora-by-casa-tua/media-manifest.json"
+    },
+    {
+      "projectSlug": "pagani",
+      "path": "D:/Katya Molina/Developments/pagani/media-manifest.json"
+    },
+    {
+      "projectSlug": "rivage-bal-harbour",
+      "path": "D:/Katya Molina/Developments/rivage-bal-harbour/media-manifest.json"
+    },
+    {
+      "projectSlug": "st-regis-brickell",
+      "path": "D:/Katya Molina/Developments/st-regis-brickell/media-manifest.json"
+    },
+    {
+      "projectSlug": "st-regis-sunny-isles",
+      "path": "D:/Katya Molina/Developments/st-regis-sunny-isles/media-manifest.json"
+    },
+    {
+      "projectSlug": "the-residences-at-mandarin-oriental-miami",
+      "path": "D:/Katya Molina/Developments/the-residences-at-mandarin-oriental-miami/media-manifest.json"
+    },
+    {
+      "projectSlug": "the-rider",
+      "path": "D:/Katya Molina/Developments/the-rider/media-manifest.json"
+    },
+    {
+      "projectSlug": "the-well-bay-harbour-islands",
+      "path": "D:/Katya Molina/Developments/the-well-bay-harbour-islands/media-manifest.json"
+    },
+    {
+      "projectSlug": "viceroy-residences",
+      "path": "D:/Katya Molina/Developments/viceroy-residences/media-manifest.json"
+    },
+    {
+      "projectSlug": "villa-miami",
+      "path": "D:/Katya Molina/Developments/villa-miami/media-manifest.json"
+    }
+  ]
+}

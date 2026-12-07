@@ -9,28 +9,23 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Miami Beach",
-          "sourceText": "Location: Miami Beach"
+          "value": "North Beach, Miami Beach",
+          "sourceText": "Location: North Beach, Miami Beach"
+        },
+        {
+          "label": "Address",
+          "value": "580 72nd Street, Miami Beach, FL 33141",
+          "sourceText": "Address: 580 72nd Street, Miami Beach, FL 33141"
+        },
+        {
+          "label": "Status",
+          "value": "Completed (2025)",
+          "sourceText": "Status: Completed (2025)"
         },
         {
           "label": "Stories",
           "value": "22",
-          "sourceText": "22 stories"
-        },
-        {
-          "label": "Residence sizes",
-          "value": "470–1,177 sq ft",
-          "sourceText": "470–1,177 sq ft"
-        },
-        {
-          "label": "Residence layouts",
-          "value": "Junior 1–3 bedrooms",
-          "sourceText": "Junior 1–3 bedrooms"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Built Form",
-          "sourceText": "Built Form"
+          "sourceText": "Stories: 22"
         }
       ]
     },
@@ -44,24 +39,19 @@
           "sourceText": "Location: Brickell"
         },
         {
-          "label": "Residences",
-          "value": "259 residences",
-          "sourceText": "259 residences"
+          "label": "Address",
+          "value": "888 Brickell Avenue, Miami, FL",
+          "sourceText": "Address: 888 Brickell Avenue, Miami, FL"
         },
         {
           "label": "Stories",
-          "value": "90 (source figure)",
-          "sourceText": "90 stories (source figure)"
+          "value": "90",
+          "sourceText": "Stories: 90"
         },
         {
-          "label": "Additional source detail",
-          "value": "JDS Development Group",
-          "sourceText": "JDS Development Group"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Studio Sofield",
-          "sourceText": "Studio Sofield"
+          "label": "Residences",
+          "value": "259",
+          "sourceText": "Residences: 259"
         }
       ]
     },
@@ -75,24 +65,24 @@
           "sourceText": "Location: Pompano Beach"
         },
         {
-          "label": "Residences",
-          "value": "28 residences",
-          "sourceText": "28 residences"
+          "label": "Address",
+          "value": "1550 N Ocean Boulevard, Pompano Beach, FL",
+          "sourceText": "Address: 1550 N Ocean Boulevard, Pompano Beach, FL"
+        },
+        {
+          "label": "Configuration",
+          "value": "Two 19-story oceanfront towers; one full-floor residence per floor",
+          "sourceText": "Configuration: Two 19-story oceanfront towers; one full-floor residence per floor"
         },
         {
           "label": "Stories",
-          "value": "19 (source figure)",
-          "sourceText": "19 stories (source figure)"
+          "value": "19",
+          "sourceText": "Stories: 19"
         },
         {
-          "label": "Additional source detail",
-          "value": "SP Development",
-          "sourceText": "SP Development"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "G3 AEC",
-          "sourceText": "G3 AEC"
+          "label": "Residences",
+          "value": "28",
+          "sourceText": "Residences: 28"
         }
       ]
     },
@@ -106,46 +96,61 @@
           "sourceText": "Location: Sunny Isles Beach"
         },
         {
-          "label": "Stories",
-          "value": "63",
-          "sourceText": "63 stories"
+          "label": "Address",
+          "value": "18401 Collins Avenue, Sunny Isles Beach, FL",
+          "sourceText": "Address: 18401 Collins Avenue, Sunny Isles Beach, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction",
+          "sourceText": "Status: Under construction"
         },
         {
           "label": "Residences",
-          "value": "216 residences",
-          "sourceText": "216 residences"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Dezer Development",
-          "sourceText": "Dezer Development"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Sieger Suarez Architects",
-          "sourceText": "Sieger Suarez Architects"
+          "value": "216",
+          "sourceText": "Residences: 216"
         }
       ]
     },
     {
       "route": "development-domus-flats.html",
-      "sourcePanel": "Project overview location",
+      "sourcePanel": "Project facts",
       "facts": [
         {
           "label": "Location",
           "value": "Brickell",
           "sourceText": "Location: Brickell"
+        },
+        {
+          "label": "Configuration",
+          "value": "Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center",
+          "sourceText": "Configuration: Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center"
         }
       ]
     },
     {
       "route": "development-edge-house.html",
-      "sourcePanel": "Project overview location",
+      "sourcePanel": "Project facts",
       "facts": [
         {
           "label": "Location",
           "value": "Edgewater",
           "sourceText": "Location: Edgewater"
+        },
+        {
+          "label": "Address",
+          "value": "1837 NE 4th Avenue, Miami, FL",
+          "sourceText": "Address: 1837 NE 4th Avenue, Miami, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction",
+          "sourceText": "Status: Under construction"
+        },
+        {
+          "label": "Stories",
+          "value": "57",
+          "sourceText": "Stories: 57"
         }
       ]
     },
@@ -159,9 +164,14 @@
           "sourceText": "Location: Hollywood"
         },
         {
-          "label": "Outdoor amenity area",
-          "value": "40,000 sq ft outdoor amenities (source)",
-          "sourceText": "40,000 sq ft outdoor amenities (source)"
+          "label": "Address",
+          "value": "3724 South Ocean Drive, Hollywood, FL",
+          "sourceText": "Address: 3724 South Ocean Drive, Hollywood, FL"
+        },
+        {
+          "label": "Stories",
+          "value": "38",
+          "sourceText": "Stories: 38"
         }
       ]
     },
@@ -175,9 +185,19 @@
           "sourceText": "Location: Miami Worldcenter"
         },
         {
-          "label": "Additional source detail",
-          "value": "Naftali Group",
-          "sourceText": "Naftali Group"
+          "label": "Address",
+          "value": "1016 NE 2nd Avenue, Miami, FL",
+          "sourceText": "Address: 1016 NE 2nd Avenue, Miami, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction (ground broken April 2024)",
+          "sourceText": "Status: Under construction (ground broken April 2024)"
+        },
+        {
+          "label": "Stories",
+          "value": "67",
+          "sourceText": "Stories: 67"
         }
       ]
     },
@@ -191,9 +211,14 @@
           "sourceText": "Location: Brickell"
         },
         {
-          "label": "Additional source detail",
-          "value": "Woods Bagot kitchen design",
-          "sourceText": "Woods Bagot kitchen design"
+          "label": "Address",
+          "value": "191 SW 12th Street, Miami, FL",
+          "sourceText": "Address: 191 SW 12th Street, Miami, FL"
+        },
+        {
+          "label": "Stories",
+          "value": "67",
+          "sourceText": "Stories: 67"
         }
       ]
     },
@@ -207,29 +232,29 @@
           "sourceText": "Location: Wynwood"
         },
         {
+          "label": "Address",
+          "value": "2700 NW 2nd Avenue, Miami, FL",
+          "sourceText": "Address: 2700 NW 2nd Avenue, Miami, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Completed and open",
+          "sourceText": "Status: Completed and open"
+        },
+        {
+          "label": "Stories",
+          "value": "9",
+          "sourceText": "Stories: 9"
+        },
+        {
           "label": "Residences",
-          "value": "329 residences",
-          "sourceText": "329 residences"
+          "value": "329",
+          "sourceText": "Residences: 329"
         },
         {
-          "label": "Residence sizes",
-          "value": "478–911 sq ft",
-          "sourceText": "478–911 sq ft"
-        },
-        {
-          "label": "Residence layouts",
-          "value": "Studio–2 bedrooms",
-          "sourceText": "Studio–2 bedrooms"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Related Group",
-          "sourceText": "Related Group"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Arquitectonica",
-          "sourceText": "Arquitectonica"
+          "label": "Residence types",
+          "value": "Studio to two bedrooms",
+          "sourceText": "Residence types: Studio to two bedrooms"
         }
       ]
     },
@@ -241,31 +266,6 @@
           "label": "Location",
           "value": "Brickell",
           "sourceText": "Location: Brickell"
-        },
-        {
-          "label": "Address",
-          "value": "1300 Brickell Ave",
-          "sourceText": "1300 Brickell Ave"
-        },
-        {
-          "label": "Stories",
-          "value": "76",
-          "sourceText": "76 stories"
-        },
-        {
-          "label": "Residences",
-          "value": "540 units",
-          "sourceText": "540 units"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Fortune International Group",
-          "sourceText": "Fortune International Group"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Arquitectonica",
-          "sourceText": "Arquitectonica"
         }
       ]
     },
@@ -280,23 +280,13 @@
         },
         {
           "label": "Address",
-          "value": "7940 West Drive",
-          "sourceText": "7940 West Drive"
+          "value": "7940 West Drive, North Bay Village, FL 33141",
+          "sourceText": "Address: 7940 West Drive, North Bay Village, FL 33141"
         },
         {
-          "label": "Stories",
-          "value": "28",
-          "sourceText": "28 stories"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Riviera Horizons",
-          "sourceText": "Riviera Horizons"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Revuelta Architecture International",
-          "sourceText": "Revuelta Architecture International"
+          "label": "Status",
+          "value": "Under construction (2026)",
+          "sourceText": "Status: Under construction (2026)"
         }
       ]
     },
@@ -310,24 +300,24 @@
           "sourceText": "Location: Bal Harbour"
         },
         {
+          "label": "Address",
+          "value": "10245 Collins Avenue, Bal Harbour, FL",
+          "sourceText": "Address: 10245 Collins Avenue, Bal Harbour, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction",
+          "sourceText": "Status: Under construction"
+        },
+        {
           "label": "Stories",
           "value": "25",
-          "sourceText": "25 stories"
+          "sourceText": "Stories: 25"
         },
         {
           "label": "Residences",
-          "value": "56 homes",
-          "sourceText": "56 homes"
-        },
-        {
-          "label": "Residence layouts",
-          "value": "3–6 bedrooms",
-          "sourceText": "3–6 bedrooms"
-        },
-        {
-          "label": "Residence sizes",
-          "value": "Approx. 3,300–12,600 sq ft",
-          "sourceText": "Approx. 3,300–12,600 sq ft"
+          "value": "56",
+          "sourceText": "Residences: 56"
         }
       ]
     },
@@ -337,18 +327,23 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell",
-          "sourceText": "Location: Brickell"
+          "value": "South Brickell",
+          "sourceText": "Location: South Brickell"
         },
         {
-          "label": "Building details",
-          "value": "William: 46 stories / 183 homes",
-          "sourceText": "William: 46 stories / 183 homes"
+          "label": "Address",
+          "value": "1809 Brickell Avenue, Miami, FL 33129",
+          "sourceText": "Address: 1809 Brickell Avenue, Miami, FL 33129"
         },
         {
-          "label": "Building details",
-          "value": "Astor: 48 stories / 149 homes",
-          "sourceText": "Astor: 48 stories / 149 homes"
+          "label": "Stories",
+          "value": "48",
+          "sourceText": "Stories: 48"
+        },
+        {
+          "label": "Residences",
+          "value": "154",
+          "sourceText": "Residences: 154"
         }
       ]
     },
@@ -363,18 +358,18 @@
         },
         {
           "label": "Address",
-          "value": "18801 Collins Ave",
-          "sourceText": "18801 Collins Ave"
+          "value": "18801 Collins Avenue, Sunny Isles Beach, FL",
+          "sourceText": "Address: 18801 Collins Avenue, Sunny Isles Beach, FL"
         },
         {
-          "label": "Additional source detail",
-          "value": "Arquitectonica",
-          "sourceText": "Arquitectonica"
+          "label": "Status",
+          "value": "Under construction",
+          "sourceText": "Status: Under construction"
         },
         {
-          "label": "Additional source detail",
-          "value": "Fortune International (source)",
-          "sourceText": "Fortune International (source)"
+          "label": "Configuration",
+          "value": "Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage",
+          "sourceText": "Configuration: Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage"
         }
       ]
     },
@@ -384,23 +379,13 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Miami waterfront",
-          "sourceText": "Location: Miami waterfront"
+          "value": "Brickell Key",
+          "sourceText": "Location: Brickell Key"
         },
         {
-          "label": "Additional source detail",
-          "value": "Kohn Pedersen Fox Associates",
-          "sourceText": "Kohn Pedersen Fox Associates"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Tristan Auer",
-          "sourceText": "Tristan Auer"
-        },
-        {
-          "label": "Landscape",
-          "value": "Shma",
-          "sourceText": "Landscape: Shma"
+          "label": "Configuration",
+          "value": "Two towers combining a Mandarin Oriental hotel and private residences",
+          "sourceText": "Configuration: Two towers combining a Mandarin Oriental hotel and private residences"
         }
       ]
     },
@@ -414,40 +399,45 @@
           "sourceText": "Location: Wynwood / Midtown"
         },
         {
-          "label": "Residences",
-          "value": "146 residences",
-          "sourceText": "146 residences"
+          "label": "Address",
+          "value": "94 NE 29th Street, Miami, FL",
+          "sourceText": "Address: 94 NE 29th Street, Miami, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction (vertical construction from March 2026)",
+          "sourceText": "Status: Under construction (vertical construction from March 2026)"
         },
         {
           "label": "Stories",
           "value": "12",
-          "sourceText": "12 stories"
+          "sourceText": "Stories: 12"
         },
         {
-          "label": "Residence layouts",
-          "value": "Studio–3 bedrooms",
-          "sourceText": "Studio–3 bedrooms"
+          "label": "Residences",
+          "value": "146",
+          "sourceText": "Residences: 146"
         },
         {
-          "label": "Additional source detail",
-          "value": "Rilea Group / Ciprés",
-          "sourceText": "Rilea Group / Ciprés"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Deforma Studio",
-          "sourceText": "Deforma Studio"
+          "label": "Residence types",
+          "value": "Furnished studio to three-bedroom residences and penthouses",
+          "sourceText": "Residence types: Furnished studio to three-bedroom residences and penthouses"
         }
       ]
     },
     {
       "route": "development-the-well-bay-harbour-islands.html",
-      "sourcePanel": "Project overview location",
+      "sourcePanel": "Project facts",
       "facts": [
         {
           "label": "Location",
           "value": "Bay Harbor Islands",
           "sourceText": "Location: Bay Harbor Islands"
+        },
+        {
+          "label": "Address",
+          "value": "1177 Kane Concourse, Bay Harbor Islands, FL",
+          "sourceText": "Address: 1177 Kane Concourse, Bay Harbor Islands, FL"
         }
       ]
     },
@@ -462,28 +452,13 @@
         },
         {
           "label": "Address",
-          "value": "700 NE 29th St",
-          "sourceText": "700 NE 29th St"
+          "value": "710 NE 29th Street, Miami, FL 33137",
+          "sourceText": "Address: 710 NE 29th Street, Miami, FL 33137"
         },
         {
-          "label": "Stories",
-          "value": "55",
-          "sourceText": "55 stories"
-        },
-        {
-          "label": "Residences",
-          "value": "70 units",
-          "sourceText": "70 units"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "ODP",
-          "sourceText": "ODP"
-        },
-        {
-          "label": "Additional source detail",
-          "value": "Vicky Charles",
-          "sourceText": "Vicky Charles"
+          "label": "Status",
+          "value": "Under construction",
+          "sourceText": "Status: Under construction"
         }
       ]
     }

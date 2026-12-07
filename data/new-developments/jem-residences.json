@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-jem-residences",
+  "slug": "jem-residences",
+  "route": "development-jem-residences.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "JEM Private Residences",
+    "location": "Miami Worldcenter",
+    "address": "1016 NE 2nd Avenue, Miami, FL",
+    "status": "Under construction (ground broken April 2024)",
+    "stories": 67,
+    "developers": [
+      "Naftali Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Rockwell Group (Sky Villas by FENDI Casa)"
+  },
+  "source_urls": [
+    "https://naftaligroup.com/press/naftali-group-launches-sales-for-jem-private-residences-in-miami-worldcenter/",
+    "https://naftaligroup.com/press/naftali-group-breaks-ground-on-67-story-jem-private-residences-at-miami-worldcenter/"
+  ],
+  "content_hash": "49b18986cc95fb953141db3f0c2a75998f10c110c2992a5a42a70d58ab219c07",
+  "translatable_fields": {
+    "title": "Jem Residences",
+    "summary": "A 67-story tower under construction at 1016 NE 2nd Avenue in Miami Worldcenter by Naftali Group, with Arquitectonica architecture and Rockwell Group interiors.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "residence count"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

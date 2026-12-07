@@ -1,0 +1,14 @@
+{
+  "scope": "integration",
+  "write": true,
+  "assumeVerified": false,
+  "usableObjects": 13,
+  "files": [],
+  "protectedPending": [],
+  "totals": {
+    "files": 0,
+    "replacements": 0,
+    "protectedFiles": 0,
+    "protectedReplacements": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-icon-beach-hollywood",
+  "slug": "icon-beach-hollywood",
+  "route": "development-icon-beach-hollywood.html",
+  "language": "en",
+  "content_status": "sources-verified",
+  "verified_at": "2026-12-07",
+  "source_facts": {
+    "name": "Icon Beach Waterfront Residences",
+    "location": "Hollywood",
+    "address": "3724 South Ocean Drive, Hollywood, FL",
+    "stories": 38,
+    "developers": [
+      "Related Group",
+      "BH Group"
+    ],
+    "architect": "Cohen Freedman Encinosa & Associates",
+    "interior_architect": "Meyer Davis",
+    "landscape_architect": "Witkin Hults + Partners"
+  },
+  "source_urls": [
+    "https://floridayimby.com/2025/11/groundbreaking-expected-in-2026-for-icon-beach-waterfront-residences-in-hollywood-florida.html",
+    "https://www.mannpublications.com/mannreport/2026/06/18/hollywoods-defining-address-breaks-ground-icon-beach-waterfront-residences-arrives-on-the-citys-shoreline-with-a-new-standard-of-understated-coastal-luxury/"
+  ],
+  "content_hash": "a8a0198df4c745515d41984894fc3440d423c1ee62937456baf21438a4046bcb",
+  "translatable_fields": {
+    "title": "Icon Beach Hollywood",
+    "summary": "A 38-story waterfront tower at 3724 South Ocean Drive by Related Group and BH Group, with Meyer Davis interiors, a private marina and a resident beach club.",
+    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+    "amenities": [
+      "Private 32-slip marina",
+      "Resident beach club"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [
+      "40,000 sq ft outdoor amenities (not supported by current sources)"
+    ],
+    "missing_data": [
+      "residence count (one source only)"
+    ]
+  },
+  "media_urls": [],
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  }
+}

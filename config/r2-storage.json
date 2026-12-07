@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "storageClass": "Standard",
+  "accountScope": true,
+  "bucket": "molina-public-media",
+  "jurisdiction": "us",
+  "location": "ENAM",
+  "publicBaseUrl": "https://media.molinagroup.co",
+  "credentialsFile": "D:/Katya Molina/.secrets/r2.env",
+  "credentialsFileEnvironmentVariable": "MOLINA_R2_ENV_FILE",
+  "endpointTemplate": "https://<CLOUDFLARE_ACCOUNT_ID>.<JURISDICTION>.r2.cloudflarestorage.com",
+  "bucketEnvironmentVariable": "R2_BUCKET",
+  "credentials": {
+    "accountIdEnvironmentVariable": "CLOUDFLARE_ACCOUNT_ID",
+    "metricsTokenEnvironmentVariable": "CLOUDFLARE_API_TOKEN",
+    "accessKeyIdEnvironmentVariable": "R2_ACCESS_KEY_ID",
+    "secretAccessKeyEnvironmentVariable": "R2_SECRET_ACCESS_KEY",
+    "endpointEnvironmentVariable": "R2_ENDPOINT",
+    "publicBaseUrlEnvironmentVariable": "R2_PUBLIC_BASE_URL"
+  },
+  "environmentAliases": {
+    "R2_ACCOUNT_ID": "CLOUDFLARE_ACCOUNT_ID",
+    "R2_BUCKET_NAME": "R2_BUCKET"
+  },
+  "quota": {
+    "unit": "decimal-gigabyte",
+    "warningBytes": 8000000000,
+    "criticalBytes": 9000000000,
+    "blockBytes": 9500000000,
+    "freeTierBytes": 10000000000,
+    "unknownUsageAction": "block",
+    "unknownUploadSizeAction": "block",
+    "metricsJurisdictions": [
+      "default",
+      "eu",
+      "us"
+    ],
+    "missingMetricsAction": "block",
+    "bucketListingFloor": true
+  },
+  "upload": {
+    "sequential": true,
+    "cacheControlImmutable": "public, max-age=31536000, immutable",
+    "overwriteExisting": false,
+    "autoDeletePublished": false,
+    "registry": "data/media-registry.json",
+    "checkpoint": "artifacts/qa/NEW-DEVELOPMENTS-BULK-UPDATE-001/media-pipeline/checkpoint.json",
+    "reservationsFile": ".r2-upload-reservations.json"
+  },
+  "bucketLock": false,
+  "realUploadsEnabled": true,
+  "wranglerJurisdictionFlag": "--jurisdiction us",
+  "restJurisdictionHeader": {
+    "cf-r2-jurisdiction": "us"
+  }
+}

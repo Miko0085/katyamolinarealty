@@ -181,25 +181,40 @@
   {
     "name": "St Regis Brickell",
     "slug": "st-regis-brickell",
-    "source": "https://www.katyamolinarealty.com/st-regis-brickell",
-    "location": "Brickell",
-    "summary": "The William and Astor towers combine residential living with St. Regis hospitality.",
+    "project_id": "nd-st-regis-brickell",
+    "source": "https://miamisrr.com/",
+    "source_urls": [
+      "https://miamisrr.com/",
+      "https://relatedgroup.com/properties/st-regis-residences-miami/",
+      "https://www.integrafl.com/properties/st-regis-residences/"
+    ],
+    "location": "South Brickell",
+    "summary": "A bayfront residential tower under construction at 1809 Brickell Avenue, with RAMSA architecture and Rockwell Group interiors.",
     "facts": [
-      "William: 46 stories / 183 homes",
-      "Astor: 48 stories / 149 homes"
+      "1809 Brickell Avenue, Miami, FL 33129",
+      "48 stories",
+      "154 residences",
+      "Robert A.M. Stern Architects (RAMSA)",
+      "Rockwell Group interiors",
+      "Related Group and Integra Investments"
     ],
     "amenities": [
+      "50,000 SF of interior and exterior amenity space",
       "Private marina",
-      "Bayfront pool",
-      "Butler service",
-      "Golf simulator",
-      "Sky lounge"
+      "Bayfront infinity pool and indoor lap pool",
+      "St. Regis butler and concierge service",
+      "Sky lounge, drawing room and cognac room"
     ],
     "source_documents": [],
-    "media_status": "pending authorized local files",
+    "media_status": "official sources identified; download blocked pending documented reuse authorization",
     "pricing": null,
     "availability": null,
-    "review_status": "source summary; verify before publication"
+    "review_status": "official sources verified 2026-12-07; current availability requires confirmation",
+    "translation_status": {
+      "en": "source_updated",
+      "es": "pending_l10n_integration",
+      "ru": "pending_l10n_integration"
+    }
   },
   {
     "name": "ORA by Casa Tua",

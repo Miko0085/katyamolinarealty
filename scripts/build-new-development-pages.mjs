@@ -1,5 +1,39 @@
 import fs from 'node:fs';
-import { annotateReferenceMain, developmentTemplate, renderDevelopmentMain } from './templates/development-viceroy-information.mjs';
+import { VERIFIED_STATUSES, annotateReferenceMain, developmentTemplate, renderDevelopmentMain } from './templates/development-viceroy-information.mjs';
+
+const escapeHtml = (value) => String(value ?? '')
+  .replaceAll('&', '&amp;')
+  .replaceAll('<', '&lt;')
+  .replaceAll('>', '&gt;')
+  .replaceAll('"', '&quot;')
+  .replaceAll("'", '&#39;');
+
+function updateManagedSeo(html, record) {
+  if (!VERIFIED_STATUSES.has(record.contentStatus)) return html;
+  const description = escapeHtml(`${record.title}. ${record.summary}`);
+  return html
+    .replace(/<meta name="description" content="[^"]*" data-seo="managed">/i, `<meta name="description" content="${description}" data-seo="managed">`)
+    .replace(/<meta property="og:description" content="[^"]*" data-seo="managed">/i, `<meta property="og:description" content="${description}" data-seo="managed">`);
+}
+
+function syncVerifiedCatalogCard(html, record) {
+  if (!VERIFIED_STATUSES.has(record.contentStatus)) return html;
+  const route = record.route.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const cardPattern = new RegExp(`<article class="card"[^>]*><a href="${route}">[\\s\\S]*?<\\/article>`, 'i');
+  const card = html.match(cardPattern)?.[0];
+  if (!card) throw new Error(`Catalogue card missing for ${record.route}`);
+  const displayLocation = record.eyebrow.split('·').at(-1).trim();
+  const catalogLocation = record.catalogLocation || displayLocation;
+  const nextCard = card
+    .replace(/data-kind="[^"]*"/, `data-kind="${escapeHtml(catalogLocation)}"`)
+    .replace(/<img\b[^>]*>/i, '<img src="https://media.molinagroup.co/shared/editorial-image-4.1a3e1fac84fa8557.jpg" alt="Illustrative architecture image" loading="lazy" decoding="async"/>')
+    .replace(/<span class="sample">[^<]*<\/span>/i, `<span class="sample">${escapeHtml(displayLocation)}</span>`)
+    .replace(/<div class="listing-meta">[\s\S]*?<\/div>/i, `<div class="listing-meta">${escapeHtml(record.summary)}</div>`)
+    // The licensed editorial image stands in for unavailable project photography; label it visibly (same
+    // "Illustrative image" pattern as assets/development-card-images.js) so it is never read as a project photo.
+    .replace(/(?:<span class="sample">Illustrative image<\/span>)?(<span class="arrow">)/i, '<span class="sample">Illustrative image</span>$1');
+  return html.replace(cardPattern, nextCard);
+}
 
 const manifestPath = 'data/new-development-projects.json';
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
@@ -24,7 +58,7 @@ for (const record of manifest.records) {
   const structuredFacts = factsByRoute.get(record.route);
   if (!structuredFacts?.facts?.length) throw new Error(`Structured Project Facts are missing for ${record.route}`);
   const rendered = renderDevelopmentMain(original, { ...record, structuredFacts: structuredFacts.facts });
-  fs.writeFileSync(record.route, rendered.html);
+  fs.writeFileSync(record.route, updateManagedSeo(rendered.html, record));
   results.push({
     route: record.route,
     title: record.title,
@@ -38,6 +72,11 @@ for (const record of manifest.records) {
     heroMedia: 'neutral-placeholder-no-project-photo-substituted',
   });
 }
+
+const catalogPath = 'developments.html';
+let catalogHtml = fs.readFileSync(catalogPath, 'utf8');
+for (const record of manifest.records) catalogHtml = syncVerifiedCatalogCard(catalogHtml, record);
+fs.writeFileSync(catalogPath, catalogHtml);
 
 const referenceHtml = fs.readFileSync(referenceRoute, 'utf8');
 fs.writeFileSync(referenceRoute, annotateReferenceMain(referenceHtml));

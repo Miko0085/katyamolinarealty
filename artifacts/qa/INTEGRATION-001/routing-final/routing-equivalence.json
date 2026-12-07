@@ -1,0 +1,398 @@
+{
+ "results": [
+  {
+   "route": "index",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "index",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "index",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/",
+   "aria_current": [],
+   "ref_aria_current": [],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/contact.html",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": []
+  },
+  {
+   "route": "contact",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contact"
+   ],
+   "errors": []
+  },
+  {
+   "route": "developments",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/developments.html",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "developments",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/developments",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "developments",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/developments",
+   "aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "ref_aria_current": [
+    "page:developments.html",
+    "page:developments.html",
+    "page:New Developments"
+   ],
+   "errors": []
+  },
+  {
+   "route": "partnerships",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/partnerships.html",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": []
+  },
+  {
+   "route": "partnerships",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/partnerships",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": []
+  },
+  {
+   "route": "partnerships",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/partnerships",
+   "aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "ref_aria_current": [
+    "page:partnerships.html",
+    "page:partnerships.html",
+    "page:Media & Partnerships"
+   ],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "gh-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/katyamolinarealty/es/contact.html",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "cf-patched",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/es/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": []
+  },
+  {
+   "route": "es/contact",
+   "env": "cf-base",
+   "status": 200,
+   "dom_equal_to_reference": true,
+   "url_unchanged": true,
+   "path": "/es/contact",
+   "aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "ref_aria_current": [
+    "page:contact.html",
+    "page:Contacto"
+   ],
+   "errors": []
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/es/contact.html",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/katyamolinarealty/es/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/es/contact.html",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/katyamolinarealty/es/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "cf-patched",
+   "path": "/es/contact",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/es/contact",
+   "pass": true
+  },
+  {
+   "interaction": "contact + language switch",
+   "env": "cf-base",
+   "path": "/es/contact",
+   "search": "",
+   "lang": "es-419",
+   "expected": "/es/contact",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/contact.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/contact.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/contact.html",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "cf-patched",
+   "path": "/contact",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/contact",
+   "pass": true
+  },
+  {
+   "interaction": "es/contact + language switch",
+   "env": "cf-base",
+   "path": "/contact",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/contact",
+   "pass": true
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/ru/developments.html",
+   "pass": true
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/ru/developments.html",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/katyamolinarealty/ru/developments.html",
+   "pass": true
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "cf-patched",
+   "path": "/ru/developments",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/ru/developments",
+   "pass": true
+  },
+  {
+   "interaction": "developments + language switch",
+   "env": "cf-base",
+   "path": "/ru/developments",
+   "search": "",
+   "lang": "ru-RU",
+   "expected": "/ru/developments",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "gh-base",
+   "path": "/katyamolinarealty/videos.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/videos.html",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "gh-patched",
+   "path": "/katyamolinarealty/videos.html",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/katyamolinarealty/videos.html",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "cf-patched",
+   "path": "/videos",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/videos",
+   "pass": true
+  },
+  {
+   "interaction": "shorts (retired page)",
+   "env": "cf-base",
+   "path": "/videos",
+   "search": "",
+   "lang": "en-US",
+   "expected": "/videos",
+   "pass": true
+  }
+ ],
+ "failures": []
+}
