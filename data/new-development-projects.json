@@ -396,45 +396,47 @@
     {
       "route": "development-jem-residences.html",
       "title": "Jem Residences",
-      "eyebrow": "MOLINA GROUP · Miami Worldcenter",
-      "summary": "A 67-story tower under construction at 1016 NE 2nd Avenue in Miami Worldcenter by Naftali Group, with Arquitectonica architecture and Rockwell Group interiors.",
+      "eyebrow": "MOLINA GROUP · Miami Worldcenter, Downtown Miami",
+      "summary": "JEM occupies the upper residential portion of a 67-story mixed-use tower in Miami Worldcenter. Naftali Group's 259 private condominiums combine wave-shaped terraces with Rockwell Group interiors and a dedicated resort amenity floor.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Jem Residences</li></ol></nav>",
       "panels": [
         {
-          "heading": "Jem Residences",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Jem Residences</h3><p>A 67-story tower under construction at 1016 NE 2nd Avenue in Miami Worldcenter by Naftali Group, with Arquitectonica architecture and Rockwell Group interiors.</p><p>Location: Miami Worldcenter</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>JEM occupies the upper residential portion of a 67-story mixed-use tower in Miami Worldcenter. Naftali Group&#39;s 259 private condominiums combine wave-shaped terraces with Rockwell Group interiors and a dedicated resort amenity floor.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 1016 NE 2nd Avenue, Miami, FL</li><li>Status: Under construction (ground broken April 2024)</li><li>Stories: 67</li></ul>"
+          "html": "<ul><li>Location: Miami Worldcenter, Downtown Miami</li><li>Address: 1016 NE 2nd Avenue, Miami, FL 33132</li><li>Status: Under construction; groundbreaking April 2024</li><li>Stories: 67</li><li>Residences: 259</li><li>Residence types: Studios to four-bedroom condominiums and a penthouse collection</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Sky lounge</li><li>Pool and cabanas</li><li>Outdoor fitness</li><li>Coworking</li><li>Spa and salt room</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Wraparound terraces and expansive glazing</li><li>Custom kitchen cabinetry with integrated Miele appliances</li><li>Calacatta kitchen surfaces</li><li>Select residences with freestanding soaking tubs</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>50th-floor JEM Resort Club</li><li>Pool with cabanas and indoor-outdoor lounges</li><li>Fitness and wellness facilities</li><li>Private dining and spirits tasting space</li><li>Children&#39;s room and coworking areas</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Naftali Group</li><li>Architecture: Arquitectonica</li><li>Interiors: Rockwell Group (Sky Villas by FENDI Casa)</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Naftali Group</li><li>Architecture: Arquitectonica</li><li>Interiors: Rockwell Group; select Sky Villas by FENDI Casa</li><li>Landscape: ESDA</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "Jem Residences | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-jem-residences",
       "slug": "jem-residences",
       "catalogLocation": "Miami Worldcenter",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "1016 NE 2nd Avenue, Miami, FL",
+      "verifiedAddress": "1016 NE 2nd Avenue, Miami, FL 33132",
       "sourceUrls": [
         "https://naftaligroup.com/press/naftali-group-launches-sales-for-jem-private-residences-in-miami-worldcenter/",
-        "https://naftaligroup.com/press/naftali-group-breaks-ground-on-67-story-jem-private-residences-at-miami-worldcenter/"
+        "https://www.thejem.com/faqs",
+        "https://naftaligroup.com/press/miki-naftali-shrugs-at-south-florida-boom-talk-after-mamdani-win/",
+        "https://naftaligroup.com/press/sharon-and-ozzy-osbourne-sell-their-la-condo-a-historic-los-feliz-remodel-lists-and-more-real-estate-news/"
       ],
-      "contentHash": "49b18986cc95fb953141db3f0c2a75998f10c110c2992a5a42a70d58ab219c07",
+      "contentHash": "63fff63614d0317f06952dd809043633de0ba5e7ac2b5507f1c86c1ddef47921",
       "translatableFields": [
         "title",
         "summary",
@@ -676,44 +678,49 @@
       "route": "development-rivage-bal-harbour.html",
       "title": "Rivage Bal Harbour",
       "eyebrow": "MOLINA GROUP · Bal Harbour",
-      "summary": "A 25-story oceanfront building under construction at 10245 Collins Avenue with 56 residences, architecture by SOM and interiors by Rottet Studio.",
+      "summary": "Rivage is an oceanfront residential development on Collins Avenue. SOM's curved architectural forms frame views of the coast, while Rottet Studio interiors and Enea landscapes connect the homes with the beachfront setting.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Rivage Bal Harbour</li></ol></nav>",
       "panels": [
         {
-          "heading": "Rivage Bal Harbour",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Rivage Bal Harbour</h3><p>A 25-story oceanfront building under construction at 10245 Collins Avenue with 56 residences, architecture by SOM and interiors by Rottet Studio.</p><p>Location: Bal Harbour</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>Rivage is an oceanfront residential development on Collins Avenue. SOM&#39;s curved architectural forms frame views of the coast, while Rottet Studio interiors and Enea landscapes connect the homes with the beachfront setting.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 10245 Collins Avenue, Bal Harbour, FL</li><li>Status: Under construction</li><li>Stories: 25</li><li>Residences: 56</li></ul>"
+          "html": "<ul><li>Location: Bal Harbour</li><li>Address: 10245 Collins Avenue, Bal Harbour, FL 33154</li><li>Status: Under construction (baseline; completion date not reconfirmed)</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private elevator entry</li><li>Two-car garages</li><li>Concierge</li><li>Beachfront amenities</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Private elevator arrival</li><li>Large windows and generous ocean-facing terraces</li><li>Custom kitchens with Sub-Zero and Wolf appliances</li><li>Rottet Studio bathroom and wardrobe design</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Beach club and swimming pools</li><li>Spa with hot and cold plunges and hammam</li><li>Fitness pavilion</li><li>Resident dining and social spaces</li><li>Concierge and butler services</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Related Group, Two Roads Development and Rockpoint</li><li>Architecture: Skidmore, Owings &amp; Merrill (SOM)</li><li>Interiors: Rottet Studio</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Related Group / Two Roads Development</li><li>Architecture: Skidmore, Owings &amp; Merrill (SOM)</li><li>Interiors: Rottet Studio</li><li>Landscape: Enea Garden Design</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "Rivage Bal Harbour | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-rivage-bal-harbour",
       "slug": "rivage-bal-harbour",
       "catalogLocation": "Bal Harbour",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "10245 Collins Avenue, Bal Harbour, FL",
+      "verifiedAddress": "10245 Collins Avenue, Bal Harbour, FL 33154",
       "sourceUrls": [
+        "https://rivagebalharbour.com/residences/",
+        "https://rivagebalharbour.com/team/",
+        "https://rivagebalharbour.com/amenities-beaches-pools/",
+        "https://rivagebalharbour.com/wellness-fitness/",
+        "https://rivagebalharbour.com/services/",
         "https://www.som.com/projects/rivage-bal-harbour/",
-        "https://www.citybiz.co/article/872441/miami-beach-bal-harbours-only-new-construction-condominium-achieves-250-million-in-sales-in-90-days/"
+        "https://sirgroup.com/new-construction/rivage-bal-harbour/"
       ],
-      "contentHash": "ab578ff0ff05af36631c0f35396182f843df7e9183c75849783f056c802ebbe7",
+      "contentHash": "fad07ccc529ab220f36c1cb254493eae48a189c47a640902925465435eb1f20b",
       "translatableFields": [
         "title",
         "summary",
@@ -731,49 +738,47 @@
     {
       "route": "development-st-regis-brickell.html",
       "title": "St Regis Brickell",
-      "eyebrow": "MOLINA GROUP · South Brickell",
+      "eyebrow": "MOLINA GROUP · South Brickell, Miami",
       "projectId": "nd-st-regis-brickell",
       "slug": "st-regis-brickell",
       "catalogLocation": "Brickell",
       "contentStatus": "official-sources-verified",
-      "summary": "A bayfront residential tower under construction at 1809 Brickell Avenue, pairing RAMSA architecture and Rockwell Group interiors with St. Regis residential service.",
+      "summary": "On the South Brickell waterfront, the East Tower pairs classical architectural proportions with contemporary residential interiors. The original 154-home program includes villas, sky villas and penthouses, with a waterfront amenity and hospitality program.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">St Regis Brickell</li></ol></nav>",
       "panels": [
         {
-          "heading": "St Regis Brickell",
-          "html": "<span class=\"sample\">Project overview · Official sources verified</span><h3>St Regis Brickell</h3><p>A bayfront residential tower under construction at 1809 Brickell Avenue, pairing RAMSA architecture and Rockwell Group interiors with St. Regis residential service.</p><p>Location: South Brickell</p><p class=\"demo-label\">Current project facts were checked against official developer and co-developer sources on December 7, 2026. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>On the South Brickell waterfront, the East Tower pairs classical architectural proportions with contemporary residential interiors. The original 154-home program includes villas, sky villas and penthouses, with a waterfront amenity and hospitality program.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 1809 Brickell Avenue, Miami, FL 33129</li><li>Stories: 48</li><li>Residences: 154</li></ul>"
+          "html": "<ul><li>Location: South Brickell, Miami</li><li>Address: 1809 Brickell Avenue, Miami, FL 33129</li><li>Status: Under construction; East Tower scope</li><li>Configuration: 154-residence tower described by Integra; a separately documented West Tower is not included in these counts.</li><li>Stories: 48</li><li>Residences: 154</li><li>Residence types: Residences, Villas and sky villas, Penthouses</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>50,000 SF of interior and exterior amenity space</li><li>Private marina</li><li>Bayfront infinity pool and indoor lap pool</li><li>St. Regis butler and concierge service</li><li>Sky lounge, drawing room and cognac room</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Selected multi-level homes and penthouses</li><li>Private pools in select signature homes</li><li>Smart climate and lighting controls</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Bayfront infinity pool and indoor lap pool</li><li>Private marina and beach club access</li><li>Fitness, yoga and Pilates spaces</li><li>Saunas, steam rooms and treatment facilities</li><li>Dining and social lounges, including the 31st-floor lounge</li><li>Business center and children&#39;s recreation</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Related Group and Integra Investments</li><li>Architecture: Robert A.M. Stern Architects (RAMSA)</li><li>Interiors: Rockwell Group</li><li>Landscape: Enea Garden Design</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>The current official gallery and residence materials were identified, but their legal notice reserves copyright. Local download and publication remain blocked until documented reuse authorization is supplied.</p><a class=\"btn\" href=\"https://miamisrr.com/gallery/\" rel=\"noopener noreferrer\" target=\"_blank\">Official project gallery ↗</a>"
+          "html": "<ul><li>Developers: Related Group / Integra Investments</li><li>Architecture: Robert A.M. Stern Architects (RAMSA)</li><li>Interiors: Rockwell Group</li><li>Landscape: Enea Garden Design</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against official developer and co-developer sources on December 7, 2026. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "St Regis Brickell | Molina Group",
-      "sourceSnapshot": "Updated from current official developer and co-developer pages on 2026-12-07. Legacy William/Astor two-tower marketing facts are intentionally excluded.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "verifiedAddress": "1809 Brickell Avenue, Miami, FL 33129",
       "sourceUrls": [
-        "https://miamisrr.com/",
+        "https://www.integrafl.com/properties/st-regis-residences/",
         "https://miamisrr.com/residences/",
         "https://miamisrr.com/amenities/",
-        "https://miamisrr.com/team/",
-        "https://relatedgroup.com/properties/st-regis-residences-miami/",
-        "https://www.integrafl.com/properties/st-regis-residences/"
+        "https://miamisrr.com/disclaimer/"
       ],
-      "contentHash": "771a82e62334880e2b46228fb4ce97674f8e3d59289138c37f907a3dc835f6cc",
+      "contentHash": "7ba1988272852bef12a6d853c26358d8713bd72d0644b72f4fc5138100e1df2e",
       "translatableFields": [
         "title",
         "summary",
@@ -794,44 +799,47 @@
       "route": "development-st-regis-sunny-isles.html",
       "title": "St Regis Sunny Isles",
       "eyebrow": "MOLINA GROUP · Sunny Isles Beach",
-      "summary": "Two oceanfront towers under construction at 18801 Collins Avenue by Fortune International Group and Château Group, designed by Arquitectonica on a 4.7-acre site.",
+      "summary": "Two oceanfront residential towers by Fortune and Château Group occupy a 4.7-acre site in Sunny Isles Beach. Arquitectonica's elliptical design and Anastassiadis interiors are paired with a private beach resort amenity program.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">St Regis Sunny Isles</li></ol></nav>",
       "panels": [
         {
-          "heading": "St Regis Sunny Isles",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>St Regis Sunny Isles</h3><p>Two oceanfront towers under construction at 18801 Collins Avenue by Fortune International Group and Château Group, designed by Arquitectonica on a 4.7-acre site.</p><p>Location: Sunny Isles Beach</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>Two oceanfront residential towers by Fortune and Château Group occupy a 4.7-acre site in Sunny Isles Beach. Arquitectonica&#39;s elliptical design and Anastassiadis interiors are paired with a private beach resort amenity program.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 18801 Collins Avenue, Sunny Isles Beach, FL</li><li>Status: Under construction</li><li>Configuration: Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage</li></ul>"
+          "html": "<ul><li>Location: Sunny Isles Beach</li><li>Address: 18801 Collins Avenue, Sunny Isles Beach, FL 33160</li><li>Status: Under construction; Phase I 2028 / Phase II 2029 targeted by Fortune</li><li>Configuration: Two private residential towers; current project-site overview describes 62 stories per tower. Unit counts remain under review.</li><li>Residence types: Two- to five-bedroom homes, Sky Villas and penthouses; configurations vary by tower</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Spa</li><li>Oceanfront fitness</li><li>Padel</li><li>Valet</li><li>Concierge</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Floor-to-ceiling windows and generous layouts</li><li>Private outdoor spaces</li><li>Sky Villas and penthouses with tower-specific configurations</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Private beach club with cabanas and beach dining</li><li>Beachside pools and sunset pool deck</li><li>Wellness and fitness facilities</li><li>Private dining and social spaces</li><li>Business club and coworking facilities</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Fortune International Group and Château Group</li><li>Architecture: Arquitectonica</li><li>Interiors: Anastassiadis</li><li>Landscape: EDSA</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Fortune International Group / Château Group</li><li>Architecture: Arquitectonica</li><li>Interiors: Anastassiadis</li><li>Landscape: EDSA</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "St Regis Sunny Isles | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-st-regis-sunny-isles",
       "slug": "st-regis-sunny-isles",
       "catalogLocation": "Sunny Isles Beach",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "18801 Collins Avenue, Sunny Isles Beach, FL",
+      "verifiedAddress": "18801 Collins Avenue, Sunny Isles Beach, FL 33160",
       "sourceUrls": [
-        "https://www.citybiz.co/?p=779592",
-        "https://therealdeal.com/miami/2025/12/02/st-regis-sunny-isles-developers-boost-construction-loan/"
+        "https://fortuneintlgroup.com/property/st-regis-residences/",
+        "https://www.srresidencessunnyislesbeach.com/",
+        "https://srresidencessunnyislesbeach.com/",
+        "https://www.srresidencessunnyislesbeach.com/press/first-look-into-sales-gallery-at-the-st-regis-residences-sunny-isles-beach-miami",
+        "https://www.srresidencessunnyislesbeach.com/press/faa-approves-heights-for-st-regis-residences-in-sunny-isles-beach"
       ],
-      "contentHash": "fcdef5544b3d0cdc3e30937a5a43d5813e3486f3a00655215016c523bf15add0",
+      "contentHash": "150d3c4cc1db231841d5b2bd42f8d113ec7e0c2f6e20343f7f8f4ac382558757",
       "translatableFields": [
         "title",
         "summary",
@@ -849,44 +857,47 @@
     {
       "route": "development-the-residences-at-mandarin-oriental-miami.html",
       "title": "The Residences at Mandarin Oriental Miami",
-      "eyebrow": "MOLINA GROUP · Brickell Key",
-      "summary": "Two KPF-designed towers on Brickell Key by Swire Properties with Mandarin Oriental, combining a hotel with private residences.",
+      "eyebrow": "MOLINA GROUP · Brickell Key, Miami",
+      "summary": "At the southern end of Brickell Key, Swire Properties is developing two distinct towers. The South Tower is dedicated to private homes; the North Tower combines private and hotel residences with the new Mandarin Oriental hotel.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Residences at Mandarin Oriental Miami</li></ol></nav>",
       "panels": [
         {
-          "heading": "The Residences at Mandarin Oriental Miami",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>The Residences at Mandarin Oriental Miami</h3><p>Two KPF-designed towers on Brickell Key by Swire Properties with Mandarin Oriental, combining a hotel with private residences.</p><p>Location: Brickell Key</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>At the southern end of Brickell Key, Swire Properties is developing two distinct towers. The South Tower is dedicated to private homes; the North Tower combines private and hotel residences with the new Mandarin Oriental hotel.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Configuration: Two towers combining a Mandarin Oriental hotel and private residences</li></ul>"
+          "html": "<ul><li>Location: Brickell Key, Miami</li><li>Address: 750 Claughton Island Drive, Miami, FL 33131</li><li>Status: Under construction; groundbreaking announced October 6, 2026</li><li>Configuration: South Tower: 66 stories and 228 private residences. North Tower: 33 stories, 70 private residences, 28 hotel residences and 121 hotel rooms.</li><li>Residence types: South: 2–5 bedrooms and duplex penthouses; North private residences: 2–4 bedrooms; North hotel residences: 1–2 bedrooms</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Infinity pools</li><li>Private cabanas</li><li>Dining facilities</li><li>Spa</li><li>Work lounges</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Open layouts with generous windows and private terraces</li><li>South Tower two- to five-bedroom homes and duplex penthouses</li><li>North Tower private homes and separately designated turnkey hotel residences</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Landscaped resort podium with multiple pools and cabanas</li><li>Wellness and fitness facilities</li><li>Work lounges and private dining spaces</li><li>Hotel services for eligible North Tower residents; access varies by residence type</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Swire Properties (with Mandarin Oriental Hotel Group)</li><li>Architecture: Kohn Pedersen Fox (KPF)</li><li>Interiors: Tristan Auer (residences)</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Swire Properties</li><li>Architecture: Kohn Pedersen Fox (KPF)</li><li>Interiors: Tristan Auer (South); Laura Gonzalez (North private residences)</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "The Residences at Mandarin Oriental Miami | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-the-residences-at-mandarin-oriental-miami",
       "slug": "the-residences-at-mandarin-oriental-miami",
       "catalogLocation": "Miami waterfront",
       "contentStatus": "sources-verified",
       "sourceUrls": [
-        "https://www.kpf.com/project/rmomia",
-        "https://www.hospitalitynet.org/announcement/41015211/mandarin-oriental-marks-groundbreaking-of-mandarin-oriental-miami-hotel-and-residences"
+        "https://press.mandarinoriental.com/miami-ground-breaking/?lang=eng",
+        "https://swirepropertiesusa.com/construction/",
+        "https://www.swireproperties.com/en/portfolio/current-developments/the-residences-at-mandarin-oriental-miami/",
+        "https://mo-residencesmiami.com/residences/",
+        "https://mo-residencesmiami.com/amenities-and-services/"
       ],
-      "contentHash": "fc1fd62494882c04e568dadff3dd99963497f7142c237f9cbc5a30f09ffc178a",
+      "contentHash": "213bf3ba66b98a287c3c4ab0d1099d5822c8e0619ff6aa91c27d046dd4d864fb",
       "translatableFields": [
         "title",
         "summary",
@@ -899,50 +910,55 @@
         "en": "source_updated",
         "es": "pending_l10n_integration",
         "ru": "pending_l10n_integration"
-      }
+      },
+      "verifiedAddress": "750 Claughton Island Drive, Miami, FL 33131"
     },
     {
       "route": "development-the-rider.html",
       "title": "The Rider",
-      "eyebrow": "MOLINA GROUP · Wynwood / Midtown",
-      "summary": "A 12-story building under construction at 94 NE 29th Street where Wynwood and Midtown meet, with 146 furnished residences by Rilea Group and Ciprés.",
+      "eyebrow": "MOLINA GROUP · Wynwood / Midtown, Miami",
+      "summary": "The Rider is a 12-story condominium where Wynwood meets Midtown. The project offers 152 furnished residences with a design influenced by art and music; the building reached its construction topping-off milestone in September 2026.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Rider</li></ol></nav>",
       "panels": [
         {
-          "heading": "The Rider",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>The Rider</h3><p>A 12-story building under construction at 94 NE 29th Street where Wynwood and Midtown meet, with 146 furnished residences by Rilea Group and Ciprés.</p><p>Location: Wynwood / Midtown</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>The Rider is a 12-story condominium where Wynwood meets Midtown. The project offers 152 furnished residences with a design influenced by art and music; the building reached its construction topping-off milestone in September 2026.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 94 NE 29th Street, Miami, FL</li><li>Status: Under construction (vertical construction from March 2026)</li><li>Stories: 12</li><li>Residences: 146</li><li>Residence types: Furnished studio to three-bedroom residences and penthouses</li></ul>"
+          "html": "<ul><li>Location: Wynwood / Midtown, Miami</li><li>Address: 94 NE 29th Street, Miami, FL</li><li>Status: Topped off September 2026; completion targeted for 2027</li><li>Stories: 12</li><li>Residences: 152</li><li>Residence types: Furnished studios, one- to three-bedroom homes and penthouses</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Infrared sauna</li><li>Entertainment lounge</li><li>Smart home features</li><li>Pet facilities</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Fully furnished and finished homes</li><li>Bertazzoni appliances and custom kitchen cabinetry</li><li>Cosentino Dekton surfaces and Porcelanosa fixtures</li><li>Keyless access and smart-home technology</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Rooftop pool and lounge</li><li>Fitness center and hammam</li><li>Vinyl listening room</li><li>Pet care facilities</li><li>Golf simulator and bicycle storage</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Rilea Group and Ciprés</li><li>Architecture: Deforma Studio</li><li>Interiors: RADYCA</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Ciprés / Rilea Group</li><li>Architecture: Deforma Studio</li><li>Interiors: RADYCA</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
       "sourceTitle": "The Rider | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P1 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-the-rider",
       "slug": "the-rider",
       "catalogLocation": "Wynwood / Midtown",
       "contentStatus": "sources-verified",
       "verifiedAddress": "94 NE 29th Street, Miami, FL",
       "sourceUrls": [
-        "https://floridayimby.com/2026/03/vertical-construction-begins-on-the-rider-residences-at-94-ne-29th-street-in-miami.html",
-        "https://communitynewspapers.com/biscayne-bay/rilea-group-cipres-break-ground-on-the-rider-residences-in-miami"
+        "https://www.theriderresidences.com/",
+        "https://www.theriderresidences.com/residences",
+        "https://www.theriderresidences.com/amenities",
+        "https://floridayimby.com/2026/09/the-rider-residences-tops-off-at-94-ne-29th-street-in-miami.html",
+        "https://communitynewspapers.com/biscayne-bay/vertical-construction-commences-at-the-rider-residences-in-miami/",
+        "https://www.hauteresidence.com/news/the-rider-residences-tops-off-in-wynwood/"
       ],
-      "contentHash": "643ecdbd229ea98fc8c6ae6df078b6e0912ac390b40ca3b2d125a4e8c977ea23",
+      "contentHash": "0973fc45b976cbb2f9d8f2024b315ad9eab689f5cb11a8e63dc5805634bcfb3b",
       "translatableFields": [
         "title",
         "summary",

@@ -181,23 +181,33 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Miami Worldcenter",
-          "sourceText": "Location: Miami Worldcenter"
+          "value": "Miami Worldcenter, Downtown Miami",
+          "sourceText": "Location: Miami Worldcenter, Downtown Miami"
         },
         {
           "label": "Address",
-          "value": "1016 NE 2nd Avenue, Miami, FL",
-          "sourceText": "Address: 1016 NE 2nd Avenue, Miami, FL"
+          "value": "1016 NE 2nd Avenue, Miami, FL 33132",
+          "sourceText": "Address: 1016 NE 2nd Avenue, Miami, FL 33132"
         },
         {
           "label": "Status",
-          "value": "Under construction (ground broken April 2024)",
-          "sourceText": "Status: Under construction (ground broken April 2024)"
+          "value": "Under construction; groundbreaking April 2024",
+          "sourceText": "Status: Under construction; groundbreaking April 2024"
         },
         {
           "label": "Stories",
           "value": "67",
           "sourceText": "Stories: 67"
+        },
+        {
+          "label": "Residences",
+          "value": "259",
+          "sourceText": "Residences: 259"
+        },
+        {
+          "label": "Residence types",
+          "value": "Studios to four-bedroom condominiums and a penthouse collection",
+          "sourceText": "Residence types: Studios to four-bedroom condominiums and a penthouse collection"
         }
       ]
     },
@@ -301,23 +311,13 @@
         },
         {
           "label": "Address",
-          "value": "10245 Collins Avenue, Bal Harbour, FL",
-          "sourceText": "Address: 10245 Collins Avenue, Bal Harbour, FL"
+          "value": "10245 Collins Avenue, Bal Harbour, FL 33154",
+          "sourceText": "Address: 10245 Collins Avenue, Bal Harbour, FL 33154"
         },
         {
           "label": "Status",
-          "value": "Under construction",
-          "sourceText": "Status: Under construction"
-        },
-        {
-          "label": "Stories",
-          "value": "25",
-          "sourceText": "Stories: 25"
-        },
-        {
-          "label": "Residences",
-          "value": "56",
-          "sourceText": "Residences: 56"
+          "value": "Under construction (baseline; completion date not reconfirmed)",
+          "sourceText": "Status: Under construction (baseline; completion date not reconfirmed)"
         }
       ]
     },
@@ -327,13 +327,23 @@
       "facts": [
         {
           "label": "Location",
-          "value": "South Brickell",
-          "sourceText": "Location: South Brickell"
+          "value": "South Brickell, Miami",
+          "sourceText": "Location: South Brickell, Miami"
         },
         {
           "label": "Address",
           "value": "1809 Brickell Avenue, Miami, FL 33129",
           "sourceText": "Address: 1809 Brickell Avenue, Miami, FL 33129"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction; East Tower scope",
+          "sourceText": "Status: Under construction; East Tower scope"
+        },
+        {
+          "label": "Configuration",
+          "value": "154-residence tower described by Integra; a separately documented West Tower is not included in these counts.",
+          "sourceText": "Configuration: 154-residence tower described by Integra; a separately documented West Tower is not included in these counts."
         },
         {
           "label": "Stories",
@@ -344,6 +354,11 @@
           "label": "Residences",
           "value": "154",
           "sourceText": "Residences: 154"
+        },
+        {
+          "label": "Residence types",
+          "value": "Residences, Villas and sky villas, Penthouses",
+          "sourceText": "Residence types: Residences, Villas and sky villas, Penthouses"
         }
       ]
     },
@@ -358,18 +373,23 @@
         },
         {
           "label": "Address",
-          "value": "18801 Collins Avenue, Sunny Isles Beach, FL",
-          "sourceText": "Address: 18801 Collins Avenue, Sunny Isles Beach, FL"
+          "value": "18801 Collins Avenue, Sunny Isles Beach, FL 33160",
+          "sourceText": "Address: 18801 Collins Avenue, Sunny Isles Beach, FL 33160"
         },
         {
           "label": "Status",
-          "value": "Under construction",
-          "sourceText": "Status: Under construction"
+          "value": "Under construction; Phase I 2028 / Phase II 2029 targeted by Fortune",
+          "sourceText": "Status: Under construction; Phase I 2028 / Phase II 2029 targeted by Fortune"
         },
         {
           "label": "Configuration",
-          "value": "Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage",
-          "sourceText": "Configuration: Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage"
+          "value": "Two private residential towers; current project-site overview describes 62 stories per tower. Unit counts remain under review.",
+          "sourceText": "Configuration: Two private residential towers; current project-site overview describes 62 stories per tower. Unit counts remain under review."
+        },
+        {
+          "label": "Residence types",
+          "value": "Two- to five-bedroom homes, Sky Villas and penthouses; configurations vary by tower",
+          "sourceText": "Residence types: Two- to five-bedroom homes, Sky Villas and penthouses; configurations vary by tower"
         }
       ]
     },
@@ -379,13 +399,28 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell Key",
-          "sourceText": "Location: Brickell Key"
+          "value": "Brickell Key, Miami",
+          "sourceText": "Location: Brickell Key, Miami"
+        },
+        {
+          "label": "Address",
+          "value": "750 Claughton Island Drive, Miami, FL 33131",
+          "sourceText": "Address: 750 Claughton Island Drive, Miami, FL 33131"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction; groundbreaking announced October 6, 2026",
+          "sourceText": "Status: Under construction; groundbreaking announced October 6, 2026"
         },
         {
           "label": "Configuration",
-          "value": "Two towers combining a Mandarin Oriental hotel and private residences",
-          "sourceText": "Configuration: Two towers combining a Mandarin Oriental hotel and private residences"
+          "value": "South Tower: 66 stories and 228 private residences. North Tower: 33 stories, 70 private residences, 28 hotel residences and 121 hotel rooms.",
+          "sourceText": "Configuration: South Tower: 66 stories and 228 private residences. North Tower: 33 stories, 70 private residences, 28 hotel residences and 121 hotel rooms."
+        },
+        {
+          "label": "Residence types",
+          "value": "South: 2–5 bedrooms and duplex penthouses; North private residences: 2–4 bedrooms; North hotel residences: 1–2 bedrooms",
+          "sourceText": "Residence types: South: 2–5 bedrooms and duplex penthouses; North private residences: 2–4 bedrooms; North hotel residences: 1–2 bedrooms"
         }
       ]
     },
@@ -395,8 +430,8 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Wynwood / Midtown",
-          "sourceText": "Location: Wynwood / Midtown"
+          "value": "Wynwood / Midtown, Miami",
+          "sourceText": "Location: Wynwood / Midtown, Miami"
         },
         {
           "label": "Address",
@@ -405,8 +440,8 @@
         },
         {
           "label": "Status",
-          "value": "Under construction (vertical construction from March 2026)",
-          "sourceText": "Status: Under construction (vertical construction from March 2026)"
+          "value": "Topped off September 2026; completion targeted for 2027",
+          "sourceText": "Status: Topped off September 2026; completion targeted for 2027"
         },
         {
           "label": "Stories",
@@ -415,13 +450,13 @@
         },
         {
           "label": "Residences",
-          "value": "146",
-          "sourceText": "Residences: 146"
+          "value": "152",
+          "sourceText": "Residences: 152"
         },
         {
           "label": "Residence types",
-          "value": "Furnished studio to three-bedroom residences and penthouses",
-          "sourceText": "Residence types: Furnished studio to three-bedroom residences and penthouses"
+          "value": "Furnished studios, one- to three-bedroom homes and penthouses",
+          "sourceText": "Residence types: Furnished studios, one- to three-bedroom homes and penthouses"
         }
       ]
     },
