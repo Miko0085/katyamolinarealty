@@ -1,0 +1,63 @@
+{
+  "task": "ND-01/02",
+  "status": "READY_FOR_REVIEW_WITH_IDENTITY_HOLDS",
+  "baseline": "6c6e8b6f516b84328250d919a79cb5aeab23f165",
+  "checks": {
+    "existing_records_unchanged": true,
+    "draft_records": 68,
+    "rendered_pages": 64,
+    "identity_holds": 4,
+    "catalogue_cards": 88,
+    "unique_routes": 64,
+    "noindex": true,
+    "english_only": true,
+    "no_empty_optional_sections": true,
+    "all_draft_links": true,
+    "no_hold_links": true,
+    "no_planned_media": true
+  },
+  "limitations": [
+    "Static renderer executed in ChatGPT JavaScript; Node CLI and browser tests not run here.",
+    "Draft catalogue separate from public catalogue; no release allowlist changes.",
+    "Identity holds preserve all 88 IDs; no pages for 4 holds.",
+    "All content candidates and planned R2 media excluded."
+  ],
+  "holds": [
+    {
+      "projectId": "nd-habitat-collection",
+      "slug": "habitat-collection",
+      "route": "development-habitat-collection.html",
+      "title": "Habitat Collection (Habitat Group portfolio)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Portfolio of several buildings; overlaps Parkside. Confirm catalogue scope."
+    },
+    {
+      "projectId": "nd-claridge-homes",
+      "slug": "claridge-homes",
+      "route": "development-claridge-homes.html",
+      "title": "Claridge Homes (project not identified)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Developer name; individual project not identified."
+    },
+    {
+      "projectId": "nd-shorecrest",
+      "slug": "shorecrest",
+      "route": "development-shorecrest.html",
+      "title": "Shorecrest (identity unconfirmed)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Import explicitly marks identity unconfirmed."
+    },
+    {
+      "projectId": "nd-crescent-seas",
+      "slug": "crescent-seas",
+      "route": "development-crescent-seas.html",
+      "title": "Crescent Seas (residential ship concept)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Residential ship concept; confirm catalogue scope."
+    }
+  ]
+}

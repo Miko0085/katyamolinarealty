@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-claridge-homes",
+  "slug": "claridge-homes",
+  "route": "development-claridge-homes.html",
+  "language": "en",
+  "content_status": "identity-hold",
+  "verified_at": null,
+  "source_facts": {
+    "name": "Claridge Homes (project not identified)"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "Claridge Homes (project not identified)",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ],
+    "identity_hold": "Developer name; individual project not identified."
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "identity-hold"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-palma-miami-beach",
+  "slug": "palma-miami-beach",
+  "route": "development-palma-miami-beach.html",
+  "language": "en",
+  "content_status": "draft",
+  "verified_at": null,
+  "source_facts": {
+    "name": "PALMA Miami Beach Residences"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "PALMA Miami Beach Residences",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "draft"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-viceroy-brickell",
+  "slug": "viceroy-brickell",
+  "route": "development-viceroy-brickell.html",
+  "language": "en",
+  "content_status": "draft",
+  "verified_at": null,
+  "source_facts": {
+    "name": "Viceroy Brickell — The Residences"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "Viceroy Brickell — The Residences",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "draft"
+  }
+}

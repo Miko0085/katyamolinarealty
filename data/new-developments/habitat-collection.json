@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-habitat-collection",
+  "slug": "habitat-collection",
+  "route": "development-habitat-collection.html",
+  "language": "en",
+  "content_status": "identity-hold",
+  "verified_at": null,
+  "source_facts": {
+    "name": "Habitat Collection (Habitat Group portfolio)"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "Habitat Collection (Habitat Group portfolio)",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ],
+    "identity_hold": "Portfolio of several buildings; overlaps Parkside. Confirm catalogue scope."
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "identity-hold"
+  }
+}

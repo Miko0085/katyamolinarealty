@@ -1069,5 +1069,555 @@
         "ru": "pending_l10n_integration"
       }
     }
+  ],
+  "draft_records": [
+    {
+      "projectId": "nd-14-roc-miami",
+      "slug": "14-roc-miami",
+      "route": "development-14-roc-miami.html",
+      "title": "14 ROC",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-120-brickell",
+      "slug": "120-brickell",
+      "route": "development-120-brickell.html",
+      "title": "One Twenty Brickell Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-twenty-sixth-and-2nd",
+      "slug": "twenty-sixth-and-2nd",
+      "route": "development-twenty-sixth-and-2nd.html",
+      "title": "Twenty Sixth & 2nd Wynwood Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-palma-miami-beach",
+      "slug": "palma-miami-beach",
+      "route": "development-palma-miami-beach.html",
+      "title": "PALMA Miami Beach Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-habitat-collection",
+      "slug": "habitat-collection",
+      "route": "development-habitat-collection.html",
+      "title": "Habitat Collection (Habitat Group portfolio)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Portfolio of several buildings; overlaps Parkside. Confirm catalogue scope."
+    },
+    {
+      "projectId": "nd-ponce-park",
+      "slug": "ponce-park",
+      "route": "development-ponce-park.html",
+      "title": "Ponce Park",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-viceroy-brickell",
+      "slug": "viceroy-brickell",
+      "route": "development-viceroy-brickell.html",
+      "title": "Viceroy Brickell — The Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-jean-georges-miami-tropic-residences",
+      "slug": "jean-georges-miami-tropic-residences",
+      "route": "development-jean-georges-miami-tropic-residences.html",
+      "title": "Jean-Georges Miami Tropic Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-the-standard-residences",
+      "slug": "the-standard-residences",
+      "route": "development-the-standard-residences.html",
+      "title": "The Standard Residences, Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-the-william",
+      "slug": "the-william",
+      "route": "development-the-william.html",
+      "title": "The William",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-avenia-aventura",
+      "slug": "avenia-aventura",
+      "route": "development-avenia-aventura.html",
+      "title": "Avenia by FENDI Casa",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-colette",
+      "slug": "colette",
+      "route": "development-colette.html",
+      "title": "Colette Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-frida-kahlo-residences",
+      "slug": "frida-kahlo-residences",
+      "route": "development-frida-kahlo-residences.html",
+      "title": "Frida Kahlo Wynwood Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-house-of-wellness",
+      "slug": "house-of-wellness",
+      "route": "development-house-of-wellness.html",
+      "title": "House of Wellness Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-cassia",
+      "slug": "cassia",
+      "route": "development-cassia.html",
+      "title": "Cassia Residences at Coral Gables",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-eturna-beachside",
+      "slug": "eturna-beachside",
+      "route": "development-eturna-beachside.html",
+      "title": "Eturna Beachside Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-continuum",
+      "slug": "continuum",
+      "route": "development-continuum.html",
+      "title": "Continuum 12000 Sport & Wellness Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-continuum-north-bay-village",
+      "slug": "continuum-north-bay-village",
+      "route": "development-continuum-north-bay-village.html",
+      "title": "Continuum Club & Residences, North Bay Village",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-la-mare-9781-signature",
+      "slug": "la-mare-9781-signature",
+      "route": "development-la-mare-9781-signature.html",
+      "title": "La Maré Signature Collection",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-72-carlyle",
+      "slug": "72-carlyle",
+      "route": "development-72-carlyle.html",
+      "title": "72 Carlyle",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-619-brickell",
+      "slug": "619-brickell",
+      "route": "development-619-brickell.html",
+      "title": "Nobu Residences at 619 Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-okan-tower",
+      "slug": "okan-tower",
+      "route": "development-okan-tower.html",
+      "title": "Okan Tower",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-delano",
+      "slug": "delano",
+      "route": "development-delano.html",
+      "title": "Delano Residences Miami",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-kempinski",
+      "slug": "kempinski",
+      "route": "development-kempinski.html",
+      "title": "Kempinski Residences Miami Design District",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-seven-park",
+      "slug": "seven-park",
+      "route": "development-seven-park.html",
+      "title": "Seven Park",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-four-seasons-coconut-grove",
+      "slug": "four-seasons-coconut-grove",
+      "route": "development-four-seasons-coconut-grove.html",
+      "title": "Four Seasons Private Residences Coconut Grove",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-vista-harbour",
+      "slug": "vista-harbour",
+      "route": "development-vista-harbour.html",
+      "title": "Vista Harbor Residences & Yacht Club",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-south-flagler-house",
+      "slug": "south-flagler-house",
+      "route": "development-south-flagler-house.html",
+      "title": "South Flagler House",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-palm-tree-residences",
+      "slug": "palm-tree-residences",
+      "route": "development-palm-tree-residences.html",
+      "title": "Palm Tree Residences Miami",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-ritz-carlton-residences-estero-bay",
+      "slug": "ritz-carlton-residences-estero-bay",
+      "route": "development-ritz-carlton-residences-estero-bay.html",
+      "title": "The Ritz-Carlton Residences, Estero Bay",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-ritz-carlton-residences-naples",
+      "slug": "ritz-carlton-residences-naples",
+      "route": "development-ritz-carlton-residences-naples.html",
+      "title": "The Ritz-Carlton Residences, Naples",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-mandarin-oriental-west-palm-beach",
+      "slug": "mandarin-oriental-west-palm-beach",
+      "route": "development-mandarin-oriental-west-palm-beach.html",
+      "title": "Mandarin Oriental Residences, West Palm Beach",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-shoma-bay",
+      "slug": "shoma-bay",
+      "route": "development-shoma-bay.html",
+      "title": "Shoma Bay",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-elle-residences",
+      "slug": "elle-residences",
+      "route": "development-elle-residences.html",
+      "title": "ELLE Residences Miami",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-one-park-tower",
+      "slug": "one-park-tower",
+      "route": "development-one-park-tower.html",
+      "title": "ONE Park Tower by Turnberry",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-claridge-homes",
+      "slug": "claridge-homes",
+      "route": "development-claridge-homes.html",
+      "title": "Claridge Homes (project not identified)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Developer name; individual project not identified."
+    },
+    {
+      "projectId": "nd-ceano",
+      "slug": "ceano",
+      "route": "development-ceano.html",
+      "title": "CEANO",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-cove",
+      "slug": "cove",
+      "route": "development-cove.html",
+      "title": "Cove Miami (The Cove Residences)",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-midtown-park",
+      "slug": "midtown-park",
+      "route": "development-midtown-park.html",
+      "title": "Midtown Park Residences by Proper",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-perigon",
+      "slug": "perigon",
+      "route": "development-perigon.html",
+      "title": "The Perigon Miami Beach",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-faena",
+      "slug": "faena",
+      "route": "development-faena.html",
+      "title": "FAENA Residences Miami",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-the-cloud",
+      "slug": "the-cloud",
+      "route": "development-the-cloud.html",
+      "title": "The Cloud One Hotel & Residences Wynwood",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-fouquets-hotel-residences",
+      "slug": "fouquets-hotel-residences",
+      "route": "development-fouquets-hotel-residences.html",
+      "title": "Fouquet's Hotel & Residences Miami Design District",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-ocean-terrace",
+      "slug": "ocean-terrace",
+      "route": "development-ocean-terrace.html",
+      "title": "Ocean Terrace Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-ritz-carlton-residences-south-beach",
+      "slug": "ritz-carlton-residences-south-beach",
+      "route": "development-ritz-carlton-residences-south-beach.html",
+      "title": "The Ritz-Carlton Residences, South Beach",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-anantara",
+      "slug": "anantara",
+      "route": "development-anantara.html",
+      "title": "Anantara Miami Resort & Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-nobe-park",
+      "slug": "nobe-park",
+      "route": "development-nobe-park.html",
+      "title": "NoBe PARC Miami Beach",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-viceroy-residences-fort-lauderdale",
+      "slug": "viceroy-residences-fort-lauderdale",
+      "route": "development-viceroy-residences-fort-lauderdale.html",
+      "title": "Viceroy Residences Fort Lauderdale",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-tula",
+      "slug": "tula",
+      "route": "development-tula.html",
+      "title": "Tula Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-shorecrest",
+      "slug": "shorecrest",
+      "route": "development-shorecrest.html",
+      "title": "Shorecrest (identity unconfirmed)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Import explicitly marks identity unconfirmed."
+    },
+    {
+      "projectId": "nd-123-ocean",
+      "slug": "123-ocean",
+      "route": "development-123-ocean.html",
+      "title": "123 Ocean",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-seven-gables",
+      "slug": "seven-gables",
+      "route": "development-seven-gables.html",
+      "title": "Seventeen Gables",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-shell-bay",
+      "slug": "shell-bay",
+      "route": "development-shell-bay.html",
+      "title": "The Residences at Shell Bay",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-modern-garden-estates",
+      "slug": "modern-garden-estates",
+      "route": "development-modern-garden-estates.html",
+      "title": "Modern Garden Estates",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-woma",
+      "slug": "woma",
+      "route": "development-woma.html",
+      "title": "WOMA",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-alba-palm-beach",
+      "slug": "alba-palm-beach",
+      "route": "development-alba-palm-beach.html",
+      "title": "Alba Palm Beach",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-pier-6",
+      "slug": "pier-6",
+      "route": "development-pier-6.html",
+      "title": "Pier Sixty-Six Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-edition",
+      "slug": "edition",
+      "route": "development-edition.html",
+      "title": "EDITION Residences, Miami Edgewater",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-beach-house",
+      "slug": "beach-house",
+      "route": "development-beach-house.html",
+      "title": "Beach House by Turnberry",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-75-broadway",
+      "slug": "75-broadway",
+      "route": "development-75-broadway.html",
+      "title": "75 Broadway",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-riva-residences",
+      "slug": "riva-residences",
+      "route": "development-riva-residences.html",
+      "title": "Riva Residenze",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-ola-bay-harbor",
+      "slug": "ola-bay-harbor",
+      "route": "development-ola-bay-harbor.html",
+      "title": "ola Bay Harbor Islands",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-one-twenty-signature",
+      "slug": "one-twenty-signature",
+      "route": "development-one-twenty-signature.html",
+      "title": "One Twenty Brickell Signature Residences",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-1428-brickell",
+      "slug": "1428-brickell",
+      "route": "development-1428-brickell.html",
+      "title": "The Residences at 1428 Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-2200-brickell",
+      "slug": "2200-brickell",
+      "route": "development-2200-brickell.html",
+      "title": "2200 Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-alma-mila-bay-harbor",
+      "slug": "alma-mila-bay-harbor",
+      "route": "development-alma-mila-bay-harbor.html",
+      "title": "Alma & Mila Bay Harbor Islands",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-parkside",
+      "slug": "parkside",
+      "route": "development-parkside.html",
+      "title": "Parkside Residences Brickell",
+      "contentStatus": "draft",
+      "publicationStatus": "blocked"
+    },
+    {
+      "projectId": "nd-crescent-seas",
+      "slug": "crescent-seas",
+      "route": "development-crescent-seas.html",
+      "title": "Crescent Seas (residential ship concept)",
+      "contentStatus": "identity-hold",
+      "publicationStatus": "blocked",
+      "holdReason": "Residential ship concept; confirm catalogue scope."
+    }
   ]
 }

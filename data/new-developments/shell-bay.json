@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-shell-bay",
+  "slug": "shell-bay",
+  "route": "development-shell-bay.html",
+  "language": "en",
+  "content_status": "draft",
+  "verified_at": null,
+  "source_facts": {
+    "name": "The Residences at Shell Bay"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "The Residences at Shell Bay",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "draft"
+  }
+}

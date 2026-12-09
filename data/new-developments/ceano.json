@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ceano",
+  "slug": "ceano",
+  "route": "development-ceano.html",
+  "language": "en",
+  "content_status": "draft",
+  "verified_at": null,
+  "source_facts": {
+    "name": "CEANO"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "CEANO",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "draft"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-four-seasons-coconut-grove",
+  "slug": "four-seasons-coconut-grove",
+  "route": "development-four-seasons-coconut-grove.html",
+  "language": "en",
+  "content_status": "draft",
+  "verified_at": null,
+  "source_facts": {
+    "name": "Four Seasons Private Residences Coconut Grove"
+  },
+  "source_urls": [],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "Four Seasons Private Residences Coconut Grove",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "All substantive facts require source verification."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "draft"
+  }
+}
