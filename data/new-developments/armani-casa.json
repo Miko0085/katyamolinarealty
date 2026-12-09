@@ -5,36 +5,56 @@
   "route": "development-armani-casa.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "ARMANI/CASA Residences Pompano Beach",
     "location": "Pompano Beach",
-    "address": "1550 N Ocean Boulevard, Pompano Beach, FL",
-    "configuration": "Two 19-story oceanfront towers; one full-floor residence per floor",
+    "address": "1550 North Ocean Boulevard, Pompano Beach, FL 33062",
     "stories": 19,
     "residences": 28,
+    "status": "Pre-construction; physical start not confirmed as of November 30, 2026",
+    "configuration": "Two 19-story towers with 28 full-floor homes in total.",
     "developers": [
-      "SP Developments and partners"
+      "SP Developments",
+      "GCF Development",
+      "Vertical Developments",
+      "WellDuo"
     ],
     "architect": "G3 Architecture",
-    "interior_architect": "ARMANI/CASA"
+    "interior_architect": "ARMANI/CASA",
+    "landscape_architect": "West 8"
   },
   "source_urls": [
-    "https://floridayimby.com/2024/11/the-armani-group-partners-with-south-florida-developers-for-armani-casa-residences-pompano-beach.html",
-    "https://therealdeal.com/miami/2024/11/18/two-tower-armani-casa-condo-project-planned-in-pompano-beach"
+    "https://www.west8.com/projects/armani-casa-residences-pompano/",
+    "https://therealdeal.com/miami/2026/06/12/pompano-beach-boom-14-major-real-estate-projects-underway/",
+    "https://www.floridaluxurycondos.com/news/new-condos-on-hillsboro-mile-and-pompano-beach-building-by-building",
+    "https://www.rehubmiami.com/blog/armani-casa-residences-pompano-beach-guide"
   ],
-  "content_hash": "9f37b0593fea9bd4eeb139b8c6c9f753ca0c4bef9a9a01fcfa6e6ca4473f9933",
+  "content_hash": "24bd6f5b8a5a2fab7b7dd24bf44eab8dea11e5b803c8cd0836158be9a57175bb",
   "translatable_fields": {
     "title": "Armani Casa",
-    "summary": "Two 19-story oceanfront towers at 1550 N Ocean Boulevard with 28 full-floor ARMANI/CASA residences, one residence per floor.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "Two planned oceanfront towers with a limited collection of full-floor residences. West 8's landscape design connects private gardens and pool areas with the coastal surroundings.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Full-floor residences",
+      "Wraparound terraces",
+      "ARMANI/CASA interior design"
+    ],
+    "amenities": [
+      "Two pools and cabanas",
+      "Outdoor spa and plunge pool",
+      "Meditation garden",
+      "Wellness center"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Delivery estimates 2027/2028 differ; no current developer commitment verified. Distinct from Sunny Isles Armani/Casa. No broker website labeled official."
+    ],
     "removed": [],
     "missing_data": [
-      "full developer partnership (sources differ)",
-      "completion date"
+      "Primary current fact sheet, confirmed groundbreaking and delivery",
+      "Size schedule and verified coordinates"
     ]
   },
   "media_urls": [],
@@ -46,5 +66,51 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.west8.com/projects/armani-casa-residences-pompano/",
+        "supports": "Landscape architect confirms team and amenities; GCF rendered GFC on this page.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://therealdeal.com/miami/2026/06/12/pompano-beach-boom-14-major-real-estate-projects-underway/",
+        "supports": "June report: 28 homes, twin 19-story towers, developer team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/news/new-condos-on-hillsboro-mile-and-pompano-beach-building-by-building",
+        "supports": "November 30 status: groundbreaking not reported.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/armani-casa-residences-pompano-beach-guide",
+        "supports": "November broker review, architecture and full-floor layouts.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Delivery estimates 2027/2028 differ; no current developer commitment verified. Distinct from Sunny Isles Armani/Casa. No broker website labeled official."
+    ],
+    "missing": [
+      "Primary current fact sheet, confirmed groundbreaking and delivery",
+      "Size schedule and verified coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "ARMANI/CASA Residences Pompano Beach",
+      "location": "Pompano Beach",
+      "address": "1550 N Ocean Boulevard, Pompano Beach, FL",
+      "configuration": "Two 19-story oceanfront towers; one full-floor residence per floor",
+      "stories": 19,
+      "residences": 28,
+      "developers": [
+        "SP Developments and partners"
+      ],
+      "architect": "G3 Architecture",
+      "interior_architect": "ARMANI/CASA"
+    }
   }
 }

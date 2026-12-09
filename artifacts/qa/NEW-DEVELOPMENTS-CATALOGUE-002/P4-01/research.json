@@ -1,0 +1,393 @@
+{
+  "batch": "P4-01",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "72-park-residences",
+      "name": "72 Park",
+      "location": "North Beach, Miami Beach",
+      "address": "580 72nd Street, Miami Beach, FL 33141",
+      "stories": 22,
+      "residences": 206,
+      "status": "Completed in 2025; operating",
+      "residence_types": "Studio to three-bedroom homes (confirm individual layouts)",
+      "developers": [
+        "Lefferts"
+      ],
+      "architect": "Built Form",
+      "interior_architect": "Urban Robot Associates",
+      "official_website": "https://72park.com/",
+      "summary": "A completed residential tower in North Beach with open layouts and an extensive fifth-floor leisure deck. Its amenities connect indoor work and fitness spaces with outdoor recreation near the beach.",
+      "features": [
+        "Open living layouts",
+        "Floor-to-ceiling glazing"
+      ],
+      "amenities": [
+        "150-foot pool and cabanas",
+        "Fitness center and yoga lounge",
+        "Coworking and social lounge",
+        "Children’s playroom and pet spa",
+        "Beach service subject to membership terms"
+      ],
+      "sources": [
+        [
+          "https://72park.com/",
+          "Official 22 stories, developer and residence concept."
+        ],
+        [
+          "https://72park.com/amenities/",
+          "Official amenity program and building address."
+        ],
+        [
+          "https://www.multihousingnews.com/lefferts-delivers-miami-beach-condo-tower/",
+          "2025 delivery reporting."
+        ],
+        [
+          "https://www.hauteresidence.com/72-park/",
+          "November 2026 review corroborates 206 units and 22 stories."
+        ],
+        [
+          "https://joshsteinrealtor.com/miami-luxury-condos/72-park-miami-beach/",
+          "References March 2025 closing reports, 206 units and published size range."
+        ]
+      ],
+      "conflicts": [
+        "206 adopted as completion-report count, not independently reconciled against condominium declaration; prior source snapshot omitted conflicting counts. No unconditional rental permission asserted."
+      ],
+      "missing": [
+        "Condominium declaration count and current full layout/size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "888-brickell",
+      "name": "888 Brickell Dolce&Gabbana Miami",
+      "location": "Brickell, Miami",
+      "address": "888 Brickell Avenue, Miami, FL 33131",
+      "residences": 259,
+      "status": "Planned; developer lists under construction, but physical tower construction not independently confirmed; equity investor search reported October 2026",
+      "configuration": "Marketed 90-story condominium-hotel; differing floor counts reported in filings.",
+      "residence_types": "One- to four-bedroom hybrid residences",
+      "developers": [
+        "JDS Development Group"
+      ],
+      "architect": "Studio Sofield (facade concept); ODP Architecture & Design (executive architect)",
+      "interior_architect": "Dolce&Gabbana",
+      "landscape_architect": "Kimley-Horn",
+      "official_website": "https://888.dolcegabbana.com/",
+      "summary": "A planned Dolce&Gabbana-branded condominium-hotel in Brickell. JDS describes furnished residences with flexible internal configurations and separate hotel-style and private residential amenities.",
+      "features": [
+        "Furnished one- to four-bedroom layouts",
+        "Flexible suite configurations",
+        "Stone and custom-designed interior finishes"
+      ],
+      "amenities": [
+        "Pool club",
+        "Resident lounge",
+        "Hotel hospitality and private resident facilities"
+      ],
+      "sources": [
+        [
+          "https://jdsdevelopment.com/portfolio/888-brickell-avenue",
+          "Developer update August 6: 259 homes, hybrid configurations, team and amenities; phase labeled Under Construction."
+        ],
+        [
+          "https://www.hauteresidence.com/news/jds-seeks-minority-equity-investor-for-dolce-gabbana-branded-brickell-supertall-at-888-brickell/",
+          "October 12 report, updated November 20: equity investor search."
+        ],
+        [
+          "https://www.groundbreak.city/miami/888-brickell-dolce-gabbana-approved-brickell",
+          "November tracker: 90 stories and financing not confirmed."
+        ],
+        [
+          "https://joshsteinrealtor.com/new-construction/888-brickell-dolce-gabbana-miami/",
+          "Different filing and marketing floor/unit counts."
+        ]
+      ],
+      "conflicts": [
+        "Developer labels phase under construction; independent reporting does not confirm physical start. 81/90 stories and 250/259 homes reported; 259 attributed to current developer site, floor count only described as marketed. No revised delivery commitment verified."
+      ],
+      "missing": [
+        "Physical start, financing close, approved floor/unit schedule, final delivery",
+        "Verified coordinates and sizes"
+      ]
+    },
+    {
+      "slug": "armani-casa",
+      "name": "ARMANI/CASA Residences Pompano Beach",
+      "location": "Pompano Beach",
+      "address": "1550 North Ocean Boulevard, Pompano Beach, FL 33062",
+      "stories": 19,
+      "residences": 28,
+      "status": "Pre-construction; physical start not confirmed as of November 30, 2026",
+      "configuration": "Two 19-story towers with 28 full-floor homes in total.",
+      "developers": [
+        "SP Developments",
+        "GCF Development",
+        "Vertical Developments",
+        "WellDuo"
+      ],
+      "architect": "G3 Architecture",
+      "interior_architect": "ARMANI/CASA",
+      "landscape_architect": "West 8",
+      "summary": "Two planned oceanfront towers with a limited collection of full-floor residences. West 8's landscape design connects private gardens and pool areas with the coastal surroundings.",
+      "features": [
+        "Full-floor residences",
+        "Wraparound terraces",
+        "ARMANI/CASA interior design"
+      ],
+      "amenities": [
+        "Two pools and cabanas",
+        "Outdoor spa and plunge pool",
+        "Meditation garden",
+        "Wellness center"
+      ],
+      "sources": [
+        [
+          "https://www.west8.com/projects/armani-casa-residences-pompano/",
+          "Landscape architect confirms team and amenities; GCF rendered GFC on this page."
+        ],
+        [
+          "https://therealdeal.com/miami/2026/06/12/pompano-beach-boom-14-major-real-estate-projects-underway/",
+          "June report: 28 homes, twin 19-story towers, developer team."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/news/new-condos-on-hillsboro-mile-and-pompano-beach-building-by-building",
+          "November 30 status: groundbreaking not reported."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/armani-casa-residences-pompano-beach-guide",
+          "November broker review, architecture and full-floor layouts."
+        ]
+      ],
+      "conflicts": [
+        "Delivery estimates 2027/2028 differ; no current developer commitment verified. Distinct from Sunny Isles Armani/Casa. No broker website labeled official."
+      ],
+      "missing": [
+        "Primary current fact sheet, confirmed groundbreaking and delivery",
+        "Size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "bentley-residences",
+      "name": "Bentley Residences Miami",
+      "location": "Sunny Isles Beach",
+      "address": "18401 Collins Avenue, Sunny Isles Beach, FL",
+      "residences": 216,
+      "status": "Under construction; vertical structure reported at approximately level 13 in August 2026",
+      "configuration": "Bentley brand page lists 61 storeys; construction coverage uses 62.",
+      "residence_types": "Three- to five-bedroom residences (construction reporting)",
+      "developers": [
+        "Dezer Development"
+      ],
+      "architect": "Sieger Suarez Architects",
+      "official_website": "https://www.bentleymotors.com/en/collaborations/residences/miami.html",
+      "summary": "An oceanfront Bentley-branded tower under construction in Sunny Isles Beach. Homes are designed with private terraces, pools and in-residence vehicle garages served by the building's car elevator.",
+      "features": [
+        "Private terrace pools and outdoor kitchens",
+        "Floor-to-ceiling glazing",
+        "Private sky garages accessed by Dezervator"
+      ],
+      "amenities": [
+        "Resident dining concept",
+        "Wellness and leisure facilities"
+      ],
+      "sources": [
+        [
+          "https://www.bentleymotors.com/en/collaborations/residences/miami.html",
+          "Brand: 216 homes, 61 stories, team, older 2027 target."
+        ],
+        [
+          "https://floridayimby.com/2026/08/vertical-construction-progresses-on-62-story-bentley-residences-in-sunny-isles-beach.html",
+          "August 6: vertical progress, 62 stories, layouts and private garages."
+        ],
+        [
+          "https://profilemiami.com/miamirealestate/2026/6/11/construction-on-dezer-developments-bentley-residences-miami-passes-level-7-in-sunny-isles-beach",
+          "June 11: 216 homes, 62 stories, 2028 target and resident restaurant."
+        ]
+      ],
+      "conflicts": [
+        "61 vs 62 stories; 2027 on brand page vs 2028 in later construction reporting. Omit unqualified floor count and delivery."
+      ],
+      "missing": [
+        "Final approved floor convention, updated delivery, unit-specific size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "domus-flats",
+      "name": "Domus FLATS",
+      "location": "West Brickell, Miami",
+      "status": "Brickell Park completed in 2026; Brickell Center under construction",
+      "configuration": "Brickell Park: 12 stories, 171 homes, 1611 SW 2nd Avenue. Brickell Center: 35 stories, 579 homes, separate site on SW 2nd Avenue.",
+      "developers": [
+        "North Development (Oak Capital and Edifica joint venture)"
+      ],
+      "official_website": "https://brickellpark.domusflats.com/",
+      "summary": "A portfolio of two distinct West Brickell residential developments offering furnished homes with a hospitality-oriented service model. Brickell Park is completed; Brickell Center remains under construction.",
+      "features": [
+        "Furnished residence layouts",
+        "Flexible-stay design concept"
+      ],
+      "amenities": [
+        "Brickell Park fitness, stretching studio and steam room",
+        "Brickell Park treatment room"
+      ],
+      "sources": [
+        [
+          "https://brickellpark.domusflats.com/",
+          "Official Park: 171 homes and wellness facilities."
+        ],
+        [
+          "https://floridayimby.com/2026/07/how-domus-brickell-park-blends-hospitality-technology-and-flexible-ownership-in-brickell.html",
+          "July: Park completed."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L29",
+          "Park 12/171 and March opening."
+        ],
+        [
+          "https://adidotanz.com/developments/domus-brickell-park/",
+          "Park address and developer partnership."
+        ],
+        [
+          "https://brickellcenter.domusflats.com/residences/",
+          "Indexed official Center: 579 furnished homes; full page inaccessible."
+        ],
+        [
+          "https://own.miami/brickell/news/domus-brickell-center-status-october-2026",
+          "October Center status, 35 stories and separate location."
+        ]
+      ],
+      "conflicts": [
+        "Do not combine two buildings into one floor/unit count or single map. Center street number differs between sources. Rental permissions subject to legal documents."
+      ],
+      "missing": [
+        "Center verified site address, current delivery and full design team",
+        "Building-specific sizes and coordinates"
+      ]
+    },
+    {
+      "slug": "edge-house",
+      "name": "Edge House Miami",
+      "location": "Edgewater, Miami",
+      "address": "1837 NE 4th Avenue, Miami, FL",
+      "stories": 57,
+      "residences": 608,
+      "status": "Under construction; vertical construction reported in 2026",
+      "developers": [
+        "Grupo T&C"
+      ],
+      "architect": "Kobi Karp Architecture & Interior Design",
+      "interior_architect": "Adriana Hoyos Design Studio",
+      "official_website": "https://edgehousemiami.com/",
+      "summary": "A planned furnished residential tower in Edgewater with a flexible-stay concept and shared wellness, social and work facilities. Foundation work advanced in 2026 and vertical construction has been reported.",
+      "features": [
+        "Finished and furnished homes",
+        "Studio through three-bedroom layout options"
+      ],
+      "amenities": [
+        "Two pools and poolside bar",
+        "Fitness and wellness facilities",
+        "Lobby lounge and gourmet market",
+        "Resident lounge and library"
+      ],
+      "sources": [
+        [
+          "https://edgehousemiami.com/amenities/",
+          "Official amenities and service concept."
+        ],
+        [
+          "https://thornton-inc.com/projects/edge-house-miami",
+          "Contractor: 57 stories and Grupo T&C."
+        ],
+        [
+          "https://floridayimby.com/2026/05/foundation-work-advances-for-edge-house-miami-at-1825-ne-4th-avenue-in-edgewater.html",
+          "May construction report: 57/608, alternate site address."
+        ],
+        [
+          "https://theconstructionbroadsheet.com/edge-house-miami-starts-vertical-construction-p2285-174.htm",
+          "September construction reporting: foundation completed and vertical start."
+        ],
+        [
+          "https://www.miamicondoinvestments.com/edge-house-condos",
+          "608 furnished homes and layouts."
+        ],
+        [
+          "https://thea.studio/building-edge-house-miami.html",
+          "Secondary 1837 address, July vertical start and 2028 target."
+        ]
+      ],
+      "conflicts": [
+        "1825 and 1837 NE 4th Avenue appear for same site; retain baseline 1837 pending parcel confirmation. Earlier 55/592 superseded by construction reporting 57/608. No guaranteed rental rights."
+      ],
+      "missing": [
+        "Parcel-specific address, current delivery target, size schedule and coordinates"
+      ]
+    },
+    {
+      "slug": "icon-beach-hollywood",
+      "name": "Icon Beach Waterfront Residences",
+      "location": "Hollywood Beach",
+      "address": "3724 South Ocean Drive, Hollywood, FL",
+      "stories": 38,
+      "residences": 350,
+      "status": "Under construction; June 2026 groundbreaking reported",
+      "residence_types": "One- to three-bedroom residences",
+      "developers": [
+        "Related Group",
+        "BH Group"
+      ],
+      "architect": "Cohen Freedman Encinosa & Associates",
+      "interior_architect": "Meyer Davis",
+      "landscape_architect": "Witkin Hults + Partners",
+      "official_website": "https://iconbeachresidences.com/",
+      "summary": "A residential tower under construction on the Intracoastal side of Hollywood Beach, with marina and beach club facilities. The development is designed around waterfront views, outdoor leisure and wellness.",
+      "features": [
+        "Water-oriented residence layouts",
+        "One- to three-bedroom configurations"
+      ],
+      "amenities": [
+        "Dedicated marina",
+        "Full-service beach club",
+        "Pool with sun shelf",
+        "Spa and wellness center",
+        "Fitness club"
+      ],
+      "sources": [
+        [
+          "https://relatedgroup.com/properties/icon-beach/",
+          "Developer confirms marina and beach club; 3660 S Ocean Drive contact location."
+        ],
+        [
+          "https://commercialobserver.com/2026/04/related-group-bh-icon-beach-waterfront-residences-hollywood-tyko/",
+          "April 23 financing, site address, 38/350."
+        ],
+        [
+          "https://southfloridaagentmagazine.com/2026/07/27/icon-beach-waterfront-residences-breaks-ground/",
+          "July report of groundbreaking, 38/350."
+        ],
+        [
+          "https://www.connectcre.com/stories/work-underway-on-relateds-hollywood-highrise/",
+          "June 24 construction and wellness amenities."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/news/new-condos-in-hollywood-and-hallandale-beach-building-by-building",
+          "December review: June 18 groundbreaking and 2028 estimated finish."
+        ],
+        [
+          "https://iconbeachresidences.com/location/",
+          "Official location and developer."
+        ]
+      ],
+      "conflicts": [
+        "3660 is contact location, not construction site. Published upper size limits differ; omit range. 2028 is reported estimate, not guaranteed."
+      ],
+      "missing": [
+        "Current delivery confirmation, final size schedule and coordinates",
+        "Current primary design team confirmation"
+      ]
+    }
+  ]
+}
