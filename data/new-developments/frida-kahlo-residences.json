@@ -4,35 +4,98 @@
   "slug": "frida-kahlo-residences",
   "route": "development-frida-kahlo-residences.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Frida Kahlo Wynwood Residences"
+    "name": "Frida Kahlo Wynwood Residences",
+    "location": "Wynwood, Miami",
+    "address": "119 NW 29th Street, Miami, FL 33127",
+    "residences": 244,
+    "status": "Active sales; pre-construction, no groundbreaking independently confirmed",
+    "configuration": "Two building volumes; PMG portfolio lists 8 and 12 floors, other marketing lists 8 and 14.",
+    "residence_types": "Furnished studios through three-bedroom homes and penthouses",
+    "developers": [
+      "Property Markets Group (PMG)",
+      "LNDMRK Development"
+    ],
+    "architect": "Carlos Ott with CUBE 3",
+    "interior_architect": "Cotofana Designs",
+    "official_website": "https://fridakahloresidences.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://propertymg.com/portfolio/frida-kahlo-wynwood-residences",
+    "https://fridakahloresidences.com/residences/",
+    "https://www.fridakresidences.com/",
+    "https://pro.groundbreak.city/miami/projects/e8d85514-09a6-4a8d-bf3c-cb811aeaf16d"
+  ],
+  "content_hash": "b6c0675b17707e09c850900ac9bb04a45c61107ebba67fbfc7e0ac59a7f9ff15",
   "translatable_fields": {
     "title": "Frida Kahlo Wynwood Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned Wynwood condominium with a sculptural design inspired by Frida Kahlo. The development combines furnished residences, selected office suites and a wellness-oriented shared amenity program.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Finished and furnished layouts",
+      "Integrated kitchens and built-in laundry",
+      "Private balconies and den configurations in selected homes",
+      "Office suites associated with selected homes"
+    ],
+    "amenities": [
+      "Elevated pool and bar lounge",
+      "Fitness and thermal wellness circuit",
+      "Garden-inspired outdoor seating",
+      "Lobby lounge and planned on-site concierge healthcare program"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed final floor counts",
+      "Construction start, completion and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/frida-kahlo-wynwood-residences",
+        "supports": "PMG: site address, counts, team and active sales.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://fridakahloresidences.com/residences/",
+        "supports": "Official residences, features, amenity overview, LNDMRK branding; healthcare membership limited to one year.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.fridakresidences.com/",
+        "supports": "Independent broker materials report 8/14 floors, not PMG's 8/12.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://pro.groundbreak.city/miami/projects/e8d85514-09a6-4a8d-bf3c-cb811aeaf16d",
+        "supports": "Proposal chronology and site corroboration.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "PMG 8/12 vs broker 8/14; no single scalar stories. Do not promise perpetual medical care or rental eligibility."
+    ],
+    "missing": [
+      "Confirmed final floor counts",
+      "Construction start, completion and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

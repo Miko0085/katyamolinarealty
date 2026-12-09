@@ -4,35 +4,88 @@
   "slug": "la-mare-9781-signature",
   "route": "development-la-mare-9781-signature.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "La Maré Signature Collection"
+    "name": "La Maré Signature Collection",
+    "location": "Bay Harbor Islands",
+    "address": "9781 East Bay Harbor Drive, Bay Harbor Islands, FL 33154",
+    "residences": 9,
+    "status": "Development in progress in current contractor portfolio; completion and occupancy not confirmed",
+    "configuration": "Project site describes eight stories; contractor describes nine including the roof deck level.",
+    "residence_types": "Two- to four-bedroom homes",
+    "residence_sizes": "2,100 to over 4,200 sq ft (project overview; individual plan areas vary)",
+    "developers": [
+      "Regency Development Group"
+    ],
+    "architect": "Kobi Karp",
+    "interior_architect": "Debora Aguiar Arquitetos",
+    "official_website": "https://lamarebayharbor.com/signature-collection/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://lamarebayharbor.com/signature-collection/",
+    "https://rinaldinyc.com/portfolio-items/9781-e-bay-harbor/",
+    "https://sirgroup.com/new-construction/la-mare-signature-collection/"
+  ],
+  "content_hash": "a3b51086f0d8e3fd832a639a72b58e170c5203d44f91fc6718a6fbace45e5bda",
   "translatable_fields": {
     "title": "La Maré Signature Collection",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A nine-home waterfront condominium on East Bay Harbor Drive with expansive terraces and a residential-scale indoor-outdoor layout. It is the Signature Collection, distinct from other La Maré buildings.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Large terraces with water outlooks",
+      "Poliform kitchen cabinetry and Miele appliances",
+      "Natural materials and Antonio Lupi fixtures",
+      "Selected private plunge pools"
+    ],
+    "amenities": [
+      "Ground-level pool",
+      "Rooftop infinity pool and spa (contractor scope)"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed floor count convention, actual delivery and occupancy",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://lamarebayharbor.com/signature-collection/",
+        "supports": "Official: address, 8/9, types, general sizes, finishes and interiors.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://rinaldinyc.com/portfolio-items/9781-e-bay-harbor/",
+        "supports": "Contractor: nine stories, nine units, pools and Regency development.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sirgroup.com/new-construction/la-mare-signature-collection/",
+        "supports": "November 17 secondary verification of address, team and eight floors.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Eight stories on project site vs nine contractor scope; roof-level counting may explain but not established. General sizes and plan areas differ; use attributed marketing range only. No confirmed handover."
+    ],
+    "missing": [
+      "Confirmed floor count convention, actual delivery and occupancy",
+      "Verified coordinates"
+    ]
   }
 }

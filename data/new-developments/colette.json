@@ -4,35 +4,87 @@
   "slug": "colette",
   "route": "development-colette.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Colette Residences"
+    "name": "Colette Residences",
+    "location": "South Brickell, Miami",
+    "address": "1880 Brickell Avenue, Miami, FL 33129",
+    "stories": 5,
+    "residences": 38,
+    "status": "Pre-construction; no groundbreaking independently confirmed",
+    "residence_types": "Two- to four-bedroom homes with den (project site)",
+    "developers": [
+      "META Development"
+    ],
+    "architect": "OSPA",
+    "official_website": "https://www.lifeatcolette.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.lifeatcolette.com/",
+    "https://www.metadevelopment.us/developments",
+    "https://realvista.com/new-developments/colette-residences/"
+  ],
+  "content_hash": "d9af9a7c34d352aef27d4d2ec6fb818f02388f21127009c4433e79d0d3f2d045",
   "translatable_fields": {
     "title": "Colette Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A low-rise South Brickell residence focused on spacious homes, privacy and a landscaped contemporary architectural composition rather than a high-rise format.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Generous great rooms",
+      "Private terraces",
+      "Two- to four-bedroom plans with den"
+    ],
+    "amenities": [
+      "Curated wellness spaces",
+      "Leisure and social facilities"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed delivery",
+      "Verified size schedule, individual amenities and interior/landscape designers",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.lifeatcolette.com/",
+        "supports": "Official 38 homes, layouts, OSPA and boutique amenity concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.metadevelopment.us/developments",
+        "supports": "Developer confirms 38 and design; contradictory penthouse counts and bedroom range within portfolio.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://realvista.com/new-developments/colette-residences/",
+        "supports": "December 6 secondary record: five floors, address, preconstruction.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Developer portfolio lists two and four penthouses on same page; omit count. Portfolio says 3–4 bedrooms, project homepage 2–4 plus den; use explicitly scoped project-site figure. Official page includes unrelated example listings; ignore. Five floors from secondary record and import; delivery 2028 not independently confirmed."
+    ],
+    "missing": [
+      "Confirmed delivery",
+      "Verified size schedule, individual amenities and interior/landscape designers",
+      "Verified coordinates"
+    ]
   }
 }

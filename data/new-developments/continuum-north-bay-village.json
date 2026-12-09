@@ -4,35 +4,100 @@
   "slug": "continuum-north-bay-village",
   "route": "development-continuum-north-bay-village.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Continuum Club & Residences, North Bay Village"
+    "name": "Continuum Club & Residences, North Bay Village",
+    "location": "North Bay Village",
+    "address": "1755 79th Street Causeway, North Bay Village, FL 33141",
+    "stories": 32,
+    "status": "Under construction; groundbreaking reported April 2025; official project site reports vertical construction",
+    "configuration": "Continuum Company portfolio lists 198 homes; co-developer Aksoy currently lists 236. Final count and scope require confirmation.",
+    "developers": [
+      "Continuum Company",
+      "Aksoy Holding"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Durukan Design",
+    "official_website": "https://continuummiami.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://continuumcompany.com/portfolio/continuum-club-and-residences-north-bay-village/",
+    "https://continuumcompany.com/continuum-club-residences-breaks-ground-in-north-bay-village/",
+    "https://aksoymiami.com/en/home/",
+    "https://continuummiami.com/",
+    "https://sirgroup.com/new-construction/continuum-club-residences/"
+  ],
+  "content_hash": "ba37fd7a818281a2bd5258f1b875b0e961c7c8612c1f7fc784f6c4f2fa085f14",
   "translatable_fields": {
     "title": "Continuum Club & Residences, North Bay Village",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A waterfront residential tower in North Bay Village, developed jointly by Continuum and Aksoy. The project is distinct from Continuum 12000 in North Miami and is already under construction.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Water-oriented residential layouts",
+      "Wraparound terraces in current co-developer marketing"
+    ],
+    "amenities": [
+      "Waterfront social and leisure facilities",
+      "Resident beach club access subject to membership terms",
+      "Concierge and hospitality-oriented services"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Controlling condominium unit count and phase scope",
+      "Confirmed completion, types and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://continuumcompany.com/portfolio/continuum-club-and-residences-north-bay-village/",
+        "supports": "Developer portfolio 198 homes, Arquitectonica and interior team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://continuumcompany.com/continuum-club-residences-breaks-ground-in-north-bay-village/",
+        "supports": "Developer groundbreaking release: 32 stories, 1755 address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://aksoymiami.com/en/home/",
+        "supports": "Co-developer current 236 homes, terraces, beach club access.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://continuummiami.com/",
+        "supports": "Indexed official site reports vertical construction.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sirgroup.com/new-construction/continuum-club-residences/",
+        "supports": "November 20 review of broker kit: 236 homes, address and interior designer spelling.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "198 in Continuum portfolio vs 236 in Aksoy materials; no scalar count or firm completion. Durakan vs Durukan spelling in sources; use commonly attributed Durukan."
+    ],
+    "missing": [
+      "Controlling condominium unit count and phase scope",
+      "Confirmed completion, types and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

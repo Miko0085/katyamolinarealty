@@ -4,35 +4,94 @@
   "slug": "72-carlyle",
   "route": "development-72-carlyle.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "72 Carlyle"
+    "name": "72 Carlyle",
+    "location": "North Beach, Miami Beach",
+    "address": "600 72nd Street, Miami Beach, FL 33141",
+    "stories": 20,
+    "residences": 134,
+    "status": "Pre-construction; no groundbreaking as reported December 2, 2026",
+    "developers": [
+      "Lefferts"
+    ],
+    "interior_architect": "Lissoni Architecture New York / Piero Lissoni",
+    "official_website": "https://72carlyle.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://lefferts.com/portfolio/72-carlyle/",
+    "https://www.lissoniandpartners.com/en/interiors/residential/americas/ongoing/72-carlyle-miami-beach/1681",
+    "https://commercialobserver.com/2026/12/lefferts-palma-miami-beach-residences/",
+    "https://www.arraescollection.com/new-development/72-carlyle"
+  ],
+  "content_hash": "d0f31c4547890ea894bec789b895de0d3a2ef28be9db11d2b82e06a37bf17e39",
   "translatable_fields": {
     "title": "72 Carlyle",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned residential and retail tower at 72nd Street and Carlyle Avenue in North Beach, with interiors and common areas by Lissoni Architecture New York. It is separate from the completed 72 Park across the street.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Lissoni-designed homes and common interiors",
+      "Private terraces",
+      "Selected penthouse with private pool"
+    ],
+    "amenities": [
+      "Pool terrace and lounge bar",
+      "Spa, gym and yoga room",
+      "Coworking spaces",
+      "Private dining and wine room"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed delivery, residence type/size schedule",
+      "Architect of record and landscape designer",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://lefferts.com/portfolio/72-carlyle/",
+        "supports": "Developer: 20 stories, 134 residences, location and Lissoni.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.lissoniandpartners.com/en/interiors/residential/americas/ongoing/72-carlyle-miami-beach/1681",
+        "supports": "Design firm confirms counts and design scope, features and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://commercialobserver.com/2026/12/lefferts-palma-miami-beach-residences/",
+        "supports": "December 2 report: 72 Carlyle has not broken ground.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.arraescollection.com/new-development/72-carlyle",
+        "supports": "Secondary exact site address and terrace features.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Amenity area differs by marketing version; omit number. Lefferts sales gallery at 580 72nd Street is not project address. Do not infer direct ocean frontage or architect of record."
+    ],
+    "missing": [
+      "Confirmed delivery, residence type/size schedule",
+      "Architect of record and landscape designer",
+      "Verified coordinates"
+    ]
   }
 }

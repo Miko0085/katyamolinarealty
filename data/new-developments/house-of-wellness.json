@@ -4,35 +4,97 @@
   "slug": "house-of-wellness",
   "route": "development-house-of-wellness.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "House of Wellness Brickell"
+    "name": "House of Wellness Brickell",
+    "location": "Brickell, Miami",
+    "address": "152 SW 9th Street, Miami, FL 33130",
+    "stories": 34,
+    "residences": 656,
+    "status": "Pre-construction; sales announced February 2026, no groundbreaking independently confirmed",
+    "residence_types": "Studios, one- and two-bedroom homes",
+    "developers": [
+      "North at Brickell 6 LLC (North Development affiliate)"
+    ],
+    "official_website": "https://houseofwellnessbrickell.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://houseofwellnessbrickell.com/",
+    "https://houseofwellnessbrickell.com/residences/",
+    "https://estatesofswfl.com/ricardo-dunin-launches-wellness-focused-brickell-condos/",
+    "https://pro.groundbreak.city/miami/projects/19f61a3a-22e3-4a13-88a3-fd1c34de9b12"
+  ],
+  "content_hash": "34eace93ad10d4aa44b378081126630ab996468ba35a7712ac6b84b968906138",
   "translatable_fields": {
     "title": "House of Wellness Brickell",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned Brickell residential tower organized around everyday wellness, with compact homes and facilities for exercise, recovery, work and social interaction.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Ceilings approximately 9 ft 4 in",
+      "Terrazzo kitchen worktops and two-tone cabinetry",
+      "Porcelain bathroom surfaces",
+      "Private balconies and selected bay views"
+    ],
+    "amenities": [
+      "Courtyard pool and outdoor relaxation spaces",
+      "Indoor-outdoor fitness studio",
+      "Spa with sauna and steam facilities",
+      "Coworking and wellness bar"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed completion and final approvals",
+      "Design team attribution not reconfirmed",
+      "Full size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://houseofwellnessbrickell.com/",
+        "supports": "Official 34 floors, 656 homes, features and amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://houseofwellnessbrickell.com/residences/",
+        "supports": "Indexed official legal notice: North at Brickell 6 LLC is the project entity; affiliate distinction.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://estatesofswfl.com/ricardo-dunin-launches-wellness-focused-brickell-condos/",
+        "supports": "February 16 release coverage: address, 34/656, earlier hotel proposal.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://pro.groundbreak.city/miami/projects/19f61a3a-22e3-4a13-88a3-fd1c34de9b12",
+        "supports": "April 20 proposal and site address.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "33 floors on some broker pages vs official 34; historical 43-story hotel proposal is not the current marketed residence plan. Do not guarantee wellness treatment or health outcomes."
+    ],
+    "missing": [
+      "Confirmed completion and final approvals",
+      "Design team attribution not reconfirmed",
+      "Full size schedule",
+      "Verified coordinates"
+    ]
   }
 }

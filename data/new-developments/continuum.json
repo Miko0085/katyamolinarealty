@@ -4,35 +4,94 @@
   "slug": "continuum",
   "route": "development-continuum.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Continuum 12000 Sport & Wellness Residences"
+    "name": "Continuum 12000 Sport & Wellness Residences",
+    "location": "North Miami",
+    "address": "12000 N Bayshore Drive, North Miami, FL 33181",
+    "stories": 20,
+    "status": "Pre-construction; sales launched 2026, construction targeted for 2027",
+    "configuration": "Developer portfolio lists 263 homes; launch reports list 262. Final condominium count pending.",
+    "residence_types": "One- to three-bedroom homes, waterfront villas and penthouses",
+    "developers": [
+      "Continuum Company"
+    ],
+    "architect": "Kobi Karp",
+    "official_website": "https://continuumcompany.com/portfolio/continuum-12000/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://continuumcompany.com/portfolio/continuum-12000/",
+    "https://southfloridaagentmagazine.com/2026/03/11/continuum-12000-sales/",
+    "https://therealdeal.com/miami/2026/02/25/eichners-launch-north-miami-condos-after-49-million-buyout/",
+    "https://www.rehubmiami.com/blog/continuum-12000-north-miami-guide"
+  ],
+  "content_hash": "c5eb5472525433726efaf57c6eeef5355e9ad1a9d62fe28212a024feda162cd7",
   "translatable_fields": {
     "title": "Continuum 12000 Sport & Wellness Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned bayfront tower in North Miami with sport and wellness facilities centered on the Mermaid Club. The design includes residences, villas and penthouses, with an extensive waterfront recreation program.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Waterfront villa and penthouse configurations",
+      "Glass tower with bay-facing outlooks"
+    ],
+    "amenities": [
+      "Mermaid Club sport and wellness facilities",
+      "Marina and waterfront recreation spaces",
+      "Yoga terraces and sun decks",
+      "Fitness and social spaces"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final residence count, completion and current size schedule",
+      "Interior/landscape team not independently reconfirmed",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-02",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://continuumcompany.com/portfolio/continuum-12000/",
+        "supports": "Developer: 20 floors, 263 homes, Kobi Karp and Mermaid Club program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://southfloridaagentmagazine.com/2026/03/11/continuum-12000-sales/",
+        "supports": "March 11 launch: 262 homes, types, site and 2027 construction target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://therealdeal.com/miami/2026/02/25/eichners-launch-north-miami-condos-after-49-million-buyout/",
+        "supports": "February 25 announcement: 20/262 and construction planned 2027.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/continuum-12000-north-miami-guide",
+        "supports": "October status review and launch count.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Current developer portfolio 263 vs dated launch releases 262; omit scalar count. Do not conflate with North Bay Village project."
+    ],
+    "missing": [
+      "Final residence count, completion and current size schedule",
+      "Interior/landscape team not independently reconfirmed",
+      "Verified coordinates"
+    ]
   }
 }
