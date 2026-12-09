@@ -4,35 +4,113 @@
   "slug": "palma-miami-beach",
   "route": "development-palma-miami-beach.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "PALMA Miami Beach Residences"
+    "name": "PALMA Miami Beach Residences",
+    "location": "North Beach, Miami Beach",
+    "address": "600 71st Street, Miami Beach, FL 33141",
+    "stories": 14,
+    "status": "Under construction; foundation work reported June 2026",
+    "configuration": "121 units in recent construction reporting; developer portfolio still lists 126.",
+    "developers": [
+      "Lefferts"
+    ],
+    "architect": "Built Form Architecture",
+    "official_website": "https://palmamiamibeach.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://lefferts.com/portfolio/palma-miami-beach/",
+    "https://palmamiamibeach.com/residences/",
+    "https://palmamiamibeach.com/amenities/",
+    "https://floridayimby.com/2026/06/foundation-work-underway-for-palma-miami-beach-at-600-71st-street-in-north-beach.html",
+    "https://commercialobserver.com/2026/12/lefferts-palma-miami-beach-residences/",
+    "https://www.homes.com/news/miami-beach-condo-lets-owners-turn-units-into-short-term-rentals/1824437015/"
+  ],
+  "content_hash": "369f242efd4d9fadc1aff6f3568f8b121eb61f3bd760f70c6604f9707c469f5e",
   "translatable_fields": {
     "title": "PALMA Miami Beach Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A residential and mixed-use building in North Beach, with private outdoor spaces and a pool-level social and wellness program. Recent construction coverage reports a revised unit count.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private balconies",
+      "Full-height windows",
+      "Premium interior finishes"
+    ],
+    "amenities": [
+      "Outdoor pool with cabanas",
+      "Summer kitchen and bar",
+      "Resident lounge",
+      "Fitness center",
+      "Hot tub and cold-plunge facilities"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Controlling condominium unit count",
+      "Confirmed completion",
+      "Current full layouts and size range",
+      "Interior and landscape design attribution",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-01",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://lefferts.com/portfolio/palma-miami-beach/",
+        "supports": "Developer portfolio: 14 stories, 126 residences, address and architecture.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://palmamiamibeach.com/residences/",
+        "supports": "Official residence page and condominium disclosures.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://palmamiamibeach.com/amenities/",
+        "supports": "Official amenities and site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/06/foundation-work-underway-for-palma-miami-beach-at-600-71st-street-in-north-beach.html",
+        "supports": "June 29 report citing contractor: 121 units.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://commercialobserver.com/2026/12/lefferts-palma-miami-beach-residences/",
+        "supports": "December 2026 construction financing coverage: 121 units.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.homes.com/news/miami-beach-condo-lets-owners-turn-units-into-short-term-rentals/1824437015/",
+        "supports": "December 2 report citing developer: 121 units, anticipated 2027 opening.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "121 in current construction and developer interview coverage vs 126 on portfolio. No unqualified scalar count; show scoped configuration only.",
+      "13/14 floor counts in marketing; developer confirms 14.",
+      "Size ranges and 2027/2028 delivery vary."
+    ],
+    "missing": [
+      "Controlling condominium unit count",
+      "Confirmed completion",
+      "Current full layouts and size range",
+      "Interior and landscape design attribution",
+      "Verified coordinates"
+    ]
   }
 }

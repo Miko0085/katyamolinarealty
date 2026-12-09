@@ -1,0 +1,543 @@
+{
+  "batch": "P2-01",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "14-roc-miami",
+      "name": "14 ROC",
+      "location": "Arts & Entertainment District, Downtown Miami",
+      "address": "125 NE 14th Street, Miami, FL 33132",
+      "stories": 31,
+      "residences": 283,
+      "status": "Under construction; groundbreaking reported in 2026",
+      "residence_types": "Studio, one- and two-bedroom residences",
+      "residence_sizes": "418–951 sq ft (official residence page)",
+      "developers": [
+        "14th Street Miami Investments (GFO Investments affiliate)"
+      ],
+      "architect": "RSP Architects",
+      "interior_architect": "March and White Design (MAWD)",
+      "official_website": "https://14roc.com/",
+      "summary": "A residential tower in Miami’s Arts & Entertainment District with a sculptural base, compact urban homes and shared work, recreation and wellness spaces.",
+      "features": [
+        "Open living layouts",
+        "Balconies with full-height glazed doors",
+        "Ten-foot ceilings",
+        "Smart-home controls"
+      ],
+      "amenities": [
+        "Rooftop swimming pool",
+        "Shared work lounges",
+        "Fitness and yoga spaces",
+        "Indoor entertainment areas"
+      ],
+      "sources": [
+        [
+          "https://14roc.com/",
+          "Current indexed project homepage: 31 floors and 283 homes."
+        ],
+        [
+          "https://14roc.com/residences/",
+          "Indexed residence page: sizes, configurations and finishes."
+        ],
+        [
+          "https://14roc.com/amenities/",
+          "Indexed amenities page: work, wellness and recreation."
+        ],
+        [
+          "https://lefferts.com/portfolio/14-roc/",
+          "Portfolio: RSP and MAWD."
+        ],
+        [
+          "https://www.miamitodaynews.com/2026/07/22/tower-of-small-condos-rising-in-arts-entertainment-district/",
+          "July 22 report: construction and building counts."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L42",
+          "Secondary address and development entity confirmation."
+        ]
+      ],
+      "conflicts": [
+        "Older marketing describes 32 floors and varying size ranges. Use current project site 31 and 418–951; completion 2027/2028 remains unconfirmed."
+      ],
+      "missing": [
+        "Confirmed completion date",
+        "Current landscape architect",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "120-brickell",
+      "name": "One Twenty Brickell Residences",
+      "location": "Brickell, Miami",
+      "address": "120 SW 8th Street, Miami, FL 33130",
+      "status": "Under construction; first tower sold out, reported April 2026",
+      "configuration": "First condominium tower only; separate Signature phase excluded.",
+      "residence_types": "Furnished studio to three-bedroom homes",
+      "developers": [
+        "Property Markets Group (PMG)"
+      ],
+      "architect": "Sieger Suarez Architects",
+      "interior_architect": "Cotofana Designs",
+      "official_website": "https://propertymg.com/portfolio/one-twenty-brickell-residences",
+      "summary": "PMG’s original One Twenty Brickell condominium combines furnished homes with dedicated office suites. The first tower is distinct from the later Signature phase and has been reported sold out.",
+      "features": [
+        "Furnished residential layouts",
+        "Dedicated office suites associated with residences"
+      ],
+      "amenities": [
+        "Sky bar and lounge",
+        "Wellness spa",
+        "Shared resident spaces"
+      ],
+      "sources": [
+        [
+          "https://propertymg.com/portfolio/one-twenty-brickell-residences",
+          "Developer portfolio: 34 floors, 240 residences, design and amenities."
+        ],
+        [
+          "https://www.jll.com/en-us/newsroom/construction-loan-for-luxury-mixed-use-brickell-development",
+          "April 2025 financing release: first condo tower 37 stories, 266 units; address."
+        ],
+        [
+          "https://www.costar.com/article/157757406/developer-swaps-apartments-for-miami-condos-offering-buyers-individual-office-suites?edition=us",
+          "April 29, 2026: original tower sold out, later phase launched."
+        ],
+        [
+          "https://joshsteinrealtor.com/new-construction/one-twenty-brickell-residences/",
+          "Independent comparison of first and second phases and contradictory first-tower counts."
+        ]
+      ],
+      "conflicts": [
+        "PMG 34/240 vs JLL 37/266; imported candidate also references 277. Omit scalar counts until current condominium documents resolve scope.",
+        "Current project domain now markets Signature; do not use its amenities for original tower."
+      ],
+      "missing": [
+        "Final stories and residence count",
+        "Confirmed delivery date",
+        "Full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "twenty-sixth-and-2nd",
+      "name": "Twenty Sixth & 2nd Wynwood Residences",
+      "location": "Wynwood, Miami",
+      "address": "2600 NW 2nd Avenue, Miami, FL 33127",
+      "stories": 8,
+      "residences": 233,
+      "status": "Under construction; foundation completion reported July 2026",
+      "completion": "Q2 2028 (target reported July 2026)",
+      "residence_types": "Furnished homes with dedicated or shared workspaces depending on layout",
+      "developers": [
+        "Property Markets Group (PMG)",
+        "LNDMRK Development"
+      ],
+      "architect": "CUBE 3",
+      "interior_architect": "Cotofana Designs",
+      "official_website": "https://26thand2ndwynwood.com/",
+      "summary": "A low-rise condominium in Wynwood that integrates residential living with work facilities. The development pairs furnished homes with an office program and a wellness-oriented rooftop.",
+      "features": [
+        "Furnished homes",
+        "Dedicated office suites or shared workspace according to layout",
+        "Office conference and lounge facilities"
+      ],
+      "amenities": [
+        "Rooftop pool and bar",
+        "Fitness center",
+        "Sauna, steam and cold-plunge circuit",
+        "Meditation space"
+      ],
+      "sources": [
+        [
+          "https://propertymg.com/portfolio/26th-and-Second-Wynwood",
+          "Developer: 8 floors, 233 residences, team and amenities; lists alternative address 223 NW 26th Street."
+        ],
+        [
+          "https://www.twentysixthand2ndwynwood.com/",
+          "Project marketing: office and shared workspace distinction, furnishings, amenities."
+        ],
+        [
+          "https://floridayimby.com/2026/07/foundation-pour-completed-for-twenty-sixth-2nd-wynwood-residences-at-2600-nw-2nd-avenue-in-miami.html",
+          "July 15 construction milestone, site address and team."
+        ],
+        [
+          "https://www.constructionowners.com/news/twenty-sixth-2nd-wynwood-residences-completes-foundation-pour-marking-major-milestone-for-miamis-arts-district",
+          "July 18 target Q2 2028."
+        ]
+      ],
+      "conflicts": [
+        "PMG lists 223 NW 26th Street; construction reporting identifies same corner as 2600 NW 2nd Avenue. Use construction site address; retain alternative.",
+        "No guarantee of rental permissions or independently rentable offices."
+      ],
+      "missing": [
+        "Complete bedroom and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "palma-miami-beach",
+      "name": "PALMA Miami Beach Residences",
+      "location": "North Beach, Miami Beach",
+      "address": "600 71st Street, Miami Beach, FL 33141",
+      "stories": 14,
+      "status": "Under construction; foundation work reported June 2026",
+      "configuration": "121 units in recent construction reporting; developer portfolio still lists 126.",
+      "developers": [
+        "Lefferts"
+      ],
+      "architect": "Built Form Architecture",
+      "official_website": "https://palmamiamibeach.com/",
+      "summary": "A residential and mixed-use building in North Beach, with private outdoor spaces and a pool-level social and wellness program. Recent construction coverage reports a revised unit count.",
+      "features": [
+        "Private balconies",
+        "Full-height windows",
+        "Premium interior finishes"
+      ],
+      "amenities": [
+        "Outdoor pool with cabanas",
+        "Summer kitchen and bar",
+        "Resident lounge",
+        "Fitness center",
+        "Hot tub and cold-plunge facilities"
+      ],
+      "sources": [
+        [
+          "https://lefferts.com/portfolio/palma-miami-beach/",
+          "Developer portfolio: 14 stories, 126 residences, address and architecture."
+        ],
+        [
+          "https://palmamiamibeach.com/residences/",
+          "Official residence page and condominium disclosures."
+        ],
+        [
+          "https://palmamiamibeach.com/amenities/",
+          "Official amenities and site address."
+        ],
+        [
+          "https://floridayimby.com/2026/06/foundation-work-underway-for-palma-miami-beach-at-600-71st-street-in-north-beach.html",
+          "June 29 report citing contractor: 121 units."
+        ],
+        [
+          "https://commercialobserver.com/2026/12/lefferts-palma-miami-beach-residences/",
+          "December 2026 construction financing coverage: 121 units."
+        ],
+        [
+          "https://www.homes.com/news/miami-beach-condo-lets-owners-turn-units-into-short-term-rentals/1824437015/",
+          "December 2 report citing developer: 121 units, anticipated 2027 opening."
+        ]
+      ],
+      "conflicts": [
+        "121 in current construction and developer interview coverage vs 126 on portfolio. No unqualified scalar count; show scoped configuration only.",
+        "13/14 floor counts in marketing; developer confirms 14.",
+        "Size ranges and 2027/2028 delivery vary."
+      ],
+      "missing": [
+        "Controlling condominium unit count",
+        "Confirmed completion",
+        "Current full layouts and size range",
+        "Interior and landscape design attribution",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "ponce-park",
+      "name": "Ponce Park",
+      "location": "Coral Gables",
+      "address": "3000 Ponce de Leon Boulevard, Coral Gables, FL 33134",
+      "stories": 11,
+      "residences": 58,
+      "status": "Under construction; groundbreaking December 2025",
+      "completion": "Early 2028 (developer announcement target)",
+      "residence_types": "Two- to five-bedroom residences and penthouses",
+      "residence_sizes": "About 1,900 to more than 6,500 sq ft (groundbreaking announcement)",
+      "developers": [
+        "The Allen Morris Company"
+      ],
+      "architect": "John Cunningham; Zyscovich Architects",
+      "interior_architect": "Meyer Davis",
+      "landscape_architect": "Andres Arcila",
+      "official_website": "https://poncepark.com/",
+      "summary": "A boutique condominium near Ponce Circle Park in Coral Gables, pairing classical architectural influences with contemporary interiors and landscaped public and private spaces.",
+      "features": [
+        "Private elevator entrances",
+        "Oak and stone finishes",
+        "Deep terraces with summer kitchens",
+        "Custom kitchens and integrated home technology"
+      ],
+      "amenities": [
+        "Rooftop pools and lounge",
+        "Spa, sauna and treatment suites",
+        "Fitness facilities",
+        "Meditation courtyard",
+        "Wine cellar and screening lounge"
+      ],
+      "sources": [
+        [
+          "https://poncepark.com/",
+          "Official counts, types, location."
+        ],
+        [
+          "https://poncepark.com/the-residences/",
+          "Official interior details and features."
+        ],
+        [
+          "https://poncepark.com/building-amenities/",
+          "Official amenity and design information."
+        ],
+        [
+          "https://resident.com/press-releases/2025/12/25/allen-morris-co-breaks-ground-on-ponce-park-coral-gables-transformative-mixed-use-development",
+          "Developer announcement: groundbreaking, sizes and early 2028 target."
+        ],
+        [
+          "https://floridayimby.com/2026/08/new-amenity-renderings-revealed-for-ponce-park-at-3000-ponce-de-leon-boulevard-in-coral-gables.html",
+          "August 2026 construction and architecture attribution."
+        ]
+      ],
+      "conflicts": [
+        "Some broker material lists 2027; use explicitly attributed early 2028 announcement, not a guarantee."
+      ],
+      "missing": [
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "viceroy-brickell",
+      "name": "Viceroy Brickell — The Residences",
+      "location": "Brickell, Miami",
+      "address": "77 SE 5th Street, Miami, FL 33131",
+      "stories": 45,
+      "status": "Completed; opening reported May 6, 2026",
+      "configuration": "Standalone residential tower with city flats and penthouse levels; final total unit count under review.",
+      "residence_types": "Studios to two-bedroom homes, city flats and penthouses",
+      "developers": [
+        "Related Group",
+        "GTIS Partners"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis",
+      "official_website": "https://viceroybrickellresidences.com/",
+      "summary": "Viceroy’s standalone residential tower at the Miami River entrance to Brickell is a completed condominium. The design combines contemporary interiors with hospitality-oriented shared facilities.",
+      "features": [
+        "Open Italian-style kitchens",
+        "Water and skyline outlooks depending on unit",
+        "City flats and penthouse configurations"
+      ],
+      "amenities": [
+        "Resort pool and café",
+        "Fitness and spa facilities",
+        "Screening room",
+        "Wine tasting salon",
+        "Sports simulator and billiards lounge"
+      ],
+      "sources": [
+        [
+          "https://viceroybrickellresidences.com/",
+          "Official project site: Meyer Davis, residence and amenity details."
+        ],
+        [
+          "https://viceroybrickellresidences.com/amenities/",
+          "Official amenities and 45-story description."
+        ],
+        [
+          "https://floridayimby.com/2026/05/viceroy-brickell-the-residences-opens-in-miamis-brickell-district-as-brands-first-standalone-residential-tower-globally.html",
+          "May 6 opening report, team, 420 residences and 56 city flats description."
+        ],
+        [
+          "https://joshsteinrealtor.com/miami-luxury-condos/viceroy-brickell-residences/",
+          "Independent comparison and project address."
+        ]
+      ],
+      "conflicts": [
+        "420, 442 and 498 appear in source history; opening report also mentions 56 city flats. Do not aggregate or publish a scalar total."
+      ],
+      "missing": [
+        "Final condo unit count",
+        "Full size schedule including penthouses",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "jean-georges-miami-tropic-residences",
+      "name": "Jean-Georges Miami Tropic Residences",
+      "location": "Midtown Miami",
+      "address": "3501 NE 1st Avenue, Miami, FL 33137",
+      "stories": 49,
+      "residences": 338,
+      "status": "Planned; general contractor Moss announced December 2026; groundbreaking targeted first half of 2027",
+      "developers": [
+        "Terra",
+        "Lion Development Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Yabu Pushelberg",
+      "official_website": "https://www.miamitropic.com/",
+      "summary": "A planned Midtown Miami condominium with a culinary-led residential concept, designed around shared dining, wellness and outdoor spaces. The developer’s current program identifies 338 residences.",
+      "features": [
+        "Private or semi-private elevator access",
+        "Generous glazed openings and balconies",
+        "Kitchens inspired by Jean-Georges",
+        "Finished primary closets"
+      ],
+      "amenities": [
+        "Rooftop pool and library",
+        "Resident dining and lounges",
+        "Outdoor theater",
+        "Family pool and gardens"
+      ],
+      "sources": [
+        [
+          "https://www.terragroup.com/projects/miami-tropic/",
+          "Indexed developer portfolio: 49 stories and 338 residences."
+        ],
+        [
+          "https://www.miamitropic.com/",
+          "Official project: levels and features, Yabu Pushelberg, dining and amenities."
+        ],
+        [
+          "https://floridayimby.com/2026/12/moss-named-general-contractor-for-jean-georges-miami-tropic-residences-in-midtown-miami.html",
+          "December 8, 2026: Moss appointment, 49/338, Terra/Lion and address."
+        ],
+        [
+          "https://hoodline.com/2026/12/jean-georges-tower-lands-builder-as-midtown-miami-s-49-story-condo-push-advances/",
+          "December 8: first-half 2027 groundbreaking target."
+        ]
+      ],
+      "conflicts": [
+        "Earlier sources 48/49 and 328/329/338; current Terra program and December 8 construction reporting corroborate 49/338. No firm completion date."
+      ],
+      "missing": [
+        "Confirmed completion",
+        "Complete residence types and size range",
+        "Current landscape attribution",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "the-standard-residences",
+      "name": "The Standard Residences, Brickell",
+      "location": "Brickell / Miami River",
+      "address": "690 SW 1st Avenue, Miami, FL 33130",
+      "stories": 45,
+      "residences": 422,
+      "status": "Under construction; structural topping-off January 2026, crowns installed June 2026",
+      "completion": "August 2027 (developer target reported February 2026)",
+      "residence_types": "Studio, one- and two-bedroom residences",
+      "developers": [
+        "Newgard Group",
+        "Two Roads Development"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "GOODRICH with The Standard design team",
+      "official_website": "https://thestandardresidencesbrickell.com/",
+      "summary": "A branded residential tower at One Brickell Riverfront, beside LOFTY Brickell. The building brings a compact urban living program together with social, leisure and hospitality-inspired facilities.",
+      "features": [
+        "Nine-foot ceilings",
+        "Imported porcelain flooring",
+        "Contemporary residential interiors"
+      ],
+      "amenities": [
+        "Rooftop pool and bar",
+        "Cabanas and summer kitchens",
+        "Bowling and game areas",
+        "Screening and social lounges",
+        "Coworking and spa"
+      ],
+      "sources": [
+        [
+          "https://www.newgardgroup.com/portfolio/brickell-miami",
+          "Developer: 45 floors, 422 residences, design and amenities."
+        ],
+        [
+          "https://thestandardresidencesbrickell.com/residences/",
+          "Official residence features, layouts and project address."
+        ],
+        [
+          "https://thestandardresidencesbrickell.com/the-residences/",
+          "Official leisure program."
+        ],
+        [
+          "https://floridayimby.com/2026/01/newgard-group-and-two-roads-development-top-off-condo-towers-at-one-brickell-riverfront.html",
+          "January 24 topping-off and residence types."
+        ],
+        [
+          "https://www.constructionowners.com/ca/press-release/newgard-group-and-two-roads-development-mark-major-construction-milestone-at-one-brickell-riverfront",
+          "June 23 crown milestone."
+        ],
+        [
+          "https://southfloridaagentmagazine.com/2026/02/13/one-brickell-riverfront-tops-off/",
+          "February 13: developer delivery target August 2027."
+        ]
+      ],
+      "conflicts": [
+        "Some listings count 46 floors; developer specifies 45. Do not combine with LOFTY or Midtown Standard."
+      ],
+      "missing": [
+        "Full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "the-william",
+      "name": "The William",
+      "location": "North Miami Beach",
+      "address": "2040 NE 163rd Street, North Miami Beach, FL 33162",
+      "stories": 26,
+      "residences": 374,
+      "status": "Planned; revised site plan approved June 2026; groundbreaking not independently confirmed",
+      "residence_types": "Studio to three-bedroom homes",
+      "developers": [
+        "Blue Road",
+        "Ilia Development Group"
+      ],
+      "architect": "Carlos Ott and Behar Font & Partners",
+      "interior_architect": "Urban Robot",
+      "official_website": "https://www.thewilliamresidencesmiami.com/",
+      "summary": "A planned condominium in North Miami Beach with 374 residences and shared facilities on two levels. The design team combines Carlos Ott and Behar Font architecture with Urban Robot interiors.",
+      "features": [
+        "Full-height windows",
+        "Balconies with glass railings",
+        "Porcelain flooring",
+        "In-home laundry"
+      ],
+      "amenities": [
+        "Resort pool and sun deck",
+        "Pickleball court",
+        "Wellness and social facilities across two levels"
+      ],
+      "sources": [
+        [
+          "https://www.thewilliamresidencesmiami.com/",
+          "Official developer site: 26/374, types, team and features."
+        ],
+        [
+          "https://blueroad.us/portfolio-items/the-william/",
+          "Developer portfolio: 26 floors, 374 units and amenity levels."
+        ],
+        [
+          "https://www.thewilliamresidencesmiami.com/the-amenities/",
+          "Official amenity list."
+        ],
+        [
+          "https://therealdeal.com/miami/2026/06/23/blue-road-ilia-development-group-north-miami-beach-condos/",
+          "June 23 approved expansion 344→374; reports 25 stories and early 2027 construction target."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/the-william-residences-north-miami-beach-guide",
+          "October 26 secondary review: no confirmed groundbreaking."
+        ]
+      ],
+      "conflicts": [
+        "Developer 26 floors vs approved-site-plan reporting 25. Retain developer figure explicitly.",
+        "Earlier 344 units superseded by approved 374.",
+        "Construction tracker labels under construction but dated reporting has no confirmed groundbreaking; omit firm completion."
+      ],
+      "missing": [
+        "Verified groundbreaking and completion",
+        "Full size range",
+        "Verified coordinates"
+      ]
+    }
+  ]
+}

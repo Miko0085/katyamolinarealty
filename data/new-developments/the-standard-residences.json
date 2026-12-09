@@ -4,35 +4,109 @@
   "slug": "the-standard-residences",
   "route": "development-the-standard-residences.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "The Standard Residences, Brickell"
+    "name": "The Standard Residences, Brickell",
+    "location": "Brickell / Miami River",
+    "address": "690 SW 1st Avenue, Miami, FL 33130",
+    "stories": 45,
+    "residences": 422,
+    "status": "Under construction; structural topping-off January 2026, crowns installed June 2026",
+    "completion": "August 2027 (developer target reported February 2026)",
+    "residence_types": "Studio, one- and two-bedroom residences",
+    "developers": [
+      "Newgard Group",
+      "Two Roads Development"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "GOODRICH with The Standard design team",
+    "official_website": "https://thestandardresidencesbrickell.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.newgardgroup.com/portfolio/brickell-miami",
+    "https://thestandardresidencesbrickell.com/residences/",
+    "https://thestandardresidencesbrickell.com/the-residences/",
+    "https://floridayimby.com/2026/01/newgard-group-and-two-roads-development-top-off-condo-towers-at-one-brickell-riverfront.html",
+    "https://www.constructionowners.com/ca/press-release/newgard-group-and-two-roads-development-mark-major-construction-milestone-at-one-brickell-riverfront",
+    "https://southfloridaagentmagazine.com/2026/02/13/one-brickell-riverfront-tops-off/"
+  ],
+  "content_hash": "79c41e2abddd86d98e92a94c64da20f0db63776bc5e3efa8480f97f9c700c431",
   "translatable_fields": {
     "title": "The Standard Residences, Brickell",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A branded residential tower at One Brickell Riverfront, beside LOFTY Brickell. The building brings a compact urban living program together with social, leisure and hospitality-inspired facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Nine-foot ceilings",
+      "Imported porcelain flooring",
+      "Contemporary residential interiors"
+    ],
+    "amenities": [
+      "Rooftop pool and bar",
+      "Cabanas and summer kitchens",
+      "Bowling and game areas",
+      "Screening and social lounges",
+      "Coworking and spa"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Full size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-01",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.newgardgroup.com/portfolio/brickell-miami",
+        "supports": "Developer: 45 floors, 422 residences, design and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thestandardresidencesbrickell.com/residences/",
+        "supports": "Official residence features, layouts and project address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thestandardresidencesbrickell.com/the-residences/",
+        "supports": "Official leisure program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/01/newgard-group-and-two-roads-development-top-off-condo-towers-at-one-brickell-riverfront.html",
+        "supports": "January 24 topping-off and residence types.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.constructionowners.com/ca/press-release/newgard-group-and-two-roads-development-mark-major-construction-milestone-at-one-brickell-riverfront",
+        "supports": "June 23 crown milestone.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://southfloridaagentmagazine.com/2026/02/13/one-brickell-riverfront-tops-off/",
+        "supports": "February 13: developer delivery target August 2027.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some listings count 46 floors; developer specifies 45. Do not combine with LOFTY or Midtown Standard."
+    ],
+    "missing": [
+      "Full size schedule",
+      "Verified coordinates"
+    ]
   }
 }

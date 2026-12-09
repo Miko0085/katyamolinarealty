@@ -4,35 +4,96 @@
   "slug": "120-brickell",
   "route": "development-120-brickell.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "One Twenty Brickell Residences"
+    "name": "One Twenty Brickell Residences",
+    "location": "Brickell, Miami",
+    "address": "120 SW 8th Street, Miami, FL 33130",
+    "status": "Under construction; first tower sold out, reported April 2026",
+    "configuration": "First condominium tower only; separate Signature phase excluded.",
+    "residence_types": "Furnished studio to three-bedroom homes",
+    "developers": [
+      "Property Markets Group (PMG)"
+    ],
+    "architect": "Sieger Suarez Architects",
+    "interior_architect": "Cotofana Designs",
+    "official_website": "https://propertymg.com/portfolio/one-twenty-brickell-residences"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://propertymg.com/portfolio/one-twenty-brickell-residences",
+    "https://www.jll.com/en-us/newsroom/construction-loan-for-luxury-mixed-use-brickell-development",
+    "https://www.costar.com/article/157757406/developer-swaps-apartments-for-miami-condos-offering-buyers-individual-office-suites?edition=us",
+    "https://joshsteinrealtor.com/new-construction/one-twenty-brickell-residences/"
+  ],
+  "content_hash": "a2047891e20a9f1a5a474a7cdc65499a48c8aaff918e66e91689abfab0e20109",
   "translatable_fields": {
     "title": "One Twenty Brickell Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "PMG’s original One Twenty Brickell condominium combines furnished homes with dedicated office suites. The first tower is distinct from the later Signature phase and has been reported sold out.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Furnished residential layouts",
+      "Dedicated office suites associated with residences"
+    ],
+    "amenities": [
+      "Sky bar and lounge",
+      "Wellness spa",
+      "Shared resident spaces"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final stories and residence count",
+      "Confirmed delivery date",
+      "Full size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-01",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/one-twenty-brickell-residences",
+        "supports": "Developer portfolio: 34 floors, 240 residences, design and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.jll.com/en-us/newsroom/construction-loan-for-luxury-mixed-use-brickell-development",
+        "supports": "April 2025 financing release: first condo tower 37 stories, 266 units; address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.costar.com/article/157757406/developer-swaps-apartments-for-miami-condos-offering-buyers-individual-office-suites?edition=us",
+        "supports": "April 29, 2026: original tower sold out, later phase launched.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/new-construction/one-twenty-brickell-residences/",
+        "supports": "Independent comparison of first and second phases and contradictory first-tower counts.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "PMG 34/240 vs JLL 37/266; imported candidate also references 277. Omit scalar counts until current condominium documents resolve scope.",
+      "Current project domain now markets Signature; do not use its amenities for original tower."
+    ],
+    "missing": [
+      "Final stories and residence count",
+      "Confirmed delivery date",
+      "Full size schedule",
+      "Verified coordinates"
+    ]
   }
 }
