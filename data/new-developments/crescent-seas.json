@@ -23,14 +23,11 @@
     "source_notice": ""
   },
   "verification": {
-    "corrected": [],
-    "removed": [],
-    "missing_data": [
-      "Owner decision on catalogue scope",
-      "Current shipyard contract, financing, construction and launch verification",
-      "Legal ownership terms"
+    "corrected": [
+      "Owner approved exclusion from New Developments; historical research retained."
     ],
-    "identity_hold": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required."
+    "removed": [],
+    "missing_data": []
   },
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
@@ -101,6 +98,16 @@
       "decision": "OWNER_APPROVED_EXCLUSION",
       "excluded_from": "New Developments",
       "transfer_to_yachts": false
+    },
+    "prior_verification": {
+      "corrected": [],
+      "removed": [],
+      "missing_data": [
+        "Owner decision on catalogue scope",
+        "Current shipyard contract, financing, construction and launch verification",
+        "Legal ownership terms"
+      ],
+      "identity_hold": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required."
     }
   }
 }

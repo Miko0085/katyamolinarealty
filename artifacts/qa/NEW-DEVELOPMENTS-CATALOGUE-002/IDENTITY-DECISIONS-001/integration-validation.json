@@ -32,7 +32,9 @@
     "noGallery": true,
     "noPlannedMedia": true,
     "reproducible": true,
-    "allBlocked": true
+    "allBlocked": true,
+    "archiveVerificationNoPendingOwnerDecision": true,
+    "catalogueRegenerationMatches": true
   },
   "limitations": [
     "Existing media-import preserved; only SHA-256 mapping created. No rights or uploads approved.",

@@ -1943,7 +1943,6 @@
       "title": "Habitat Collection (Habitat Group portfolio)",
       "contentStatus": "superseded",
       "publicationStatus": "blocked",
-      "holdReason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
       "identityDecision": "OWNER_APPROVED_REPLACEMENT",
       "archivedAt": "2026-12-09",
       "replacementProjectId": "nd-millux-place",
@@ -1966,7 +1965,6 @@
       "title": "Crescent Seas (residential ship concept)",
       "contentStatus": "archived",
       "publicationStatus": "blocked",
-      "holdReason": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required.",
       "identityDecision": "OWNER_APPROVED_EXCLUSION",
       "archivedAt": "2026-12-09",
       "originalRecord": {

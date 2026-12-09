@@ -23,14 +23,11 @@
     "source_notice": ""
   },
   "verification": {
-    "corrected": [],
-    "removed": [],
-    "missing_data": [
-      "Owner approval of scope and replacement identity",
-      "Rights clearance and explicit media reassignment",
-      "Current Millux construction milestone and delivery"
+    "corrected": [
+      "Owner approved replacement by Millux Place; historical portfolio research retained."
     ],
-    "identity_hold": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement."
+    "removed": [],
+    "missing_data": []
   },
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
@@ -137,6 +134,16 @@
       "replacement_project_id": "nd-millux-place",
       "replacement_slug": "millux-place",
       "replacement_route": "development-millux-place.html"
+    },
+    "prior_verification": {
+      "corrected": [],
+      "removed": [],
+      "missing_data": [
+        "Owner approval of scope and replacement identity",
+        "Rights clearance and explicit media reassignment",
+        "Current Millux construction milestone and delivery"
+      ],
+      "identity_hold": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement."
     }
   }
 }
