@@ -1,0 +1,27 @@
+{
+  "task": "ND-05",
+  "batch": "P2-04",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 10,
+    "publicCards": 20,
+    "draftCards": 88,
+    "reviewedCards": 39,
+    "allBlocked": true,
+    "noindex": true,
+    "englishOnly": true,
+    "noGallery": true,
+    "publicCatalogueUnchanged": true,
+    "allLinked": true,
+    "otherRecordsUnchanged": true,
+    "addresslessNoMap": true,
+    "midtownCountOmitted": true
+  },
+  "limitations": [
+    "No browser or Node CLI run in connector environment.",
+    "All pages remain blocked from publication.",
+    "Unverified facts and media omitted or attributed.",
+    "CEANO and Naples site-specific maps omitted pending address verification."
+  ]
+}

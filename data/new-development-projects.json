@@ -1449,40 +1449,60 @@
       "slug": "ritz-carlton-residences-naples",
       "route": "development-ritz-carlton-residences-naples.html",
       "title": "The Ritz-Carlton Residences, Naples",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Vanderbilt Beach, Naples",
+      "summary": "A coastal residential enclave between Vanderbilt Beach and Vanderbilt Lagoon, with three distinct home collections and a private club. Initial occupancy has been reported in December 2026.",
+      "contentHash": "d8053e40a631ada649ed530783a1a2cd7583c910d181d426421c1248d35eb1aa"
     },
     {
       "projectId": "nd-mandarin-oriental-west-palm-beach",
       "slug": "mandarin-oriental-west-palm-beach",
       "route": "development-mandarin-oriental-west-palm-beach.html",
       "title": "Mandarin Oriental Residences, West Palm Beach",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "North Flagler, West Palm Beach",
+      "summary": "A proposed standalone Mandarin Oriental residential tower on the Intracoastal Waterway. The initial design features private arrivals, broad terraces and a waterfront leisure program. Pre-sales were reported paused in November.",
+      "contentHash": "b24aa2346ee8dcdd8d9951da1614f9c045507c22cefa2bec5dbcaa35510780a7"
     },
     {
       "projectId": "nd-shoma-bay",
       "slug": "shoma-bay",
       "route": "development-shoma-bay.html",
       "title": "Shoma Bay",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "North Bay Village",
+      "summary": "A mixed-use waterfront condominium in North Bay Village with residential amenities above a retail promenade. September 2026 financing confirms continued development of the 333-home program.",
+      "contentHash": "3440b62bf423c20f62b7fc0a3443789e4fb8b9896775d989c035baa3f55076aa"
     },
     {
       "projectId": "nd-elle-residences",
       "slug": "elle-residences",
       "route": "development-elle-residences.html",
       "title": "ELLE Residences Miami",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Edgewater, Miami",
+      "summary": "A planned Edgewater tower inspired by ELLE's fashion and design identity, combining furnished residences with indoor and outdoor social and wellness facilities.",
+      "contentHash": "2c637cd28c8755b59d809d2c5025209ba12d33003e470b99b60dc1de18e3b598"
     },
     {
       "projectId": "nd-one-park-tower",
       "slug": "one-park-tower",
       "route": "development-one-park-tower.html",
       "title": "ONE Park Tower by Turnberry",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "SoLé Mia, North Miami",
+      "summary": "A residential tower within SoLé Mia, with views toward the lagoon and surrounding natural landscape. The building has reached full structural height and includes an extensive recreation and wellness program.",
+      "contentHash": "74148a742d6f330aef3d0db64ba96cb263004441ba57a4eac95e083bcea5ac05"
     },
     {
       "projectId": "nd-claridge-homes",
@@ -1498,40 +1518,60 @@
       "slug": "ceano",
       "route": "development-ceano.html",
       "title": "CEANO",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Eastern Shores, North Miami Beach",
+      "summary": "A proposed boutique waterfront collection in Eastern Shores, with 24 homes and a marina-oriented lifestyle. The design was introduced at a developer-hosted preview.",
+      "contentHash": "24bb04ba90e46e4425c11c87cf2f92552c9c65f90e469f766da84afb42fdb2e7"
     },
     {
       "projectId": "nd-cove",
       "slug": "cove",
       "route": "development-cove.html",
       "title": "Cove Miami (The Cove Residences)",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Edgewater, Miami",
+      "summary": "A bayfront residential tower in Edgewater with interiors centered on natural materials and the relationship between indoor and outdoor space. The current program comprises 134 homes.",
+      "contentHash": "5c47cd4b29b5d70458b61a49415e15bfb9e99be40943b8761ff72f200a24c4a1"
     },
     {
       "projectId": "nd-midtown-park",
       "slug": "midtown-park",
       "route": "development-midtown-park.html",
       "title": "Midtown Park Residences by Proper",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Midtown, Miami",
+      "summary": "The first residential tower within a planned mixed-use district linking Midtown, Wynwood and the Design District. Proper Hospitality brings its design and service concept to a setting with landscaped public spaces.",
+      "contentHash": "1c17c64a6c4d173ff9c85bd659c30b3a9f8045a62c4112a1314f9deedfcd7c39"
     },
     {
       "projectId": "nd-perigon",
       "slug": "perigon",
       "route": "development-perigon.html",
       "title": "The Perigon Miami Beach",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Mid-Beach, Miami Beach",
+      "summary": "An oceanfront residential building in Mid-Beach, with layered glass volumes designed by OMA and interiors influenced by the coastal palette. The tower reached its structural height in March 2026.",
+      "contentHash": "ef2aea3277563e1b570a732338c9ec9d94e9400158a6b0809e79da085b101400"
     },
     {
       "projectId": "nd-faena",
       "slug": "faena",
       "route": "development-faena.html",
       "title": "FAENA Residences Miami",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-04",
+      "catalogLocation": "Miami River, Downtown Miami",
+      "summary": "A two-tower riverfront residential project within the wider Faena District Miami River. The development connects residential life with art, cultural programming and waterfront leisure; construction commenced in November 2026.",
+      "contentHash": "d8a3a738a494c94a8601f47ef9d0996766a029cf362e3b0d600e9beb2de302c5"
     },
     {
       "projectId": "nd-the-cloud",
