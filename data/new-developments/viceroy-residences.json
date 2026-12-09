@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-viceroy-residences",
+  "slug": "viceroy-residences",
+  "route": "development-viceroy-residences.html",
+  "language": "en",
+  "content_status": "historical-concept",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Viceroy Residences Aventura",
+    "location": "Aventura",
+    "address": "2999 NE 191st Street, Aventura, FL 33180",
+    "status": "Historical concept — not a current offer",
+    "configuration": "Original Viceroy concept superseded by Aventura City Center; do not combine the two projects.",
+    "developers": [
+      "Related Group",
+      "BH Group"
+    ]
+  },
+  "source_urls": [
+    "https://www.bhgroupmiami.com/projects/aventura-mixed-use/",
+    "https://therealdeal.com/miami/2026/07/07/bh-group-apollo-cos-buy-out-aventura-city-center-stake/",
+    "https://www.miamibuilds.com/listings/L89"
+  ],
+  "translatable_fields": {
+    "title": "Viceroy Residences Aventura",
+    "summary": "The former Viceroy Aventura concept was proposed for 2999 NE 191st Street. The site has since changed ownership and development plans. The historical concept is retained for reference, not as a current sales offering.",
+    "source_notice": "Historical concept only; not a current offering.",
+    "residence_features": [],
+    "amenities": []
+  },
+  "verification": {
+    "corrected": [
+      "Historical baseline 28 stories / 274 residences; alternative historical approved plan 26 stories / 295 units. Neither is a current Viceroy offer. Retain figures only as historical baseline, not verified current facts."
+    ],
+    "removed": [],
+    "missing_data": [
+      "Current Viceroy completion, availability, sizes, amenities and website: not applicable to discontinued concept."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No new media approved, uploaded or linked."
+  },
+  "translation_status": {
+    "en": "source_updated",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.bhgroupmiami.com/projects/aventura-mixed-use/",
+        "supports": "Current replacement development at the same address; the indexed current version names BH Group and Apollo Companies.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://therealdeal.com/miami/2026/07/07/bh-group-apollo-cos-buy-out-aventura-city-center-stake/",
+        "supports": "July 7, 2026: original Viceroy sales launch and later buyout of Related stake.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L89",
+        "supports": "Secondary corroboration of replacement plan; differing historical unit and floor counts.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Historical baseline 28 stories / 274 residences; alternative historical approved plan 26 stories / 295 units. Neither is a current Viceroy offer. Retain figures only as historical baseline, not verified current facts."
+    ],
+    "missing": [
+      "Current Viceroy completion, availability, sizes, amenities and website: not applicable to discontinued concept."
+    ],
+    "prior_source_facts": null
+  },
+  "content_hash": "6fce3b6b6b5cab4d016756fabb14338b97a68db95908c90e976255dc6a5776b3"
+}

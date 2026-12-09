@@ -5,45 +5,124 @@
   "route": "development-the-rider.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "The Rider Residences",
-    "location": "Wynwood / Midtown",
+    "location": "Wynwood / Midtown, Miami",
     "address": "94 NE 29th Street, Miami, FL",
-    "status": "Under construction (vertical construction from March 2026)",
+    "status": "Topped off September 2026; completion targeted for 2027",
     "stories": 12,
-    "residences": 146,
-    "residence_types": "Furnished studio to three-bedroom residences and penthouses",
+    "residences": 152,
+    "residence_types": "Furnished studios, one- to three-bedroom homes and penthouses",
     "developers": [
-      "Rilea Group",
-      "Ciprés"
+      "Ciprés",
+      "Rilea Group"
     ],
     "architect": "Deforma Studio",
-    "interior_architect": "RADYCA"
+    "interior_architect": "RADYCA",
+    "official_website": "https://www.theriderresidences.com/"
   },
   "source_urls": [
-    "https://floridayimby.com/2026/03/vertical-construction-begins-on-the-rider-residences-at-94-ne-29th-street-in-miami.html",
-    "https://communitynewspapers.com/biscayne-bay/rilea-group-cipres-break-ground-on-the-rider-residences-in-miami"
+    "https://www.theriderresidences.com/",
+    "https://www.theriderresidences.com/residences",
+    "https://www.theriderresidences.com/amenities",
+    "https://floridayimby.com/2026/09/the-rider-residences-tops-off-at-94-ne-29th-street-in-miami.html",
+    "https://communitynewspapers.com/biscayne-bay/vertical-construction-commences-at-the-rider-residences-in-miami/",
+    "https://www.hauteresidence.com/news/the-rider-residences-tops-off-in-wynwood/"
   ],
-  "content_hash": "643ecdbd229ea98fc8c6ae6df078b6e0912ac390b40ca3b2d125a4e8c977ea23",
+  "content_hash": "0973fc45b976cbb2f9d8f2024b315ad9eab689f5cb11a8e63dc5805634bcfb3b",
   "translatable_fields": {
     "title": "The Rider",
-    "summary": "A 12-story building under construction at 94 NE 29th Street where Wynwood and Midtown meet, with 146 furnished residences by Rilea Group and Ciprés.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "The Rider is a 12-story condominium where Wynwood meets Midtown. The project offers 152 furnished residences with a design influenced by art and music; the building reached its construction topping-off milestone in September 2026.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Fully furnished and finished homes",
+      "Bertazzoni appliances and custom kitchen cabinetry",
+      "Cosentino Dekton surfaces and Porcelanosa fixtures",
+      "Keyless access and smart-home technology"
+    ],
+    "amenities": [
+      "Rooftop pool and lounge",
+      "Fitness center and hammam",
+      "Vinyl listening room",
+      "Pet care facilities",
+      "Golf simulator and bicycle storage"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "146 older baseline and corporate site vs 152 current project site and September 2026 construction reporting. Adopt 152 for review, retain 146 as superseded candidate; confirm condo documents before release."
+    ],
     "removed": [],
-    "missing_data": []
+    "missing_data": [
+      "Full current size schedule, precise coordinates, landscape architect."
+    ]
   },
   "media_urls": [],
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
-    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+    "note": "No new media approved, uploaded or linked."
   },
   "translation_status": {
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.theriderresidences.com/",
+        "supports": "Current project site: 152 residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.theriderresidences.com/residences",
+        "supports": "Current project site: 152 furnished residences and finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.theriderresidences.com/amenities",
+        "supports": "Current project site: amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/09/the-rider-residences-tops-off-at-94-ne-29th-street-in-miami.html",
+        "supports": "September 15, 2026: topped off, 12 stories, 152 units and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://communitynewspapers.com/biscayne-bay/vertical-construction-commences-at-the-rider-residences-in-miami/",
+        "supports": "March 2026 construction release: features and 2027 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/the-rider-residences-tops-off-in-wynwood/",
+        "supports": "October 2026 comparison: official project site 152 versus corporate Ciprés site 146.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "146 older baseline and corporate site vs 152 current project site and September 2026 construction reporting. Adopt 152 for review, retain 146 as superseded candidate; confirm condo documents before release."
+    ],
+    "missing": [
+      "Full current size schedule, precise coordinates, landscape architect."
+    ],
+    "prior_source_facts": {
+      "name": "The Rider Residences",
+      "location": "Wynwood / Midtown",
+      "address": "94 NE 29th Street, Miami, FL",
+      "status": "Under construction (vertical construction from March 2026)",
+      "stories": 12,
+      "residences": 146,
+      "residence_types": "Furnished studio to three-bedroom residences and penthouses",
+      "developers": [
+        "Rilea Group",
+        "Ciprés"
+      ],
+      "architect": "Deforma Studio",
+      "interior_architect": "RADYCA"
+    }
   }
 }

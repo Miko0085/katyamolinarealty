@@ -5,41 +5,52 @@
   "route": "development-st-regis-brickell.html",
   "language": "en",
   "content_status": "official-sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "The St. Regis Residences, Miami",
-    "configuration": "Single current residential project; legacy William/Astor two-tower marketing facts are excluded.",
-    "address": "1809 Brickell Avenue, Miami, FL 33129",
     "location": "South Brickell, Miami",
-    "status": "Now under construction",
+    "address": "1809 Brickell Avenue, Miami, FL 33129",
+    "status": "Under construction; East Tower scope",
+    "configuration": "154-residence tower described by Integra; a separately documented West Tower is not included in these counts.",
     "stories": 48,
     "residences": 154,
-    "residence_types": ["Residences", "Sky villas", "Penthouses"],
+    "residence_types": [
+      "Residences",
+      "Villas and sky villas",
+      "Penthouses"
+    ],
+    "developers": [
+      "Related Group",
+      "Integra Investments"
+    ],
     "architect": "Robert A.M. Stern Architects (RAMSA)",
     "interior_architect": "Rockwell Group",
     "landscape_architect": "Enea Garden Design",
-    "developers": ["Related Group", "Integra Investments"],
-    "amenity_space": "50,000 SF of interior and exterior amenity space"
+    "official_website": "https://miamisrr.com/"
   },
   "source_urls": [
-    "https://miamisrr.com/",
+    "https://www.integrafl.com/properties/st-regis-residences/",
     "https://miamisrr.com/residences/",
     "https://miamisrr.com/amenities/",
-    "https://miamisrr.com/team/",
-    "https://relatedgroup.com/properties/st-regis-residences-miami/",
-    "https://www.integrafl.com/properties/st-regis-residences/"
+    "https://miamisrr.com/disclaimer/"
   ],
-  "content_hash": "771a82e62334880e2b46228fb4ce97674f8e3d59289138c37f907a3dc835f6cc",
+  "content_hash": "7ba1988272852bef12a6d853c26358d8713bd72d0644b72f4fc5138100e1df2e",
   "translatable_fields": {
     "title": "The St. Regis Residences, Miami",
-    "summary": "A bayfront residential tower under construction at 1809 Brickell Avenue, pairing RAMSA architecture and Rockwell Group interiors with St. Regis residential service.",
-    "source_notice": "Current project facts were checked against official developer and co-developer sources on December 7, 2026. Availability and commercial terms require direct confirmation.",
+    "summary": "On the South Brickell waterfront, the East Tower pairs classical architectural proportions with contemporary residential interiors. The original 154-home program includes villas, sky villas and penthouses, with a waterfront amenity and hospitality program.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Selected multi-level homes and penthouses",
+      "Private pools in select signature homes",
+      "Smart climate and lighting controls"
+    ],
     "amenities": [
-      "50,000 SF of interior and exterior amenity space",
-      "Private marina",
       "Bayfront infinity pool and indoor lap pool",
-      "St. Regis butler and concierge service",
-      "Sky lounge, drawing room and cognac room"
+      "Private marina and beach club access",
+      "Fitness, yoga and Pilates spaces",
+      "Saunas, steam rooms and treatment facilities",
+      "Dining and social lounges, including the 31st-floor lounge",
+      "Business center and children's recreation"
     ]
   },
   "media_urls": [
@@ -60,5 +71,72 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "verification": {
+    "corrected": [
+      "New legal materials describe two separately developed towers. 154 / 48 must not be presented as the whole two-tower development."
+    ],
+    "removed": [],
+    "missing_data": [
+      "West Tower counts, phase-specific completion dates, current floor-plan sizes, geocoordinates."
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No new media approved, uploaded or linked."
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.integrafl.com/properties/st-regis-residences/",
+        "supports": "Developer: 48 floors, 154 residences, address, design team and Related partnership.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://miamisrr.com/residences/",
+        "supports": "Residence types and pools in selected signature homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://miamisrr.com/amenities/",
+        "supports": "Amenity program, landscape designer, technology and project location.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://miamisrr.com/disclaimer/",
+        "supports": "East and West Tower legal distinction; amenities and features vary.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "New legal materials describe two separately developed towers. 154 / 48 must not be presented as the whole two-tower development."
+    ],
+    "missing": [
+      "West Tower counts, phase-specific completion dates, current floor-plan sizes, geocoordinates."
+    ],
+    "prior_source_facts": {
+      "name": "The St. Regis Residences, Miami",
+      "configuration": "Single current residential project; legacy William/Astor two-tower marketing facts are excluded.",
+      "address": "1809 Brickell Avenue, Miami, FL 33129",
+      "location": "South Brickell, Miami",
+      "status": "Now under construction",
+      "stories": 48,
+      "residences": 154,
+      "residence_types": [
+        "Residences",
+        "Sky villas",
+        "Penthouses"
+      ],
+      "architect": "Robert A.M. Stern Architects (RAMSA)",
+      "interior_architect": "Rockwell Group",
+      "landscape_architect": "Enea Garden Design",
+      "developers": [
+        "Related Group",
+        "Integra Investments"
+      ],
+      "amenity_space": "50,000 SF of interior and exterior amenity space"
+    }
   }
 }
