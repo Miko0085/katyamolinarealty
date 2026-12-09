@@ -1,0 +1,30 @@
+{
+  "task": "ND-05",
+  "batch": "P2-07",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 5,
+    "publicCards": 20,
+    "draftCards": 88,
+    "reviewedCards": 64,
+    "allBlocked": true,
+    "noindex": true,
+    "englishOnly": true,
+    "noGallery": true,
+    "publicCatalogueUnchanged": true,
+    "allLinked": true,
+    "otherRecordsUnchanged": true,
+    "allComponents": true,
+    "almaNoSingleMap": true,
+    "brickellConflictingCountOmitted": true,
+    "holds": 4,
+    "remainingGenericDrafts": 0
+  },
+  "limitations": [
+    "No browser or Node CLI run in connector environment.",
+    "All pages remain blocked from publication.",
+    "Unverified facts and media omitted or attributed.",
+    "Alma and Mila retain combined registry identity but separate addresses and no misleading single map. 2200 Brickell unit count conflict retained. Some sources only available through search index."
+  ]
+}

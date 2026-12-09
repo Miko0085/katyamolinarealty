@@ -1827,40 +1827,60 @@
       "slug": "one-twenty-signature",
       "route": "development-one-twenty-signature.html",
       "title": "One Twenty Brickell Signature Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-07",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "The second One Twenty Brickell residential phase pairs furnished homes with dedicated private offices. Its wellness and social facilities are organized around the Signature Owners’ Club.",
+      "contentHash": "c314b31e7b81601f875af3fa89bbd52f65a5806a1daaed18018759201bc70a84"
     },
     {
       "projectId": "nd-1428-brickell",
       "slug": "1428-brickell",
       "route": "development-1428-brickell.html",
       "title": "The Residences at 1428 Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-07",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "A private residential tower on Brickell Avenue with photovoltaic glazing integrated into its façade. The current program includes 195 homes, with private leisure and wellness spaces above the city.",
+      "contentHash": "a403fcbf5ea5435e5a662b327d91e83a9606561bcd6dedb2687652fe15129c59"
     },
     {
       "projectId": "nd-2200-brickell",
       "slug": "2200-brickell",
       "route": "development-2200-brickell.html",
       "title": "2200 Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-07",
+      "catalogLocation": "South Brickell, Miami",
+      "summary": "A completed low-rise condominium in southern Brickell, with garden villa layouts and a landscaped rooftop amenity program. The final occupancy certificate was reported in November 2026.",
+      "contentHash": "ac146000b10eebc9d0de435c96bb0a167f75a660465c81d861b32c469b4f1ec7"
     },
     {
       "projectId": "nd-alma-mila-bay-harbor",
       "slug": "alma-mila-bay-harbor",
       "route": "development-alma-mila-bay-harbor.html",
       "title": "Alma & Mila Bay Harbor Islands",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-07",
+      "catalogLocation": "Bay Harbor Islands",
+      "summary": "Two sister boutique developments in Bay Harbor Islands, each planned with nine homes. The shared design approach emphasizes privacy, spacious terraces and rooftop leisure, while each condominium has its own address and offering.",
+      "contentHash": "2feaba0c6e759771b03f1686242a3e5a4263fca04d3db03d804aa0a6eebec4b9"
     },
     {
       "projectId": "nd-parkside",
       "slug": "parkside",
       "route": "development-parkside.html",
       "title": "Parkside Residences Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-07",
+      "catalogLocation": "South Brickell, Miami",
+      "summary": "An eight-story residential building beside Simpson Park, designed around furnished homes and a rooftop leisure deck. Construction began in spring 2026 and reached the upper floors by November.",
+      "contentHash": "9269377271d1d1b5106e24b62dfd6dffa266a6dddf4db77ba317828d4f1bdfa6"
     },
     {
       "projectId": "nd-crescent-seas",
