@@ -15,13 +15,14 @@
     "publicCatalogueUnchanged": true,
     "allLinked": true,
     "otherRecordsUnchanged": true,
-    "addresslessNoMap": true,
-    "midtownCountOmitted": true
+    "midtownCountOmitted": true,
+    "ceanoMunicipalAddressRendered": true,
+    "ceanoConflictingCountsOmitted": true
   },
   "limitations": [
     "No browser or Node CLI run in connector environment.",
     "All pages remain blocked from publication.",
     "Unverified facts and media omitted or attributed.",
-    "CEANO and Naples site-specific maps omitted pending address verification."
+    "Naples site-specific map omitted; CEANO municipal PDF text checked but screenshot retrieval failed."
   ]
 }

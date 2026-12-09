@@ -293,14 +293,15 @@
       "slug": "ceano",
       "name": "CEANO Residences & Private Yacht Marina",
       "location": "Eastern Shores, North Miami Beach",
-      "residences": 24,
-      "status": "Project preview held May 7, 2026; construction start not confirmed",
+      "status": "Municipal approval listed in 2025; project preview May 7, 2026; construction start not confirmed",
       "developers": [
         "Omega Real Estate"
       ],
       "architect": "Robert Behar (Behar Font & Partners)",
       "interior_architect": "Curated.Art (interior design partner)",
-      "summary": "A proposed boutique waterfront collection in Eastern Shores, with 24 homes and a marina-oriented lifestyle. The design was introduced at a developer-hosted preview.",
+      "address": "3800 NE 168th Street, North Miami Beach, FL",
+      "configuration": "Five stories and 30 dwellings in the 2025 municipal approval; 24 homes presented at the May 2026 developer preview. Final scope pending.",
+      "summary": "A proposed boutique waterfront collection in Eastern Shores, with a marina-oriented lifestyle. The current marketing preview describes 24 homes; the earlier municipal approval lists a different unit count.",
       "features": [
         "Expansive living spaces",
         "Generous balconies",
@@ -319,13 +320,20 @@
         [
           "https://www.linkedin.com/in/neilarudden",
           "Indexed broker description corroborates 24 homes and marina concept; secondary source."
+        ],
+        [
+          "https://www.citynmb.com/DocumentCenter/View/13827/2025-List-of-Approved-Development-Projects",
+          "City of North Miami Beach 2025 Approved Development Projects, page 4: LeBaie Residential Redevelopment aka Ceano, 3800 NE 168th Street, five stories and 30 dwellings."
         ]
       ],
       "conflicts": [
-        "Preview article URL date differs from body date; event date explicitly attributed. No verified current official website or street address. Do not copy imported sizes as independently verified."
+        "Preview article URL date differs from body date; event date explicitly attributed.",
+        "2025 municipal approved scope: 5 stories and 30 dwellings; May 2026 marketing describes 24 homes. Final approved amendment and marketed unit schedule not verified.",
+        "Municipal PDF text accessible; screenshot retrieval failed. No independently verified current official project website."
       ],
       "missing": [
-        "Official project website, street address, floor count, layouts, size schedule and construction date",
+        "Official current project website, approved amendment and final unit schedule",
+        "Full layouts, size schedule and construction date",
         "Verified coordinates"
       ]
     },

@@ -9,22 +9,24 @@
   "source_facts": {
     "name": "CEANO Residences & Private Yacht Marina",
     "location": "Eastern Shores, North Miami Beach",
-    "residences": 24,
-    "status": "Project preview held May 7, 2026; construction start not confirmed",
+    "status": "Municipal approval listed in 2025; project preview May 7, 2026; construction start not confirmed",
     "developers": [
       "Omega Real Estate"
     ],
     "architect": "Robert Behar (Behar Font & Partners)",
-    "interior_architect": "Curated.Art (interior design partner)"
+    "interior_architect": "Curated.Art (interior design partner)",
+    "address": "3800 NE 168th Street, North Miami Beach, FL",
+    "configuration": "Five stories and 30 dwellings in the 2025 municipal approval; 24 homes presented at the May 2026 developer preview. Final scope pending."
   },
   "source_urls": [
     "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
-    "https://www.linkedin.com/in/neilarudden"
+    "https://www.linkedin.com/in/neilarudden",
+    "https://www.citynmb.com/DocumentCenter/View/13827/2025-List-of-Approved-Development-Projects"
   ],
-  "content_hash": "24bb04ba90e46e4425c11c87cf2f92552c9c65f90e469f766da84afb42fdb2e7",
+  "content_hash": "88601a4dfa1031fecf5e17b881e328755cf916aa98a3908ad2330f9e1e977330",
   "translatable_fields": {
     "title": "CEANO",
-    "summary": "A proposed boutique waterfront collection in Eastern Shores, with 24 homes and a marina-oriented lifestyle. The design was introduced at a developer-hosted preview.",
+    "summary": "A proposed boutique waterfront collection in Eastern Shores, with a marina-oriented lifestyle. The current marketing preview describes 24 homes; the earlier municipal approval lists a different unit count.",
     "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
     "residence_features": [
       "Expansive living spaces",
@@ -41,7 +43,8 @@
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "Official project website, street address, floor count, layouts, size schedule and construction date",
+      "Official current project website, approved amendment and final unit schedule",
+      "Full layouts, size schedule and construction date",
       "Verified coordinates"
     ]
   },
@@ -67,13 +70,21 @@
         "url": "https://www.linkedin.com/in/neilarudden",
         "supports": "Indexed broker description corroborates 24 homes and marina concept; secondary source.",
         "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.citynmb.com/DocumentCenter/View/13827/2025-List-of-Approved-Development-Projects",
+        "supports": "City of North Miami Beach 2025 Approved Development Projects, page 4: LeBaie Residential Redevelopment aka Ceano, 3800 NE 168th Street, five stories and 30 dwellings.",
+        "checked_at": "2026-12-09"
       }
     ],
     "conflicts": [
-      "Preview article URL date differs from body date; event date explicitly attributed. No verified current official website or street address. Do not copy imported sizes as independently verified."
+      "Preview article URL date differs from body date; event date explicitly attributed.",
+      "2025 municipal approved scope: 5 stories and 30 dwellings; May 2026 marketing describes 24 homes. Final approved amendment and marketed unit schedule not verified.",
+      "Municipal PDF text accessible; screenshot retrieval failed. No independently verified current official project website."
     ],
     "missing": [
-      "Official project website, street address, floor count, layouts, size schedule and construction date",
+      "Official current project website, approved amendment and final unit schedule",
+      "Full layouts, size schedule and construction date",
       "Verified coordinates"
     ]
   }
