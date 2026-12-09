@@ -9,7 +9,14 @@
   "source_facts": {
     "name": "Claridge Homes (project not identified)"
   },
-  "source_urls": [],
+  "source_urls": [
+    "https://3000waterside.com/impeccably-designed-residences/",
+    "https://ocean580.com/team/",
+    "https://www.shoreskyline.com/property/3000-waterside",
+    "https://em.welistmiami.com/pages/ocean580/",
+    "https://www.casafloridagroup.com/new-development/3000-waterside",
+    "https://www.maxinepro.com/developers/claridge-homes"
+  ],
   "content_hash": null,
   "translatable_fields": {
     "title": "Claridge Homes (project not identified)",
@@ -20,9 +27,11 @@
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Exact Box share URL or owner-confirmed target",
+      "Primary current offering documents",
+      "No media downloaded"
     ],
-    "identity_hold": "Developer name; individual project not identified."
+    "identity_hold": "Developer identity confirmed; 3000 Waterside and Ocean580 are distinct candidates. Original Box link or owner confirmation required."
   },
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
@@ -34,6 +43,77 @@
   },
   "catalogue_002": {
     "publication_status": "blocked",
-    "identity_status": "identity-hold"
+    "identity_status": "identity-hold",
+    "identity_reviewed_at": "2026-12-09",
+    "identity_resolution": {
+      "slug": "claridge-homes",
+      "decision": "DEVELOPER_CONFIRMED_PROJECT_UNRESOLVED",
+      "recommended_action": "Recover exact source-sheet row 46 Box URL or owner confirmation; do not choose a candidate without linkage evidence.",
+      "hold_reason": "Developer identity confirmed; 3000 Waterside and Ocean580 are distinct candidates. Original Box link or owner confirmation required.",
+      "local_evidence": {
+        "source_row": 46,
+        "source_type": "box-share",
+        "status": "NOT_INVENTORIED",
+        "planned_media_entries": 0,
+        "note": "The available import registry has no share URL; exact source sheet was not found by file title search."
+      },
+      "candidates": [
+        {
+          "name": "3000 Waterside",
+          "location": "Fort Lauderdale",
+          "address": "3000 East Oakland Park Boulevard, Fort Lauderdale, FL",
+          "stories": 18,
+          "residences": 129,
+          "website": "https://3000waterside.com/",
+          "evidence_level": "Official team page, secondary project specification; not linked to row 46"
+        },
+        {
+          "name": "Ocean580",
+          "location": "Pompano Beach",
+          "address": "580 Briny Avenue, Pompano Beach, FL 33062",
+          "stories": 10,
+          "residences": 17,
+          "website": "https://ocean580.com/",
+          "evidence_level": "Official indexed team/site, secondary project specification; not linked to row 46"
+        }
+      ],
+      "source_evidence": [
+        {
+          "url": "https://3000waterside.com/impeccably-designed-residences/",
+          "supports": "Official team identifies Claridge Homes.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://ocean580.com/team/",
+          "supports": "Official Ocean580 team identifies Claridge and references 3000 Waterside.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.shoreskyline.com/property/3000-waterside",
+          "supports": "Secondary 18-story and 129-home project specification.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://em.welistmiami.com/pages/ocean580/",
+          "supports": "Secondary 10-story and 17-home project specification.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.casafloridagroup.com/new-development/3000-waterside",
+          "supports": "Secondary 129 homes, 18 stories, site address.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.maxinepro.com/developers/claridge-homes",
+          "supports": "December 4, 2026 index of two Florida projects.",
+          "checked_at": "2026-12-09"
+        }
+      ],
+      "missing": [
+        "Exact Box share URL or owner-confirmed target",
+        "Primary current offering documents",
+        "No media downloaded"
+      ]
+    }
   }
 }

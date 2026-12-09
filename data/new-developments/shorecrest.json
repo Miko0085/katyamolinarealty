@@ -4,36 +4,205 @@
   "slug": "shorecrest",
   "route": "development-shorecrest.html",
   "language": "en",
-  "content_status": "identity-hold",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Shorecrest (identity unconfirmed)"
+    "name": "Shorecrest",
+    "location": "West Palm Beach",
+    "address": "1865 North Flagler Drive, West Palm Beach, FL 33407",
+    "stories": 28,
+    "residences": 98,
+    "status": "Under construction; groundbreaking announced April 3, 2026",
+    "completion": "2027 (Related Ross April 2026 target; later trade coverage reports 2028)",
+    "residence_types": "Two- and three-bedroom residences (developer announcement; individual layouts vary)",
+    "developers": [
+      "Related Ross"
+    ],
+    "architect": "Roger Ferris + Partners",
+    "interior_architect": "Rottet Studio",
+    "official_website": "https://www.shorecrestwpb.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.relatedross.com/press-releases/2026-04-03/related-ross-breaks-ground-shorecrest-ushering-new-chapter-west-palm",
+    "https://www.relatedross.com/press-releases/2026-02-18/related-ross-secures-157-million-construction-loan-shorecrest-west-palm",
+    "https://www.shorecrestwpb.com/residences",
+    "https://www.shorecrestwpb.com/vision",
+    "https://www.shorecrestwpb.com/amenities",
+    "https://profilemiami.squarespace.com/miamirealestate/2026/8/15/showcase-guide-3rd-annual-profilemiami-pre-construction-development-summit-2026-at-the-coral-gables-museum",
+    "https://www.lizcallahanpb.com/journal/shorecrest-construction-update"
+  ],
+  "content_hash": "eb7bbd7d8ff5ed8c16aac6a0038c43b5a6b384d8b31d6cd824d09c9b1fc64bce",
   "translatable_fields": {
-    "title": "Shorecrest (identity unconfirmed)",
-    "summary": "",
-    "source_notice": ""
+    "title": "Shorecrest",
+    "summary": "A waterfront residential tower on North Flagler Drive, developed by Related Ross. The 28-story project combines open living spaces and recessed terraces with a wellness-oriented residential program. Construction commenced in April 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Open living spaces and expansive glazing",
+      "Recessed terraces oriented toward the Intracoastal",
+      "Rottet Studio-designed kitchens and bathrooms"
+    ],
+    "amenities": [
+      "Rooftop 75-foot lap pool",
+      "Hot tub and cold plunge",
+      "Fitness and spa facilities with sauna and steam rooms",
+      "Golf simulator, private dining and meeting spaces",
+      "Resident lifestyle services"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Identity confirmed by developer announcement and original registry match."
+    ],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
-    ],
-    "identity_hold": "Import explicitly marks identity unconfirmed."
+      "Current confirmed delivery and complete residence schedule",
+      "Verified coordinates",
+      "Documented imagery reuse authorization"
+    ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "IDENTITY-RESOLUTION-001",
     "publication_status": "blocked",
-    "identity_status": "identity-hold"
+    "identity_status": "confirmed",
+    "source_evidence": [
+      {
+        "url": "https://www.relatedross.com/press-releases/2026-04-03/related-ross-breaks-ground-shorecrest-ushering-new-chapter-west-palm",
+        "supports": "April 3 developer release: 28 floors, 98 homes, address, design team, groundbreaking and 2027 target; 18,355 sq ft amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.relatedross.com/press-releases/2026-02-18/related-ross-secures-157-million-construction-loan-shorecrest-west-palm",
+        "supports": "February 18 developer financing announcement confirms site and project scope.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shorecrestwpb.com/residences",
+        "supports": "Official residence features and footer site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shorecrestwpb.com/vision",
+        "supports": "Official facade and architecture description.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shorecrestwpb.com/amenities",
+        "supports": "Official amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.squarespace.com/miamirealestate/2026/8/15/showcase-guide-3rd-annual-profilemiami-pre-construction-development-summit-2026-at-the-coral-gables-museum",
+        "supports": "August trade coverage cites 2028 completion estimate.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.lizcallahanpb.com/journal/shorecrest-construction-update",
+        "supports": "Late November 2026 secondary report of ongoing construction.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "April developer target 2027 versus August trade report 2028; no guaranteed date. Some secondary reports include four-bedroom plans; official release describes two and three bedrooms. Site address 1865 North Flagler Drive; 1901 appears on inquiry page and must not silently replace verified address."
+    ],
+    "missing": [
+      "Current confirmed delivery and complete residence schedule",
+      "Verified coordinates",
+      "Documented imagery reuse authorization"
+    ],
+    "identity_resolution": {
+      "slug": "shorecrest",
+      "decision": "IDENTITY_CONFIRMED",
+      "recommended_action": "Promote to content-review using existing project ID and route; no media or production changes.",
+      "local_evidence": {
+        "source_row": 66,
+        "source_type": "dropbox-folder",
+        "status": "UNAVAILABLE",
+        "planned_media_entries": 0,
+        "note": "Original registry candidate address, developer, 28 floors and 98 units match Related Ross announcement."
+      },
+      "source_facts": {
+        "name": "Shorecrest",
+        "location": "West Palm Beach",
+        "address": "1865 North Flagler Drive, West Palm Beach, FL 33407",
+        "stories": 28,
+        "residences": 98,
+        "status": "Under construction; groundbreaking announced April 3, 2026",
+        "completion": "2027 (Related Ross April 2026 target; later trade coverage reports 2028)",
+        "residence_types": "Two- and three-bedroom residences (developer announcement; individual layouts vary)",
+        "developers": [
+          "Related Ross"
+        ],
+        "architect": "Roger Ferris + Partners",
+        "interior_architect": "Rottet Studio",
+        "official_website": "https://www.shorecrestwpb.com/"
+      },
+      "summary": "A waterfront residential tower on North Flagler Drive, developed by Related Ross. The 28-story project combines open living spaces and recessed terraces with a wellness-oriented residential program. Construction commenced in April 2026.",
+      "features": [
+        "Open living spaces and expansive glazing",
+        "Recessed terraces oriented toward the Intracoastal",
+        "Rottet Studio-designed kitchens and bathrooms"
+      ],
+      "amenities": [
+        "Rooftop 75-foot lap pool",
+        "Hot tub and cold plunge",
+        "Fitness and spa facilities with sauna and steam rooms",
+        "Golf simulator, private dining and meeting spaces",
+        "Resident lifestyle services"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.relatedross.com/press-releases/2026-04-03/related-ross-breaks-ground-shorecrest-ushering-new-chapter-west-palm",
+          "supports": "April 3 developer release: 28 floors, 98 homes, address, design team, groundbreaking and 2027 target; 18,355 sq ft amenity program.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.relatedross.com/press-releases/2026-02-18/related-ross-secures-157-million-construction-loan-shorecrest-west-palm",
+          "supports": "February 18 developer financing announcement confirms site and project scope.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.shorecrestwpb.com/residences",
+          "supports": "Official residence features and footer site address.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.shorecrestwpb.com/vision",
+          "supports": "Official facade and architecture description.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.shorecrestwpb.com/amenities",
+          "supports": "Official amenity program.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://profilemiami.squarespace.com/miamirealestate/2026/8/15/showcase-guide-3rd-annual-profilemiami-pre-construction-development-summit-2026-at-the-coral-gables-museum",
+          "supports": "August trade coverage cites 2028 completion estimate.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.lizcallahanpb.com/journal/shorecrest-construction-update",
+          "supports": "Late November 2026 secondary report of ongoing construction.",
+          "checked_at": "2026-12-09"
+        }
+      ],
+      "conflicts": [
+        "April developer target 2027 versus August trade report 2028; no guaranteed date. Some secondary reports include four-bedroom plans; official release describes two and three bedrooms. Site address 1865 North Flagler Drive; 1901 appears on inquiry page and must not silently replace verified address."
+      ],
+      "missing": [
+        "Current confirmed delivery and complete residence schedule",
+        "Verified coordinates",
+        "Documented imagery reuse authorization"
+      ]
+    }
   }
 }

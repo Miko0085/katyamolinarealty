@@ -1185,7 +1185,8 @@
       "title": "Habitat Collection (Habitat Group portfolio)",
       "contentStatus": "identity-hold",
       "publicationStatus": "blocked",
-      "holdReason": "Portfolio of several buildings; overlaps Parkside. Confirm catalogue scope."
+      "holdReason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
+      "identityDecision": "PORTFOLIO_CONFIRMED_SCOPE_APPROVAL_REQUIRED"
     },
     {
       "projectId": "nd-ponce-park",
@@ -1554,7 +1555,8 @@
       "title": "Claridge Homes (project not identified)",
       "contentStatus": "identity-hold",
       "publicationStatus": "blocked",
-      "holdReason": "Developer name; individual project not identified."
+      "holdReason": "Developer identity confirmed; 3000 Waterside and Ocean580 are distinct candidates. Original Box link or owner confirmation required.",
+      "identityDecision": "DEVELOPER_CONFIRMED_PROJECT_UNRESOLVED"
     },
     {
       "projectId": "nd-ceano",
@@ -1716,10 +1718,13 @@
       "projectId": "nd-shorecrest",
       "slug": "shorecrest",
       "route": "development-shorecrest.html",
-      "title": "Shorecrest (identity unconfirmed)",
-      "contentStatus": "identity-hold",
+      "title": "Shorecrest",
+      "contentStatus": "content-review",
       "publicationStatus": "blocked",
-      "holdReason": "Import explicitly marks identity unconfirmed."
+      "researchBatch": "IDENTITY-RESOLUTION-001",
+      "catalogLocation": "West Palm Beach",
+      "summary": "A waterfront residential tower on North Flagler Drive, developed by Related Ross. The 28-story project combines open living spaces and recessed terraces with a wellness-oriented residential program. Construction commenced in April 2026.",
+      "contentHash": "eb7bbd7d8ff5ed8c16aac6a0038c43b5a6b384d8b31d6cd824d09c9b1fc64bce"
     },
     {
       "projectId": "nd-123-ocean",
@@ -1932,7 +1937,8 @@
       "title": "Crescent Seas (residential ship concept)",
       "contentStatus": "identity-hold",
       "publicationStatus": "blocked",
-      "holdReason": "Residential ship concept; confirm catalogue scope."
+      "holdReason": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required.",
+      "identityDecision": "IDENTITY_CONFIRMED_OUT_OF_SCOPE_RECOMMENDED"
     }
   ]
 }

@@ -9,7 +9,13 @@
   "source_facts": {
     "name": "Crescent Seas (residential ship concept)"
   },
-  "source_urls": [],
+  "source_urls": [
+    "https://crescentseas.com/",
+    "https://www.sec.gov/Archives/edgar/data/1513761/000110465925106057/nclh-20250930x10q.htm",
+    "https://maritime-executive.com/article/residential-cruise-line-crescent-seas-relinquishes-charters-on-nclh-ships",
+    "https://www.ft.com/content/d9776db0-d83a-4634-8efa-2a2b9187e486",
+    "https://www.afar.com/magazine/after-odyssey-ship-seized-a-look-at-forever-cruises"
+  ],
   "content_hash": null,
   "translatable_fields": {
     "title": "Crescent Seas (residential ship concept)",
@@ -20,9 +26,11 @@
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Owner decision on catalogue scope",
+      "Current shipyard contract, financing, construction and launch verification",
+      "Legal ownership terms"
     ],
-    "identity_hold": "Residential ship concept; confirm catalogue scope."
+    "identity_hold": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required."
   },
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
@@ -34,6 +42,58 @@
   },
   "catalogue_002": {
     "publication_status": "blocked",
-    "identity_status": "identity-hold"
+    "identity_status": "identity-hold",
+    "identity_reviewed_at": "2026-12-09",
+    "identity_resolution": {
+      "slug": "crescent-seas",
+      "decision": "IDENTITY_CONFIRMED_OUT_OF_SCOPE_RECOMMENDED",
+      "recommended_action": "Retain audit record on hold until owner approves exclusion or transfer to a separate Yachts / living-at-sea concept. Do not treat as a land-based condo or as operational.",
+      "hold_reason": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required.",
+      "local_evidence": {
+        "source_row": 1,
+        "source_type": "no-link",
+        "planned_media_entries": 0,
+        "note": "No usable original source link in import registry."
+      },
+      "candidates": [
+        {
+          "name": "The Ocean",
+          "type": "Proposed purpose-built residential vessel",
+          "status": "Concept marketed; construction, shipyard contract and launch not independently confirmed"
+        }
+      ],
+      "source_evidence": [
+        {
+          "url": "https://crescentseas.com/",
+          "supports": "Current official site markets purpose-built The Ocean.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1513761/000110465925106057/nclh-20250930x10q.htm",
+          "supports": "NCLH Q3 2025 filing confirms two March 2025 leases terminated after September 30.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://maritime-executive.com/article/residential-cruise-line-crescent-seas-relinquishes-charters-on-nclh-ships",
+          "supports": "November 2025 charter cancellations and pivot to newbuild.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.ft.com/content/d9776db0-d83a-4634-8efa-2a2b9187e486",
+          "supports": "2026 reporting corroborates pivot and delay.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://www.afar.com/magazine/after-odyssey-ship-seized-a-look-at-forever-cruises",
+          "supports": "November 12, 2026 report describes launch as years away.",
+          "checked_at": "2026-12-09"
+        }
+      ],
+      "missing": [
+        "Owner decision on catalogue scope",
+        "Current shipyard contract, financing, construction and launch verification",
+        "Legal ownership terms"
+      ]
+    }
   }
 }
