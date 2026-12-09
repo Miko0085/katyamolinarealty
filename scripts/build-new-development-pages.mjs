@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import { applyProjectMedia, applyCatalogueMedia } from './templates/development-media.mjs';
+import { loadDevelopmentMedia } from './templates/load-development-media.mjs';
 import { VERIFIED_STATUSES, annotateReferenceMain, developmentTemplate, renderDevelopmentMain, syncCatalogueLocationOptions, sanitizeHistoricalCatalogueCard, sanitizeHistoricalReference } from './templates/development-viceroy-information.mjs';
 
 const escapeHtml = (value) => String(value ?? '')
@@ -35,6 +37,7 @@ function syncVerifiedCatalogCard(html, record) {
   return html.replace(cardPattern, nextCard);
 }
 
+const { bySlug: mediaBySlug } = loadDevelopmentMedia();
 const manifestPath = 'data/new-development-projects.json';
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 const factsModel = JSON.parse(fs.readFileSync('data/new-development-project-facts.json', 'utf8'));
@@ -58,25 +61,25 @@ for (const record of manifest.records) {
   const structuredFacts = factsByRoute.get(record.route);
   if (!structuredFacts?.facts?.length) throw new Error(`Structured Project Facts are missing for ${record.route}`);
   const rendered = renderDevelopmentMain(original, { ...record, structuredFacts: structuredFacts.facts });
-  fs.writeFileSync(record.route, updateManagedSeo(rendered.html, record));
+  fs.writeFileSync(record.route, applyProjectMedia(updateManagedSeo(rendered.html, record), mediaBySlug[record.slug], record.slug, record.title));
   results.push({
     route: record.route,
     title: record.title,
     templateId: developmentTemplate.id,
     templateVersion: Number(developmentTemplate.version),
-    components: rendered.components,
+    components: [...new Set([...rendered.components, 'gallery', ...(mediaBySlug[record.slug].some(x=>x.role==='floorplans')?['floorplans']:[]), ...(mediaBySlug[record.slug].some(x=>x.role==='brochures')?['brochures']:[])])],
     sourcePanels: record.panels.map((panel) => panel.heading),
     facts: structuredFacts.facts,
     preservedAddress: Boolean(record.verifiedAddress),
     locationDisplay: rendered.location || null,
-    heroMedia: 'neutral-placeholder-no-project-photo-substituted',
+    heroMedia: 'r2-verified-desktop-and-mobile',
   });
 }
 
 const catalogPath = 'developments.html';
 let catalogHtml = fs.readFileSync(catalogPath, 'utf8');
 for (const record of manifest.records) catalogHtml = syncVerifiedCatalogCard(catalogHtml, record);
-fs.writeFileSync(catalogPath, syncCatalogueLocationOptions(sanitizeHistoricalCatalogueCard(catalogHtml)));
+fs.writeFileSync(catalogPath, applyCatalogueMedia(syncCatalogueLocationOptions(sanitizeHistoricalCatalogueCard(catalogHtml)), mediaBySlug).html);
 
 const referenceHtml = fs.readFileSync(referenceRoute, 'utf8');
 fs.writeFileSync(referenceRoute, sanitizeHistoricalReference(annotateReferenceMain(referenceHtml)));

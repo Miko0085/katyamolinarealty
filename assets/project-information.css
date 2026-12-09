@@ -16,3 +16,10 @@
 
 /* TPL-05: keep the Viceroy split-hero composition when project-specific photography is absent. */
 .project-information .project-hero-placeholder{position:absolute;inset:0;z-index:-2;display:block;min-height:0;background:var(--ink);padding:0}
+
+/* ND-07: intrinsic dimensions reserve space without forcing full-size image heights. */
+.project-gallery .pg-slide img,.project-gallery .pg-thumbs img{height:auto}
+.project-media-details>summary{cursor:pointer;color:var(--violet);font-weight:600;padding:var(--mol-space-16) 0}
+.project-media-details[open]>summary{margin-bottom:var(--mol-space-16)}
+.project-media-details .pg-slide img{object-fit:contain}
+.project-information #brochures a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}

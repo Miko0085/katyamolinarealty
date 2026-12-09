@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import { applyProjectMedia, applyCatalogueMedia } from './templates/development-media.mjs';
+import { loadDevelopmentMedia } from './templates/load-development-media.mjs';
 import { renderDevelopmentMain, syncCatalogueLocationOptions, sanitizeHistoricalCatalogueCard } from './templates/development-viceroy-information.mjs';
 
 const esc = v => String(v ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
@@ -47,6 +49,7 @@ function nativeDraft(d){
 
 const model=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
 const drafts=model.draft_records;
+const {bySlug:mediaBySlug}=loadDevelopmentMedia();
 if(!Array.isArray(drafts)||new Set(drafts.map(d=>d.route)).size!==drafts.length||drafts.some(d=>!/^development-[a-z0-9-]+\.html$/.test(d.route)||model.records.some(r=>r.route===d.route)||d.route==='development-viceroy-residences.html'||!['draft','content-review','identity-hold'].includes(d.contentStatus)||d.publicationStatus!=='blocked'))throw Error('Invalid draft registry');
 const shell=fs.readFileSync('development-72-park-residences.html','utf8');
 const catalogue=fs.readFileSync('developments.html','utf8');
@@ -56,7 +59,7 @@ for(const d of drafts){
     if(d.contentStatus==='content-review')throw Error('Missing reviewed native source '+d.slug);
     fs.writeFileSync(sourcePath,JSON.stringify(nativeDraft(d),null,2)+'\n');
   }
-  if(d.contentStatus!=='identity-hold')fs.writeFileSync(d.route,renderDraft(shell,d,renderDevelopmentMain,JSON.parse(fs.readFileSync(sourcePath,'utf8'))));
+  if(d.contentStatus!=='identity-hold'){const rendered=renderDraft(shell,d,renderDevelopmentMain,JSON.parse(fs.readFileSync(sourcePath,'utf8')));fs.writeFileSync(d.route,d.contentStatus==='content-review'?applyProjectMedia(rendered,mediaBySlug[d.slug],d.slug,d.title):rendered);}
 }
-fs.writeFileSync('developments-draft.html',renderCatalogue(catalogue,drafts));
+fs.writeFileSync('developments-draft.html',applyCatalogueMedia(renderCatalogue(catalogue,drafts),mediaBySlug).html);
 console.log('Draft catalogue:',drafts.length,'entries; pages:',drafts.filter(d=>d.contentStatus!=='identity-hold').length);
