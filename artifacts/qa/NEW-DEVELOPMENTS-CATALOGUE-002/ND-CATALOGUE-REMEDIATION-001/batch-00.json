@@ -1,0 +1,295 @@
+{
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "start": 0,
+  "count": 18,
+  "rows": [
+    {
+      "slug": "72-park-residences",
+      "route": "development-72-park-residences.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "888-brickell",
+      "route": "development-888-brickell.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "armani-casa",
+      "route": "development-armani-casa.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "bentley-residences",
+      "route": "development-bentley-residences.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "domus-flats",
+      "route": "development-domus-flats.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "edge-house",
+      "route": "development-edge-house.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "icon-beach-hollywood",
+      "route": "development-icon-beach-hollywood.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "jem-residences",
+      "route": "development-jem-residences.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "mercedes-benz-places",
+      "route": "development-mercedes-benz-places.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "nomad-residences-wynwood",
+      "route": "development-nomad-residences-wynwood.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "ora-by-casa-tua",
+      "route": "development-ora-by-casa-tua.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "pagani",
+      "route": "development-pagani.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "rivage-bal-harbour",
+      "route": "development-rivage-bal-harbour.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "st-regis-brickell",
+      "route": "development-st-regis-brickell.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "st-regis-sunny-isles",
+      "route": "development-st-regis-sunny-isles.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "the-rider",
+      "route": "development-the-rider.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "the-well-bay-harbour-islands",
+      "route": "development-the-well-bay-harbour-islands.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    }
+  ]
+}

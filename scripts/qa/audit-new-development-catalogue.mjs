@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { renderDevelopmentMain } from '../templates/development-viceroy-information.mjs';
+import { renderDevelopmentMain, syncCatalogueLocationOptions, sanitizeHistoricalCatalogueCard } from '../templates/development-viceroy-information.mjs';
 
 export const factFields=[['Location','location'],['Address','address'],['Status','status'],['Configuration','configuration'],['Stories','stories'],['Residences','residences'],['Residence types','residence_types'],['Residence sizes','residence_sizes'],['Estimated completion','completion']];
 const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
@@ -43,7 +43,7 @@ const CLI_MARKER = true;
 const model=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
 const structured=JSON.parse(fs.readFileSync('data/new-development-project-facts.json','utf8'));
 const draftSource=fs.readFileSync('scripts/build-new-development-drafts.mjs','utf8');
-const helpers=new Function(draftSource.split('const model=JSON.parse')[0].replace(/^import .*;\n/gm,'')+'\nreturn {renderDraft,renderCatalogue};')();
+const helpers=new Function('syncCatalogueLocationOptions','sanitizeHistoricalCatalogueCard',draftSource.split('const model=JSON.parse')[0].replace(/^import .*;\n/gm,'')+'\nreturn {renderDraft,renderCatalogue};')(syncCatalogueLocationOptions,sanitizeHistoricalCatalogueCard);
 const read=p=>fs.readFileSync(p,'utf8');
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const reference={slug:'viceroy-residences',projectId:'nd-viceroy-residences',route:'development-viceroy-residences.html'};

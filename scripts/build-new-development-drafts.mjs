@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { renderDevelopmentMain } from './templates/development-viceroy-information.mjs';
+import { renderDevelopmentMain, syncCatalogueLocationOptions, sanitizeHistoricalCatalogueCard } from './templates/development-viceroy-information.mjs';
 
 const esc = v => String(v ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const fallback = 'https://media.molinagroup.co/shared/editorial-image-4.1a3e1fac84fa8557.jpg';
@@ -26,7 +26,7 @@ function renderDraft(shell,entry,renderer,source){
   return renderer(draftShell(shell,entry.title),record).html;
 }
 function renderCatalogue(catalogue,drafts){
-  let html=draftShell(catalogue,'New Developments — internal review');
+  let html=draftShell(sanitizeHistoricalCatalogueCard(catalogue),'New Developments — internal review');
   const end='</article></div></section><section class="quick-inquiry"';
   if(!html.includes(end))throw Error('Catalogue insertion anchor missing');
   const cards=drafts.map(d=>{
@@ -35,13 +35,11 @@ function renderCatalogue(catalogue,drafts){
     const copy='<img src="'+fallback+'" alt="Illustrative architecture image" loading="lazy" decoding="async"/><div class="listing-copy"><span class="sample">'+esc(hold?'Identity review required':review?location+' · Content review':'Draft · Location unverified')+'</span><h3>'+esc(d.title)+'</h3><div class="listing-meta">'+esc(hold?d.holdReason:review?d.summary:summary)+'</div><span class="sample">Illustrative image</span><span class="arrow">'+(hold?'Not available for publication':'Review project ↗')+'</span></div>';
     return '<article class="card" data-kind="'+esc(location)+'" data-project-id="'+esc(d.projectId)+'" data-review-status="'+d.contentStatus+'">'+(hold?copy:'<a href="'+esc(d.route)+'">'+copy+'</a>')+'</article>';
   }).join('');
-  const current=new Set([...html.matchAll(/<option(?: [^>]*)?>([^<]*)<\/option>/g)].map(m=>m[1]));
-  const locations=[...new Set(['Unverified location',...drafts.filter(d=>d.contentStatus==='content-review').map(d=>d.catalogLocation)])].filter(v=>v&&!current.has(esc(v))).sort();
   const reviewed=drafts.filter(d=>d.contentStatus==='content-review').length;
-  return html.replace(end,'</article>'+cards+'</div></section><section class="quick-inquiry"')
+  return syncCatalogueLocationOptions(html.replace(end,'</article>'+cards+'</div></section><section class="quick-inquiry"')
     .replace('<h2>All New Developments</h2>','<h2>New Developments — internal review</h2>')
     .replace('Explore 20 projects from the previous Molina website. Project status, prices and availability require confirmation.',(([...catalogue.matchAll(/<article class="card"/g)].length)+drafts.length)+' catalogue entries: '+[...catalogue.matchAll(/<article class="card"/g)].length+' existing projects, '+reviewed+' new content-review pages, '+drafts.filter(d=>d.contentStatus==='draft').length+' unresearched drafts, '+drafts.filter(d=>d.contentStatus==='identity-hold').length+' identity '+(drafts.filter(d=>d.contentStatus==='identity-hold').length===1?'hold':'holds')+'. Not for production publication.')
-    .replace('</select></label><button class="btn" type="submit">Search',locations.map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></label><button class="btn" type="submit">Search');
+  );
 }
 function nativeDraft(d){
   return {schema_version:1,project_id:d.projectId,slug:d.slug,route:d.route,language:'en',content_status:d.contentStatus,verified_at:null,source_facts:{name:d.title},source_urls:[],content_hash:null,translatable_fields:{title:d.title,summary:'',source_notice:''},verification:{corrected:[],removed:[],missing_data:['All substantive facts require source verification.'],...(d.holdReason?{identity_hold:d.holdReason}:{})},media_rights:{status:'BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION'},translation_status:{en:'draft',es:'pending_l10n_integration',ru:'pending_l10n_integration'},catalogue_002:{publication_status:'blocked',identity_status:d.contentStatus}};

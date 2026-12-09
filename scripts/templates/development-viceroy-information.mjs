@@ -140,6 +140,41 @@ export function annotateReferenceMain(html) {
   return next;
 }
 
+
+const ILLUSTRATIVE_IMAGE = 'https://media.molinagroup.co/shared/editorial-image-4.1a3e1fac84fa8557.jpg';
+
+export function syncCatalogueLocationOptions(html) {
+  const locations = [...new Set([...html.matchAll(/<article class="card"[^>]*\bdata-kind="([^"]+)"[^>]*>/g)].map(m=>m[1]))].sort((a,b)=>a.localeCompare(b,'en'));
+  const pattern=/<select\b[^>]*\bname="kind"[^>]*>[\s\S]*?<\/select>/i;
+  const select=html.match(pattern)?.[0];
+  const all=select?.match(/<option\b[^>]*value=""[^>]*>[\s\S]*?<\/option>/i)?.[0];
+  if(!locations.length||!select||!all)throw Error('Catalogue location filter contract missing');
+  return html.replace(pattern,select.match(/^<select\b[^>]*>/i)[0]+all+locations.map(v=>'<option>'+v+'</option>').join('')+'</select>');
+}
+
+export function sanitizeHistoricalCatalogueCard(html) {
+  const pattern=/<article class="card"[^>]*><a href="development-viceroy-residences\.html">[\s\S]*?<\/article>/i;
+  const card=html.match(pattern)?.[0];
+  if(!card)throw Error('Historical Viceroy catalogue card missing');
+  const next=card.replace(/<img\b[^>]*>/i,'<img src="'+ILLUSTRATIVE_IMAGE+'" alt="Illustrative architecture image" loading="lazy" decoding="async"/>')
+    .replace(/(?:<span class="sample">Illustrative image<\/span>)?(<span class="arrow">)/i,'<span class="sample">Illustrative image</span>$1');
+  return html.replace(pattern,next);
+}
+
+export function sanitizeHistoricalReference(html) {
+  const main=html.match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0];
+  if(!main||!main.includes('data-project-status="historical-concept"'))throw Error('Historical reference contract missing');
+  const hero=main.match(/<section\b[^>]*class="page-hero project-info-hero"[^>]*>[\s\S]*?<\/section>/i)?.[0];
+  const gallery=main.match(/<section\b[^>]*\bid="gallery"[^>]*>[\s\S]*?<\/section>/i)?.[0];
+  if(!hero||!gallery)throw Error('Historical reference hero/gallery missing');
+  const safeHero=hero.replace(/<img\b[^>]*>/i,'<img src="'+ILLUSTRATIVE_IMAGE+'" alt="Illustrative architecture image, not the original Viceroy project" fetchpriority="high" decoding="async">')
+    .replace(/(?:<p class="project-info-note">Illustrative image; not the original project\.<\/p>)?(<a class="btn light")/,'<p class="project-info-note">Illustrative image; not the original project.</p>$1');
+  const safeGallery=gallery.match(/^<section\b[^>]*>/i)[0]+'<h2>Gallery</h2><p class="project-info-note">Historical concept renderings are withheld pending documented reuse authorization.</p></section>';
+  const safe=main.replace(hero,safeHero).replace(gallery,safeGallery);
+  if(/cdn\.lofty\.com/i.test(safe))throw Error('Unapproved historical reference image remains');
+  return html.replace(main,safe);
+}
+
 // official-sources-verified: checked on the developer's own sites; sources-verified: developer, architect and trade-press sources.
 export const VERIFIED_STATUSES = new Set(['official-sources-verified', 'sources-verified']);
 
@@ -181,6 +216,13 @@ export function renderDevelopmentMain(originalHtml, record) {
   }
   if (related) parts.push(section('similar-projects', 'related-developments', 'Other South Florida developments', renderRelated(related), 'source-review'));
 
+  // CTA target is present on every generated page. Review pages do not embed a lead form.
+  const reviewOnly = ['draft', 'content-review'].includes(contentState);
+  const enquiryBody = reviewOnly
+    ? '<p>Internal content review. Project availability and commercial terms are not confirmed.</p><a class="btn" href="contact.html">Contact us</a>'
+    : '<p>Contact Molina Group to confirm project information, availability and next steps.</p><a class="btn" href="contact.html">Contact us</a>';
+  parts.push(section('final-enquiry', 'final-enquiry', 'Request information', enquiryBody, reviewOnly ? 'review-only' : 'contact-link'));
+
   const nextMain = `<main class="inner-page project-information" data-template-id="${TEMPLATE_ID}" data-template-version="${TEMPLATE_VERSION}" data-project-status="${escapeHtml(contentState)}" data-source-route="${escapeHtml(record.route)}">${parts.filter(Boolean).join('')}</main>`;
   let next = originalHtml.replace(originalMain, nextMain);
   next = next.replace(/<body([^>]*)>/i, (match, attrs) => {
@@ -199,7 +241,7 @@ export function renderDevelopmentMain(originalHtml, record) {
   }
   return {
     html: next,
-    components: ['photo-hero', 'overview', 'project-facts', ...(!['draft', 'content-review'].includes(contentState) ? ['gallery'] : []), ...(features ? ['residence-features'] : []), ...(amenities ? ['amenities'] : []), ...(team ? ['developer-design'] : []), ...(location ? ['location'] : []), ...(related ? ['related-developments'] : [])],
+    components: ['photo-hero', 'overview', 'project-facts', ...(!['draft', 'content-review'].includes(contentState) ? ['gallery'] : []), ...(features ? ['residence-features'] : []), ...(amenities ? ['amenities'] : []), ...(team ? ['developer-design'] : []), ...(location ? ['location'] : []), ...(related ? ['related-developments'] : []), 'final-enquiry'],
     location,
     factRows: structuredFacts,
     imageCount: 0,

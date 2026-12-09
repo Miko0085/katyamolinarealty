@@ -1,0 +1,151 @@
+{
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "start": 72,
+  "count": 9,
+  "rows": [
+    {
+      "slug": "woma",
+      "route": "development-woma.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "alba-palm-beach",
+      "route": "development-alba-palm-beach.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "pier-6",
+      "route": "development-pier-6.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "edition",
+      "route": "development-edition.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "beach-house",
+      "route": "development-beach-house.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "75-broadway",
+      "route": "development-75-broadway.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "riva-residences",
+      "route": "development-riva-residences.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "ola-bay-harbor",
+      "route": "development-ola-bay-harbor.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "one-twenty-signature",
+      "route": "development-one-twenty-signature.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    }
+  ]
+}

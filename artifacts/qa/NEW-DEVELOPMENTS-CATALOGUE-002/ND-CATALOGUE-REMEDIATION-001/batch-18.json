@@ -1,0 +1,151 @@
+{
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "start": 18,
+  "count": 9,
+  "rows": [
+    {
+      "slug": "villa-miami",
+      "route": "development-villa-miami.html",
+      "kind": "existing",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "14-roc-miami",
+      "route": "development-14-roc-miami.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "120-brickell",
+      "route": "development-120-brickell.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "twenty-sixth-and-2nd",
+      "route": "development-twenty-sixth-and-2nd.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "palma-miami-beach",
+      "route": "development-palma-miami-beach.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "millux-place",
+      "route": "development-millux-place.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "ponce-park",
+      "route": "development-ponce-park.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "viceroy-brickell",
+      "route": "development-viceroy-brickell.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "jean-georges-miami-tropic-residences",
+      "route": "development-jean-georges-miami-tropic-residences.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    }
+  ]
+}

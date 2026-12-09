@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { VERIFIED_STATUSES, annotateReferenceMain, developmentTemplate, renderDevelopmentMain } from './templates/development-viceroy-information.mjs';
+import { VERIFIED_STATUSES, annotateReferenceMain, developmentTemplate, renderDevelopmentMain, syncCatalogueLocationOptions, sanitizeHistoricalCatalogueCard, sanitizeHistoricalReference } from './templates/development-viceroy-information.mjs';
 
 const escapeHtml = (value) => String(value ?? '')
   .replaceAll('&', '&amp;')
@@ -76,10 +76,10 @@ for (const record of manifest.records) {
 const catalogPath = 'developments.html';
 let catalogHtml = fs.readFileSync(catalogPath, 'utf8');
 for (const record of manifest.records) catalogHtml = syncVerifiedCatalogCard(catalogHtml, record);
-fs.writeFileSync(catalogPath, catalogHtml);
+fs.writeFileSync(catalogPath, syncCatalogueLocationOptions(sanitizeHistoricalCatalogueCard(catalogHtml)));
 
 const referenceHtml = fs.readFileSync(referenceRoute, 'utf8');
-fs.writeFileSync(referenceRoute, annotateReferenceMain(referenceHtml));
+fs.writeFileSync(referenceRoute, sanitizeHistoricalReference(annotateReferenceMain(referenceHtml)));
 const referenceMain = fs.readFileSync(referenceRoute, 'utf8').match(/<main\b[^>]*>/i)?.[0];
 if (!referenceMain?.includes(`data-template-id="${developmentTemplate.id}"`)) {
   throw new Error('Viceroy reference could not be associated with the common template contract.');
