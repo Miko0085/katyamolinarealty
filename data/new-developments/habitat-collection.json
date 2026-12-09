@@ -4,7 +4,7 @@
   "slug": "habitat-collection",
   "route": "development-habitat-collection.html",
   "language": "en",
-  "content_status": "identity-hold",
+  "content_status": "superseded",
   "verified_at": null,
   "source_facts": {
     "name": "Habitat Collection (Habitat Group portfolio)"
@@ -42,7 +42,7 @@
   },
   "catalogue_002": {
     "publication_status": "blocked",
-    "identity_status": "identity-hold",
+    "identity_status": "superseded",
     "identity_reviewed_at": "2026-12-09",
     "identity_resolution": {
       "slug": "habitat-collection",
@@ -129,6 +129,14 @@
         "Rights clearance and explicit media reassignment",
         "Current Millux construction milestone and delivery"
       ]
+    },
+    "owner_decision": {
+      "date": "2026-12-09",
+      "batch": "IDENTITY-DECISIONS-001",
+      "decision": "OWNER_APPROVED_REPLACEMENT",
+      "replacement_project_id": "nd-millux-place",
+      "replacement_slug": "millux-place",
+      "replacement_route": "development-millux-place.html"
     }
   }
 }

@@ -1179,14 +1179,18 @@
       "contentHash": "369f242efd4d9fadc1aff6f3568f8b121eb61f3bd760f70c6604f9707c469f5e"
     },
     {
-      "projectId": "nd-habitat-collection",
-      "slug": "habitat-collection",
-      "route": "development-habitat-collection.html",
-      "title": "Habitat Collection (Habitat Group portfolio)",
-      "contentStatus": "identity-hold",
+      "projectId": "nd-millux-place",
+      "slug": "millux-place",
+      "route": "development-millux-place.html",
+      "title": "Millux Place",
+      "contentStatus": "content-review",
       "publicationStatus": "blocked",
-      "holdReason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
-      "identityDecision": "PORTFOLIO_CONFIRMED_SCOPE_APPROVAL_REQUIRED"
+      "researchBatch": "IDENTITY-DECISIONS-001",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "A planned boutique condominium in Brickell with furnished residences and a rooftop leisure area. The development is marketed by Habitat Group and BI Group USA; physical construction commencement and delivery remain unconfirmed.",
+      "contentHash": "c4818f37f9da78d35364327b3dffb22e9f93d81cbbf597e9fd786473d5b05854",
+      "replacesProjectId": "nd-habitat-collection",
+      "originalSourceSlug": "habitat-collection"
     },
     {
       "projectId": "nd-ponce-park",
@@ -1555,8 +1559,8 @@
       "title": "Claridge Homes (project not identified)",
       "contentStatus": "identity-hold",
       "publicationStatus": "blocked",
-      "holdReason": "Developer identity confirmed; 3000 Waterside and Ocean580 are distinct candidates. Original Box link or owner confirmation required.",
-      "identityDecision": "DEVELOPER_CONFIRMED_PROJECT_UNRESOLVED"
+      "holdReason": "Awaiting original Box share URL from source-sheet row 46. No candidate selected.",
+      "identityDecision": "WAITING_FOR_ORIGINAL_BOX_LINK"
     },
     {
       "projectId": "nd-ceano",
@@ -1929,16 +1933,52 @@
       "catalogLocation": "South Brickell, Miami",
       "summary": "An eight-story residential building beside Simpson Park, designed around furnished homes and a rooftop leisure deck. Construction began in spring 2026 and reached the upper floors by November.",
       "contentHash": "9269377271d1d1b5106e24b62dfd6dffa266a6dddf4db77ba317828d4f1bdfa6"
+    }
+  ],
+  "archive_records": [
+    {
+      "projectId": "nd-habitat-collection",
+      "slug": "habitat-collection",
+      "route": "development-habitat-collection.html",
+      "title": "Habitat Collection (Habitat Group portfolio)",
+      "contentStatus": "superseded",
+      "publicationStatus": "blocked",
+      "holdReason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
+      "identityDecision": "OWNER_APPROVED_REPLACEMENT",
+      "archivedAt": "2026-12-09",
+      "replacementProjectId": "nd-millux-place",
+      "replacementRoute": "development-millux-place.html",
+      "originalRecord": {
+        "projectId": "nd-habitat-collection",
+        "slug": "habitat-collection",
+        "route": "development-habitat-collection.html",
+        "title": "Habitat Collection (Habitat Group portfolio)",
+        "contentStatus": "identity-hold",
+        "publicationStatus": "blocked",
+        "holdReason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
+        "identityDecision": "PORTFOLIO_CONFIRMED_SCOPE_APPROVAL_REQUIRED"
+      }
     },
     {
       "projectId": "nd-crescent-seas",
       "slug": "crescent-seas",
       "route": "development-crescent-seas.html",
       "title": "Crescent Seas (residential ship concept)",
-      "contentStatus": "identity-hold",
+      "contentStatus": "archived",
       "publicationStatus": "blocked",
       "holdReason": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required.",
-      "identityDecision": "IDENTITY_CONFIRMED_OUT_OF_SCOPE_RECOMMENDED"
+      "identityDecision": "OWNER_APPROVED_EXCLUSION",
+      "archivedAt": "2026-12-09",
+      "originalRecord": {
+        "projectId": "nd-crescent-seas",
+        "slug": "crescent-seas",
+        "route": "development-crescent-seas.html",
+        "title": "Crescent Seas (residential ship concept)",
+        "contentStatus": "identity-hold",
+        "publicationStatus": "blocked",
+        "holdReason": "Residential ship concept, not a fixed-site development. Original charters terminated; The Ocean newbuild proposed. Owner scope decision required.",
+        "identityDecision": "IDENTITY_CONFIRMED_OUT_OF_SCOPE_RECOMMENDED"
+      }
     }
   ]
 }

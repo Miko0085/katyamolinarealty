@@ -4,7 +4,7 @@
   "slug": "crescent-seas",
   "route": "development-crescent-seas.html",
   "language": "en",
-  "content_status": "identity-hold",
+  "content_status": "archived",
   "verified_at": null,
   "source_facts": {
     "name": "Crescent Seas (residential ship concept)"
@@ -42,7 +42,7 @@
   },
   "catalogue_002": {
     "publication_status": "blocked",
-    "identity_status": "identity-hold",
+    "identity_status": "archived",
     "identity_reviewed_at": "2026-12-09",
     "identity_resolution": {
       "slug": "crescent-seas",
@@ -94,6 +94,13 @@
         "Current shipyard contract, financing, construction and launch verification",
         "Legal ownership terms"
       ]
+    },
+    "owner_decision": {
+      "date": "2026-12-09",
+      "batch": "IDENTITY-DECISIONS-001",
+      "decision": "OWNER_APPROVED_EXCLUSION",
+      "excluded_from": "New Developments",
+      "transfer_to_yachts": false
     }
   }
 }

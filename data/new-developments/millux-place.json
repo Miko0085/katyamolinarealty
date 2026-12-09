@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-millux-place",
+  "slug": "millux-place",
+  "route": "development-millux-place.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Millux Place",
+    "location": "Brickell, Miami",
+    "address": "239 SW 12th Street, Miami, FL 33130",
+    "stories": 9,
+    "residences": 99,
+    "status": "Pre-construction; October 22, 2026 permit review reported no issued new-construction permit",
+    "configuration": "Boutique condominium; developer advertises nine floors and furnished residences.",
+    "developers": [
+      "Habitat Group",
+      "BI Group USA (named in developer marketing)"
+    ],
+    "architect": "Kobi Karp",
+    "official_website": "https://milluxplacebrickell.com/"
+  },
+  "source_urls": [
+    "https://habitatgroup.com/millux-place/",
+    "https://milluxplacebrickell.com/",
+    "https://www.rehubmiami.com/blog/millux-place-brickell-guide"
+  ],
+  "content_hash": "c4818f37f9da78d35364327b3dffb22e9f93d81cbbf597e9fd786473d5b05854",
+  "translatable_fields": {
+    "title": "Millux Place",
+    "summary": "A planned boutique condominium in Brickell with furnished residences and a rooftop leisure area. The development is marketed by Habitat Group and BI Group USA; physical construction commencement and delivery remain unconfirmed.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Features and dates may change. Rental terms, ownership and availability require direct confirmation. No publication or commercial terms approved.",
+    "residence_features": [
+      "Furnished residential layouts",
+      "Contemporary interior design"
+    ],
+    "amenities": [
+      "Rooftop pool",
+      "Fitness center",
+      "Resident lounge"
+    ]
+  },
+  "verification": {
+    "corrected": [
+      "Owner approved replacement of Habitat Collection portfolio slot with Millux Place."
+    ],
+    "removed": [],
+    "missing_data": [
+      "Current issued building permit and actual construction start",
+      "Confirmed delivery and condominium residence schedule",
+      "Legal seller and developer-of-record confirmation",
+      "Verified coordinates",
+      "Documented imagery reuse authorization"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "35 planned objects mapped by source manifest and SHA-256; no media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "IDENTITY-DECISIONS-001",
+    "publication_status": "blocked",
+    "identity_status": "confirmed",
+    "source_evidence": [
+      {
+        "url": "https://habitatgroup.com/millux-place/",
+        "supports": "Official developer page confirms address, nine floors, 99 residences, Kobi Karp, named developers, furnished homes and rooftop amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://milluxplacebrickell.com/",
+        "supports": "Official sales site confirms nine floors, 99 units and rooftop pool and fitness facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/millux-place-brickell-guide",
+        "supports": "November 2026 secondary report of October 22 city permit check: new-construction permit not issued; delivery target and developer-of-record require confirmation.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Older marketing and broker sources use eight floors; current official developer and sales sites use nine. Nine is the marketed floor count, not a verified permit count.",
+      "Older delivery targets are not independently confirmed; omit completion date.",
+      "Developer partnership is as marketed; confirm legal seller. No unconditional rental permission asserted."
+    ],
+    "missing": [
+      "Current issued building permit and actual construction start",
+      "Confirmed delivery and condominium residence schedule",
+      "Legal seller and developer-of-record confirmation",
+      "Verified coordinates",
+      "Documented imagery reuse authorization"
+    ],
+    "replaces_project_id": "nd-habitat-collection",
+    "original_source_slug": "habitat-collection",
+    "media_mapping_file": "artifacts/qa/NEW-DEVELOPMENTS-CATALOGUE-002/IDENTITY-DECISIONS-001/media-reassignment.json"
+  }
+}

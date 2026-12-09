@@ -40,7 +40,7 @@ function renderCatalogue(catalogue,drafts){
   const reviewed=drafts.filter(d=>d.contentStatus==='content-review').length;
   return html.replace(end,'</article>'+cards+'</div></section><section class="quick-inquiry"')
     .replace('<h2>All New Developments</h2>','<h2>New Developments — internal review</h2>')
-    .replace('Explore 20 projects from the previous Molina website. Project status, prices and availability require confirmation.','88 registry entries: 20 existing projects, '+reviewed+' new content-review pages, '+drafts.filter(d=>d.contentStatus==='draft').length+' unresearched drafts, '+drafts.filter(d=>d.contentStatus==='identity-hold').length+' identity holds. Not for production publication.')
+    .replace('Explore 20 projects from the previous Molina website. Project status, prices and availability require confirmation.',(([...catalogue.matchAll(/<article class="card"/g)].length)+drafts.length)+' catalogue entries: '+[...catalogue.matchAll(/<article class="card"/g)].length+' existing projects, '+reviewed+' new content-review pages, '+drafts.filter(d=>d.contentStatus==='draft').length+' unresearched drafts, '+drafts.filter(d=>d.contentStatus==='identity-hold').length+' identity holds. Not for production publication.')
     .replace('</select></label><button class="btn" type="submit">Search',locations.map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></label><button class="btn" type="submit">Search');
 }
 function nativeDraft(d){

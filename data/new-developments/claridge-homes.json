@@ -31,7 +31,7 @@
       "Primary current offering documents",
       "No media downloaded"
     ],
-    "identity_hold": "Developer identity confirmed; 3000 Waterside and Ocean580 are distinct candidates. Original Box link or owner confirmation required."
+    "identity_hold": "Awaiting original Box share URL from source-sheet row 46. No candidate selected."
   },
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
@@ -114,6 +114,11 @@
         "Primary current offering documents",
         "No media downloaded"
       ]
+    },
+    "owner_decision": {
+      "date": "2026-12-09",
+      "batch": "IDENTITY-DECISIONS-001",
+      "decision": "WAITING_FOR_ORIGINAL_BOX_LINK"
     }
   }
 }
