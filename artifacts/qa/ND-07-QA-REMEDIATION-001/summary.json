@@ -1,0 +1,37 @@
+{
+  "task": "ND-07-QA-REMEDIATION-001",
+  "previous": {
+    "functionalRun": 48398621815,
+    "chromium": {
+      "pass": 6,
+      "fail": 170
+    },
+    "webkit": {
+      "pass": 6,
+      "fail": 170
+    },
+    "visualRun": 48400173920,
+    "visual": {
+      "pass": 208,
+      "fail": 0
+    },
+    "static": "PASS"
+  },
+  "rootCause": "Global lead-forms.js appended a second final-enquiry section to TPL-05 v2 and rewrote its real contact link to a self-anchor. The prior test stopped at the first duplicated anchor assertion on every active project route.",
+  "changes": [
+    "Preserve the renderer-owned enquiry section for v2 only, retain other forms and historical v1 behavior.",
+    "Strengthen browser assertions for unique ID, true contact link, no inserted form and actual CTA navigation.",
+    "Rerun functional and visual QA on new commit; retain functional evidence for seven days."
+  ],
+  "guardContractFixtures": {
+    "pass": 6,
+    "fail": 0
+  },
+  "syntaxChecks": "JavaScript parser passed for lead forms and test body (imports removed); CI execution pending",
+  "releaseApproved": false,
+  "baselineApproved": false,
+  "limitations": [
+    "Previous functional runs did not reach later gallery assertions. All later checks remain mandatory.",
+    "Visual baseline is unchanged, and does not cover every full page."
+  ]
+}

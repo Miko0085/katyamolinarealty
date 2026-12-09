@@ -56,6 +56,12 @@
 'use strict';
 const main=document.querySelector('main');if(!main)return;
 const page=MolinaRoute.page;
+// TPL-05 v2 owns its final-enquiry component. Preserve the review-only contact link,
+// never append a second #final-enquiry or rewrite its Contact us link into a self-anchor.
+// The legacy v1 reference and other site-wide preview forms retain their original behavior.
+if(/^development-[a-z0-9-]+\.html$/.test(page)&&
+   main.dataset.templateId==='TPL-05-VICEROY-INFORMATION'&&main.dataset.templateVersion==='2'&&
+   main.querySelector(':scope > #final-enquiry[data-template-component="final-enquiry"]'))return;
 const portraitUrl=new URL('https://media.molinagroup.co/agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg',document.currentScript.src).href;
 const yachtMode=main.dataset.yachtMode;
 const isProperty=/^property-.*\.html$/.test(page);

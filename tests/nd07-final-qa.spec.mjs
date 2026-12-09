@@ -81,8 +81,16 @@ for(const width of [1440,390]){
    expect(res?.ok()).toBe(true);
    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/i);
    await loadImage(page.locator('main .project-info-hero picture img'),hero.publicUrl);
-   await expect(page.locator('main a[href="#final-enquiry"]')).toHaveCount(1);
+   // Runtime must preserve the generator's single enquiry section and real contact link.
+   const heroCta=page.locator('main .project-info-hero a[href="#final-enquiry"]');
+   await expect(heroCta).toHaveCount(1);
+   await expect(page.locator('[id="final-enquiry"]')).toHaveCount(1);
+   await expect(page.locator('main #final-enquiry[data-template-component="final-enquiry"]')).toHaveCount(1);
    await expect(page.locator('#final-enquiry a[href="contact.html"]')).toHaveCount(1);
+   await expect(page.locator('main a[href="#final-enquiry"]')).toHaveCount(1);
+   await expect(page.locator('main [data-mol-lead-form]')).toHaveCount(0);
+   await heroCta.click();
+   await expect(page).toHaveURL(/#final-enquiry$/);
    await gallery(page.locator('#gallery [data-project-gallery]'),by('gallery').length);
    const plans=by('floorplans');
    if(plans.length){

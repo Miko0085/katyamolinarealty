@@ -8,6 +8,7 @@ on:
       - 'development-*.html'
       - 'developments*.html'
       - 'assets/**'
+      - 'tests/nd07-final-qa.spec.mjs'
       - 'data/new-development-media/**'
       - 'scripts/templates/**'
   workflow_dispatch:

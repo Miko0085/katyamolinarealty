@@ -10,6 +10,9 @@ on:
       - 'data/new-development-media/**'
       - 'assets/project-gallery.*'
       - 'assets/project-information.css'
+      - 'assets/lead-forms.js'
+      - 'assets/site.js'
+      - 'assets/site.css'
       - 'scripts/templates/**'
   workflow_dispatch:
 permissions:
@@ -44,6 +47,7 @@ jobs:
         if: always()
         with:
           name: nd07-final-qa-${{ matrix.browser }}
+          retention-days: 7
           path: |
             artifacts/qa/ND-07-FINAL-QA/
             test-results/
