@@ -6,44 +6,47 @@
       "route": "development-72-park-residences.html",
       "title": "72 Park Residences",
       "eyebrow": "MOLINA GROUP · North Beach, Miami Beach",
-      "summary": "A completed 22-story residential tower at 580 72nd Street in North Beach, developed by Lefferts with architecture by Built Form.",
+      "summary": "A completed residential tower in North Beach with open layouts and an extensive fifth-floor leisure deck. Its amenities connect indoor work and fitness spaces with outdoor recreation near the beach.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">72 Park Residences</li></ol></nav>",
       "panels": [
         {
-          "heading": "72 Park Residences",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>72 Park Residences</h3><p>A completed 22-story residential tower at 580 72nd Street in North Beach, developed by Lefferts with architecture by Built Form.</p><p>Location: North Beach, Miami Beach</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A completed residential tower in North Beach with open layouts and an extensive fifth-floor leisure deck. Its amenities connect indoor work and fitness spaces with outdoor recreation near the beach.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 580 72nd Street, Miami Beach, FL 33141</li><li>Status: Completed (2025)</li><li>Stories: 22</li></ul>"
+          "html": "<ul><li>Location: North Beach, Miami Beach</li><li>Address: 580 72nd Street, Miami Beach, FL 33141</li><li>Status: Completed in 2025; operating</li><li>Stories: 22</li><li>Residences: 206</li><li>Residence types: Studio to three-bedroom homes (confirm individual layouts)</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>150-foot pool</li><li>Coworking</li><li>Fitness center</li><li>Owners rooftop</li><li>Dining</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Open living layouts</li><li>Floor-to-ceiling glazing</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>150-foot pool and cabanas</li><li>Fitness center and yoga lounge</li><li>Coworking and social lounge</li><li>Children’s playroom and pet spa</li><li>Beach service subject to membership terms</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Lefferts</li><li>Architecture: Built Form</li><li>Interiors: Urban Robot Associates</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Lefferts</li><li>Architecture: Built Form</li><li>Interiors: Urban Robot Associates</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "72 Park Residences | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-72-park-residences",
       "slug": "72-park-residences",
-      "catalogLocation": "Miami Beach",
+      "catalogLocation": "North Beach, Miami Beach",
       "contentStatus": "sources-verified",
       "verifiedAddress": "580 72nd Street, Miami Beach, FL 33141",
       "sourceUrls": [
+        "https://72park.com/",
+        "https://72park.com/amenities/",
         "https://www.multihousingnews.com/lefferts-delivers-miami-beach-condo-tower/",
-        "https://floridayimby.com/2023/08/72-park-residences-continues-construction-at-580-72nd-st-miami-beach-florida-33141.html"
+        "https://www.hauteresidence.com/72-park/",
+        "https://joshsteinrealtor.com/miami-luxury-condos/72-park-miami-beach/"
       ],
-      "contentHash": "199b8932c400e1c16cbc957f2b5a9fbdc9672e452e01c13a56f837cf1324c9f4",
+      "contentHash": "90f11772e7c72179cfcb8243655768dc0c2495b7b314ef4acc62d0dec5ea2d14",
       "translatableFields": [
         "title",
         "summary",
@@ -61,45 +64,47 @@
     {
       "route": "development-888-brickell.html",
       "title": "888 Brickell",
-      "eyebrow": "MOLINA GROUP · Brickell",
-      "summary": "A planned 90-story Dolce&Gabbana-branded tower at 888 Brickell Avenue by JDS Development Group, with 259 residences, a hotel and design by Studio Sofield.",
+      "eyebrow": "MOLINA GROUP · Brickell, Miami",
+      "summary": "A planned Dolce&Gabbana-branded condominium-hotel in Brickell. JDS describes furnished residences with flexible internal configurations and separate hotel-style and private residential amenities.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">888 Brickell</li></ol></nav>",
       "panels": [
         {
-          "heading": "888 Brickell",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>888 Brickell</h3><p>A planned 90-story Dolce&amp;Gabbana-branded tower at 888 Brickell Avenue by JDS Development Group, with 259 residences, a hotel and design by Studio Sofield.</p><p>Location: Brickell</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A planned Dolce&amp;Gabbana-branded condominium-hotel in Brickell. JDS describes furnished residences with flexible internal configurations and separate hotel-style and private residential amenities.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 888 Brickell Avenue, Miami, FL</li><li>Stories: 90</li><li>Residences: 259</li></ul>"
+          "html": "<ul><li>Location: Brickell, Miami</li><li>Address: 888 Brickell Avenue, Miami, FL 33131</li><li>Status: Planned; developer lists under construction, but physical tower construction not independently confirmed; equity investor search reported October 2026</li><li>Configuration: Marketed 90-story condominium-hotel; differing floor counts reported in filings.</li><li>Residences: 259</li><li>Residence types: One- to four-bedroom hybrid residences</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Indoor padel</li><li>Wellness spa</li><li>Private dining</li><li>Concierge</li><li>Screening room</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Furnished one- to four-bedroom layouts</li><li>Flexible suite configurations</li><li>Stone and custom-designed interior finishes</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Pool club</li><li>Resident lounge</li><li>Hotel hospitality and private resident facilities</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: JDS Development Group</li><li>Architecture: Studio Sofield (design); ODP Architecture &amp; Design (architect of record)</li><li>Interiors: Dolce&amp;Gabbana</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: JDS Development Group</li><li>Architecture: Studio Sofield (facade concept); ODP Architecture &amp; Design (executive architect)</li><li>Interiors: Dolce&amp;Gabbana</li><li>Landscape: Kimley-Horn</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "888 Brickell | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-888-brickell",
       "slug": "888-brickell",
-      "catalogLocation": "Brickell",
+      "catalogLocation": "Brickell, Miami",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "888 Brickell Avenue, Miami, FL",
+      "verifiedAddress": "888 Brickell Avenue, Miami, FL 33131",
       "sourceUrls": [
-        "https://floridayimby.com/2023/09/dolce-gabbana-joins-forces-with-jds-for-supertall-tower-at-888-brickell-avenue-in-miami.html",
-        "https://www.dezeen.com/2024/04/03/dolce-gabbana-first-branded-supertall-hotel-miami/amp/"
+        "https://jdsdevelopment.com/portfolio/888-brickell-avenue",
+        "https://www.hauteresidence.com/news/jds-seeks-minority-equity-investor-for-dolce-gabbana-branded-brickell-supertall-at-888-brickell/",
+        "https://www.groundbreak.city/miami/888-brickell-dolce-gabbana-approved-brickell",
+        "https://joshsteinrealtor.com/new-construction/888-brickell-dolce-gabbana-miami/"
       ],
-      "contentHash": "95d7b2a680fe80c948773868a285860e936caeb6f4d991c7d446fe1524281158",
+      "contentHash": "f8c81eaa727368dc6ec029bf8ea725d15b4ef056af22f77e1c09c4a4c06971fd",
       "translatableFields": [
         "title",
         "summary",
@@ -118,44 +123,46 @@
       "route": "development-armani-casa.html",
       "title": "Armani Casa",
       "eyebrow": "MOLINA GROUP · Pompano Beach",
-      "summary": "Two 19-story oceanfront towers at 1550 N Ocean Boulevard with 28 full-floor ARMANI/CASA residences, one residence per floor.",
+      "summary": "Two planned oceanfront towers with a limited collection of full-floor residences. West 8's landscape design connects private gardens and pool areas with the coastal surroundings.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Armani Casa</li></ol></nav>",
       "panels": [
         {
-          "heading": "Armani Casa",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Armani Casa</h3><p>Two 19-story oceanfront towers at 1550 N Ocean Boulevard with 28 full-floor ARMANI/CASA residences, one residence per floor.</p><p>Location: Pompano Beach</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>Two planned oceanfront towers with a limited collection of full-floor residences. West 8&#39;s landscape design connects private gardens and pool areas with the coastal surroundings.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 1550 N Ocean Boulevard, Pompano Beach, FL</li><li>Configuration: Two 19-story oceanfront towers; one full-floor residence per floor</li><li>Stories: 19</li><li>Residences: 28</li></ul>"
+          "html": "<ul><li>Location: Pompano Beach</li><li>Address: 1550 North Ocean Boulevard, Pompano Beach, FL 33062</li><li>Status: Pre-construction; physical start not confirmed as of November 30, 2026</li><li>Configuration: Two 19-story towers with 28 full-floor homes in total.</li><li>Stories: 19</li><li>Residences: 28</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Lap pool</li><li>Spa and hammam</li><li>Business lounge</li><li>Fitness studio</li><li>Watersports storage</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Full-floor residences</li><li>Wraparound terraces</li><li>ARMANI/CASA interior design</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Two pools and cabanas</li><li>Outdoor spa and plunge pool</li><li>Meditation garden</li><li>Wellness center</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: SP Developments and partners</li><li>Architecture: G3 Architecture</li><li>Interiors: ARMANI/CASA</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: SP Developments / GCF Development / Vertical Developments / WellDuo</li><li>Architecture: G3 Architecture</li><li>Interiors: ARMANI/CASA</li><li>Landscape: West 8</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Armani Casa | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-armani-casa",
       "slug": "armani-casa",
       "catalogLocation": "Pompano Beach",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "1550 N Ocean Boulevard, Pompano Beach, FL",
+      "verifiedAddress": "1550 North Ocean Boulevard, Pompano Beach, FL 33062",
       "sourceUrls": [
-        "https://floridayimby.com/2024/11/the-armani-group-partners-with-south-florida-developers-for-armani-casa-residences-pompano-beach.html",
-        "https://therealdeal.com/miami/2024/11/18/two-tower-armani-casa-condo-project-planned-in-pompano-beach"
+        "https://www.west8.com/projects/armani-casa-residences-pompano/",
+        "https://therealdeal.com/miami/2026/06/12/pompano-beach-boom-14-major-real-estate-projects-underway/",
+        "https://www.floridaluxurycondos.com/news/new-condos-on-hillsboro-mile-and-pompano-beach-building-by-building",
+        "https://www.rehubmiami.com/blog/armani-casa-residences-pompano-beach-guide"
       ],
-      "contentHash": "9f37b0593fea9bd4eeb139b8c6c9f753ca0c4bef9a9a01fcfa6e6ca4473f9933",
+      "contentHash": "24bd6f5b8a5a2fab7b7dd24bf44eab8dea11e5b803c8cd0836158be9a57175bb",
       "translatableFields": [
         "title",
         "summary",
@@ -174,44 +181,45 @@
       "route": "development-bentley-residences.html",
       "title": "Bentley Residences",
       "eyebrow": "MOLINA GROUP · Sunny Isles Beach",
-      "summary": "A Bentley-branded oceanfront tower under construction at 18401 Collins Avenue by Dezer Development, with 216 residences and Sieger Suarez architecture.",
+      "summary": "An oceanfront Bentley-branded tower under construction in Sunny Isles Beach. Homes are designed with private terraces, pools and in-residence vehicle garages served by the building's car elevator.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Bentley Residences</li></ol></nav>",
       "panels": [
         {
-          "heading": "Bentley Residences",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Bentley Residences</h3><p>A Bentley-branded oceanfront tower under construction at 18401 Collins Avenue by Dezer Development, with 216 residences and Sieger Suarez architecture.</p><p>Location: Sunny Isles Beach</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>An oceanfront Bentley-branded tower under construction in Sunny Isles Beach. Homes are designed with private terraces, pools and in-residence vehicle garages served by the building&#39;s car elevator.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 18401 Collins Avenue, Sunny Isles Beach, FL</li><li>Status: Under construction</li><li>Residences: 216</li></ul>"
+          "html": "<ul><li>Location: Sunny Isles Beach</li><li>Address: 18401 Collins Avenue, Sunny Isles Beach, FL</li><li>Status: Under construction; vertical structure reported at approximately level 13 in August 2026</li><li>Configuration: Bentley brand page lists 61 storeys; construction coverage uses 62.</li><li>Residences: 216</li><li>Residence types: Three- to five-bedroom residences (construction reporting)</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private pools</li><li>Cinema</li><li>Restaurant</li><li>Oceanfront pool deck</li><li>Spa</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Private terrace pools and outdoor kitchens</li><li>Floor-to-ceiling glazing</li><li>Private sky garages accessed by Dezervator</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Resident dining concept</li><li>Wellness and leisure facilities</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Dezer Development (with Bentley Motors)</li><li>Architecture: Sieger Suarez Architects</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Dezer Development</li><li>Architecture: Sieger Suarez Architects</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Bentley Residences | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-bentley-residences",
       "slug": "bentley-residences",
       "catalogLocation": "Sunny Isles Beach",
       "contentStatus": "sources-verified",
       "verifiedAddress": "18401 Collins Avenue, Sunny Isles Beach, FL",
       "sourceUrls": [
-        "https://www.e-architect.com/miami/bentley-residences-sunny-isles-beach",
-        "https://www.dezeen.com/?p=1974262"
+        "https://www.bentleymotors.com/en/collaborations/residences/miami.html",
+        "https://floridayimby.com/2026/08/vertical-construction-progresses-on-62-story-bentley-residences-in-sunny-isles-beach.html",
+        "https://profilemiami.com/miamirealestate/2026/6/11/construction-on-dezer-developments-bentley-residences-miami-passes-level-7-in-sunny-isles-beach"
       ],
-      "contentHash": "6ac72d62cee8a2f373d7f8447f1ed03795b141a5dc1decb990ecf1332d3af80f",
+      "contentHash": "8bbe3f38778b661f4905f92c5069b7760bd6c1009d404d61a7aaa2bfc43ee883",
       "translatableFields": [
         "title",
         "summary",
@@ -229,44 +237,48 @@
     {
       "route": "development-domus-flats.html",
       "title": "Domus Flats",
-      "eyebrow": "MOLINA GROUP · Brickell",
-      "summary": "Domus FLATS by North Development: furnished, flexible-stay residences in Brickell, presented as Domus Brickell Park and Domus Brickell Center.",
+      "eyebrow": "MOLINA GROUP · West Brickell, Miami",
+      "summary": "A portfolio of two distinct West Brickell residential developments offering furnished homes with a hospitality-oriented service model. Brickell Park is completed; Brickell Center remains under construction.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Domus Flats</li></ol></nav>",
       "panels": [
         {
-          "heading": "Domus Flats",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Domus Flats</h3><p>Domus FLATS by North Development: furnished, flexible-stay residences in Brickell, presented as Domus Brickell Park and Domus Brickell Center.</p><p>Location: Brickell</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A portfolio of two distinct West Brickell residential developments offering furnished homes with a hospitality-oriented service model. Brickell Park is completed; Brickell Center remains under construction.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Configuration: Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center</li></ul>"
+          "html": "<ul><li>Location: West Brickell, Miami</li><li>Status: Brickell Park completed in 2026; Brickell Center under construction</li><li>Configuration: Brickell Park: 12 stories, 171 homes, 1611 SW 2nd Avenue. Brickell Center: 35 stories, 579 homes, separate site on SW 2nd Avenue.</li></ul>"
         },
         {
-          "heading": "Explore the two Domus concepts",
-          "html": "<h3>Explore the two Domus concepts</h3><p><strong>Domus Brickell Park</strong> — boutique residential stays.</p><p><strong>Domus Brickell Center</strong> — urban residences with flexible hospitality.</p>"
+          "heading": "Residence features",
+          "html": "<ul><li>Furnished residence layouts</li><li>Flexible-stay design concept</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Brickell Park fitness, stretching studio and steam room</li><li>Brickell Park treatment room</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: North Development (Oak Capital and Edifica joint venture)</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: North Development (Oak Capital and Edifica joint venture)</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Domus Flats | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-domus-flats",
       "slug": "domus-flats",
-      "catalogLocation": "Brickell",
+      "catalogLocation": "West Brickell, Miami",
       "contentStatus": "sources-verified",
       "sourceUrls": [
-        "https://profilemiamire.com/miamirealestate/2024/3/4/domus-brickell-park-now-over-50-sold-as-developer-converts-contracts-to-reservations",
-        "https://www.miamicondoinvestments.com/wp-content/uploads/2023/03/Domus-Brickell-Park-Fact-Sheet-English.pdf"
+        "https://brickellpark.domusflats.com/",
+        "https://floridayimby.com/2026/07/how-domus-brickell-park-blends-hospitality-technology-and-flexible-ownership-in-brickell.html",
+        "https://www.miamibuilds.com/listings/L29",
+        "https://adidotanz.com/developments/domus-brickell-park/",
+        "https://brickellcenter.domusflats.com/residences/",
+        "https://own.miami/brickell/news/domus-brickell-center-status-october-2026"
       ],
-      "contentHash": "3b356110e25ae5a91c95b7b1125ef8553ca172afb4b6c51615f5211a72da32fe",
+      "contentHash": "9f07041779fff1c2dd0fedc07519d325d64243f552672c2abd84b72178b60ce8",
       "translatableFields": [
         "title",
         "summary",
@@ -279,50 +291,55 @@
         "en": "source_updated",
         "es": "pending_l10n_integration",
         "ru": "pending_l10n_integration"
-      }
+      },
+      "verifiedAddress": ""
     },
     {
       "route": "development-edge-house.html",
       "title": "Edge House",
-      "eyebrow": "MOLINA GROUP · Edgewater",
-      "summary": "A 57-story Edgewater tower under construction at 1837 NE 4th Avenue by Grupo T&C, with Kobi Karp architecture and furnished, home-sharing-friendly residences.",
+      "eyebrow": "MOLINA GROUP · Edgewater, Miami",
+      "summary": "A planned furnished residential tower in Edgewater with a flexible-stay concept and shared wellness, social and work facilities. Foundation work advanced in 2026 and vertical construction has been reported.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Edge House</li></ol></nav>",
       "panels": [
         {
-          "heading": "Edge House",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Edge House</h3><p>A 57-story Edgewater tower under construction at 1837 NE 4th Avenue by Grupo T&amp;C, with Kobi Karp architecture and furnished, home-sharing-friendly residences.</p><p>Location: Edgewater</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A planned furnished residential tower in Edgewater with a flexible-stay concept and shared wellness, social and work facilities. Foundation work advanced in 2026 and vertical construction has been reported.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 1837 NE 4th Avenue, Miami, FL</li><li>Status: Under construction</li><li>Stories: 57</li></ul>"
+          "html": "<ul><li>Location: Edgewater, Miami</li><li>Address: 1837 NE 4th Avenue, Miami, FL</li><li>Status: Under construction; vertical construction reported in 2026</li><li>Stories: 57</li><li>Residences: 608</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rental reservation system (source excerpt)</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Finished and furnished homes</li><li>Studio through three-bedroom layout options</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Two pools and poolside bar</li><li>Fitness and wellness facilities</li><li>Lobby lounge and gourmet market</li><li>Resident lounge and library</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Grupo T&amp;C</li><li>Architecture: Kobi Karp</li><li>Interiors: Adriana Hoyos Design Studio</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Grupo T&amp;C</li><li>Architecture: Kobi Karp Architecture &amp; Interior Design</li><li>Interiors: Adriana Hoyos Design Studio</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Edge House | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-edge-house",
       "slug": "edge-house",
-      "catalogLocation": "Edgewater",
+      "catalogLocation": "Edgewater, Miami",
       "contentStatus": "sources-verified",
       "verifiedAddress": "1837 NE 4th Avenue, Miami, FL",
       "sourceUrls": [
-        "https://floridayimby.com/2025/04/57-story-edge-house-miami-breaks-ground-at-1837-ne-4th-avenue-in-edgewater-miami.html",
-        "https://profilemiamire.com/miamirealestate/2025/3/28/grupo-tampc-breaks-ground-on-edge-house-miami-in-edgewater"
+        "https://edgehousemiami.com/amenities/",
+        "https://thornton-inc.com/projects/edge-house-miami",
+        "https://floridayimby.com/2026/05/foundation-work-advances-for-edge-house-miami-at-1825-ne-4th-avenue-in-edgewater.html",
+        "https://theconstructionbroadsheet.com/edge-house-miami-starts-vertical-construction-p2285-174.htm",
+        "https://www.miamicondoinvestments.com/edge-house-condos",
+        "https://thea.studio/building-edge-house-miami.html"
       ],
-      "contentHash": "b6683691c4275ad305dfe91f75f9dcc2c8c820c1c93fae9b58487089de65d6ab",
+      "contentHash": "eec3540c9c0bcb7428cc8c20b3113fbaae91ec8687b1c3c6d14400508870f0ad",
       "translatableFields": [
         "title",
         "summary",
@@ -340,45 +357,49 @@
     {
       "route": "development-icon-beach-hollywood.html",
       "title": "Icon Beach Hollywood",
-      "eyebrow": "MOLINA GROUP · Hollywood",
-      "summary": "A 38-story waterfront tower at 3724 South Ocean Drive by Related Group and BH Group, with Meyer Davis interiors, a private marina and a resident beach club.",
+      "eyebrow": "MOLINA GROUP · Hollywood Beach",
+      "summary": "A residential tower under construction on the Intracoastal side of Hollywood Beach, with marina and beach club facilities. The development is designed around waterfront views, outdoor leisure and wellness.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Icon Beach Hollywood</li></ol></nav>",
       "panels": [
         {
-          "heading": "Icon Beach Hollywood",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Icon Beach Hollywood</h3><p>A 38-story waterfront tower at 3724 South Ocean Drive by Related Group and BH Group, with Meyer Davis interiors, a private marina and a resident beach club.</p><p>Location: Hollywood</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A residential tower under construction on the Intracoastal side of Hollywood Beach, with marina and beach club facilities. The development is designed around waterfront views, outdoor leisure and wellness.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 3724 South Ocean Drive, Hollywood, FL</li><li>Stories: 38</li></ul>"
+          "html": "<ul><li>Location: Hollywood Beach</li><li>Address: 3724 South Ocean Drive, Hollywood, FL</li><li>Status: Under construction; June 2026 groundbreaking reported</li><li>Stories: 38</li><li>Residences: 350</li><li>Residence types: One- to three-bedroom residences</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private 32-slip marina</li><li>Resident beach club</li><li>Marina access</li><li>Beach club</li><li>Pool</li><li>Wellness center</li><li>Outdoor cinema</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Water-oriented residence layouts</li><li>One- to three-bedroom configurations</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Dedicated marina</li><li>Full-service beach club</li><li>Pool with sun shelf</li><li>Spa and wellness center</li><li>Fitness club</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Related Group and BH Group</li><li>Architecture: Cohen Freedman Encinosa &amp; Associates</li><li>Interiors: Meyer Davis</li><li>Landscape: Witkin Hults + Partners</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Related Group / BH Group</li><li>Architecture: Cohen Freedman Encinosa &amp; Associates</li><li>Interiors: Meyer Davis</li><li>Landscape: Witkin Hults + Partners</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Icon Beach Hollywood | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-01 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-icon-beach-hollywood",
       "slug": "icon-beach-hollywood",
-      "catalogLocation": "Hollywood",
+      "catalogLocation": "Hollywood Beach",
       "contentStatus": "sources-verified",
       "verifiedAddress": "3724 South Ocean Drive, Hollywood, FL",
       "sourceUrls": [
-        "https://floridayimby.com/2025/11/groundbreaking-expected-in-2026-for-icon-beach-waterfront-residences-in-hollywood-florida.html",
-        "https://www.mannpublications.com/mannreport/2026/06/18/hollywoods-defining-address-breaks-ground-icon-beach-waterfront-residences-arrives-on-the-citys-shoreline-with-a-new-standard-of-understated-coastal-luxury/"
+        "https://relatedgroup.com/properties/icon-beach/",
+        "https://commercialobserver.com/2026/04/related-group-bh-icon-beach-waterfront-residences-hollywood-tyko/",
+        "https://southfloridaagentmagazine.com/2026/07/27/icon-beach-waterfront-residences-breaks-ground/",
+        "https://www.connectcre.com/stories/work-underway-on-relateds-hollywood-highrise/",
+        "https://www.floridaluxurycondos.com/news/new-condos-in-hollywood-and-hallandale-beach-building-by-building",
+        "https://iconbeachresidences.com/location/"
       ],
-      "contentHash": "a8a0198df4c745515d41984894fc3440d423c1ee62937456baf21438a4046bcb",
+      "contentHash": "8f4a9123396fe04a1483a83939faf6b7439ed1a5446558193b0b8f6af7034bb7",
       "translatableFields": [
         "title",
         "summary",

@@ -1,0 +1,118 @@
+{
+  "task": "ND-05",
+  "batch": "P4-01",
+  "date": "2026-12-09",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "checks": {
+    "pages": 7,
+    "publicCards": 20,
+    "draftCards": 88,
+    "otherRecordsUnchanged": true,
+    "otherFactsUnchanged": true,
+    "draftRecordsUnchanged": true,
+    "headPreserved": true,
+    "noNewProjectMedia": true,
+    "noindex": true,
+    "domusNoMap": true,
+    "allRoutesLinked": true,
+    "noConflictingFloorScalar": true
+  },
+  "records": [
+    {
+      "path": "development-72-park-residences.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-888-brickell.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-armani-casa.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-bentley-residences.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-domus-flats.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-edge-house.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-icon-beach-hollywood.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    }
+  ],
+  "limitations": [
+    "Renderer functions executed in JavaScript connector, no Node CLI or browser test.",
+    "English working branch only; existing routes and SEO head preserved.",
+    "All publication changes require approval; no R2 uploads."
+  ]
+}

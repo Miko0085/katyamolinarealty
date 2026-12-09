@@ -19,13 +19,23 @@
         },
         {
           "label": "Status",
-          "value": "Completed (2025)",
-          "sourceText": "Status: Completed (2025)"
+          "value": "Completed in 2025; operating",
+          "sourceText": "Status: Completed in 2025; operating"
         },
         {
           "label": "Stories",
           "value": "22",
           "sourceText": "Stories: 22"
+        },
+        {
+          "label": "Residences",
+          "value": "206",
+          "sourceText": "Residences: 206"
+        },
+        {
+          "label": "Residence types",
+          "value": "Studio to three-bedroom homes (confirm individual layouts)",
+          "sourceText": "Residence types: Studio to three-bedroom homes (confirm individual layouts)"
         }
       ]
     },
@@ -35,23 +45,33 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell",
-          "sourceText": "Location: Brickell"
+          "value": "Brickell, Miami",
+          "sourceText": "Location: Brickell, Miami"
         },
         {
           "label": "Address",
-          "value": "888 Brickell Avenue, Miami, FL",
-          "sourceText": "Address: 888 Brickell Avenue, Miami, FL"
+          "value": "888 Brickell Avenue, Miami, FL 33131",
+          "sourceText": "Address: 888 Brickell Avenue, Miami, FL 33131"
         },
         {
-          "label": "Stories",
-          "value": "90",
-          "sourceText": "Stories: 90"
+          "label": "Status",
+          "value": "Planned; developer lists under construction, but physical tower construction not independently confirmed; equity investor search reported October 2026",
+          "sourceText": "Status: Planned; developer lists under construction, but physical tower construction not independently confirmed; equity investor search reported October 2026"
+        },
+        {
+          "label": "Configuration",
+          "value": "Marketed 90-story condominium-hotel; differing floor counts reported in filings.",
+          "sourceText": "Configuration: Marketed 90-story condominium-hotel; differing floor counts reported in filings."
         },
         {
           "label": "Residences",
           "value": "259",
           "sourceText": "Residences: 259"
+        },
+        {
+          "label": "Residence types",
+          "value": "One- to four-bedroom hybrid residences",
+          "sourceText": "Residence types: One- to four-bedroom hybrid residences"
         }
       ]
     },
@@ -66,13 +86,18 @@
         },
         {
           "label": "Address",
-          "value": "1550 N Ocean Boulevard, Pompano Beach, FL",
-          "sourceText": "Address: 1550 N Ocean Boulevard, Pompano Beach, FL"
+          "value": "1550 North Ocean Boulevard, Pompano Beach, FL 33062",
+          "sourceText": "Address: 1550 North Ocean Boulevard, Pompano Beach, FL 33062"
+        },
+        {
+          "label": "Status",
+          "value": "Pre-construction; physical start not confirmed as of November 30, 2026",
+          "sourceText": "Status: Pre-construction; physical start not confirmed as of November 30, 2026"
         },
         {
           "label": "Configuration",
-          "value": "Two 19-story oceanfront towers; one full-floor residence per floor",
-          "sourceText": "Configuration: Two 19-story oceanfront towers; one full-floor residence per floor"
+          "value": "Two 19-story towers with 28 full-floor homes in total.",
+          "sourceText": "Configuration: Two 19-story towers with 28 full-floor homes in total."
         },
         {
           "label": "Stories",
@@ -102,13 +127,23 @@
         },
         {
           "label": "Status",
-          "value": "Under construction",
-          "sourceText": "Status: Under construction"
+          "value": "Under construction; vertical structure reported at approximately level 13 in August 2026",
+          "sourceText": "Status: Under construction; vertical structure reported at approximately level 13 in August 2026"
+        },
+        {
+          "label": "Configuration",
+          "value": "Bentley brand page lists 61 storeys; construction coverage uses 62.",
+          "sourceText": "Configuration: Bentley brand page lists 61 storeys; construction coverage uses 62."
         },
         {
           "label": "Residences",
           "value": "216",
           "sourceText": "Residences: 216"
+        },
+        {
+          "label": "Residence types",
+          "value": "Three- to five-bedroom residences (construction reporting)",
+          "sourceText": "Residence types: Three- to five-bedroom residences (construction reporting)"
         }
       ]
     },
@@ -118,13 +153,18 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell",
-          "sourceText": "Location: Brickell"
+          "value": "West Brickell, Miami",
+          "sourceText": "Location: West Brickell, Miami"
+        },
+        {
+          "label": "Status",
+          "value": "Brickell Park completed in 2026; Brickell Center under construction",
+          "sourceText": "Status: Brickell Park completed in 2026; Brickell Center under construction"
         },
         {
           "label": "Configuration",
-          "value": "Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center",
-          "sourceText": "Configuration: Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center"
+          "value": "Brickell Park: 12 stories, 171 homes, 1611 SW 2nd Avenue. Brickell Center: 35 stories, 579 homes, separate site on SW 2nd Avenue.",
+          "sourceText": "Configuration: Brickell Park: 12 stories, 171 homes, 1611 SW 2nd Avenue. Brickell Center: 35 stories, 579 homes, separate site on SW 2nd Avenue."
         }
       ]
     },
@@ -134,8 +174,8 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Edgewater",
-          "sourceText": "Location: Edgewater"
+          "value": "Edgewater, Miami",
+          "sourceText": "Location: Edgewater, Miami"
         },
         {
           "label": "Address",
@@ -144,13 +184,18 @@
         },
         {
           "label": "Status",
-          "value": "Under construction",
-          "sourceText": "Status: Under construction"
+          "value": "Under construction; vertical construction reported in 2026",
+          "sourceText": "Status: Under construction; vertical construction reported in 2026"
         },
         {
           "label": "Stories",
           "value": "57",
           "sourceText": "Stories: 57"
+        },
+        {
+          "label": "Residences",
+          "value": "608",
+          "sourceText": "Residences: 608"
         }
       ]
     },
@@ -160,8 +205,8 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Hollywood",
-          "sourceText": "Location: Hollywood"
+          "value": "Hollywood Beach",
+          "sourceText": "Location: Hollywood Beach"
         },
         {
           "label": "Address",
@@ -169,9 +214,24 @@
           "sourceText": "Address: 3724 South Ocean Drive, Hollywood, FL"
         },
         {
+          "label": "Status",
+          "value": "Under construction; June 2026 groundbreaking reported",
+          "sourceText": "Status: Under construction; June 2026 groundbreaking reported"
+        },
+        {
           "label": "Stories",
           "value": "38",
           "sourceText": "Stories: 38"
+        },
+        {
+          "label": "Residences",
+          "value": "350",
+          "sourceText": "Residences: 350"
+        },
+        {
+          "label": "Residence types",
+          "value": "One- to three-bedroom residences",
+          "sourceText": "Residence types: One- to three-bedroom residences"
         }
       ]
     },
