@@ -1193,5 +1193,7 @@
   "limitations": [
     "Original binary media unavailable; do not infer actual file existence, checksum integrity, actual dimensions, licenses or R2 availability from manifest.",
     "No publication or R2 changes."
-  ]
+  ],
+  "transferred_per_project_rows_sha256": "bf05afdeb3c655f42b3b0d32118da76109f7333be652c150355d17e2cd6e75b0",
+  "transferred_per_project_rows_match_local": true
 }

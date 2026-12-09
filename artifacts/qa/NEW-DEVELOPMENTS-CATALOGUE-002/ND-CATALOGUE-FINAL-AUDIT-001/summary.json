@@ -118,6 +118,11 @@
       "pass": 85,
       "fail": 0,
       "not_applicable": 1
+    },
+    "catalogueLocationFilter": {
+      "pass": 0,
+      "fail": 2,
+      "not_applicable": 0
     }
   },
   "page_file_links": 6427,
@@ -142,6 +147,44 @@
       },
       "remoteLofty": [
         "development-viceroy-residences.html"
+      ],
+      "affectedCards": [
+        {
+          "route": "development-888-brickell.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-domus-flats.html",
+          "location": "West Brickell, Miami"
+        },
+        {
+          "route": "development-edge-house.html",
+          "location": "Edgewater, Miami"
+        },
+        {
+          "route": "development-ora-by-casa-tua.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-nomad-residences-wynwood.html",
+          "location": "Wynwood, Miami"
+        },
+        {
+          "route": "development-villa-miami.html",
+          "location": "Edgewater, Miami"
+        },
+        {
+          "route": "development-mercedes-benz-places.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-icon-beach-hollywood.html",
+          "location": "Hollywood Beach"
+        },
+        {
+          "route": "development-72-park-residences.html",
+          "location": "North Beach, Miami Beach"
+        }
       ]
     },
     "draft": {
@@ -156,11 +199,80 @@
       },
       "remoteLofty": [
         "development-viceroy-residences.html"
+      ],
+      "affectedCards": [
+        {
+          "route": "development-domus-flats.html",
+          "location": "West Brickell, Miami"
+        }
       ]
     },
     "regeneration": "PASS (separate connector execution)",
     "linked_routes_exact": true,
-    "archive_and_hold_routes_absent": true
+    "archive_and_hold_routes_absent": true,
+    "filterAudit": {
+      "public": {
+        "missing": [
+          "Brickell, Miami",
+          "West Brickell, Miami",
+          "Edgewater, Miami",
+          "Wynwood, Miami",
+          "Hollywood Beach",
+          "North Beach, Miami Beach"
+        ],
+        "affected": [
+          {
+            "route": "development-888-brickell.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-domus-flats.html",
+            "location": "West Brickell, Miami"
+          },
+          {
+            "route": "development-edge-house.html",
+            "location": "Edgewater, Miami"
+          },
+          {
+            "route": "development-ora-by-casa-tua.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-nomad-residences-wynwood.html",
+            "location": "Wynwood, Miami"
+          },
+          {
+            "route": "development-villa-miami.html",
+            "location": "Edgewater, Miami"
+          },
+          {
+            "route": "development-mercedes-benz-places.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-icon-beach-hollywood.html",
+            "location": "Hollywood Beach"
+          },
+          {
+            "route": "development-72-park-residences.html",
+            "location": "North Beach, Miami Beach"
+          }
+        ],
+        "pass": false
+      },
+      "draft": {
+        "missing": [
+          "West Brickell, Miami"
+        ],
+        "affected": [
+          {
+            "route": "development-domus-flats.html",
+            "location": "West Brickell, Miami"
+          }
+        ],
+        "pass": false
+      }
+    }
   },
   "source_reference_entries": 425,
   "records_with_missing_data": 86,
@@ -188,9 +300,11 @@
     {
       "id": "ND-AUD-002",
       "priority": "P1",
-      "scope": 1,
-      "issue": "West Brickell, Miami (Domus FLATS) not in filter options. site.js uses exact data-kind comparison.",
-      "fix": "Derive location options from actual cards in both catalogues; test selection."
+      "scope": 9,
+      "issue": "Location filter options missing for six distinct current card location values in public 20-card catalogue, and one in the draft catalogue. site.js uses exact data-kind comparison.",
+      "fix": "Derive location options from actual cards in both catalogues; test selection.",
+      "public_affected_cards": 9,
+      "draft_affected_cards": 1
     },
     {
       "id": "ND-AUD-003",

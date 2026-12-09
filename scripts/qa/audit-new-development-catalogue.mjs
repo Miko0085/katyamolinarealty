@@ -30,6 +30,14 @@ export function auditProject(e,n,h,ctx){
  return {slug:e.slug,route:e.route,kind:historical?'historical':draft?'new':'existing',version:actualVersion,checks,failed:Object.entries(checks).filter(([,v])=>v===false).map(([k])=>k),links:link.checked,missingLinks:link.missing,missingAnchors:link.anchors,missingFacts:historical?[]:expected.filter(([k,v])=>!facts.some(([a,b])=>a===k&&b===v)).map(x=>x[0]),missingComponents:historical?[]:required.filter(c=>!components.includes(c)),sources:n.source_urls?.length||0,missingFields:n.verification?.missing_data?.length||0,conflicts:n.catalogue_002?.conflicts?.length||0,hasAddress:!!f.address,hasMap:map,hasForm:/<form\b/i.test(main),gallery:components.includes('gallery'),sourceStatus:f.status||null};
 }
 
+export function auditCatalogueFilters(html){
+ const locations=[...html.matchAll(/<article class="card"[^>]*>[\s\S]*?<\/article>/g)].map(x=>({route:x[0].match(/<a href="([^"]+)"/)?.[1]||null,location:x[0].match(/data-kind="([^"]+)"/)?.[1]}));
+ const select=html.match(/<select\b[^>]*name="kind"[^>]*>[\s\S]*?<\/select>/i)?.[0]||'';
+ const opts=[...select.matchAll(/<option(?: [^>]*)?>([^<]*)<\/option>/g)].map(m=>m[1]);
+ const missing=[...new Set(locations.map(c=>c.location))].filter(l=>l&&!opts.includes(l));
+ return {missing,affected:locations.filter(c=>missing.includes(c.location)),pass:missing.length===0};
+}
+
 // CLI: run from repository root; read-only except optional report output.
 const CLI_MARKER = true;
 const model=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
@@ -44,7 +52,8 @@ const ctx={hash,exists:p=>fs.existsSync(p),shell:read('development-72-park-resid
 const rows=entries.map(e=>auditProject(e,JSON.parse(read('data/new-developments/'+e.slug+'.json')),read(e.route),ctx));
 const publicHtml=read('developments.html'),draftHtml=read('developments-draft.html');
 const catalogue={publicCards:[...publicHtml.matchAll(/<article class="card"/g)].length,draftCards:[...draftHtml.matchAll(/<article class="card"/g)].length,regeneration:helpers.renderCatalogue(publicHtml,model.draft_records)===draftHtml,publicLinks:links(publicHtml,ctx.exists,'developments.html'),draftLinks:links(draftHtml,ctx.exists,'developments-draft.html')};
+catalogue.publicFilters=auditCatalogueFilters(publicHtml); catalogue.draftFilters=auditCatalogueFilters(draftHtml);
 const report={task:'ND-CATALOGUE-FINAL-AUDIT-001',classification:'LOCAL_NODE_STATIC',rows,catalogue,failed:rows.filter(r=>r.failed.length).length,limitations:['Browser interactions, external media and Google Maps are not tested by this script.']};
 if(process.argv[2]){fs.mkdirSync(path.dirname(process.argv[2]),{recursive:true});fs.writeFileSync(process.argv[2],JSON.stringify(report,null,2)+'\n')}
 console.log(JSON.stringify({routes:rows.length,failed:report.failed,catalogue,failures:rows.filter(r=>r.failed.length).map(r=>[r.slug,r.failed])},null,2));
-process.exitCode=report.failed||!catalogue.regeneration||catalogue.publicLinks.missing.length||catalogue.draftLinks.missing.length?1:0;
+process.exitCode=report.failed||!catalogue.regeneration||catalogue.publicLinks.missing.length||catalogue.draftLinks.missing.length||!catalogue.publicFilters.pass||!catalogue.draftFilters.pass?1:0;
