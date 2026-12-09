@@ -4,35 +4,99 @@
   "slug": "palm-tree-residences",
   "route": "development-palm-tree-residences.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Palm Tree Residences Miami"
+    "name": "Palm Tree Residences Miami",
+    "location": "Arts & Entertainment District, Miami",
+    "address": "31 NW 10th Street, Miami, FL",
+    "stories": 37,
+    "residences": 483,
+    "status": "Active sales; launched June 2026; no groundbreaking independently confirmed",
+    "residence_types": "Fully furnished residences",
+    "developers": [
+      "Property Markets Group (PMG)",
+      "Eden Residential",
+      "Lion Development Group",
+      "Sterling Equities"
+    ],
+    "architect": "Kobi Karp Architecture & Interior Design",
+    "interior_architect": "Cotofona Designs",
+    "official_website": "https://palmtreeresidencesmiami.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://propertymg.com/portfolio/Palm-Tree-Residences-Miami",
+    "https://palmtreeresidencesmiami.com/team/",
+    "https://palmtreeresidencesmiami.com/",
+    "https://worldredeye.com/2026/06/palm-tree-residences-miami-launch/"
+  ],
+  "content_hash": "5f827e737d5e3cde75ef6e8c1ca340ce7097184b01ce35ea9abe8214c2f50a07",
   "translatable_fields": {
     "title": "Palm Tree Residences Miami",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned Downtown Miami tower inspired by Palm Tree Crew’s music and hospitality culture. The residential program combines furnished homes with a rooftop leisure club, sports facilities and a ground-level entertainment venue.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Fully furnished homes",
+      "Contemporary design by Cotofona Designs"
+    ],
+    "amenities": [
+      "Rooftop infinity pool and lounge",
+      "Palm Tree Club ground-level venue",
+      "Outdoor double padel court",
+      "Golf simulator",
+      "Fitness and wellness facilities"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed construction commencement and delivery",
+      "Full bedroom and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-03",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/Palm-Tree-Residences-Miami",
+        "supports": "Developer: 37 floors, 483 homes, address, development and design teams, amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://palmtreeresidencesmiami.com/team/",
+        "supports": "Project team and design philosophy.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://palmtreeresidencesmiami.com/",
+        "supports": "Official brand and lifestyle.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://worldredeye.com/2026/06/palm-tree-residences-miami-launch/",
+        "supports": "June 10 launch and development partners.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "PMG height field appears inconsistent with floor count; omit height. No guarantee of membership privileges or rental rules."
+    ],
+    "missing": [
+      "Confirmed construction commencement and delivery",
+      "Full bedroom and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

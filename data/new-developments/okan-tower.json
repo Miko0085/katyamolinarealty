@@ -4,35 +4,107 @@
   "slug": "okan-tower",
   "route": "development-okan-tower.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Okan Tower"
+    "name": "Okan Tower",
+    "location": "Downtown Miami",
+    "address": "555 North Miami Avenue, Miami, FL 33136",
+    "status": "Under construction; project press reports reaching the 50th floor in April 2026",
+    "completion": "2028 (January 2026 lender projection)",
+    "configuration": "Mixed-use tower with 163 Sky Residences, separate condo-hotel residences and a Hilton hotel. Lender describes 72 stories; project and engineer materials vary.",
+    "residence_types": "Sky Residences, penthouses and separately marketed condo-hotel homes",
+    "developers": [
+      "Okan Group"
+    ],
+    "architect": "Behar Font & Partners",
+    "official_website": "https://www.okantowermiami.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.okantowermiami.com/sky-residences/",
+    "https://www.okantowermiami.com/press/",
+    "https://bayviewpace.com/bayview-pace-provides-200-million-in-c-pace-financing-for-okan-tower/",
+    "https://www.okantowermiami.com/immigration-through-eb-5/",
+    "https://www.thorntontomasetti.com/project/okan-tower",
+    "https://www.skyscrapercenter.com/building/okan-tower/31311"
+  ],
+  "content_hash": "e02e843289d0412690fe1bcf4fe4d6f61443eeb07650baf5b73bf5235d7ce8a0",
   "translatable_fields": {
     "title": "Okan Tower",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A tulip-inspired mixed-use tower under construction in Downtown Miami, with private Sky Residences above a separate hotel and condo-hotel program. The different residential collections have distinct amenity arrangements.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private Sky Residence collection on upper floors",
+      "Dedicated owner amenity levels",
+      "Panoramic city and bay outlooks"
+    ],
+    "amenities": [
+      "Sky Residence rooftop pool and cabanas",
+      "Owner lounge and wine cellar",
+      "Spa with sauna and steam rooms",
+      "Concierge; hotel amenities vary by collection"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final floor count and condo-hotel unit schedule",
+      "Full residence size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-03",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.okantowermiami.com/sky-residences/",
+        "supports": "Official 163 Sky Residences and two dedicated amenity floors.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.okantowermiami.com/press/",
+        "supports": "April 2026 construction milestone.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://bayviewpace.com/bayview-pace-provides-200-million-in-c-pace-financing-for-okan-tower/",
+        "supports": "January 2026 lender: 72 stories, 163 Sky residences, 236 condo-hotel units, 316 hotel rooms, 2028 target and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.okantowermiami.com/immigration-through-eb-5/",
+        "supports": "Official alternate condo-hotel figure 263.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.thorntontomasetti.com/project/okan-tower",
+        "supports": "Engineer describes 73 stories.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.skyscrapercenter.com/building/okan-tower/31311",
+        "supports": "CTBUH records 70 floors.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "70/72/73 floor conventions; 236 condo-hotel homes in lender release vs 263 on EB-5 page. Do not sum counts or classify hotel rooms as residences."
+    ],
+    "missing": [
+      "Final floor count and condo-hotel unit schedule",
+      "Full residence size schedule",
+      "Verified coordinates"
+    ]
   }
 }

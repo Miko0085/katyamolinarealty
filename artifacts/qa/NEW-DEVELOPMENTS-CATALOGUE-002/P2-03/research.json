@@ -1,0 +1,576 @@
+{
+  "batch": "P2-03",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "619-brickell",
+      "name": "Nobu Residences at 619 Brickell",
+      "location": "Brickell, Miami",
+      "address": "619 Brickell Avenue, Miami, FL 33131",
+      "status": "Pre-construction; development review ongoing in 2026",
+      "configuration": "Nobu brand announcement describes 74 stories and 300 residences; revised approval reporting describes 75 stories and 321 units. Final scope pending.",
+      "developers": [
+        "13th Floor Investments",
+        "Key International"
+      ],
+      "architect": "Foster + Partners with Sieger Suarez Architects",
+      "official_website": "https://619brickell.com/",
+      "summary": "A planned Biscayne Bay residential tower combining Foster + Partners architecture with Nobu hospitality. Its design emphasizes natural materials, waterfront views and dedicated wellness and social spaces.",
+      "features": [
+        "Floor-to-ceiling glazing",
+        "Expansive terraces",
+        "Natural-material interior finishes"
+      ],
+      "amenities": [
+        "Spa and wellness retreat",
+        "Fitness center",
+        "Poolside café",
+        "Resident social spaces and Nobu hospitality programming"
+      ],
+      "sources": [
+        [
+          "https://www.nobuhotels.com/residences/brickell/",
+          "Brand announcement: 74 stories, 300 residences, team and amenities."
+        ],
+        [
+          "https://619brickell.com/",
+          "Official project design, terrace features and amenity program."
+        ],
+        [
+          "https://www.groundbreak.city/miami/619-brickell-by-nobu-approved-in-brickell",
+          "November 2026 reporting: 75 stories, 321 units, historic preservation proceedings."
+        ],
+        [
+          "https://www.hauteresidence.com/news/brickell-new-towers-by-delivery-year/",
+          "November 10 permit check found no new-construction permit at 619 Brickell."
+        ]
+      ],
+      "conflicts": [
+        "Brand release 74/300 versus development review 75/321; omit scalar floor and unit counts. Do not equate development approval with groundbreaking."
+      ],
+      "missing": [
+        "Final approved residential count and floor convention",
+        "Confirmed construction start and completion",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "okan-tower",
+      "name": "Okan Tower",
+      "location": "Downtown Miami",
+      "address": "555 North Miami Avenue, Miami, FL 33136",
+      "status": "Under construction; project press reports reaching the 50th floor in April 2026",
+      "completion": "2028 (January 2026 lender projection)",
+      "configuration": "Mixed-use tower with 163 Sky Residences, separate condo-hotel residences and a Hilton hotel. Lender describes 72 stories; project and engineer materials vary.",
+      "residence_types": "Sky Residences, penthouses and separately marketed condo-hotel homes",
+      "developers": [
+        "Okan Group"
+      ],
+      "architect": "Behar Font & Partners",
+      "official_website": "https://www.okantowermiami.com/",
+      "summary": "A tulip-inspired mixed-use tower under construction in Downtown Miami, with private Sky Residences above a separate hotel and condo-hotel program. The different residential collections have distinct amenity arrangements.",
+      "features": [
+        "Private Sky Residence collection on upper floors",
+        "Dedicated owner amenity levels",
+        "Panoramic city and bay outlooks"
+      ],
+      "amenities": [
+        "Sky Residence rooftop pool and cabanas",
+        "Owner lounge and wine cellar",
+        "Spa with sauna and steam rooms",
+        "Concierge; hotel amenities vary by collection"
+      ],
+      "sources": [
+        [
+          "https://www.okantowermiami.com/sky-residences/",
+          "Official 163 Sky Residences and two dedicated amenity floors."
+        ],
+        [
+          "https://www.okantowermiami.com/press/",
+          "April 2026 construction milestone."
+        ],
+        [
+          "https://bayviewpace.com/bayview-pace-provides-200-million-in-c-pace-financing-for-okan-tower/",
+          "January 2026 lender: 72 stories, 163 Sky residences, 236 condo-hotel units, 316 hotel rooms, 2028 target and team."
+        ],
+        [
+          "https://www.okantowermiami.com/immigration-through-eb-5/",
+          "Official alternate condo-hotel figure 263."
+        ],
+        [
+          "https://www.thorntontomasetti.com/project/okan-tower",
+          "Engineer describes 73 stories."
+        ],
+        [
+          "https://www.skyscrapercenter.com/building/okan-tower/31311",
+          "CTBUH records 70 floors."
+        ]
+      ],
+      "conflicts": [
+        "70/72/73 floor conventions; 236 condo-hotel homes in lender release vs 263 on EB-5 page. Do not sum counts or classify hotel rooms as residences."
+      ],
+      "missing": [
+        "Final floor count and condo-hotel unit schedule",
+        "Full residence size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "delano",
+      "name": "Delano Residences & Hotel Miami",
+      "location": "Downtown Miami",
+      "address": "400 Biscayne Boulevard, Miami, FL 33132",
+      "stories": 90,
+      "status": "Pre-construction; active sales; no groundbreaking independently confirmed",
+      "configuration": "PMG narrative describes 421 residences; structured portfolio field lists 431. Separate hotel and residential collections.",
+      "developers": [
+        "Property Markets Group (PMG)"
+      ],
+      "architect": "Carlos Ott and CUBE 3",
+      "interior_architect": "Meyer Davis",
+      "official_website": "https://www.delanomiamiresidences.com/",
+      "summary": "A planned 90-story Downtown Miami tower bringing the Delano brand into residential living alongside a hotel program. The design includes a high-level observation deck, dining and dedicated wellness facilities.",
+      "features": [
+        "Finished residences in distinct collections",
+        "Expansive city and water views",
+        "Interiors by Meyer Davis"
+      ],
+      "amenities": [
+        "Garden-level resort pool and sky pool",
+        "Delano members club and cultural programming",
+        "Spa and fitness studio",
+        "Observation deck and restaurants"
+      ],
+      "sources": [
+        [
+          "https://propertymg.com/portfolio/delano-residences-residences-hotel",
+          "PMG: 90 floors, 421 in narrative and 431 in fact field, team and amenities; active sales."
+        ],
+        [
+          "https://ennismore.com/ennismore-announces-first-ever-delano-branded-residences/",
+          "February 2026 brand launch, distinct from Miami Beach hotel."
+        ],
+        [
+          "https://pro.groundbreak.city/miami/projects/80b507a0-535a-4f97-85df-0cfef7cc142b",
+          "Proposed project at 400 Biscayne Boulevard."
+        ],
+        [
+          "https://www.bisnow.com/news/south-florida/construction-development/pmg-supertall-ennismore-delano-waldorf-astoria-133324",
+          "February 2026 launch reporting: 421 units and 90 stories."
+        ]
+      ],
+      "conflicts": [
+        "PMG portfolio has 421 vs 431 within same page; omit scalar count. Do not confuse with existing Delano Miami Beach hotel or adjacent Waldorf Astoria."
+      ],
+      "missing": [
+        "Final residential count, construction start, completion and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "kempinski",
+      "name": "Kempinski Residences Miami Design District",
+      "location": "Miami Design District",
+      "address": "3801 and 3883 Biscayne Boulevard, Miami, FL 33137",
+      "status": "Pre-construction; no groundbreaking independently confirmed",
+      "completion": "Q4 2029 (current project target)",
+      "configuration": "Two 23-story towers in current project materials; FAQ lists 64 homes per tower plus six townhomes. Launch announcement described two 20-story towers and 132 private residences.",
+      "developers": [
+        "Biscayne Residences Holdings LLC"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Rockwell Group",
+      "official_website": "https://kempinski-design-district.com/",
+      "summary": "A planned two-tower residential development at the gateway to the Design District, with European hospitality-inspired services and contemporary interiors. The current program includes tower residences and townhomes.",
+      "features": [
+        "Natural stone finishes",
+        "Rockwell-curated interior palette",
+        "Dedicated laundry rooms",
+        "Townhome and penthouse configurations"
+      ],
+      "amenities": [
+        "Hospitality-trained residential support",
+        "Concierge and reception",
+        "Pool and amenity decks",
+        "Optional housekeeping and home maintenance services"
+      ],
+      "sources": [
+        [
+          "https://kempinski-design-district.com/residences/",
+          "Current indexed project page: two 23-story towers, interior details and Q4 2029 target."
+        ],
+        [
+          "https://kempinskidesigndistrict.com/faq/",
+          "Current FAQ: 64 per tower plus six townhomes."
+        ],
+        [
+          "https://www.kempinski.com/en/press-room/kempinski-residences-miami-design-district-marks-u.s.-debut-for-kempinski-residences",
+          "January 2026 brand release: 20-story towers, 132 residences, addresses."
+        ],
+        [
+          "https://kempinskidesigndistrict.com/",
+          "Legal developer disclosure."
+        ],
+        [
+          "https://www.axios.com/local/miami/2026/09/25/residential-development-design-district-miami",
+          "September reporting: 23 stories, 128 residences, six townhomes, 18 guest suites."
+        ],
+        [
+          "https://www.wolsens.com/insights/kempinski-residences-miami-design-district-update",
+          "December 3 reporting: Arquitectonica, project site and DaGrosa sponsor."
+        ]
+      ],
+      "conflicts": [
+        "Launch 20/132 vs current 23/128; other project release lists 124. Guest suite counts also differ; do not aggregate. Brand is licensor, not developer."
+      ],
+      "missing": [
+        "Controlling condominium schedule, construction commencement, full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "seven-park",
+      "name": "Seven Park",
+      "location": "Hallandale Beach",
+      "address": "218 SE 7th Street, Hallandale Beach, FL 33009",
+      "stories": 8,
+      "residences": 121,
+      "status": "Under construction; construction financing announced November 2026",
+      "residence_types": "Studios to three-bedroom homes",
+      "developers": [
+        "Kadima Developers"
+      ],
+      "interior_architect": "Interiors by Steven G.",
+      "official_website": "https://sevenparkresidences.com/",
+      "summary": "An eight-story mixed-use condominium near Peter Bluesten Park in Hallandale Beach. The project is oriented toward flexible urban living, with designer-ready homes and shared recreation and wellness facilities.",
+      "features": [
+        "Open living layouts",
+        "Designer-ready residences",
+        "Contemporary interior finishes"
+      ],
+      "amenities": [
+        "Wellness facilities",
+        "Social lounges",
+        "Outdoor recreation and pool deck"
+      ],
+      "sources": [
+        [
+          "https://kadimadevelopers.com/all_projects/seven-park-residences/",
+          "Developer: 121 homes, studio to three-bedroom layouts, over 30,000 sq ft amenity program."
+        ],
+        [
+          "https://sevenparkresidences.com/",
+          "Official address, finishes, team branding and amenity categories."
+        ],
+        [
+          "https://floridayimby.com/2026/11/kadima-developers-secures-32-5-million-construction-loan-for-seven-park-in-hallandale-beach.html",
+          "November 7 construction financing, eight stories and site."
+        ],
+        [
+          "https://www.connectcre.com/stories/kadima-inks-financing-for-121-unit-hallandale-beach-condo-project/",
+          "November 9 confirms 121 and eight stories."
+        ],
+        [
+          "https://www.bizjournals.com/southflorida/news/2026/11/09/seven-park-construction-loan-kadima-hallandale.html",
+          "November 9 confirms under construction."
+        ]
+      ],
+      "conflicts": [
+        "Some secondary records list 124; developer and November lender reporting agree on 121. No unconditional rental entitlement stated."
+      ],
+      "missing": [
+        "Confirmed completion date, architect, full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "four-seasons-coconut-grove",
+      "name": "Four Seasons Private Residences Coconut Grove",
+      "location": "Coconut Grove, Miami",
+      "address": "2699 South Bayshore Drive, Miami, FL 33133",
+      "stories": 20,
+      "residences": 70,
+      "status": "Under construction; vertical construction began July 2026",
+      "completion": "2028 (Four Seasons development listing)",
+      "residence_types": "Two- to four-bedroom homes and penthouse collection",
+      "developers": [
+        "CMC Group",
+        "Fort Partners"
+      ],
+      "architect": "Luis Revuelta",
+      "interior_architect": "Michele Bönan",
+      "official_website": "https://www.fourseasons.com/residences/private_residences/coconut-grove/",
+      "summary": "A bayfront residential tower in Coconut Grove operated under the Four Seasons residential brand. The project combines contemporary architecture with Italian-inspired interiors, private arrival and hospitality services.",
+      "features": [
+        "Private elevator arrival",
+        "In-home automation and lighting controls",
+        "Interiors designed by Michele Bönan"
+      ],
+      "amenities": [
+        "Four Seasons residential services",
+        "Concierge and resident support",
+        "Private wellness and leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://www.fourseasons.com/residences/private_residences/coconut-grove/",
+          "Brand confirms 70 residences, developers and interior design."
+        ],
+        [
+          "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2024%2Fnew_four_seasons_pri_1864350245",
+          "2024 release: layouts, private elevators, architect and automation."
+        ],
+        [
+          "https://floridayimby.com/2026/07/construction-goes-vertical-on-20-story-four-seasons-private-residences-coconut-grove.html",
+          "July 2 construction milestone, 20 floors and 70 homes; penthouse scope separately described."
+        ],
+        [
+          "https://www.fourseasons.com/residences/private_residences/in-development/",
+          "2028 opening target."
+        ],
+        [
+          "https://own.miami/coconut-grove/news/four-seasons-coconut-grove-construction-70-residences",
+          "October 2026 site and construction update."
+        ]
+      ],
+      "conflicts": [
+        "Penthouse counts may be included in total or described separately; do not add them to 70. Size ranges vary by collection."
+      ],
+      "missing": [
+        "Full size schedule and exact delivery date",
+        "Landscape attribution and verified coordinates"
+      ]
+    },
+    {
+      "slug": "vista-harbour",
+      "name": "Vista Harbor Residences & Yacht Club",
+      "location": "Miami River, Miami",
+      "address": "555 NW South River Drive, Miami, FL",
+      "status": "Pre-construction; no groundbreaking reported as of November 2026",
+      "configuration": "Recent project index describes 15 stories and 253 homes; earlier readable project page describes two 12-story towers and 242 homes. Final scope pending.",
+      "residence_types": "Studios and one- to four-bedroom homes",
+      "developers": [
+        "555 Alta Development LLC (ALTA Development)"
+      ],
+      "architect": "FormGroup Architects",
+      "official_website": "https://www.vistaharborresidences.com/",
+      "summary": "A planned riverfront condominium with boating-oriented facilities along the Miami River. The development is designed around waterfront access, residences of varying sizes and shared leisure spaces.",
+      "features": [
+        "River-oriented residential layouts",
+        "Studio to four-bedroom configurations"
+      ],
+      "amenities": [
+        "Private dockage",
+        "Proposed boat-sharing program",
+        "Riverfront leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://www.vistaharborresidences.com/",
+          "Current search index 15/253; readable older page 12-story pair/242; layouts and marina."
+        ],
+        [
+          "https://www.vistaharborresidences.com/team",
+          "Developer and FormGroup team, address."
+        ],
+        [
+          "https://www.vistaharborresidences.com/privacy-policy",
+          "Legal developer entity."
+        ],
+        [
+          "https://nextsouthflorida.com/vista-harbor-residences-and-yacht-club-miami/",
+          "November 2026 status and older 12/234 proposal."
+        ]
+      ],
+      "conflicts": [
+        "Official versions 15/253 vs two 12-story towers/242; 2025 reporting 12/234. Omit scalar counts, do not guarantee dock rights."
+      ],
+      "missing": [
+        "Final approved building and unit configuration, completion, sizes",
+        "Interior and landscape attribution",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "south-flagler-house",
+      "name": "South Flagler House",
+      "location": "West Palm Beach",
+      "address": "1355 South Flagler Drive, West Palm Beach, FL 33401",
+      "stories": 28,
+      "status": "Under construction; both towers topped out November 2025",
+      "completion": "2027 (construction reporting target)",
+      "configuration": "Two 28-story towers; Related Ross residential portfolio describes 108 homes, while June 2025 financing release lists 105.",
+      "developers": [
+        "Related Ross"
+      ],
+      "architect": "Robert A.M. Stern Architects",
+      "interior_architect": "Pembrooke & Ives",
+      "official_website": "https://www.southflaglerhouse.com/",
+      "summary": "Two limestone-clad waterfront residential towers in West Palm Beach’s cultural district, designed by Robert A.M. Stern Architects with interiors by Pembrooke & Ives. Both towers have reached their structural height.",
+      "features": [
+        "Full-height great room windows",
+        "Freestanding bathtubs and refined finishes",
+        "Full-floor and duplex penthouse configurations"
+      ],
+      "amenities": [
+        "Lakefront lap pool",
+        "Private spa and fitness center",
+        "Golf simulator, Pilates and yoga",
+        "Private dining and wine lounge",
+        "Guest suites"
+      ],
+      "sources": [
+        [
+          "https://www.relatedross.com/residential",
+          "Developer portfolio: 108 homes and RAMSA."
+        ],
+        [
+          "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+          "June 2025: 105 residences and address."
+        ],
+        [
+          "https://floridayimby.com/2025/11/south-flagler-house-tops-out-at-1355-south-flagler-drive-in-west-palm-beach.html",
+          "November 2025 topping-out and 2027 target."
+        ],
+        [
+          "https://www.southflaglerhouse.com/residences",
+          "Official interiors and residential features."
+        ],
+        [
+          "https://www.southflaglerhouse.com/amenities",
+          "Official recreation and wellness program."
+        ],
+        [
+          "https://www.southflaglerhouse.com/contact",
+          "Official amenity specifics."
+        ]
+      ],
+      "conflicts": [
+        "108 in current portfolio vs 105 in financing release; do not double 108 as a per-tower figure. No final scalar count."
+      ],
+      "missing": [
+        "Final unit count, full size schedule and exact handover",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "palm-tree-residences",
+      "name": "Palm Tree Residences Miami",
+      "location": "Arts & Entertainment District, Miami",
+      "address": "31 NW 10th Street, Miami, FL",
+      "stories": 37,
+      "residences": 483,
+      "status": "Active sales; launched June 2026; no groundbreaking independently confirmed",
+      "residence_types": "Fully furnished residences",
+      "developers": [
+        "Property Markets Group (PMG)",
+        "Eden Residential",
+        "Lion Development Group",
+        "Sterling Equities"
+      ],
+      "architect": "Kobi Karp Architecture & Interior Design",
+      "interior_architect": "Cotofona Designs",
+      "official_website": "https://palmtreeresidencesmiami.com/",
+      "summary": "A planned Downtown Miami tower inspired by Palm Tree Crew’s music and hospitality culture. The residential program combines furnished homes with a rooftop leisure club, sports facilities and a ground-level entertainment venue.",
+      "features": [
+        "Fully furnished homes",
+        "Contemporary design by Cotofona Designs"
+      ],
+      "amenities": [
+        "Rooftop infinity pool and lounge",
+        "Palm Tree Club ground-level venue",
+        "Outdoor double padel court",
+        "Golf simulator",
+        "Fitness and wellness facilities"
+      ],
+      "sources": [
+        [
+          "https://propertymg.com/portfolio/Palm-Tree-Residences-Miami",
+          "Developer: 37 floors, 483 homes, address, development and design teams, amenities."
+        ],
+        [
+          "https://palmtreeresidencesmiami.com/team/",
+          "Project team and design philosophy."
+        ],
+        [
+          "https://palmtreeresidencesmiami.com/",
+          "Official brand and lifestyle."
+        ],
+        [
+          "https://worldredeye.com/2026/06/palm-tree-residences-miami-launch/",
+          "June 10 launch and development partners."
+        ]
+      ],
+      "conflicts": [
+        "PMG height field appears inconsistent with floor count; omit height. No guarantee of membership privileges or rental rules."
+      ],
+      "missing": [
+        "Confirmed construction commencement and delivery",
+        "Full bedroom and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "ritz-carlton-residences-estero-bay",
+      "name": "The Ritz-Carlton Residences, Estero Bay",
+      "location": "Saltleaf, Bonita Springs",
+      "address": "5100 Seagrass Boulevard, Bonita Springs, FL 34134",
+      "stories": 22,
+      "residences": 224,
+      "status": "South Tower opened April 2026; North Tower under construction",
+      "completion": "North Tower: 2027 (developer target)",
+      "configuration": "Two 22-story towers with 224 residences in total. South Tower address shown; North Tower separately identified at 5200 Seagrass Boulevard in market records.",
+      "residence_types": "Two-, three- and four-bedroom homes with den; penthouses",
+      "residence_sizes": "2,628–3,885 sq ft for standard residences (developer opening release); penthouses vary",
+      "developers": [
+        "London Bay Development Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis",
+      "official_website": "https://www.theresidencesesterobay.com/",
+      "summary": "A two-tower waterfront residential community in Saltleaf on Estero Bay. The South Tower has been delivered and the North Tower remains under construction, with separate delivery milestones and shared resort-oriented facilities.",
+      "features": [
+        "Private elevator lobbies",
+        "Expansive waterfront terraces",
+        "European-inspired cabinetry and Sub-Zero/Wolf appliances",
+        "Spa-style primary bathrooms"
+      ],
+      "amenities": [
+        "Three pools and lagoon with shaded pavilions",
+        "Wellness center, spa and salon",
+        "Private dining and wine and whiskey lounge",
+        "Residential concierge services",
+        "Tower-specific facilities"
+      ],
+      "sources": [
+        [
+          "https://www.londonbay.com/our-company/latest-news/london-bay-development-group-announces-the-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+          "April 1 opening release: 224 across two 22-story towers, features, team and sizes."
+        ],
+        [
+          "https://www.theresidencesesterobay.com/news/london-bay-development-group-announces-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+          "North Tower 2027 target."
+        ],
+        [
+          "https://www.saltleaf.com/the-ritz-carlton-residences",
+          "North construction underway; lagoon and marina open."
+        ],
+        [
+          "https://www.theresidencesesterobay.com/",
+          "Official project and current South Tower opening; 5000 Coconut Road is sales gallery."
+        ],
+        [
+          "https://www.alpizarrealestate.com/bonita-springs/ritz-carlton-residences-estero-bay/",
+          "Secondary tower-specific addresses; South 5100 and North 5200 Seagrass Boulevard."
+        ]
+      ],
+      "conflicts": [
+        "Do not describe both towers as completed. 5000 Coconut Road is sales gallery, not tower street address; secondary tower addresses require final verification."
+      ],
+      "missing": [
+        "Final North Tower delivery, confirmed tower address and coordinates"
+      ]
+    }
+  ]
+}

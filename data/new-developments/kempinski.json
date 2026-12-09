@@ -4,35 +4,106 @@
   "slug": "kempinski",
   "route": "development-kempinski.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Kempinski Residences Miami Design District"
+    "name": "Kempinski Residences Miami Design District",
+    "location": "Miami Design District",
+    "address": "3801 and 3883 Biscayne Boulevard, Miami, FL 33137",
+    "status": "Pre-construction; no groundbreaking independently confirmed",
+    "completion": "Q4 2029 (current project target)",
+    "configuration": "Two 23-story towers in current project materials; FAQ lists 64 homes per tower plus six townhomes. Launch announcement described two 20-story towers and 132 private residences.",
+    "developers": [
+      "Biscayne Residences Holdings LLC"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Rockwell Group",
+    "official_website": "https://kempinski-design-district.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://kempinski-design-district.com/residences/",
+    "https://kempinskidesigndistrict.com/faq/",
+    "https://www.kempinski.com/en/press-room/kempinski-residences-miami-design-district-marks-u.s.-debut-for-kempinski-residences",
+    "https://kempinskidesigndistrict.com/",
+    "https://www.axios.com/local/miami/2026/09/25/residential-development-design-district-miami",
+    "https://www.wolsens.com/insights/kempinski-residences-miami-design-district-update"
+  ],
+  "content_hash": "4fd6b5a71c0d850cc99393af89e934c4d9de92f3d322d8be3d8916c0803e8822",
   "translatable_fields": {
     "title": "Kempinski Residences Miami Design District",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned two-tower residential development at the gateway to the Design District, with European hospitality-inspired services and contemporary interiors. The current program includes tower residences and townhomes.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Natural stone finishes",
+      "Rockwell-curated interior palette",
+      "Dedicated laundry rooms",
+      "Townhome and penthouse configurations"
+    ],
+    "amenities": [
+      "Hospitality-trained residential support",
+      "Concierge and reception",
+      "Pool and amenity decks",
+      "Optional housekeeping and home maintenance services"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Controlling condominium schedule, construction commencement, full size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-03",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://kempinski-design-district.com/residences/",
+        "supports": "Current indexed project page: two 23-story towers, interior details and Q4 2029 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://kempinskidesigndistrict.com/faq/",
+        "supports": "Current FAQ: 64 per tower plus six townhomes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.kempinski.com/en/press-room/kempinski-residences-miami-design-district-marks-u.s.-debut-for-kempinski-residences",
+        "supports": "January 2026 brand release: 20-story towers, 132 residences, addresses.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://kempinskidesigndistrict.com/",
+        "supports": "Legal developer disclosure.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.axios.com/local/miami/2026/09/25/residential-development-design-district-miami",
+        "supports": "September reporting: 23 stories, 128 residences, six townhomes, 18 guest suites.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.wolsens.com/insights/kempinski-residences-miami-design-district-update",
+        "supports": "December 3 reporting: Arquitectonica, project site and DaGrosa sponsor.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Launch 20/132 vs current 23/128; other project release lists 124. Guest suite counts also differ; do not aggregate. Brand is licensor, not developer."
+    ],
+    "missing": [
+      "Controlling condominium schedule, construction commencement, full size schedule",
+      "Verified coordinates"
+    ]
   }
 }
