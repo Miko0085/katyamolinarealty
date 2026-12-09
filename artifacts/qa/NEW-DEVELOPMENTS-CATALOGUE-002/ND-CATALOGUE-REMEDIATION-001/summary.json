@@ -1,0 +1,61 @@
+{
+  "task": "ND-CATALOGUE-REMEDIATION-001",
+  "date": "2026-12-09",
+  "status": "REMEDIATION_STATIC_PASS_BROWSER_PENDING",
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "verified_content_revision": "40e5a6c4396c59ba0511fe4e591f644e4705646d",
+  "scope": {
+    "v2_pages": 85,
+    "historical_reference": 1,
+    "catalogues": 2
+  },
+  "resolved": [
+    {
+      "id": "ND-AUD-001",
+      "status": "STATIC_PASS",
+      "detail": "Shared final-enquiry target and contact.html link; no embedded forms. All 85 pages differ from baseline only by added section."
+    },
+    {
+      "id": "ND-AUD-002",
+      "status": "STATIC_PASS",
+      "detail": "Both catalogue builders derive exact location options from actual card data-kind values."
+    },
+    {
+      "id": "ND-AUD-003",
+      "status": "STATIC_PASS",
+      "detail": "Historical card and hero use explicitly illustrative licensed shared image; original concept gallery withheld pending rights. Historical URL and content retained."
+    }
+  ],
+  "remaining": [
+    {
+      "id": "ND-AUD-004",
+      "status": "PENDING_MEDIA_INTEGRATION"
+    }
+  ],
+  "tests": {
+    "routes": 85,
+    "uniqueRoutes": 85,
+    "allPass": true,
+    "publicFilters": true,
+    "draftFilters": true,
+    "publicOptions": 16,
+    "draftOptions": 48,
+    "publicCards": 20,
+    "draftCards": 87,
+    "catalogueRegeneration": true,
+    "historicalRegeneration": true,
+    "historicalLoftyAbsent": true,
+    "historicalCTA": true,
+    "scriptSyntax": [
+      "scripts/templates/development-viceroy-information.mjs",
+      "scripts/build-new-development-drafts.mjs",
+      "scripts/build-new-development-pages.mjs",
+      "scripts/qa/audit-new-development-catalogue.mjs"
+    ]
+  },
+  "limitations": [
+    "Static connector verification, not real browser or full Node CLI execution.",
+    "Main remains unchanged; no project JSON, localized HTML, SEO head, media file or R2 change.",
+    "Actual contact-page behavior, responsive layout and browser filters require browser QA; no live leads sent."
+  ]
+}
