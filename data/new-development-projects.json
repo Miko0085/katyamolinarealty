@@ -1707,80 +1707,120 @@
       "slug": "shell-bay",
       "route": "development-shell-bay.html",
       "title": "The Residences at Shell Bay",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Hallandale Beach",
+      "summary": "A residential tower within the private Shell Bay golf and waterfront community. The homes are designed around outdoor living, views and Auberge Collection residential services.",
+      "contentHash": "48efd1ec60f90a65bc9e2142ade91e037b3b6962766c41257068497389714326"
     },
     {
       "projectId": "nd-modern-garden-estates",
       "slug": "modern-garden-estates",
       "route": "development-modern-garden-estates.html",
       "title": "Modern Garden Estates",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Delray Beach, Palm Beach County",
+      "summary": "A private enclave of custom single-family homes near Atlantic Avenue and Lyons Road. Buyers may select a signature design or work with the development team on an individual house.",
+      "contentHash": "c4cf349947e484f1a9c4bb59f8d3fb0e2d1a4f57121895d87a6072f705cf8fd0"
     },
     {
       "projectId": "nd-woma",
       "slug": "woma",
       "route": "development-woma.html",
       "title": "WOMA",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Wynwood Norte, Miami",
+      "summary": "A planned mixed-use development in Wynwood Norte that brings homes, workspaces, retail and a public courtyard together in a design influenced by the area's textile and creative history.",
+      "contentHash": "6f812f74c8b390794ec1b1704e95935719e14f6c7e0f84bc0ffe1760a64bb281"
     },
     {
       "projectId": "nd-alba-palm-beach",
       "slug": "alba-palm-beach",
       "route": "development-alba-palm-beach.html",
       "title": "Alba Palm Beach",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Northwood, West Palm Beach",
+      "summary": "A completed waterfront residential building in Northwood with an elevated amenity floor and four multi-level townhomes. The development connects private homes with leisure facilities overlooking the Intracoastal.",
+      "contentHash": "7288a1fa0f4ee86b7b90901ede105ee4a89d5e1c4a97607ebb572adfd550ef23"
     },
     {
       "projectId": "nd-pier-6",
       "slug": "pier-6",
       "route": "development-pier-6.html",
       "title": "Pier Sixty-Six Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Harbor Beach, Fort Lauderdale",
+      "summary": "The completed first residential collection within the Pier Sixty-Six waterfront resort and marina. The development includes distinct condominium and villa buildings with access to resort-oriented services.",
+      "contentHash": "dfbbf5a451875e6ffa8065188141ca43e8fce3e2877883c7cbda696bf3be791a"
     },
     {
       "projectId": "nd-edition",
       "slug": "edition",
       "route": "development-edition.html",
       "title": "EDITION Residences, Miami Edgewater",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Edgewater, Miami",
+      "summary": "A planned bayfront residential tower north of Margaret Pace Park. Following settlement of the Biscayne 21 ownership dispute, demolition of the former condominium commenced in November 2026.",
+      "contentHash": "b4690f93007a8c5f3b1fd2fac85f89110d384a0733a36865f9ea938460404171"
     },
     {
       "projectId": "nd-beach-house",
       "slug": "beach-house",
       "route": "development-beach-house.html",
       "title": "Beach House by Turnberry",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "SoLé Mia, North Miami",
+      "summary": "A planned residential tower in the SoLé Mia community, beside the lagoon. Early sales materials describe a collection of homes with indoor wellness spaces and outdoor recreation across multiple levels.",
+      "contentHash": "8b122fb3ed17d9cbd19b662f8de56cf632c2eadf4e7d8d40aa14ca8597862159"
     },
     {
       "projectId": "nd-75-broadway",
       "slug": "75-broadway",
       "route": "development-75-broadway.html",
       "title": "75 Broadway",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "South Brickell, Miami",
+      "summary": "A planned residential tower facing Simpson Park, designed with a softly curved facade and a limited number of homes per typical floor. November financing supports pre-development rather than confirmed vertical construction.",
+      "contentHash": "19fbae7369cfe725fc45f8dc7e37e722806323a62e015c6fa06c62d491482010"
     },
     {
       "projectId": "nd-riva-residences",
       "slug": "riva-residences",
       "route": "development-riva-residences.html",
       "title": "Riva Residenze",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Harbor Beach, Fort Lauderdale",
+      "summary": "A planned waterfront tower inspired by Riva yacht design. The architecture and interior palette translate maritime craftsmanship into a private residential setting beside the Intracoastal.",
+      "contentHash": "fbe2491d6f82f0039ad2d8e91e0d8c136b4d3ef4ff746375174d013fbd4f8d98"
     },
     {
       "projectId": "nd-ola-bay-harbor",
       "slug": "ola-bay-harbor",
       "route": "development-ola-bay-harbor.html",
       "title": "ola Bay Harbor Islands",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-06",
+      "catalogLocation": "Bay Harbor Islands",
+      "summary": "A boutique waterfront condominium proposed on West Bay Harbor Drive. Nine residences are planned around bay views, a marina and rooftop leisure.",
+      "contentHash": "573de81cc188bb19fc31f11d0eb07e27d51d26945cb264db92f830d545182ed8"
     },
     {
       "projectId": "nd-one-twenty-signature",
