@@ -5,36 +5,53 @@
   "route": "development-pagani.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Pagani Residences",
     "location": "North Bay Village",
     "address": "7940 West Drive, North Bay Village, FL 33141",
-    "status": "Under construction (2026)",
+    "stories": 30,
+    "residences": 70,
+    "status": "Groundbreaking announced May 2026; later physical progress not independently confirmed",
+    "configuration": "All-corner residential layouts",
     "developers": [
       "Riviera Horizons"
     ],
     "architect": "Revuelta Architecture International",
-    "interior_architect": "Curated with Pagani Arte"
+    "interior_architect": "A++ with Pagani Arte",
+    "official_website": "https://paganiresidences.com/"
   },
   "source_urls": [
-    "https://floridayimby.com/2026/05/construction-begins-on-30-story-pagani-residences-at-7940-west-drive-in-north-bay-village.html",
-    "https://hauteliving.com/realestate/new-developments/pagani-residences"
+    "https://paganiresidences.com/press-release/pagani-residences-breaks-ground-in-north-bay-village-defining-a-new-era-of-ultra-luxury-waterfront-living/",
+    "https://paganiresidences.com/residences/",
+    "https://paganiresidences.com/amenities-services/",
+    "https://paganiresidences.com/press-release/the-first-pagani-residences-in-the-world-is-set-to-launch-in-miamis-north-bay-village/",
+    "https://www.thepaganigroup.com/new-development/pagani-residences",
+    "https://www.miamiluxurywaterfront.com/updates/north-bay-village"
   ],
-  "content_hash": "7856987e884ff2d9ac13be2716fb3d5b8218b67b3e4fa60e806824e999d71d77",
+  "content_hash": "f09f4782b8445985eeb1d6e72f73e9dfdcd4fb230ebe51347eab678c8f399846",
   "translatable_fields": {
     "title": "Pagani",
-    "summary": "The first Pagani residential project, under construction at 7940 West Drive in North Bay Village by Riviera Horizons, with design curated with Pagani Arte.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A waterfront residential tower in North Bay Village with architecture by Revuelta and interiors curated with Pagani Arte. The developer announced groundbreaking in May 2026.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Corner layouts with expansive terraces",
+      "Custom materials and furniture concept by Pagani Arte"
+    ],
+    "amenities": [
+      "Rooftop pool",
+      "Wellness level",
+      "Private marina and waterfront boardwalk",
+      "Automotive concierge concept"
+    ]
   },
   "verification": {
-    "corrected": [],
-    "removed": [
-      "28 stories (sources give 28, 29 or 30)"
+    "corrected": [
+      "Original 2027 vs secondary 2028 delivery estimates; no current developer commitment verified. Optional private garages and memberships are not included automatically."
     ],
+    "removed": [],
     "missing_data": [
-      "story count (sources disagree)",
-      "residence count (one source only)"
+      "Latest physical construction milestone, confirmed completion and current sizes, coordinates"
     ]
   },
   "media_urls": [],
@@ -46,5 +63,58 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://paganiresidences.com/press-release/pagani-residences-breaks-ground-in-north-bay-village-defining-a-new-era-of-ultra-luxury-waterfront-living/",
+        "supports": "Official groundbreaking, 30/70, team and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://paganiresidences.com/residences/",
+        "supports": "Official residence concept and address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://paganiresidences.com/amenities-services/",
+        "supports": "Official facilities and optional services.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://paganiresidences.com/press-release/the-first-pagani-residences-in-the-world-is-set-to-launch-in-miamis-north-bay-village/",
+        "supports": "Original 2027 target, older launch program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.thepaganigroup.com/new-development/pagani-residences",
+        "supports": "Secondary 2028 estimate.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamiluxurywaterfront.com/updates/north-bay-village",
+        "supports": "May 15 groundbreaking chronology.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Original 2027 vs secondary 2028 delivery estimates; no current developer commitment verified. Optional private garages and memberships are not included automatically."
+    ],
+    "missing": [
+      "Latest physical construction milestone, confirmed completion and current sizes, coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Pagani Residences",
+      "location": "North Bay Village",
+      "address": "7940 West Drive, North Bay Village, FL 33141",
+      "status": "Under construction (2026)",
+      "developers": [
+        "Riviera Horizons"
+      ],
+      "architect": "Revuelta Architecture International",
+      "interior_architect": "Curated with Pagani Arte"
+    }
   }
 }

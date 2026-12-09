@@ -5,36 +5,54 @@
   "route": "development-mercedes-benz-places.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Mercedes-Benz Places | Miami",
-    "location": "Brickell",
-    "address": "191 SW 12th Street, Miami, FL",
+    "name": "Mercedes-Benz Places Miami",
+    "location": "Brickell, Miami",
+    "address": "1133 SW 2nd Avenue, Miami, FL (JDS site address)",
     "stories": 67,
+    "status": "Partially built; construction stalled. Rescue financing reported in progress; November 2026 reporting did not confirm restart.",
+    "configuration": "Two-tower mixed-use scheme; project site markets 791 residences, JDS portfolio lists 821 units without matching scope.",
+    "residence_types": "Studio to three-bedroom condominiums",
     "developers": [
-      "JDS Development Group"
+      "JDS Development Group",
+      "Fontainebleau Development (partner reported September 2026)"
     ],
     "architect": "SHoP Architects with ODP",
     "interior_architect": "Woods Bagot",
-    "landscape_architect": "Field Operations"
+    "landscape_architect": "Field Operations",
+    "official_website": "https://mbzplaces.com/"
   },
   "source_urls": [
     "https://jdsdevelopment.com/portfolio/mercedes-benz-places-miami",
-    "https://woodsbagot.com/global-studio/news/progress/mercedes-benz-places-in-miami-presents-a-first-look-inside"
+    "https://mbzplaces.com/",
+    "https://cottonwoodmgmt.com/lender-moves-to-foreclose-on-jds-affiliates-mercedes-benz-miami-project/",
+    "https://commercialobserver.com/2026/09/mercedes-benz-miami-construction-jpmorgan/",
+    "https://www.hauteresidence.com/news/mercedes-benz-places-miami-construction-financing-brickell/"
   ],
-  "content_hash": "b10242f4058cf1b88c7829a1bb453a199612fbc4fbaf09bed0cd22d15ae04f4d",
+  "content_hash": "4a75651972e21274d157ef9c22565c62cfc172fb80a3dec30a73d25314534dcd",
   "translatable_fields": {
     "title": "Mercedes-Benz Places",
-    "summary": "A 67-story Mercedes-Benz-branded tower at 191 SW 12th Street in Brickell by JDS Development Group, designed by SHoP Architects with Woods Bagot interiors.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A partially built mixed-use residential development in Brickell with Mercedes-Benz design input and a planned connection to Southside Park. Construction has stalled; the proposed financing package and any restart require confirmation.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Studio to three-bedroom layouts",
+      "Woods Bagot residential interiors"
+    ],
+    "amenities": [
+      "Planned rooftop and garden pools",
+      "Wellness facilities",
+      "Screening room",
+      "Connection to redesigned Southside Park"
+    ]
   },
   "verification": {
     "corrected": [
-      "Woods Bagot credited for residential interiors (previously \"kitchen design\")"
+      "791 marketed condos vs 821 developer portfolio units; do not infer scope or final count. Prior 191 SW 12th Street address differs from JDS site address. JDS lists under construction but dated reporting identifies a stoppage."
     ],
     "removed": [],
     "missing_data": [
-      "residence count (791 vs 821 across sources)"
+      "Confirmed financing close, restart, delivery, unit count reconciliation, sizes and coordinates"
     ]
   },
   "media_urls": [],
@@ -46,5 +64,54 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://jdsdevelopment.com/portfolio/mercedes-benz-places-miami",
+        "supports": "Developer portfolio updated August 6: 821 units, 67 stories, address and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mbzplaces.com/",
+        "supports": "Project marketing: 791 residences, 67 stories and layouts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://cottonwoodmgmt.com/lender-moves-to-foreclose-on-jds-affiliates-mercedes-benz-miami-project/",
+        "supports": "April 6 lender foreclosure announcement.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://commercialobserver.com/2026/09/mercedes-benz-miami-construction-jpmorgan/",
+        "supports": "September 30 financing negotiations and Fontainebleau partnership.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/mercedes-benz-places-miami-construction-financing-brickell/",
+        "supports": "November 13 reporting of continuing stoppage quoted; no restart confirmation.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "791 marketed condos vs 821 developer portfolio units; do not infer scope or final count. Prior 191 SW 12th Street address differs from JDS site address. JDS lists under construction but dated reporting identifies a stoppage."
+    ],
+    "missing": [
+      "Confirmed financing close, restart, delivery, unit count reconciliation, sizes and coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Mercedes-Benz Places | Miami",
+      "location": "Brickell",
+      "address": "191 SW 12th Street, Miami, FL",
+      "stories": 67,
+      "developers": [
+        "JDS Development Group"
+      ],
+      "architect": "SHoP Architects with ODP",
+      "interior_architect": "Woods Bagot",
+      "landscape_architect": "Field Operations"
+    }
   }
 }
