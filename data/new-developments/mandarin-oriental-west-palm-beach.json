@@ -4,35 +4,100 @@
   "slug": "mandarin-oriental-west-palm-beach",
   "route": "development-mandarin-oriental-west-palm-beach.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Mandarin Oriental Residences, West Palm Beach"
+    "name": "Mandarin Oriental Residences, West Palm Beach",
+    "location": "North Flagler, West Palm Beach",
+    "address": "5400 North Flagler Drive, West Palm Beach, FL 33407",
+    "stories": 31,
+    "residences": 87,
+    "status": "Pre-construction; pre-sales pause reported November 13, 2026",
+    "configuration": "Original anticipated opening 2031; no revised schedule confirmed after reported sales pause.",
+    "residence_types": "Two- to four-bedroom homes, two multi-level villas and a full-floor penthouse",
+    "developers": [
+      "Great Gulf"
+    ],
+    "architect": "Safdie Architects",
+    "official_website": "https://mo-residenceswestpalmbeach.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.greatgulfgroup.com/press/release/great-gulf-announces-new-luxury-residences-by-mandarin-oriental-in-west-palm-beach-florida",
+    "https://press.mandarinoriental.com/residences-west-palm/?lang=eng",
+    "https://mandarinorientalwestpalm.com/",
+    "https://mo-residenceswestpalmbeach.com/",
+    "https://theamericandeveloper.com/news/great-gulf-pauses-mandarin-oriental-west-palm-beach-pre-sales/"
+  ],
+  "content_hash": "b24aa2346ee8dcdd8d9951da1614f9c045507c22cefa2bec5dbcaa35510780a7",
   "translatable_fields": {
     "title": "Mandarin Oriental Residences, West Palm Beach",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A proposed standalone Mandarin Oriental residential tower on the Intracoastal Waterway. The initial design features private arrivals, broad terraces and a waterfront leisure program. Pre-sales were reported paused in November.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator access",
+      "Wraparound balconies",
+      "Water-facing layouts"
+    ],
+    "amenities": [
+      "Rooftop pool, cabanas and lounge",
+      "Waterfront pool and beach-inspired setting",
+      "Fitness and spa",
+      "Pickleball and garden lounge"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Sales restart, revised schedule and construction commencement",
+      "Size schedule and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-04",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.greatgulfgroup.com/press/release/great-gulf-announces-new-luxury-residences-by-mandarin-oriental-in-west-palm-beach-florida",
+        "supports": "February 26 developer announcement: 31 stories, layouts and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://press.mandarinoriental.com/residences-west-palm/?lang=eng",
+        "supports": "Brand announcement: original 2031 opening target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mandarinorientalwestpalm.com/",
+        "supports": "Project marketing: 87 homes and Safdie Architects.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mo-residenceswestpalmbeach.com/",
+        "supports": "Official developer website and residence concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://theamericandeveloper.com/news/great-gulf-pauses-mandarin-oriental-west-palm-beach-pre-sales/",
+        "supports": "November 15 report of November 13 sales pause and site address; underlying report paywalled.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Launch schedule cannot be treated as current delivery commitment after sales pause. Pause is secondary reporting, not cancellation."
+    ],
+    "missing": [
+      "Sales restart, revised schedule and construction commencement",
+      "Size schedule and verified coordinates"
+    ]
   }
 }

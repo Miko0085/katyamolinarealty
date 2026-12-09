@@ -4,35 +4,86 @@
   "slug": "cove",
   "route": "development-cove.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Cove Miami (The Cove Residences)"
+    "name": "The Cove Residences",
+    "location": "Edgewater, Miami",
+    "address": "456 NE 29th Street, Miami, FL 33137",
+    "stories": 40,
+    "residences": 134,
+    "status": "Under construction; groundbreaking announced March 2026",
+    "completion": "2028 (March 2026 construction announcement target)",
+    "residence_types": "One- to four-bedroom homes",
+    "developers": [
+      "SB Development",
+      "Hazelton Capital Group"
+    ],
+    "architect": "Kobi Karp Architecture & Interior Design",
+    "interior_architect": "Dieguez Fridman",
+    "official_website": "https://covemia.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://covemia.com/",
+    "https://floridayimby.com/2026/03/the-cove-residences-breaks-ground-at-456-ne-29th-street-in-edgewater-miami.html",
+    "https://cove-miami.com/"
+  ],
+  "content_hash": "5c47cd4b29b5d70458b61a49415e15bfb9e99be40943b8761ff72f200a24c4a1",
   "translatable_fields": {
     "title": "Cove Miami (The Cove Residences)",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A bayfront residential tower in Edgewater with interiors centered on natural materials and the relationship between indoor and outdoor space. The current program comprises 134 homes.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Full-height glazing",
+      "Wraparound terraces",
+      "Natural-material interior finishes"
+    ],
+    "amenities": [
+      "Rooftop and waterfront amenity areas",
+      "Indoor and outdoor resident leisure spaces"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Full size schedule, individual amenity details and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-04",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://covemia.com/",
+        "supports": "Current project site: 134 homes, address, design and layouts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/03/the-cove-residences-breaks-ground-at-456-ne-29th-street-in-edgewater-miami.html",
+        "supports": "March 22 groundbreaking: 40/134, team, features and 2028 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://cove-miami.com/",
+        "supports": "Earlier project marketing: 116 homes and developer attribution.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier 116-home version superseded for review by current project website and groundbreaking 134-home program."
+    ],
+    "missing": [
+      "Full size schedule, individual amenity details and verified coordinates"
+    ]
   }
 }

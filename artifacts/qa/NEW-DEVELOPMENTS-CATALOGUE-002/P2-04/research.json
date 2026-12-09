@@ -1,0 +1,570 @@
+{
+  "batch": "P2-04",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "ritz-carlton-residences-naples",
+      "name": "The Ritz-Carlton Residences, Naples",
+      "location": "Vanderbilt Beach, Naples",
+      "status": "Residential opening reported December 5, 2026; temporary occupancy certificate reported in October",
+      "configuration": "Five buildings: two 12-story Tower Residences, two Bay Residences buildings and one Park Residences building.",
+      "residences": 128,
+      "developers": [
+        "STOCK Residences"
+      ],
+      "architect": "CGHJ Architects",
+      "interior_architect": "Cristian Pinedo",
+      "official_website": "https://www.rcrnaples.com/",
+      "summary": "A coastal residential enclave between Vanderbilt Beach and Vanderbilt Lagoon, with three distinct home collections and a private club. Initial occupancy has been reported in December 2026.",
+      "features": [
+        "Spacious coastal homes",
+        "Tower, Bay and Park residence collections",
+        "Penthouse layouts in selected buildings"
+      ],
+      "amenities": [
+        "Vanderbilt Club",
+        "Marina with 22 slips",
+        "Private landscaped park",
+        "Fitness and spa facilities",
+        "Resident dining and business lounge"
+      ],
+      "sources": [
+        [
+          "https://www.rcrnaples.com/stock-residences-unveils-the-ritz-carlton-residences-naples/",
+          "Developer announcement: 128 homes, five buildings, two 12-story towers and site intersection."
+        ],
+        [
+          "https://www.rcrnaples.com/team/",
+          "Developer and design team."
+        ],
+        [
+          "https://www.rcrnaples.com/residences/",
+          "Three residence collections."
+        ],
+        [
+          "https://www.rcrnaples.com/news/",
+          "Developer news: amenities, marina and club."
+        ],
+        [
+          "https://www.stockdevelopment.com/hub/news/read/2026/10/20/ritz-carlton-expands-florida-luxury-footprint-with-more-rising-high/",
+          "Indexed October report of temporary certificate of occupancy."
+        ],
+        [
+          "https://naplesjamie.com/blog/the-ritz-carlton-residences-naples-is-officially-open-a-new-era-of-luxury-waterfront-living",
+          "December 8 broker report of December 5 opening and December 4 closing."
+        ]
+      ],
+      "conflicts": [
+        "December opening is broker-reported; final building-specific certificates not independently inspected. Sales office address is not site address."
+      ],
+      "missing": [
+        "Building-specific verified addresses and final occupancy certificates",
+        "Full residence size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "mandarin-oriental-west-palm-beach",
+      "name": "Mandarin Oriental Residences, West Palm Beach",
+      "location": "North Flagler, West Palm Beach",
+      "address": "5400 North Flagler Drive, West Palm Beach, FL 33407",
+      "stories": 31,
+      "residences": 87,
+      "status": "Pre-construction; pre-sales pause reported November 13, 2026",
+      "configuration": "Original anticipated opening 2031; no revised schedule confirmed after reported sales pause.",
+      "residence_types": "Two- to four-bedroom homes, two multi-level villas and a full-floor penthouse",
+      "developers": [
+        "Great Gulf"
+      ],
+      "architect": "Safdie Architects",
+      "official_website": "https://mo-residenceswestpalmbeach.com/",
+      "summary": "A proposed standalone Mandarin Oriental residential tower on the Intracoastal Waterway. The initial design features private arrivals, broad terraces and a waterfront leisure program. Pre-sales were reported paused in November.",
+      "features": [
+        "Private elevator access",
+        "Wraparound balconies",
+        "Water-facing layouts"
+      ],
+      "amenities": [
+        "Rooftop pool, cabanas and lounge",
+        "Waterfront pool and beach-inspired setting",
+        "Fitness and spa",
+        "Pickleball and garden lounge"
+      ],
+      "sources": [
+        [
+          "https://www.greatgulfgroup.com/press/release/great-gulf-announces-new-luxury-residences-by-mandarin-oriental-in-west-palm-beach-florida",
+          "February 26 developer announcement: 31 stories, layouts and amenities."
+        ],
+        [
+          "https://press.mandarinoriental.com/residences-west-palm/?lang=eng",
+          "Brand announcement: original 2031 opening target."
+        ],
+        [
+          "https://mandarinorientalwestpalm.com/",
+          "Project marketing: 87 homes and Safdie Architects."
+        ],
+        [
+          "https://mo-residenceswestpalmbeach.com/",
+          "Official developer website and residence concept."
+        ],
+        [
+          "https://theamericandeveloper.com/news/great-gulf-pauses-mandarin-oriental-west-palm-beach-pre-sales/",
+          "November 15 report of November 13 sales pause and site address; underlying report paywalled."
+        ]
+      ],
+      "conflicts": [
+        "Launch schedule cannot be treated as current delivery commitment after sales pause. Pause is secondary reporting, not cancellation."
+      ],
+      "missing": [
+        "Sales restart, revised schedule and construction commencement",
+        "Size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "shoma-bay",
+      "name": "Shoma Bay",
+      "location": "North Bay Village",
+      "address": "1850 John F Kennedy Causeway, North Bay Village, FL 33141",
+      "stories": 24,
+      "residences": 333,
+      "status": "Under construction; September 2026 construction financing announced",
+      "residence_types": "Studios to three-bedroom homes and penthouses",
+      "developers": [
+        "Shoma Group"
+      ],
+      "architect": "MSA Architects",
+      "interior_architect": "Adriana Hoyos",
+      "official_website": "https://www.shomabay.com/",
+      "summary": "A mixed-use waterfront condominium in North Bay Village with residential amenities above a retail promenade. September 2026 financing confirms continued development of the 333-home program.",
+      "features": [
+        "Studio through three-bedroom layouts",
+        "Penthouse collection",
+        "Interiors by Adriana Hoyos"
+      ],
+      "amenities": [
+        "Pool deck with cabanas and summer kitchen",
+        "Resident bar and lounge",
+        "Hammam and fitness center",
+        "Golf simulator, pet spa and children's club"
+      ],
+      "sources": [
+        [
+          "https://www.shomabay.com/press/shoma-group-reveals-new-look-and-updated-project-plans-for-24-story-shoma-bay-in-north-bay-village",
+          "Developer: 24 stories, 333 homes and design team."
+        ],
+        [
+          "https://www.shomabay.com/press/shoma-group-obtains-1725m-c-pace-loan-for-north-bay-village-development",
+          "September 2026 financing, count and layouts."
+        ],
+        [
+          "https://www.shomabay.com/",
+          "Project amenity program."
+        ],
+        [
+          "https://www.shomagroup.com/en/press",
+          "Developer press confirms 2024 construction start and September 2026 financing."
+        ]
+      ],
+      "conflicts": [
+        "Some secondary materials mention additional townhomes; do not aggregate with 333 without current condominium schedule. Older target dates not reconfirmed."
+      ],
+      "missing": [
+        "Confirmed delivery date",
+        "Size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "elle-residences",
+      "name": "ELLE Residences Miami",
+      "location": "Edgewater, Miami",
+      "address": "3618 NE 5th Avenue, Miami, FL 33137",
+      "stories": 26,
+      "residences": 189,
+      "status": "Pre-construction; December 2026 groundbreaking targeted but not independently confirmed",
+      "residence_types": "Furnished one- and two-bedroom homes",
+      "developers": [
+        "Vertical Developments"
+      ],
+      "architect": "Behar Font & Partners",
+      "interior_architect": "The One Atelier with ELLE",
+      "landscape_architect": "L&ND Design",
+      "official_website": "https://elleresidencesmiami.com/",
+      "summary": "A planned Edgewater tower inspired by ELLE's fashion and design identity, combining furnished residences with indoor and outdoor social and wellness facilities.",
+      "features": [
+        "Fully furnished one- and two-bedroom homes",
+        "French-inspired contemporary design"
+      ],
+      "amenities": [
+        "Two pools",
+        "Resident café and lounge",
+        "Wellness treatment room",
+        "Bicycle storage"
+      ],
+      "sources": [
+        [
+          "https://elleresidencesmiami.com/",
+          "Current homepage: 189 residences, 26 floors, bedroom types, two pools and architect."
+        ],
+        [
+          "https://elleresidencesmiami.com/boutique/",
+          "Project lifestyle amenities."
+        ],
+        [
+          "https://elleresidencesmiami.com/elle_selects/elle-residences-miami-launch-party/",
+          "Launch: 25 stories, 180 residences, Vertical Development and site address."
+        ],
+        [
+          "https://elleresidential.com/",
+          "Earlier program and One Atelier/L&ND attribution."
+        ],
+        [
+          "https://www.pfsrealty.com/en/elle-residences-miami/",
+          "Current secondary schedule: December 2026 groundbreaking target."
+        ]
+      ],
+      "conflicts": [
+        "Current official homepage 26/189 supersedes launch marketing 25/180 for review; final offering documents still required. No unconditional rental permission or investment return stated."
+      ],
+      "missing": [
+        "Confirmed groundbreaking and delivery",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "one-park-tower",
+      "name": "ONE Park Tower by Turnberry",
+      "location": "SoLé Mia, North Miami",
+      "address": "2411 Laguna Circle, North Miami, FL",
+      "stories": 33,
+      "residences": 292,
+      "status": "Topped out April 2025; completion and occupancy not independently confirmed",
+      "residence_types": "One- to three-bedroom homes and penthouses",
+      "developers": [
+        "Turnberry"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis Studio",
+      "landscape_architect": "DS Boca",
+      "official_website": "https://turnberryoneparktower.com/",
+      "summary": "A residential tower within SoLé Mia, with views toward the lagoon and surrounding natural landscape. The building has reached full structural height and includes an extensive recreation and wellness program.",
+      "features": [
+        "One- to three-bedroom layouts",
+        "Penthouse collection",
+        "Direct elevator access in selected corner homes"
+      ],
+      "amenities": [
+        "Lagoon beach access",
+        "Pool and pickleball courts",
+        "Fitness, spa and movement studios",
+        "Library, coworking and children's playroom"
+      ],
+      "sources": [
+        [
+          "https://www.turnberry.com/news/one-park-tower-by-turnberry-secures-usd172m-construction-loan",
+          "Developer: address, 33/292, team and amenities; spring/summer 2026 original target."
+        ],
+        [
+          "https://www.turnberry.com/news/so-real-it-s-surreal-one-park-tower-topping-off-celebration",
+          "Developer topping-off and 292 residences."
+        ],
+        [
+          "https://turnberryoneparktower.com/",
+          "Current program, layouts, elevators and amenities."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L84",
+          "October 2026 status review: no confirmed occupancy."
+        ],
+        [
+          "https://joshsteinrealtor.com/new-construction/one-park-tower/",
+          "Historical 303/299 counts compared with current 292."
+        ]
+      ],
+      "conflicts": [
+        "Earlier 303/299 counts superseded by developer 292. Spring/summer 2026 target passed; no confirmed handover found."
+      ],
+      "missing": [
+        "Current occupancy certificate and actual delivery",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "ceano",
+      "name": "CEANO Residences & Private Yacht Marina",
+      "location": "Eastern Shores, North Miami Beach",
+      "residences": 24,
+      "status": "Project preview held May 7, 2026; construction start not confirmed",
+      "developers": [
+        "Omega Real Estate"
+      ],
+      "architect": "Robert Behar (Behar Font & Partners)",
+      "interior_architect": "Curated.Art (interior design partner)",
+      "summary": "A proposed boutique waterfront collection in Eastern Shores, with 24 homes and a marina-oriented lifestyle. The design was introduced at a developer-hosted preview.",
+      "features": [
+        "Expansive living spaces",
+        "Generous balconies",
+        "Interior customization concept"
+      ],
+      "amenities": [
+        "Private yacht marina",
+        "Rooftop pool deck",
+        "Spa and wellness club"
+      ],
+      "sources": [
+        [
+          "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
+          "Article body dates developer preview May 7, 2026; 24 homes, Omega, Robert Behar, Curated.Art and amenities. URL path has older year."
+        ],
+        [
+          "https://www.linkedin.com/in/neilarudden",
+          "Indexed broker description corroborates 24 homes and marina concept; secondary source."
+        ]
+      ],
+      "conflicts": [
+        "Preview article URL date differs from body date; event date explicitly attributed. No verified current official website or street address. Do not copy imported sizes as independently verified."
+      ],
+      "missing": [
+        "Official project website, street address, floor count, layouts, size schedule and construction date",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "cove",
+      "name": "The Cove Residences",
+      "location": "Edgewater, Miami",
+      "address": "456 NE 29th Street, Miami, FL 33137",
+      "stories": 40,
+      "residences": 134,
+      "status": "Under construction; groundbreaking announced March 2026",
+      "completion": "2028 (March 2026 construction announcement target)",
+      "residence_types": "One- to four-bedroom homes",
+      "developers": [
+        "SB Development",
+        "Hazelton Capital Group"
+      ],
+      "architect": "Kobi Karp Architecture & Interior Design",
+      "interior_architect": "Dieguez Fridman",
+      "official_website": "https://covemia.com/",
+      "summary": "A bayfront residential tower in Edgewater with interiors centered on natural materials and the relationship between indoor and outdoor space. The current program comprises 134 homes.",
+      "features": [
+        "Full-height glazing",
+        "Wraparound terraces",
+        "Natural-material interior finishes"
+      ],
+      "amenities": [
+        "Rooftop and waterfront amenity areas",
+        "Indoor and outdoor resident leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://covemia.com/",
+          "Current project site: 134 homes, address, design and layouts."
+        ],
+        [
+          "https://floridayimby.com/2026/03/the-cove-residences-breaks-ground-at-456-ne-29th-street-in-edgewater-miami.html",
+          "March 22 groundbreaking: 40/134, team, features and 2028 target."
+        ],
+        [
+          "https://cove-miami.com/",
+          "Earlier project marketing: 116 homes and developer attribution."
+        ]
+      ],
+      "conflicts": [
+        "Earlier 116-home version superseded for review by current project website and groundbreaking 134-home program."
+      ],
+      "missing": [
+        "Full size schedule, individual amenity details and verified coordinates"
+      ]
+    },
+    {
+      "slug": "midtown-park",
+      "name": "Midtown Park Residences by Proper",
+      "location": "Midtown, Miami",
+      "address": "3055 North Miami Avenue, Miami, FL",
+      "stories": 28,
+      "status": "Pre-construction; master plan special permit approved November 19, 2026",
+      "completion": "2029 (November/December 2026 approval reporting target)",
+      "configuration": "First residential tower within Midtown Park; marketing lists 288 homes, recent approval reporting describes approximately 280. Master plan permits up to 924 homes across phases.",
+      "developers": [
+        "Rosso Development",
+        "Midtown Development"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis Studio",
+      "landscape_architect": "Naturalficial",
+      "official_website": "https://www.midtownparkbyproper.com/",
+      "summary": "The first residential tower within a planned mixed-use district linking Midtown, Wynwood and the Design District. Proper Hospitality brings its design and service concept to a setting with landscaped public spaces.",
+      "features": [
+        "Meyer Davis-designed interiors",
+        "Wraparound balconies in marketed layouts",
+        "Junior suites through larger homes and penthouses"
+      ],
+      "amenities": [
+        "Resident fitness and social spaces",
+        "Rooftop retreat",
+        "Proper hospitality-inspired services",
+        "District parks and proposed padel facilities"
+      ],
+      "sources": [
+        [
+          "https://www.midtownparkbyproper.com/",
+          "Official developer site: master plan and amenity concept."
+        ],
+        [
+          "https://www.properhotel.com/midtown-park/",
+          "Brand: 28 stories and design team."
+        ],
+        [
+          "https://midtownparkliving.com/",
+          "Marketing: 288 homes, layouts, interiors and older 2028 target."
+        ],
+        [
+          "https://floridayimby.com/2026/11/miami-city-commission-approves-2-billion-midtown-park-mixed-use-development-in-midtown-miami.html",
+          "November 27 approval and 2029 target."
+        ],
+        [
+          "https://www.hauteresidence.com/news/midtown-park-wins-miami-approval-proper-residences/",
+          "November 29: approximately 280 homes, approval November 19."
+        ],
+        [
+          "https://southfloridaagentmagazine.com/2026/12/02/miami-approves-midtown-park/",
+          "December 2 confirmation of 2029 target."
+        ]
+      ],
+      "conflicts": [
+        "288 marketing vs approximately 280 recent reporting; omit scalar count. 924 is entire district, not first tower. Older 2028 target superseded by recent 2029 reports."
+      ],
+      "missing": [
+        "Final condominium count, building permit and groundbreaking",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "perigon",
+      "name": "The Perigon Miami Beach",
+      "location": "Mid-Beach, Miami Beach",
+      "address": "5333 Collins Avenue, Miami Beach, FL 33140",
+      "stories": 17,
+      "residences": 73,
+      "status": "Under construction; topping-off reported March 6, 2026",
+      "completion": "2027 (construction and market reporting target)",
+      "residence_types": "Two- to four-bedroom homes and penthouses",
+      "developers": [
+        "Mast Capital",
+        "Starwood Capital Group affiliate"
+      ],
+      "architect": "OMA",
+      "interior_architect": "Tara Bernerd & Partners",
+      "landscape_architect": "Gustafson Porter + Bowman",
+      "official_website": "https://theperigonmiamibeach.com/",
+      "summary": "An oceanfront residential building in Mid-Beach, with layered glass volumes designed by OMA and interiors influenced by the coastal palette. The tower reached its structural height in March 2026.",
+      "features": [
+        "Generous private terraces",
+        "Flow-through living and dining layouts",
+        "Professional-style kitchens"
+      ],
+      "amenities": [
+        "Resident oceanfront dining",
+        "Beachside pool and outdoor spa",
+        "Beach service",
+        "Wine room and screening room"
+      ],
+      "sources": [
+        [
+          "https://theperigonmiamibeach.com/",
+          "Official: 73 residences and amenities."
+        ],
+        [
+          "https://theperigonmiamibeach.com/vision",
+          "Official design team."
+        ],
+        [
+          "https://theperigonmiamibeach.com/news",
+          "Project press: types and features."
+        ],
+        [
+          "https://floridayimby.com/2026/03/the-perigon-miami-beach-tops-out-at-5333-collins-avenue-in-mid-beach.html",
+          "March 6: 17-story topping-off and address."
+        ],
+        [
+          "https://www.prnewswire.com/news-releases/the-perigon-unveils-78-million-upper-penthouse-302957268.html",
+          "December 3 developer release: penthouse and developer identity."
+        ],
+        [
+          "https://www.miamiluxurywaterfront.com/buildings/the-perigon",
+          "Secondary 2027 target."
+        ]
+      ],
+      "conflicts": [
+        "Some secondary sources use 18 stories or 83 units; use official 73 and construction report 17. Final floor convention and count subject to condo documents."
+      ],
+      "missing": [
+        "Final delivery and full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "faena",
+      "name": "FAENA Residences Miami",
+      "location": "Miami River, Downtown Miami",
+      "address": "24 SW 4th Street, Miami, FL 33130",
+      "residences": 434,
+      "status": "Under construction; groundbreaking announced November 12, 2026",
+      "completion": "2030 (November 2026 groundbreaking announcement target)",
+      "configuration": "Two 68-story towers connected by elevated cultural and amenity spaces.",
+      "developers": [
+        "Fortune International Group",
+        "KAR Properties"
+      ],
+      "architect": "Rafael Viñoly Architects",
+      "interior_architect": "Bryan O’Sullivan Studio",
+      "official_website": "https://www.faenaresidencesmiami.com/",
+      "summary": "A two-tower riverfront residential project within the wider Faena District Miami River. The development connects residential life with art, cultural programming and waterfront leisure; construction commenced in November 2026.",
+      "features": [
+        "Light-filled interiors using natural materials",
+        "River and skyline views",
+        "Duplex penthouse configurations"
+      ],
+      "amenities": [
+        "Faena Rose cultural and social spaces",
+        "Elevated amenity connection",
+        "Private residential dockage",
+        "Wellness and resident leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://www.faenaresidencesmiami.com/",
+          "Official riverfront concept and development team."
+        ],
+        [
+          "https://faenaresidencesmiami.com/press/",
+          "Project press: earlier 440 units, financing and interior design."
+        ],
+        [
+          "https://www.citybiz.co/article/933094/faena-residences-miami-breaks-ground-advancing-development-of-14-acre-miami-river-district/",
+          "November 12 developer release: 434 homes, two 68-story towers and 2030 target."
+        ],
+        [
+          "https://floridayimby.com/2026/11/faena-residences-miami-breaks-ground-on-68-story-twin-towers-along-miami-river.html",
+          "November 13 groundbreaking corroboration."
+        ],
+        [
+          "https://www.floridaconstructionnews.com/construction-begins-on-817-million-faena-residences-project-in-miami/?noamp=mobile",
+          "November 4 construction start and site address."
+        ],
+        [
+          "https://www.hauteresidence.com/news/faena-residences-miami-breaks-ground/",
+          "November review of developer release, cultural program and dockage."
+        ]
+      ],
+      "conflicts": [
+        "Earlier 440 and 67-story coverage vs latest developer groundbreaking 434 and 68 per tower. Use latest attributed program; do not add per-tower counts."
+      ],
+      "missing": [
+        "Final residence type and size schedule",
+        "Verified coordinates"
+      ]
+    }
+  ]
+}

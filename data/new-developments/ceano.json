@@ -4,35 +4,77 @@
   "slug": "ceano",
   "route": "development-ceano.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "CEANO"
+    "name": "CEANO Residences & Private Yacht Marina",
+    "location": "Eastern Shores, North Miami Beach",
+    "residences": 24,
+    "status": "Project preview held May 7, 2026; construction start not confirmed",
+    "developers": [
+      "Omega Real Estate"
+    ],
+    "architect": "Robert Behar (Behar Font & Partners)",
+    "interior_architect": "Curated.Art (interior design partner)"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
+    "https://www.linkedin.com/in/neilarudden"
+  ],
+  "content_hash": "24bb04ba90e46e4425c11c87cf2f92552c9c65f90e469f766da84afb42fdb2e7",
   "translatable_fields": {
     "title": "CEANO",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A proposed boutique waterfront collection in Eastern Shores, with 24 homes and a marina-oriented lifestyle. The design was introduced at a developer-hosted preview.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Expansive living spaces",
+      "Generous balconies",
+      "Interior customization concept"
+    ],
+    "amenities": [
+      "Private yacht marina",
+      "Rooftop pool deck",
+      "Spa and wellness club"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Official project website, street address, floor count, layouts, size schedule and construction date",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-04",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
+        "supports": "Article body dates developer preview May 7, 2026; 24 homes, Omega, Robert Behar, Curated.Art and amenities. URL path has older year.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.linkedin.com/in/neilarudden",
+        "supports": "Indexed broker description corroborates 24 homes and marina concept; secondary source.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Preview article URL date differs from body date; event date explicitly attributed. No verified current official website or street address. Do not copy imported sizes as independently verified."
+    ],
+    "missing": [
+      "Official project website, street address, floor count, layouts, size schedule and construction date",
+      "Verified coordinates"
+    ]
   }
 }
