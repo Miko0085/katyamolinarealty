@@ -1,0 +1,209 @@
+{
+  "task": "ND-MEDIA-RECOVERY-001",
+  "manifest_sha256": "e118f7521d7d050dda15e9701a952c6fd55986825cd9d58334ae4457a8d498d1",
+  "rights_status": "RIGHTS_CONFIRMATION_REQUIRED",
+  "projects": [
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "host": "mo-residencesmiami.com",
+      "source_prefix": "https://mo-residencesmiami.com/wp-content/uploads/",
+      "source_pages": [
+        "https://mo-residencesmiami.com/",
+        "https://mo-residencesmiami.com/residences/"
+      ],
+      "source_videos_reported": 7,
+      "images": [
+        [
+          "2024/09/RMOMIA_HERO.jpg",
+          "exterior",
+          "https://mo-residencesmiami.com/",
+          true
+        ],
+        [
+          "2024/10/The-Residences-at-Mandarin-Oriental-Miami_SOUTH-TOWER-LOBBY-scaled.jpg",
+          "lobby",
+          "https://mo-residencesmiami.com/",
+          false
+        ],
+        [
+          "2026/06/INT26_Terrace-Pool_B4-optimized.jpg",
+          "penthouse-terrace",
+          "https://mo-residencesmiami.com/",
+          false
+        ],
+        [
+          "2024/09/RMOMAI-_-LAGOON-POOL-1.jpg",
+          "lagoon-pool",
+          "https://mo-residencesmiami.com/",
+          false
+        ],
+        [
+          "2024/09/img2.jpg",
+          "north-tower",
+          "https://mo-residencesmiami.com/residences/",
+          true
+        ]
+      ]
+    },
+    {
+      "slug": "viceroy-brickell",
+      "host": "viceroybrickellresidences.com",
+      "source_prefix": "https://viceroybrickellresidences.com/wp-content/uploads/",
+      "source_pages": [
+        "https://viceroybrickellresidences.com/gallery/"
+      ],
+      "source_videos_reported": 2,
+      "images": [
+        [
+          "2025/05/VICEROY-BRICKELL_Complex-from-the-River-and-Miami-Circle.jpg",
+          "river-exterior",
+          "https://viceroybrickellresidences.com/gallery/",
+          true
+        ],
+        [
+          "2024/11/VICEROY-BRICKELL_South-Facade-SE-Day-View.jpg",
+          "facade-day",
+          "https://viceroybrickellresidences.com/gallery/",
+          true
+        ],
+        [
+          "2025/05/VICEROY-BRICKELL_Complex-from-the-Bay_night-view.jpg",
+          "bay-exterior-night",
+          "https://viceroybrickellresidences.com/gallery/",
+          true
+        ],
+        [
+          "2024/11/VICEROY-BRICKELL_South-Facade-SW-View-at-Dusk.jpg",
+          "facade-dusk",
+          "https://viceroybrickellresidences.com/gallery/",
+          true
+        ],
+        [
+          "2025/05/VICEROY-BRICKELL_Tower-South-Facade-with-Baccarat.jpg",
+          "facade",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2025/04/Lobby_Delivery.jpg",
+          "lobby",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2024/07/Bar.jpg",
+          "bar",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2025/04/Screening-Room.jpg",
+          "screening-room",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2024/11/VICEROY-BRICKELL_Pool-aerial-view.jpg",
+          "pool",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2024/10/Two-Bedroom-Unit_Great-Room.jpg",
+          "great-room",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ],
+        [
+          "2024/08/Viceroy-Dropoff.jpg",
+          "arrival",
+          "https://viceroybrickellresidences.com/gallery/",
+          false
+        ]
+      ]
+    },
+    {
+      "slug": "ocean-terrace",
+      "host": "cdn.sanity.io",
+      "source_prefix": "https://cdn.sanity.io/images/6rvn7vuh/production/",
+      "source_pages": [
+        "https://www.ocean-terrace.com/",
+        "https://www.ocean-terrace.com/property",
+        "https://www.ocean-terrace.com/residences"
+      ],
+      "source_videos_reported": 0,
+      "images": [
+        [
+          "8d95eab3ddcc3d41f985fb5e3aa714e7f32e5645-6000x3750.jpg",
+          "penthouse-terrace",
+          "https://www.ocean-terrace.com/",
+          true
+        ],
+        [
+          "c65162dcef526dfec6c311dd811690b38b5a0c30-6938x8000.jpg",
+          "towers-exterior",
+          "https://www.ocean-terrace.com/",
+          true
+        ],
+        [
+          "4638b984dcf0a9bf05d0da655f59e792c712c49b-6000x3000.jpg",
+          "amenity-deck",
+          "https://www.ocean-terrace.com/property",
+          true
+        ],
+        [
+          "971c7c78fa651269d3b88bbb0aed6f2ec03d5f79-4800x6000.jpg",
+          "oceanfront",
+          "https://www.ocean-terrace.com/property",
+          false
+        ],
+        [
+          "e3a93e4a8d37e3ce50264465a0872b7c222bd956-6000x3528.jpg",
+          "penthouse-living-room",
+          "https://www.ocean-terrace.com/residences",
+          false
+        ],
+        [
+          "c32dce041d977bb344ff6fb1a7c03bf981222b16-10500x6000.jpg",
+          "boutique-kitchen",
+          "https://www.ocean-terrace.com/residences",
+          false
+        ],
+        [
+          "2f9480ab35614b2239b5221f6415ae8dbcd0352b-6000x3388.jpg",
+          "corner-great-room",
+          "https://www.ocean-terrace.com/residences",
+          false
+        ],
+        [
+          "3d6233937e9b0bf053ed63afedb049ca2bba70ca-6000x3750.jpg",
+          "resort-penthouse-rooftop",
+          "https://www.ocean-terrace.com/residences",
+          false
+        ]
+      ]
+    }
+  ],
+  "reclassify": [
+    "bd93a2bf0107969e94079ec00460d1776b579979ffd16b8a67eec39fed23f014",
+    "9db5d6a8a5ac6aea82dab9eb24ef40b4db697a8de4cf93598d30fa4967caf303"
+  ],
+  "reclassification_basis": "Exact original filenames refer to Unit 08 Living Kitchen and Unit 13 Sofa renderings; require local file hash and final visual review before publication.",
+  "hero_desktop_max": [
+    1920,
+    1080
+  ],
+  "hero_mobile_max": [
+    1080,
+    608
+  ],
+  "gallery_max": [
+    1920,
+    1920
+  ],
+  "thumbnail_max": [
+    400,
+    400
+  ],
+  "policy": "No videos, no R2 uploads, no publication. Source link association is not a license. Image composition and identity must be reviewed manually before approval."
+}

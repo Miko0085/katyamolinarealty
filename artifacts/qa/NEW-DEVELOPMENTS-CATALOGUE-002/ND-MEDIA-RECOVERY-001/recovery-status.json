@@ -1,0 +1,60 @@
+{
+  "task": "ND-MEDIA-RECOVERY-001",
+  "date": "2026-12-09",
+  "status": "SOURCE_RECOVERY_PREPARED_BINARY_DOWNLOAD_BLOCKED",
+  "baseline": "cacfe8c607cfa8bb51914570cf8fad181b9bb13d",
+  "source_candidates": 24,
+  "per_project": [
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "candidate_images": 5,
+      "source_videos_reported": 7,
+      "downloaded": 0
+    },
+    {
+      "slug": "viceroy-brickell",
+      "candidate_images": 11,
+      "source_videos_reported": 2,
+      "downloaded": 0
+    },
+    {
+      "slug": "ocean-terrace",
+      "candidate_images": 8,
+      "source_videos_reported": 0,
+      "downloaded": 0
+    }
+  ],
+  "manifest": {
+    "original_sha256": "e118f7521d7d050dda15e9701a952c6fd55986825cd9d58334ae4457a8d498d1",
+    "original_objects": 4185,
+    "original_usage_relations": 4348,
+    "video_objects": 0,
+    "retained_objects": 4185,
+    "added_objects": 0,
+    "classification_candidates": 2,
+    "physical_reclassifications": 0
+  },
+  "video_policy": {
+    "include_video_on_pages": false,
+    "include_video_in_media_manifest": false,
+    "original_registry_recorded_video_count": 1187,
+    "projects_with_reported_videos": 50,
+    "physical_presence_verified": false,
+    "physical_deleted": 0
+  },
+  "validation": {
+    "official_source_page_association": "PASS_24_CANDIDATES",
+    "preview_images_visually_seen": 4,
+    "actual_original_resolution": "NOT_VERIFIED",
+    "external_binary_download": "BLOCKED_NETWORK_DNS_AND_DOWNLOAD_FAILURE",
+    "local_recovery_tool_synthetic_tests": "PASS_6_OF_6",
+    "actual_project_binary_conversion": "NOT_RUN",
+    "actual_folder_cleanup": "NOT_RUN",
+    "rights": "PENDING"
+  },
+  "limitations": [
+    "Original project directories on D: unavailable. Browser index exposes candidate image links, but container DNS and binary download unavailable. Ocean Terrace Sanity original URLs are decoded from official next/image links; filename dimensions not treated as verified.",
+    "Local tool and test files delivered as separate ZIP, not checked into repository. No image bytes, new media hashes, or publication URL claims.",
+    "Production, R2, HTML, original manifest and main unchanged."
+  ]
+}
