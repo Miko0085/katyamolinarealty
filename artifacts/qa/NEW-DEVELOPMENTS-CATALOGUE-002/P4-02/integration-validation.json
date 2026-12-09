@@ -1,0 +1,105 @@
+{
+  "task": "ND-05",
+  "batch": "P4-02",
+  "date": "2026-12-09",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "checks": {
+    "pages": 6,
+    "publicCards": 20,
+    "draftCards": 88,
+    "otherRecordsUnchanged": true,
+    "otherFactsUnchanged": true,
+    "draftRecordsUnchanged": true,
+    "headPreserved": true,
+    "noNewProjectMedia": true,
+    "noindex": true,
+    "allRoutesLinked": true,
+    "noConflictingFloorScalar": true,
+    "noConflictingResidenceScalar": true
+  },
+  "records": [
+    {
+      "path": "development-mercedes-benz-places.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-nomad-residences-wynwood.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-ora-by-casa-tua.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-pagani.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-the-well-bay-harbour-islands.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    },
+    {
+      "path": "development-villa-miami.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ]
+    }
+  ],
+  "limitations": [
+    "Renderer functions executed in JavaScript connector, no Node CLI or browser test.",
+    "English working branch only; existing routes and SEO head preserved.",
+    "All publication changes require approval; no R2 uploads."
+  ]
+}

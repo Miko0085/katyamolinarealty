@@ -475,45 +475,48 @@
     {
       "route": "development-mercedes-benz-places.html",
       "title": "Mercedes-Benz Places",
-      "eyebrow": "MOLINA GROUP · Brickell",
-      "summary": "A 67-story Mercedes-Benz-branded tower at 191 SW 12th Street in Brickell by JDS Development Group, designed by SHoP Architects with Woods Bagot interiors.",
+      "eyebrow": "MOLINA GROUP · Brickell, Miami",
+      "summary": "A partially built mixed-use residential development in Brickell with Mercedes-Benz design input and a planned connection to Southside Park. Construction has stalled; the proposed financing package and any restart require confirmation.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Mercedes-Benz Places</li></ol></nav>",
       "panels": [
         {
-          "heading": "Mercedes-Benz Places",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Mercedes-Benz Places</h3><p>A 67-story Mercedes-Benz-branded tower at 191 SW 12th Street in Brickell by JDS Development Group, designed by SHoP Architects with Woods Bagot interiors.</p><p>Location: Brickell</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A partially built mixed-use residential development in Brickell with Mercedes-Benz design input and a planned connection to Southside Park. Construction has stalled; the proposed financing package and any restart require confirmation.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 191 SW 12th Street, Miami, FL</li><li>Stories: 67</li></ul>"
+          "html": "<ul><li>Location: Brickell, Miami</li><li>Address: 1133 SW 2nd Avenue, Miami, FL (JDS site address)</li><li>Status: Partially built; construction stalled. Rescue financing reported in progress; November 2026 reporting did not confirm restart.</li><li>Configuration: Two-tower mixed-use scheme; project site markets 791 residences, JDS portfolio lists 821 units without matching scope.</li><li>Stories: 67</li><li>Residence types: Studio to three-bedroom condominiums</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Wellness center</li><li>Race simulator</li><li>Padel</li><li>Recording studio</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Studio to three-bedroom layouts</li><li>Woods Bagot residential interiors</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Planned rooftop and garden pools</li><li>Wellness facilities</li><li>Screening room</li><li>Connection to redesigned Southside Park</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: JDS Development Group</li><li>Architecture: SHoP Architects with ODP</li><li>Interiors: Woods Bagot</li><li>Landscape: Field Operations</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: JDS Development Group / Fontainebleau Development (partner reported September 2026)</li><li>Architecture: SHoP Architects with ODP</li><li>Interiors: Woods Bagot</li><li>Landscape: Field Operations</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Mercedes-Benz Places | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-mercedes-benz-places",
       "slug": "mercedes-benz-places",
-      "catalogLocation": "Brickell",
+      "catalogLocation": "Brickell, Miami",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "191 SW 12th Street, Miami, FL",
+      "verifiedAddress": "1133 SW 2nd Avenue, Miami, FL (JDS site address)",
       "sourceUrls": [
         "https://jdsdevelopment.com/portfolio/mercedes-benz-places-miami",
-        "https://woodsbagot.com/global-studio/news/progress/mercedes-benz-places-in-miami-presents-a-first-look-inside"
+        "https://mbzplaces.com/",
+        "https://cottonwoodmgmt.com/lender-moves-to-foreclose-on-jds-affiliates-mercedes-benz-miami-project/",
+        "https://commercialobserver.com/2026/09/mercedes-benz-miami-construction-jpmorgan/",
+        "https://www.hauteresidence.com/news/mercedes-benz-places-miami-construction-financing-brickell/"
       ],
-      "contentHash": "b10242f4058cf1b88c7829a1bb453a199612fbc4fbaf09bed0cd22d15ae04f4d",
+      "contentHash": "4a75651972e21274d157ef9c22565c62cfc172fb80a3dec30a73d25314534dcd",
       "translatableFields": [
         "title",
         "summary",
@@ -531,45 +534,48 @@
     {
       "route": "development-nomad-residences-wynwood.html",
       "title": "NoMad Residences Wynwood",
-      "eyebrow": "MOLINA GROUP · Wynwood",
-      "summary": "A completed nine-story NoMad-branded condominium at 2700 NW 2nd Avenue next to the Wynwood Walls, with 329 studio to two-bedroom residences and a Casa Tua Cucina.",
+      "eyebrow": "MOLINA GROUP · Wynwood, Miami",
+      "summary": "A completed nine-story condominium in Wynwood that brings NoMad hospitality-inspired design into a residential setting. The development includes a Casa Tua Cucina dining concept and residential services.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">NoMad Residences Wynwood</li></ol></nav>",
       "panels": [
         {
-          "heading": "NoMad Residences Wynwood",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>NoMad Residences Wynwood</h3><p>A completed nine-story NoMad-branded condominium at 2700 NW 2nd Avenue next to the Wynwood Walls, with 329 studio to two-bedroom residences and a Casa Tua Cucina.</p><p>Location: Wynwood</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A completed nine-story condominium in Wynwood that brings NoMad hospitality-inspired design into a residential setting. The development includes a Casa Tua Cucina dining concept and residential services.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 2700 NW 2nd Avenue, Miami, FL</li><li>Status: Completed and open</li><li>Stories: 9</li><li>Residences: 329</li><li>Residence types: Studio to two bedrooms</li></ul>"
+          "html": "<ul><li>Location: Wynwood, Miami</li><li>Address: 2700 NW 2nd Avenue, Miami, FL 33127</li><li>Status: Completed; completion announced May 6, 2026</li><li>Stories: 9</li><li>Residences: 329</li><li>Residence types: Studio to two-bedroom homes</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Casa Tua Cucina on the ground floor</li><li>Rooftop dining</li><li>Pool</li><li>Coworking</li><li>Outdoor cinema</li><li>Fitness</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Private balconies and glazed sliding doors</li><li>Bosch kitchen appliances</li><li>Italian-designed cabinetry and stone countertops</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Rooftop leisure facilities</li><li>Hospitality-oriented guest services</li><li>Casa Tua Cucina dining concept</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Related Group, Tricap and Sydell Group</li><li>Architecture: Arquitectonica</li><li>Interiors: DesignAgency</li><li>Landscape: Naturalficial</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Related Group / Tricap / Sydell Group</li><li>Architecture: Arquitectonica</li><li>Interiors: DesignAgency</li><li>Landscape: Naturalficial</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "NoMad Residences Wynwood | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-nomad-residences-wynwood",
       "slug": "nomad-residences-wynwood",
-      "catalogLocation": "Wynwood",
+      "catalogLocation": "Wynwood, Miami",
       "contentStatus": "sources-verified",
-      "verifiedAddress": "2700 NW 2nd Avenue, Miami, FL",
+      "verifiedAddress": "2700 NW 2nd Avenue, Miami, FL 33127",
       "sourceUrls": [
-        "https://hospitalitydesign.com/news/nomad-residences-wynwood-miami/630239",
-        "https://arquitectonica.com/architecture/?p=17307"
+        "https://profilemiami.squarespace.com/miamirealestate/2026/5/6/related-group-tricap-and-sydell-group-complete-nomad-residences-wynwood-miamis-arts-district-first-hospitality-infused-condominium",
+        "https://fortuneintlgroup.com/property/nomad-residences/",
+        "https://nomadwynwood.com/residences/",
+        "https://nomadwynwood.com/nomad-residences-wynwood/",
+        "https://www.mannpublications.com/mannreport/2026/06/09/new-york-born-miami-style/"
       ],
-      "contentHash": "277e7435b7d136c9765090fe8e8063c1548d0dc24f628950f24920c5e63ef632",
+      "contentHash": "ed860ed0050a2448dc07322f457e86099f193f37625e3c627b149cbda53f456d",
       "translatableFields": [
         "title",
         "summary",
@@ -587,44 +593,49 @@
     {
       "route": "development-ora-by-casa-tua.html",
       "title": "ORA by Casa Tua",
-      "eyebrow": "MOLINA GROUP · Brickell",
-      "summary": "A Casa Tua-curated residential tower in Brickell by Fortune International Group, designed by Arquitectonica with m2atelier interiors and short-term rental eligibility.",
+      "eyebrow": "MOLINA GROUP · Brickell, Miami",
+      "summary": "A planned residential tower in Brickell organized around Casa Tua dining, social spaces and a planted sky park. Recent pre-development financing does not establish a physical construction start.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">ORA by Casa Tua</li></ol></nav>",
       "panels": [
         {
-          "heading": "ORA by Casa Tua",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>ORA by Casa Tua</h3><p>A Casa Tua-curated residential tower in Brickell by Fortune International Group, designed by Arquitectonica with m2atelier interiors and short-term rental eligibility.</p><p>Location: Brickell</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A planned residential tower in Brickell organized around Casa Tua dining, social spaces and a planted sky park. Recent pre-development financing does not establish a physical construction start.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul></ul>"
+          "html": "<ul><li>Location: Brickell, Miami</li><li>Address: 1210 Brickell Avenue, Miami, FL</li><li>Status: Pre-construction; pre-development financing reported December 8, 2026</li><li>Configuration: Marketed 77 stories and 540 homes; later permit reporting describes 78 stories and 533 residences.</li><li>Residence types: Furnished studio to four-bedroom homes</li><li>Estimated completion: 2030 (Fortune developer portfolio target)</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Creative workspace</li><li>Casa Tua services</li><li>Dedicated elevators</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Open living spaces and terraces</li><li>Italian bathroom finishes</li><li>Smart-home technology</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Dining and gourmet market concepts</li><li>Sky park</li><li>Rooftop pools</li><li>Spa and fitness spaces</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Fortune International Group</li><li>Architecture: Arquitectonica</li><li>Interiors: m2atelier</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Fortune International Group</li><li>Architecture: Arquitectonica</li><li>Interiors: m2atelier</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "ORA by Casa Tua | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-ora-by-casa-tua",
       "slug": "ora-by-casa-tua",
-      "catalogLocation": "Brickell",
+      "catalogLocation": "Brickell, Miami",
       "contentStatus": "sources-verified",
       "sourceUrls": [
-        "https://www.mannpublications.com/mannreport/2023/03/09/fortune-international-groups-newest-development-in-miami-ora-by-casa-tua-launches-sought-after-short-term-rental-residences/",
-        "https://profilemiamire.com/miamirealestate/2023/3/9/fortune-international-group-launches-sales-of-ora-by-casa-tua-short-term-rental-residences?format=amp"
+        "https://fortuneintlgroup.com/property/ora-by-casa-tua/",
+        "https://orabycasatua.com/",
+        "https://orabycasatua.com/the-residences",
+        "https://orabycasatua.com/amenities",
+        "https://www.22miami.com/article/ora-by-casa-tua-50m-pre-development-loan-banesco-pacific-national-brickell-2026",
+        "https://www.miamibuilds.com/listings/L85",
+        "https://www.hauteresidence.com/news/ora-by-casa-tua-540-residences-in-a-77-story-brickell-tower/"
       ],
-      "contentHash": "bf094e2f1c68d8ad98b16d67f792f87a72083303c5d49d422d49499aae2d0307",
+      "contentHash": "5c919ed0c9a6cd07322ebf136d3b4ba65436144d6ebe4540370a06c92be30168",
       "translatableFields": [
         "title",
         "summary",
@@ -637,50 +648,55 @@
         "en": "source_updated",
         "es": "pending_l10n_integration",
         "ru": "pending_l10n_integration"
-      }
+      },
+      "verifiedAddress": "1210 Brickell Avenue, Miami, FL"
     },
     {
       "route": "development-pagani.html",
       "title": "Pagani",
       "eyebrow": "MOLINA GROUP · North Bay Village",
-      "summary": "The first Pagani residential project, under construction at 7940 West Drive in North Bay Village by Riviera Horizons, with design curated with Pagani Arte.",
+      "summary": "A waterfront residential tower in North Bay Village with architecture by Revuelta and interiors curated with Pagani Arte. The developer announced groundbreaking in May 2026.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Pagani</li></ol></nav>",
       "panels": [
         {
-          "heading": "Pagani",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Pagani</h3><p>The first Pagani residential project, under construction at 7940 West Drive in North Bay Village by Riviera Horizons, with design curated with Pagani Arte.</p><p>Location: North Bay Village</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A waterfront residential tower in North Bay Village with architecture by Revuelta and interiors curated with Pagani Arte. The developer announced groundbreaking in May 2026.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 7940 West Drive, North Bay Village, FL 33141</li><li>Status: Under construction (2026)</li></ul>"
+          "html": "<ul><li>Location: North Bay Village</li><li>Address: 7940 West Drive, North Bay Village, FL 33141</li><li>Status: Groundbreaking announced May 2026; later physical progress not independently confirmed</li><li>Configuration: All-corner residential layouts</li><li>Stories: 30</li><li>Residences: 70</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Private marina</li><li>Wellness facilities</li><li>Coworking</li><li>Concierge</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Corner layouts with expansive terraces</li><li>Custom materials and furniture concept by Pagani Arte</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Rooftop pool</li><li>Wellness level</li><li>Private marina and waterfront boardwalk</li><li>Automotive concierge concept</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Riviera Horizons</li><li>Architecture: Revuelta Architecture International</li><li>Interiors: Curated with Pagani Arte</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Riviera Horizons</li><li>Architecture: Revuelta Architecture International</li><li>Interiors: A++ with Pagani Arte</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Pagani | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-pagani",
       "slug": "pagani",
       "catalogLocation": "North Bay Village",
       "contentStatus": "sources-verified",
       "verifiedAddress": "7940 West Drive, North Bay Village, FL 33141",
       "sourceUrls": [
-        "https://floridayimby.com/2026/05/construction-begins-on-30-story-pagani-residences-at-7940-west-drive-in-north-bay-village.html",
-        "https://hauteliving.com/realestate/new-developments/pagani-residences"
+        "https://paganiresidences.com/press-release/pagani-residences-breaks-ground-in-north-bay-village-defining-a-new-era-of-ultra-luxury-waterfront-living/",
+        "https://paganiresidences.com/residences/",
+        "https://paganiresidences.com/amenities-services/",
+        "https://paganiresidences.com/press-release/the-first-pagani-residences-in-the-world-is-set-to-launch-in-miamis-north-bay-village/",
+        "https://www.thepaganigroup.com/new-development/pagani-residences",
+        "https://www.miamiluxurywaterfront.com/updates/north-bay-village"
       ],
-      "contentHash": "7856987e884ff2d9ac13be2716fb3d5b8218b67b3e4fa60e806824e999d71d77",
+      "contentHash": "f09f4782b8445985eeb1d6e72f73e9dfdcd4fb230ebe51347eab678c8f399846",
       "translatableFields": [
         "title",
         "summary",
@@ -998,44 +1014,47 @@
       "route": "development-the-well-bay-harbour-islands.html",
       "title": "The Well Bay Harbour Islands",
       "eyebrow": "MOLINA GROUP · Bay Harbor Islands",
-      "summary": "THE WELL-branded wellness residences at 1177 Kane Concourse in Bay Harbor Islands by Terra, with Arquitectonica architecture and Meyer Davis interiors.",
+      "summary": "A wellness-oriented residential and office development in Bay Harbor Islands. The residential component received temporary occupancy approval in 2026, with a wellness club and separate office space integrated into the wider project.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">The Well Bay Harbour Islands</li></ol></nav>",
       "panels": [
         {
-          "heading": "The Well Bay Harbour Islands",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>The Well Bay Harbour Islands</h3><p>THE WELL-branded wellness residences at 1177 Kane Concourse in Bay Harbor Islands by Terra, with Arquitectonica architecture and Meyer Davis interiors.</p><p>Location: Bay Harbor Islands</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A wellness-oriented residential and office development in Bay Harbor Islands. The residential component received temporary occupancy approval in 2026, with a wellness club and separate office space integrated into the wider project.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 1177 Kane Concourse, Bay Harbor Islands, FL</li></ul>"
+          "html": "<ul><li>Location: Bay Harbor Islands</li><li>Address: 1177 Kane Concourse, Bay Harbor Islands, FL</li><li>Status: Residential TCO and opening reported April 2026; final certificate not verified</li><li>Configuration: Terra portfolio describes 66 condominiums; October office refinancing coverage reports 65, earlier marketing 54. Floor counts also differ.</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Rooftop pool</li><li>Wellness center</li><li>Private beach club</li><li>Tea lounge</li><li>Electric house car</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Wellness-oriented interior design</li><li>Meyer Davis residential interiors</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Fitness and wellness center</li><li>Treatment facilities</li><li>Rooftop leisure spaces</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Terra (with THE WELL)</li><li>Architecture: Arquitectonica</li><li>Interiors: Meyer Davis</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Terra (1177 Bay Harbor Islands, LLC)</li><li>Architecture: Arquitectonica</li><li>Interiors: Meyer Davis</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "The Well Bay Harbour Islands | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-the-well-bay-harbour-islands",
       "slug": "the-well-bay-harbour-islands",
       "catalogLocation": "Bay Harbor Islands",
       "contentStatus": "sources-verified",
       "verifiedAddress": "1177 Kane Concourse, Bay Harbor Islands, FL",
       "sourceUrls": [
-        "https://terragroup.com/projects/the-well-bay-harbor-islands",
-        "https://www.mannpublications.com/mannreport/2023/05/24/a-look-inside-the-well-bay-harbor-islands-designed-by-arquitectonica-and-meyer-davis/"
+        "https://www.terragroup.com/projects/the-well-bay-harbor-islands/",
+        "https://www.costar.com/article/743388635/new-york-based-wellness-company-opens-its-first-branded-condos-in-miami-area-island-town?edition=us",
+        "https://www.connectcre.com/stories/terra-secures-183-75m-refi-on-bay-harbor-islands-office-venture/",
+        "https://www.edgewaterbay.com/the-well/",
+        "https://joshsteinrealtor.com/miami-luxury-condos/the-well-bay-harbor-islands/"
       ],
-      "contentHash": "38f4fe5a364a8f7ff91050406cdce658d6c215b2d294bbf16ae34ee9203034d4",
+      "contentHash": "5e796673a2145ac38e49ef183d83becce5a3f2845b24cb4e3bb6e8123a8b1f02",
       "translatableFields": [
         "title",
         "summary",
@@ -1053,45 +1072,48 @@
     {
       "route": "development-villa-miami.html",
       "title": "Villa Miami",
-      "eyebrow": "MOLINA GROUP · Edgewater",
-      "summary": "A bayfront Edgewater tower at 710 NE 29th Street by Terra, One Thousand Group and Major Food Group, with ODP architecture and Charles & Co. interiors.",
+      "eyebrow": "MOLINA GROUP · Edgewater, Miami",
+      "summary": "A bayfront residential tower in Edgewater with half-floor and full-floor homes and a hospitality program shaped by Major Food Group. The building reached its full structural height in October 2026.",
       "breadcrumbHtml": "<nav aria-label=\"Breadcrumb\" class=\"mol-breadcrumb\"><ol><li><a href=\"index.html\">Home</a></li><li><a href=\"developments.html\">New Developments</a></li><li aria-current=\"page\">Villa Miami</li></ol></nav>",
       "panels": [
         {
-          "heading": "Villa Miami",
-          "html": "<span class=\"sample\">Project overview · Sources verified</span><h3>Villa Miami</h3><p>A bayfront Edgewater tower at 710 NE 29th Street by Terra, One Thousand Group and Major Food Group, with ODP architecture and Charles &amp; Co. interiors.</p><p>Location: Edgewater</p><p class=\"demo-label\">Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.</p>"
+          "heading": "Project overview",
+          "html": "<p>A bayfront residential tower in Edgewater with half-floor and full-floor homes and a hospitality program shaped by Major Food Group. The building reached its full structural height in October 2026.</p>"
         },
         {
           "heading": "Project facts",
-          "html": "<h3>Project facts</h3><ul><li>Address: 710 NE 29th Street, Miami, FL 33137</li><li>Status: Under construction</li></ul>"
+          "html": "<ul><li>Location: Edgewater, Miami</li><li>Address: 710 NE 29th Street, Miami, FL 33137</li><li>Status: Topped out October 2026; milestone celebrated November 11, 2026</li><li>Configuration: Terra portfolio lists 55 stories; construction reports and official project press describe 56.</li><li>Residences: 70</li><li>Residence types: Half-floor and full-floor residences</li><li>Estimated completion: 2027 (Terra target)</li></ul>"
         },
         {
-          "heading": "Selected amenities & features",
-          "html": "<h3>Selected amenities &amp; features</h3><ul><li>Private gardens</li><li>Thermal spa</li><li>Fitness studios</li><li>Resident club</li><li>Pool deck</li></ul>"
+          "heading": "Residence features",
+          "html": "<ul><li>Chef-oriented kitchens</li><li>Spacious half-floor and full-floor layouts</li></ul>"
+        },
+        {
+          "heading": "Amenities",
+          "html": "<ul><li>Copper Club private residential facilities</li><li>Dining and culinary services</li><li>Fitness and spa spaces</li></ul>"
         },
         {
           "heading": "Developer & design",
-          "html": "<h3>Developer &amp; design</h3><ul><li>Developers: Terra, One Thousand Group and Major Food Group</li><li>Architecture: ODP Architecture &amp; Design</li><li>Interiors: Charles &amp; Co. (Vicky Charles)</li></ul>"
-        },
-        {
-          "heading": "Project photography & documents",
-          "html": "<h3>Project photography &amp; documents</h3><p>No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only.</p>"
+          "html": "<ul><li>Developers: Terra / One Thousand Group / Major Food Group (hospitality partner)</li><li>Architecture: ODP Architecture &amp; Design</li><li>Interiors: Charles &amp; Co. (Vicky Charles)</li></ul>"
         }
       ],
       "footerCtaHtml": "<section class=\"cta\"><div><span class=\"eyebrow\">Private consultation</span><h2>Let’s explore your next opportunity.</h2></div><a class=\"btn light\" href=\"contact.html\">Contact us ↗</a></section>",
-      "sourceNotice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+      "sourceNotice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
       "sourceTitle": "Villa Miami | Molina Group",
-      "sourceSnapshot": "Updated from developer, architect and trade-press sources on 2026-12-07. Figures on which sources disagree are omitted.",
+      "sourceSnapshot": "P4-02 source review 2026-12-09; conflicts retained in native project record.",
       "projectId": "nd-villa-miami",
       "slug": "villa-miami",
-      "catalogLocation": "Edgewater",
+      "catalogLocation": "Edgewater, Miami",
       "contentStatus": "sources-verified",
       "verifiedAddress": "710 NE 29th Street, Miami, FL 33137",
       "sourceUrls": [
-        "https://terragroup.com/projects/villa-miami",
-        "https://hospitalitydesign.com/news/villa-edgewater-miami/148977"
+        "https://www.terragroup.com/projects/villa-miami",
+        "https://villamiami.com/press/major-food-group-breaks-ground-on-miami-condo/?article_id=30",
+        "https://villamiami.com/press/nba-player-brandon-knight-purchases-at-villa-miami-major-food-groups-first-branded-residence/?article_id=37",
+        "https://floridayimby.com/2026/10/villa-miami-stands-topped-out-at-710-ne-29th-street-in-edgewater.html",
+        "https://worldredeye.com/2026/11/villa-miami-residences-top-out-celebration-at-zzs-club/"
       ],
-      "contentHash": "d2ccd33efdce230bc8054e9c2fe1b6632b80d18861d57052fc5ebf8c67863fae",
+      "contentHash": "9f066201eecbccc9f662e2c0b18d0c386c87839078136d151f71228cc92d1b33",
       "translatableFields": [
         "title",
         "summary",

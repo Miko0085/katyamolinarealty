@@ -277,18 +277,33 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell",
-          "sourceText": "Location: Brickell"
+          "value": "Brickell, Miami",
+          "sourceText": "Location: Brickell, Miami"
         },
         {
           "label": "Address",
-          "value": "191 SW 12th Street, Miami, FL",
-          "sourceText": "Address: 191 SW 12th Street, Miami, FL"
+          "value": "1133 SW 2nd Avenue, Miami, FL (JDS site address)",
+          "sourceText": "Address: 1133 SW 2nd Avenue, Miami, FL (JDS site address)"
+        },
+        {
+          "label": "Status",
+          "value": "Partially built; construction stalled. Rescue financing reported in progress; November 2026 reporting did not confirm restart.",
+          "sourceText": "Status: Partially built; construction stalled. Rescue financing reported in progress; November 2026 reporting did not confirm restart."
+        },
+        {
+          "label": "Configuration",
+          "value": "Two-tower mixed-use scheme; project site markets 791 residences, JDS portfolio lists 821 units without matching scope.",
+          "sourceText": "Configuration: Two-tower mixed-use scheme; project site markets 791 residences, JDS portfolio lists 821 units without matching scope."
         },
         {
           "label": "Stories",
           "value": "67",
           "sourceText": "Stories: 67"
+        },
+        {
+          "label": "Residence types",
+          "value": "Studio to three-bedroom condominiums",
+          "sourceText": "Residence types: Studio to three-bedroom condominiums"
         }
       ]
     },
@@ -298,18 +313,18 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Wynwood",
-          "sourceText": "Location: Wynwood"
+          "value": "Wynwood, Miami",
+          "sourceText": "Location: Wynwood, Miami"
         },
         {
           "label": "Address",
-          "value": "2700 NW 2nd Avenue, Miami, FL",
-          "sourceText": "Address: 2700 NW 2nd Avenue, Miami, FL"
+          "value": "2700 NW 2nd Avenue, Miami, FL 33127",
+          "sourceText": "Address: 2700 NW 2nd Avenue, Miami, FL 33127"
         },
         {
           "label": "Status",
-          "value": "Completed and open",
-          "sourceText": "Status: Completed and open"
+          "value": "Completed; completion announced May 6, 2026",
+          "sourceText": "Status: Completed; completion announced May 6, 2026"
         },
         {
           "label": "Stories",
@@ -323,8 +338,8 @@
         },
         {
           "label": "Residence types",
-          "value": "Studio to two bedrooms",
-          "sourceText": "Residence types: Studio to two bedrooms"
+          "value": "Studio to two-bedroom homes",
+          "sourceText": "Residence types: Studio to two-bedroom homes"
         }
       ]
     },
@@ -334,8 +349,33 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Brickell",
-          "sourceText": "Location: Brickell"
+          "value": "Brickell, Miami",
+          "sourceText": "Location: Brickell, Miami"
+        },
+        {
+          "label": "Address",
+          "value": "1210 Brickell Avenue, Miami, FL",
+          "sourceText": "Address: 1210 Brickell Avenue, Miami, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Pre-construction; pre-development financing reported December 8, 2026",
+          "sourceText": "Status: Pre-construction; pre-development financing reported December 8, 2026"
+        },
+        {
+          "label": "Configuration",
+          "value": "Marketed 77 stories and 540 homes; later permit reporting describes 78 stories and 533 residences.",
+          "sourceText": "Configuration: Marketed 77 stories and 540 homes; later permit reporting describes 78 stories and 533 residences."
+        },
+        {
+          "label": "Residence types",
+          "value": "Furnished studio to four-bedroom homes",
+          "sourceText": "Residence types: Furnished studio to four-bedroom homes"
+        },
+        {
+          "label": "Estimated completion",
+          "value": "2030 (Fortune developer portfolio target)",
+          "sourceText": "Estimated completion: 2030 (Fortune developer portfolio target)"
         }
       ]
     },
@@ -355,8 +395,23 @@
         },
         {
           "label": "Status",
-          "value": "Under construction (2026)",
-          "sourceText": "Status: Under construction (2026)"
+          "value": "Groundbreaking announced May 2026; later physical progress not independently confirmed",
+          "sourceText": "Status: Groundbreaking announced May 2026; later physical progress not independently confirmed"
+        },
+        {
+          "label": "Configuration",
+          "value": "All-corner residential layouts",
+          "sourceText": "Configuration: All-corner residential layouts"
+        },
+        {
+          "label": "Stories",
+          "value": "30",
+          "sourceText": "Stories: 30"
+        },
+        {
+          "label": "Residences",
+          "value": "70",
+          "sourceText": "Residences: 70"
         }
       ]
     },
@@ -533,6 +588,16 @@
           "label": "Address",
           "value": "1177 Kane Concourse, Bay Harbor Islands, FL",
           "sourceText": "Address: 1177 Kane Concourse, Bay Harbor Islands, FL"
+        },
+        {
+          "label": "Status",
+          "value": "Residential TCO and opening reported April 2026; final certificate not verified",
+          "sourceText": "Status: Residential TCO and opening reported April 2026; final certificate not verified"
+        },
+        {
+          "label": "Configuration",
+          "value": "Terra portfolio describes 66 condominiums; October office refinancing coverage reports 65, earlier marketing 54. Floor counts also differ.",
+          "sourceText": "Configuration: Terra portfolio describes 66 condominiums; October office refinancing coverage reports 65, earlier marketing 54. Floor counts also differ."
         }
       ]
     },
@@ -542,8 +607,8 @@
       "facts": [
         {
           "label": "Location",
-          "value": "Edgewater",
-          "sourceText": "Location: Edgewater"
+          "value": "Edgewater, Miami",
+          "sourceText": "Location: Edgewater, Miami"
         },
         {
           "label": "Address",
@@ -552,8 +617,28 @@
         },
         {
           "label": "Status",
-          "value": "Under construction",
-          "sourceText": "Status: Under construction"
+          "value": "Topped out October 2026; milestone celebrated November 11, 2026",
+          "sourceText": "Status: Topped out October 2026; milestone celebrated November 11, 2026"
+        },
+        {
+          "label": "Configuration",
+          "value": "Terra portfolio lists 55 stories; construction reports and official project press describe 56.",
+          "sourceText": "Configuration: Terra portfolio lists 55 stories; construction reports and official project press describe 56."
+        },
+        {
+          "label": "Residences",
+          "value": "70",
+          "sourceText": "Residences: 70"
+        },
+        {
+          "label": "Residence types",
+          "value": "Half-floor and full-floor residences",
+          "sourceText": "Residence types: Half-floor and full-floor residences"
+        },
+        {
+          "label": "Estimated completion",
+          "value": "2027 (Terra target)",
+          "sourceText": "Estimated completion: 2027 (Terra target)"
         }
       ]
     }
