@@ -1209,80 +1209,120 @@
       "slug": "avenia-aventura",
       "route": "development-avenia-aventura.html",
       "title": "Avenia by FENDI Casa",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Aventura",
+      "summary": "A limited collection of waterfront homes in Aventura, with Italian interiors, marina access and a rooftop leisure program. The residences are conceived around generous living spaces and views of the surrounding waterways.",
+      "contentHash": "cf318480e90fcc8849f247693acb854c4a82289a6059b37128afbae8ffd0b153"
     },
     {
       "projectId": "nd-colette",
       "slug": "colette",
       "route": "development-colette.html",
       "title": "Colette Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "South Brickell, Miami",
+      "summary": "A low-rise South Brickell residence focused on spacious homes, privacy and a landscaped contemporary architectural composition rather than a high-rise format.",
+      "contentHash": "d9af9a7c34d352aef27d4d2ec6fb818f02388f21127009c4433e79d0d3f2d045"
     },
     {
       "projectId": "nd-frida-kahlo-residences",
       "slug": "frida-kahlo-residences",
       "route": "development-frida-kahlo-residences.html",
       "title": "Frida Kahlo Wynwood Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Wynwood, Miami",
+      "summary": "A planned Wynwood condominium with a sculptural design inspired by Frida Kahlo. The development combines furnished residences, selected office suites and a wellness-oriented shared amenity program.",
+      "contentHash": "b6c0675b17707e09c850900ac9bb04a45c61107ebba67fbfc7e0ac59a7f9ff15"
     },
     {
       "projectId": "nd-house-of-wellness",
       "slug": "house-of-wellness",
       "route": "development-house-of-wellness.html",
       "title": "House of Wellness Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "A planned Brickell residential tower organized around everyday wellness, with compact homes and facilities for exercise, recovery, work and social interaction.",
+      "contentHash": "34eace93ad10d4aa44b378081126630ab996468ba35a7712ac6b84b968906138"
     },
     {
       "projectId": "nd-cassia",
       "slug": "cassia",
       "route": "development-cassia.html",
       "title": "Cassia Residences at Coral Gables",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Merrick Park, Coral Gables",
+      "summary": "A condominium in the Merrick Park district with furnished homes and shared garden, fitness and work facilities. The building reached its structural topping-off milestone in January 2026.",
+      "contentHash": "8635ade88c5db0f8314b0edf04040184a42adcdcb8921e476306ae8ffeb2d207"
     },
     {
       "projectId": "nd-eturna-beachside",
       "slug": "eturna-beachside",
       "route": "development-eturna-beachside.html",
       "title": "Eturna Beachside Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Hollywood Beach",
+      "summary": "A small residential building near the Hollywood Beach Broadwalk, with homes oriented toward the ocean and Intracoastal Waterway. Construction has advanced, but delivery and occupancy remain to be confirmed.",
+      "contentHash": "3f71e8040bd03839bcf757a624ff1e2b020a47cedc60fa311f57e5862dd34a39"
     },
     {
       "projectId": "nd-continuum",
       "slug": "continuum",
       "route": "development-continuum.html",
       "title": "Continuum 12000 Sport & Wellness Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "North Miami",
+      "summary": "A planned bayfront tower in North Miami with sport and wellness facilities centered on the Mermaid Club. The design includes residences, villas and penthouses, with an extensive waterfront recreation program.",
+      "contentHash": "c5eb5472525433726efaf57c6eeef5355e9ad1a9d62fe28212a024feda162cd7"
     },
     {
       "projectId": "nd-continuum-north-bay-village",
       "slug": "continuum-north-bay-village",
       "route": "development-continuum-north-bay-village.html",
       "title": "Continuum Club & Residences, North Bay Village",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "North Bay Village",
+      "summary": "A waterfront residential tower in North Bay Village, developed jointly by Continuum and Aksoy. The project is distinct from Continuum 12000 in North Miami and is already under construction.",
+      "contentHash": "ba37fd7a818281a2bd5258f1b875b0e961c7c8612c1f7fc784f6c4f2fa085f14"
     },
     {
       "projectId": "nd-la-mare-9781-signature",
       "slug": "la-mare-9781-signature",
       "route": "development-la-mare-9781-signature.html",
       "title": "La Maré Signature Collection",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "Bay Harbor Islands",
+      "summary": "A nine-home waterfront condominium on East Bay Harbor Drive with expansive terraces and a residential-scale indoor-outdoor layout. It is the Signature Collection, distinct from other La Maré buildings.",
+      "contentHash": "a3b51086f0d8e3fd832a639a72b58e170c5203d44f91fc6718a6fbace45e5bda"
     },
     {
       "projectId": "nd-72-carlyle",
       "slug": "72-carlyle",
       "route": "development-72-carlyle.html",
       "title": "72 Carlyle",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-02",
+      "catalogLocation": "North Beach, Miami Beach",
+      "summary": "A planned residential and retail tower at 72nd Street and Carlyle Avenue in North Beach, with interiors and common areas by Lissoni Architecture New York. It is separate from the completed 72 Park across the street.",
+      "contentHash": "d0f31c4547890ea894bec789b895de0d3a2ef28be9db11d2b82e06a37bf17e39"
     },
     {
       "projectId": "nd-619-brickell",
