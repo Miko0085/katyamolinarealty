@@ -4,35 +4,93 @@
   "slug": "seven-gables",
   "route": "development-seven-gables.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Seventeen Gables"
+    "name": "Seventeen Gables",
+    "location": "East Gables, Miami / Coral Gables",
+    "address": "1715 SW 37th Avenue, Miami, FL 33145",
+    "stories": 8,
+    "status": "Development progressing; sales gallery opened October 2026, construction stage not independently confirmed",
+    "configuration": "Latest indexed project website: 117 homes; retrieved earlier website version: 120 homes.",
+    "residence_types": "One- to three-bedroom homes",
+    "residence_sizes": "557–1,428 sq ft (retrieved website plan schedule; current availability unconfirmed)",
+    "developers": [
+      "BAM Property Development",
+      "Ascendra Capital"
+    ],
+    "official_website": "https://www.seventeengables.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.seventeengables.com/",
+    "https://gables-gazette.com/seventeen-gables-sales-gallery-opens-as-coral-gables-condominium-project-advances/",
+    "https://sirgroup.com/new-construction/seventeen-gables/",
+    "https://17gables.miami/"
+  ],
+  "content_hash": "f1a18f51f6e7cb67baea6aca27596abe9d4b1d634c23e76929426ad4a51384c7",
   "translatable_fields": {
     "title": "Seventeen Gables",
-    "summary": "",
-    "source_notice": ""
+    "summary": "An eight-story residential development near Miracle Mile on the eastern edge of Coral Gables. The proposed homes are complemented by pool, wellness and shared work facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Finished one- to three-bedroom layouts",
+      "Selected den configurations"
+    ],
+    "amenities": [
+      "Pool deck",
+      "Fitness center and sauna",
+      "Resident lounge and shared kitchen",
+      "Coworking space"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final unit count, verified construction stage and delivery",
+      "Design team and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-05",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.seventeengables.com/",
+        "supports": "Index shows 117, older retrieved page shows 120 and plan size schedule; both official address variants listed.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://gables-gazette.com/seventeen-gables-sales-gallery-opens-as-coral-gables-condominium-project-advances/",
+        "supports": "October 4 gallery opening, developers, address variants and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sirgroup.com/new-construction/seventeen-gables/",
+        "supports": "November 25 secondary review confirms 117.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://17gables.miami/",
+        "supports": "Secondary marketing retains 120 and 2028 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "117 vs 120; omit unqualified count. 1715 Douglas Road, Coral Gables FL 33134 is official alternative; 120 Aragon Avenue is sales gallery."
+    ],
+    "missing": [
+      "Final unit count, verified construction stage and delivery",
+      "Design team and verified coordinates"
+    ]
   }
 }

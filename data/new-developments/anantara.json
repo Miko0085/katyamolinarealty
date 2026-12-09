@@ -4,35 +4,97 @@
   "slug": "anantara",
   "route": "development-anantara.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Anantara Miami Resort & Residences"
+    "name": "Anantara Miami Resort & Residences",
+    "location": "Edgewater, Miami",
+    "address": "3601 Biscayne Boulevard, Miami, FL 33137",
+    "stories": 50,
+    "status": "Pre-construction; brand launch April 23, 2026, physical construction start unconfirmed",
+    "completion": "2030 (Minor Hotels announced target)",
+    "configuration": "Separate private residences, resort residences and 50 hotel suites. April brand announcement: 100 private/120 resort; later sales materials: 100 private/100 resort.",
+    "developers": [
+      "One Thousand Group"
+    ],
+    "architect": "Kohn Pedersen Fox (KPF) with ODP Architecture & Design",
+    "interior_architect": "Patricia Urquiola",
+    "landscape_architect": "Plandscape",
+    "official_website": "https://www.anantara.com/en/miami-resort-and-residences"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://media.minorhotels.com/en-GLO/264707-minor-hotels-to-debut-anantara-in-the-united-states-with-flagship-miami-development/",
+    "https://www.anantara.com/en/miami-resort-and-residences",
+    "https://www.anantaraliving.com/",
+    "https://profilemiami.com/anantara-residences-miami"
+  ],
+  "content_hash": "3a0893abd0199867e4d3fdedc23a7b83f83a9092e7ddff311eb702d4038978c3",
   "translatable_fields": {
     "title": "Anantara Miami Resort & Residences",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A proposed tower combining private homes, resort residences and an Anantara hotel. The design places hospitality and wellness facilities within a mixed-use setting overlooking Biscayne Bay.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Water-oriented layouts and terraces",
+      "Private and resort residence collections",
+      "Interiors by Patricia Urquiola"
+    ],
+    "amenities": [
+      "Vitality and wellness center",
+      "Fitness and recovery facilities",
+      "Hotel hospitality and dining",
+      "Planned rooftop helipad"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final approved residential allocation, construction commencement",
+      "Complete layouts and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-05",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://media.minorhotels.com/en-GLO/264707-minor-hotels-to-debut-anantara-in-the-united-states-with-flagship-miami-development/",
+        "supports": "April 23 brand launch: 50 floors, 100 private/120 resort/50 hotel suites, team and 2030.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.anantara.com/en/miami-resort-and-residences",
+        "supports": "Brand page describes 120 private homes; conflicting count.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.anantaraliving.com/",
+        "supports": "Sales site: 100 private/100 resort/50 suites, address and landscape team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.com/anantara-residences-miami",
+        "supports": "Secondary coverage of competing totals and unverified construction start.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "100/120 vs 100/100 vs brand site 120 private; no final scalar residential count. Hotel suites separate. No health outcomes, rental income or helipad operation guaranteed."
+    ],
+    "missing": [
+      "Final approved residential allocation, construction commencement",
+      "Complete layouts and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

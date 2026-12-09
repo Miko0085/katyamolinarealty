@@ -1,0 +1,595 @@
+{
+  "batch": "P2-05",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "the-cloud",
+      "name": "The Cloud One Hotel & Residences Wynwood",
+      "location": "Wynwood, Miami",
+      "address": "2215 NW 1st Place, Miami, FL 33127",
+      "stories": 8,
+      "residences": 85,
+      "status": "Pre-construction; construction permit reported issued December 2025, physical start not confirmed",
+      "configuration": "85 condominiums on levels 6–8 above a hotel; 214 hotel rooms reported separately.",
+      "developers": [
+        "Motel One Group",
+        "BÜSCHL Group",
+        "ALP.X Group"
+      ],
+      "architect": "HWKN Architecture with ODP Architecture & Design",
+      "interior_architect": "March and White Design (MAWD)",
+      "official_website": "https://thecloudoneresidenceswynwood.com/",
+      "summary": "A mixed-use project in Wynwood that places loft-inspired condominiums above a design-oriented hotel. The architecture integrates neighborhood art and distinct residential and hotel entrances.",
+      "features": [
+        "Loft-inspired layouts",
+        "Selected double-height penthouses and Juliet balconies",
+        "SieMatic cabinetry and Miele appliances"
+      ],
+      "amenities": [
+        "Rooftop pool and dining",
+        "Fitness and spa",
+        "Coworking lounge and coffee bar",
+        "Concierge and optional hotel services"
+      ],
+      "sources": [
+        [
+          "https://thecloudoneresidenceswynwood.com/",
+          "Official address, eight floors, 85 homes including 15 penthouses, team, design, rooftop and legal developer Whale & Star Wynwood Owner LLC."
+        ],
+        [
+          "https://thecloudoneresidenceswynwood.com/residences/",
+          "Official residence information."
+        ],
+        [
+          "https://mawd.co/projects/hospitality/the-cloud-one-residences",
+          "Interior design attribution and materials."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L22",
+          "Secondary permit chronology, 214 hotel rooms and no reported groundbreaking."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/cloud-one-wynwood-guide",
+          "November 2026 secondary status and separate hotel/residential scope."
+        ]
+      ],
+      "conflicts": [
+        "Earlier city filing described 87 homes; current official 85. Permit issuance alone is not proof of groundbreaking. Hotel count is separate."
+      ],
+      "missing": [
+        "Confirmed physical construction start and delivery",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "fouquets-hotel-residences",
+      "name": "Fouquet's Hotel & Residences Miami",
+      "location": "Miami Design District",
+      "address": "39 NE 39th Street, Miami, FL 33137",
+      "stories": 25,
+      "residences": 143,
+      "status": "Pre-construction; construction and demolition permit applications reported October 22, 2026",
+      "completion": "2030 (architect announcement target)",
+      "configuration": "25-story residential tower and separately planned 12-story, 85-room hotel.",
+      "residence_types": "One- to four-bedroom homes",
+      "developers": [
+        "Fort Partners",
+        "Raycliff Capital",
+        "Miami Design District Associates",
+        "Constellation Hotels Holding"
+      ],
+      "architect": "David Chipperfield Architects",
+      "interior_architect": "RDAI",
+      "landscape_architect": "Perry Guillot",
+      "official_website": "https://www.fouquetsmiami.com/",
+      "summary": "A proposed residential and hotel development in the Design District, combining Chipperfield's architectural approach with Parisian-influenced interiors and Fouquet's hospitality.",
+      "features": [
+        "One- to four-bedroom floor plans",
+        "RDAI-designed interiors"
+      ],
+      "amenities": [
+        "Rooftop swimming pool",
+        "Fitness center",
+        "Executive lounge",
+        "Hospitality services"
+      ],
+      "sources": [
+        [
+          "https://www.fouquetsmiami.com/",
+          "Official 143 homes, residential address, layouts, amenities and design team."
+        ],
+        [
+          "https://www.fouquetsmiami.com/team/",
+          "Project team and hospitality brand."
+        ],
+        [
+          "https://www.fortpartners.com/projects/design-district",
+          "Developer confirms 25/143 and team."
+        ],
+        [
+          "https://davidchipperfield.com/news/2026/new-project-in-miami-design-district",
+          "Architect March 23 announcement and 2030 target."
+        ],
+        [
+          "https://floridayimby.com/2026/10/permits-filed-for-fouquets-miami-at-3995-n-miami-avenue-in-miami-design-district.html",
+          "Indexed October 22 permit filing at alternate site address."
+        ],
+        [
+          "https://www.mansionglobal.com/amp/articles/inside-the-first-residential-development-to-land-in-miamis-design-district-05377e89",
+          "September 11 reporting: separate hotel, 25/143, permit-stage target."
+        ],
+        [
+          "https://www.zilbert.com/fl/miami/building/fouquet-s-hotel-and-residences-miami",
+          "Corroboration of development partners."
+        ]
+      ],
+      "conflicts": [
+        "Some earlier sources report 145 condos; current developer confirms 143. 3995 N Miami Avenue is the permit-site address; 39 NE 39th Street is official project address, not the sales gallery."
+      ],
+      "missing": [
+        "Confirmed groundbreaking and final delivery",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "ocean-terrace",
+      "name": "Ocean Terrace Residences",
+      "location": "North Beach, Miami Beach",
+      "address": "7450 Ocean Terrace, Miami Beach, FL 33141",
+      "status": "Pre-construction; sales underway, residential tower groundbreaking not confirmed",
+      "configuration": "Current project website: 52 boutique residences and 24 resort residences. Witkoff portfolio: 54 condominium residences and 22 hotel condominium residences, plus 42 hotel rooms.",
+      "residences": 76,
+      "developers": [
+        "Witkoff",
+        "Ocean Terrace Holdings"
+      ],
+      "architect": "Revuelta Architecture International",
+      "interior_architect": "Robert A.M. Stern Architects (RAMSA)",
+      "landscape_architect": "Enea Landscape Architecture; Raymond Jungles (Ocean Terrace Park)",
+      "official_website": "https://www.ocean-terrace.com/",
+      "summary": "An oceanfront development spanning two residential towers, a boutique hotel, landscaped grounds and an elevated amenity deck. The boutique and resort collections have different ownership and furnishing arrangements.",
+      "features": [
+        "Ocean-oriented layouts and terraces",
+        "Furnished resort collection",
+        "Selected penthouse roof terraces"
+      ],
+      "amenities": [
+        "Private club",
+        "Elevated pool and leisure deck",
+        "Private gardens",
+        "Hotel and residential services"
+      ],
+      "sources": [
+        [
+          "https://www.ocean-terrace.com/",
+          "Current 52 boutique/24 resort split and team."
+        ],
+        [
+          "https://www.ocean-terrace.com/property",
+          "Development partners, team, park and hotel components."
+        ],
+        [
+          "https://www.ocean-terrace.com/residences",
+          "Resort furnishing and penthouse features."
+        ],
+        [
+          "https://www.witkoff.com/ocean-terrace-north-miami-beach-florida",
+          "Developer portfolio 54/22 and 42 hotel keys."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/ocean-terrace-residences-north-beach-guide",
+          "November 2026 secondary: address, 20-story boutique tower, no reported groundbreaking and 2029 target."
+        ]
+      ],
+      "conflicts": [
+        "Both sources total 76 saleable homes but differ by 2 units in each collection. Do not treat 20 stories as the height of both towers. Hotel rooms excluded from residential total."
+      ],
+      "missing": [
+        "Final collection allocation and tower-specific schedule",
+        "Confirmed construction start and delivery",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "ritz-carlton-residences-south-beach",
+      "name": "The Ritz-Carlton Residences, South Beach",
+      "location": "South Beach, Miami Beach",
+      "address": "1671 Collins Avenue, Miami Beach, FL 33139",
+      "stories": 15,
+      "residences": 30,
+      "status": "Pre-construction; physical groundbreaking not independently confirmed",
+      "residence_types": "One- to five-bedroom homes",
+      "developers": [
+        "Sobe Sky Development LLC",
+        "Lionstone Development",
+        "Flag Luxury Group"
+      ],
+      "architect": "Kobi Karp",
+      "interior_architect": "Alessandro Munge",
+      "landscape_architect": "Naturalficial",
+      "official_website": "https://www.rcbeachhouses.com/",
+      "summary": "A planned collection of oceanfront homes beside the historic Sagamore and Ritz-Carlton hotel complex. The design combines private residential living with branded hospitality and a culinary concept by José Andrés.",
+      "features": [
+        "Ocean-facing terraces and glazing",
+        "Custom-designed interiors",
+        "Selected duplex penthouses"
+      ],
+      "amenities": [
+        "Residential hospitality services",
+        "Culinary program",
+        "Oceanfront leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://www.rcbeachhouses.com/",
+          "Official 30 homes, bedroom types, design team, culinary concept and legal developer."
+        ],
+        [
+          "https://www.lionstone.net/property/the-ritz-carlton-residences-south-beach",
+          "Developer 15 stories and 30 homes."
+        ],
+        [
+          "https://www.miamibuilds.com/blog/B25",
+          "Secondary site address, Flag Luxury and no groundbreaking as of October 2026."
+        ],
+        [
+          "https://miamibeachhomefinder.com/ritz-carlton-south-beach-construction-timeline/",
+          "November broker reporting: new Q1 2027 groundbreaking target."
+        ],
+        [
+          "https://thea.studio/building-ritz-carlton-residences-south-beach.html",
+          "November secondary site and historical completion target."
+        ]
+      ],
+      "conflicts": [
+        "Earlier Q3 2026 groundbreaking and 2027 delivery are not confirmed; newer broker reports Q1 2027 groundbreaking. Do not present finance or schedule as confirmed by developer. Distinct from Ritz-Carlton Miami Beach residences on Surprise Lake."
+      ],
+      "missing": [
+        "Confirmed groundbreaking and updated completion",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "anantara",
+      "name": "Anantara Miami Resort & Residences",
+      "location": "Edgewater, Miami",
+      "address": "3601 Biscayne Boulevard, Miami, FL 33137",
+      "stories": 50,
+      "status": "Pre-construction; brand launch April 23, 2026, physical construction start unconfirmed",
+      "completion": "2030 (Minor Hotels announced target)",
+      "configuration": "Separate private residences, resort residences and 50 hotel suites. April brand announcement: 100 private/120 resort; later sales materials: 100 private/100 resort.",
+      "developers": [
+        "One Thousand Group"
+      ],
+      "architect": "Kohn Pedersen Fox (KPF) with ODP Architecture & Design",
+      "interior_architect": "Patricia Urquiola",
+      "landscape_architect": "Plandscape",
+      "official_website": "https://www.anantara.com/en/miami-resort-and-residences",
+      "summary": "A proposed tower combining private homes, resort residences and an Anantara hotel. The design places hospitality and wellness facilities within a mixed-use setting overlooking Biscayne Bay.",
+      "features": [
+        "Water-oriented layouts and terraces",
+        "Private and resort residence collections",
+        "Interiors by Patricia Urquiola"
+      ],
+      "amenities": [
+        "Vitality and wellness center",
+        "Fitness and recovery facilities",
+        "Hotel hospitality and dining",
+        "Planned rooftop helipad"
+      ],
+      "sources": [
+        [
+          "https://media.minorhotels.com/en-GLO/264707-minor-hotels-to-debut-anantara-in-the-united-states-with-flagship-miami-development/",
+          "April 23 brand launch: 50 floors, 100 private/120 resort/50 hotel suites, team and 2030."
+        ],
+        [
+          "https://www.anantara.com/en/miami-resort-and-residences",
+          "Brand page describes 120 private homes; conflicting count."
+        ],
+        [
+          "https://www.anantaraliving.com/",
+          "Sales site: 100 private/100 resort/50 suites, address and landscape team."
+        ],
+        [
+          "https://profilemiami.com/anantara-residences-miami",
+          "Secondary coverage of competing totals and unverified construction start."
+        ]
+      ],
+      "conflicts": [
+        "100/120 vs 100/100 vs brand site 120 private; no final scalar residential count. Hotel suites separate. No health outcomes, rental income or helipad operation guaranteed."
+      ],
+      "missing": [
+        "Final approved residential allocation, construction commencement",
+        "Complete layouts and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "nobe-park",
+      "name": "NoBe PARC Miami Beach",
+      "location": "North Beach, Miami Beach",
+      "address": "7140 Abbott Avenue, Miami Beach, FL 33141",
+      "stories": 15,
+      "residences": 232,
+      "status": "Pre-construction; sales launched in 2026",
+      "configuration": "14 levels plus rooftop deck counted as level 15 in official materials.",
+      "residence_types": "Studios, junior one-bedroom and one- to three-bedroom homes",
+      "developers": [
+        "Abbott Avenue Partners LLC (Robert Finvarb Companies affiliate)"
+      ],
+      "architect": "Arquitectonica with TAG (The Architects Group)",
+      "interior_architect": "V Starr",
+      "official_website": "https://nobeparcmiamibeach.com/",
+      "summary": "A planned North Beach residential building with furnished homes close to local parks and the beach. The project includes retail at ground level and outdoor amenities on upper decks.",
+      "features": [
+        "Finished and furnished homes",
+        "Porcelain flooring",
+        "Contemporary layouts"
+      ],
+      "amenities": [
+        "Rooftop deck",
+        "Fifth-floor amenity deck",
+        "Wellness and social spaces",
+        "Proposed beach service"
+      ],
+      "sources": [
+        [
+          "https://nobeparcmiamibeach.com/",
+          "Official 15/232, mix and level convention."
+        ],
+        [
+          "https://nobeparcmiamibeach.com/residences/",
+          "Official finishes."
+        ],
+        [
+          "https://nobeparcmiamibeach.com/press/florida-yimby-15-story-nobe-parc-2028-completion/",
+          "Address and design team."
+        ],
+        [
+          "https://nobeparcmiamibeach.com/press/traded-nobe-parc-inhouse-retail-leasing-agent/",
+          "Legal development entity and interiors."
+        ],
+        [
+          "https://www.pfsrealty.com/en/nobe/",
+          "Secondary Q1 2027 start and Q2 2029 delivery targets."
+        ]
+      ],
+      "conflicts": [
+        "2028 versus 2029 delivery targets; no confirmed schedule. No guarantee of rental permissions."
+      ],
+      "missing": [
+        "Confirmed construction start, delivery and full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "viceroy-residences-fort-lauderdale",
+      "name": "Viceroy Residences Fort Lauderdale",
+      "location": "Flagler Village, Fort Lauderdale",
+      "address": "201 N Federal Highway, Fort Lauderdale, FL",
+      "stories": 45,
+      "residences": 251,
+      "status": "Pre-construction; foundation permit application reported November 10, 2026",
+      "residence_types": "Studios to four-bedroom homes and penthouses",
+      "developers": [
+        "Naftali Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Rockwell Group",
+      "official_website": "https://viceroyfortlauderdale.com/",
+      "summary": "A planned branded residential tower in Flagler Village, with architecture inspired by Fort Lauderdale's waterfront culture and a contemporary residential hospitality program.",
+      "features": [
+        "Studio through four-bedroom plans",
+        "Penthouse collection",
+        "Landscaped arrival and Rockwell-designed interiors"
+      ],
+      "amenities": [
+        "Pool and resident leisure areas",
+        "Fitness and wellness facilities",
+        "Hospitality-oriented resident services"
+      ],
+      "sources": [
+        [
+          "https://viceroyfortlauderdale.com/building/",
+          "Official residential types, architecture, interiors and arrival."
+        ],
+        [
+          "https://viceroyfortlauderdale.com/amenities-services/",
+          "Official amenity program."
+        ],
+        [
+          "https://viceroyfortlauderdale.com/press/",
+          "Official press lists November foundation permit filing."
+        ],
+        [
+          "https://floridayimby.com/2026/11/foundation-permit-filed-for-45-story-viceroy-residences-fort-lauderdale.html",
+          "November 10: 45-story, 251 condo program."
+        ],
+        [
+          "https://naftaligroup.com/press/viceroy-branded-condos-coming-to-fort-lauderdale/",
+          "Historical master development site at 201 N Federal Highway."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/news/what-to-ask-about-the-developer-before-buying-at-viceroy-residences-fort-lauderdale",
+          "December 8 secondary: legal seller and permit chronology."
+        ]
+      ],
+      "conflicts": [
+        "824 homes in earlier two-tower master plan must not be assigned to Viceroy condo tower. Sales gallery at 451 NE 4th Street is separate. Permit application not approval or construction start."
+      ],
+      "missing": [
+        "Foundation permit issuance, groundbreaking and confirmed delivery",
+        "Full size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "tula",
+      "name": "Tula Residences",
+      "location": "North Bay Village",
+      "address": "7918 West Drive, North Bay Village, FL 33141",
+      "stories": 21,
+      "residences": 54,
+      "status": "Under construction; topping-off reported November 2026",
+      "completion": "2027 (December 2025 construction reporting target)",
+      "developers": [
+        "Bayshore Grove Capital",
+        "Pacific & Orient Properties"
+      ],
+      "architect": "M77R",
+      "interior_architect": "Shannon Farrell Design",
+      "official_website": "https://tularesidences.com/",
+      "summary": "A waterfront residential tower on Harbor Island, revived following a construction interruption. The residential plans emphasize corner exposures and outdoor living; the building reached its structural height in November 2026 according to construction reporting.",
+      "features": [
+        "Corner homes",
+        "Wraparound terraces",
+        "Ten-foot ceilings"
+      ],
+      "amenities": [
+        "Sixth-floor infinity pool and cabanas",
+        "Fitness center",
+        "Resident lounge and private dining room",
+        "Media room"
+      ],
+      "sources": [
+        [
+          "https://tularesidences.com/",
+          "Official tower and corner-residence concept."
+        ],
+        [
+          "https://tularesidences.com/tula-residences-in-miami-beachs-north-bay-village-begins-sales/",
+          "Official press: 21/54, partners and amenity level."
+        ],
+        [
+          "https://tularesidences.com/wre-news-tula-residences-bring-old-hollywood-glamour-back-to-north-bay-village/",
+          "Design team and terraces."
+        ],
+        [
+          "https://tularesidences.com/?section=residences",
+          "Official Shannon Farrell spelling and design."
+        ],
+        [
+          "https://www.groundbreak.city/miami/tula-residences-tops-out-north-bay-village",
+          "Indexed November 2026 topping-out report; full page inaccessible."
+        ],
+        [
+          "https://floridayimby.com/2025/12/tula-residences-set-for-2027-completion-at-7918-west-dr-north-bay-village-fl.html",
+          "December 2025 financing and 2027 target."
+        ]
+      ],
+      "conflicts": [
+        "Earlier 2026 delivery superseded by later 2027 target; actual handover not confirmed. Distinct from former project name at same address."
+      ],
+      "missing": [
+        "Final delivery and full size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "123-ocean",
+      "name": "123 Ocean",
+      "location": "Palm Beach Shores, Singer Island",
+      "address": "123 South Ocean Avenue, Palm Beach Shores, FL",
+      "stories": 6,
+      "residences": 27,
+      "status": "Pre-construction; sales underway as of November 2026; physical start not independently confirmed",
+      "residence_types": "One- to three-bedroom homes",
+      "developers": [
+        "Lionbright Development"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Asthetique",
+      "landscape_architect": "Naturalficial",
+      "official_website": "https://123oceanpalmbeach.com/",
+      "summary": "A small oceanfront residential building at the southern end of Singer Island, with interiors and landscaping influenced by the coastal setting.",
+      "features": [
+        "Floor-to-ceiling glazing",
+        "Open living spaces",
+        "Stone countertops and integrated kitchen appliances",
+        "Flexible den or media-room configurations"
+      ],
+      "amenities": [],
+      "sources": [
+        [
+          "https://123oceanpalmbeach.com/",
+          "Official six floors, 27 homes, team and features."
+        ],
+        [
+          "https://123oceanpalmbeach.com/residences",
+          "Official residence details."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/areas/singer-island",
+          "November 30 sales status and site address."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/developers/lionbright-development",
+          "October municipal MOU amendment reported."
+        ],
+        [
+          "https://www.homes.com/news/sales-start-for-south-florida-oceanfront-condos-at-southern-end-of-singer-island/656688542/",
+          "Sales launch corroboration."
+        ]
+      ],
+      "conflicts": [
+        "Appliance brand descriptions vary; omit brand. No confirmed construction commencement or completion."
+      ],
+      "missing": [
+        "Verified individual amenities, construction milestone, delivery and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "seven-gables",
+      "name": "Seventeen Gables",
+      "location": "East Gables, Miami / Coral Gables",
+      "address": "1715 SW 37th Avenue, Miami, FL 33145",
+      "stories": 8,
+      "status": "Development progressing; sales gallery opened October 2026, construction stage not independently confirmed",
+      "configuration": "Latest indexed project website: 117 homes; retrieved earlier website version: 120 homes.",
+      "residence_types": "One- to three-bedroom homes",
+      "residence_sizes": "557–1,428 sq ft (retrieved website plan schedule; current availability unconfirmed)",
+      "developers": [
+        "BAM Property Development",
+        "Ascendra Capital"
+      ],
+      "official_website": "https://www.seventeengables.com/",
+      "summary": "An eight-story residential development near Miracle Mile on the eastern edge of Coral Gables. The proposed homes are complemented by pool, wellness and shared work facilities.",
+      "features": [
+        "Finished one- to three-bedroom layouts",
+        "Selected den configurations"
+      ],
+      "amenities": [
+        "Pool deck",
+        "Fitness center and sauna",
+        "Resident lounge and shared kitchen",
+        "Coworking space"
+      ],
+      "sources": [
+        [
+          "https://www.seventeengables.com/",
+          "Index shows 117, older retrieved page shows 120 and plan size schedule; both official address variants listed."
+        ],
+        [
+          "https://gables-gazette.com/seventeen-gables-sales-gallery-opens-as-coral-gables-condominium-project-advances/",
+          "October 4 gallery opening, developers, address variants and amenities."
+        ],
+        [
+          "https://sirgroup.com/new-construction/seventeen-gables/",
+          "November 25 secondary review confirms 117."
+        ],
+        [
+          "https://17gables.miami/",
+          "Secondary marketing retains 120 and 2028 target."
+        ]
+      ],
+      "conflicts": [
+        "117 vs 120; omit unqualified count. 1715 Douglas Road, Coral Gables FL 33134 is official alternative; 120 Aragon Avenue is sales gallery."
+      ],
+      "missing": [
+        "Final unit count, verified construction stage and delivery",
+        "Design team and verified coordinates"
+      ]
+    }
+  ]
+}

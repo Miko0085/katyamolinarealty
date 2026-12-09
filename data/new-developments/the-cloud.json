@@ -4,35 +4,102 @@
   "slug": "the-cloud",
   "route": "development-the-cloud.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "The Cloud One Hotel & Residences Wynwood"
+    "name": "The Cloud One Hotel & Residences Wynwood",
+    "location": "Wynwood, Miami",
+    "address": "2215 NW 1st Place, Miami, FL 33127",
+    "stories": 8,
+    "residences": 85,
+    "status": "Pre-construction; construction permit reported issued December 2025, physical start not confirmed",
+    "configuration": "85 condominiums on levels 6–8 above a hotel; 214 hotel rooms reported separately.",
+    "developers": [
+      "Motel One Group",
+      "BÜSCHL Group",
+      "ALP.X Group"
+    ],
+    "architect": "HWKN Architecture with ODP Architecture & Design",
+    "interior_architect": "March and White Design (MAWD)",
+    "official_website": "https://thecloudoneresidenceswynwood.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://thecloudoneresidenceswynwood.com/",
+    "https://thecloudoneresidenceswynwood.com/residences/",
+    "https://mawd.co/projects/hospitality/the-cloud-one-residences",
+    "https://www.miamibuilds.com/listings/L22",
+    "https://www.rehubmiami.com/blog/cloud-one-wynwood-guide"
+  ],
+  "content_hash": "eb18e4b49aeb996733801cbb22148df70fb954a3d248da8520cb5e9c1ef4ab94",
   "translatable_fields": {
     "title": "The Cloud One Hotel & Residences Wynwood",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A mixed-use project in Wynwood that places loft-inspired condominiums above a design-oriented hotel. The architecture integrates neighborhood art and distinct residential and hotel entrances.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Loft-inspired layouts",
+      "Selected double-height penthouses and Juliet balconies",
+      "SieMatic cabinetry and Miele appliances"
+    ],
+    "amenities": [
+      "Rooftop pool and dining",
+      "Fitness and spa",
+      "Coworking lounge and coffee bar",
+      "Concierge and optional hotel services"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed physical construction start and delivery",
+      "Full size schedule and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-05",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://thecloudoneresidenceswynwood.com/",
+        "supports": "Official address, eight floors, 85 homes including 15 penthouses, team, design, rooftop and legal developer Whale & Star Wynwood Owner LLC.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thecloudoneresidenceswynwood.com/residences/",
+        "supports": "Official residence information.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mawd.co/projects/hospitality/the-cloud-one-residences",
+        "supports": "Interior design attribution and materials.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L22",
+        "supports": "Secondary permit chronology, 214 hotel rooms and no reported groundbreaking.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/cloud-one-wynwood-guide",
+        "supports": "November 2026 secondary status and separate hotel/residential scope.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier city filing described 87 homes; current official 85. Permit issuance alone is not proof of groundbreaking. Hotel count is separate."
+    ],
+    "missing": [
+      "Confirmed physical construction start and delivery",
+      "Full size schedule and verified coordinates"
+    ]
   }
 }

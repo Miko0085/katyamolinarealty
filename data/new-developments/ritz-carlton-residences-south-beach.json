@@ -4,35 +4,102 @@
   "slug": "ritz-carlton-residences-south-beach",
   "route": "development-ritz-carlton-residences-south-beach.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "The Ritz-Carlton Residences, South Beach"
+    "name": "The Ritz-Carlton Residences, South Beach",
+    "location": "South Beach, Miami Beach",
+    "address": "1671 Collins Avenue, Miami Beach, FL 33139",
+    "stories": 15,
+    "residences": 30,
+    "status": "Pre-construction; physical groundbreaking not independently confirmed",
+    "residence_types": "One- to five-bedroom homes",
+    "developers": [
+      "Sobe Sky Development LLC",
+      "Lionstone Development",
+      "Flag Luxury Group"
+    ],
+    "architect": "Kobi Karp",
+    "interior_architect": "Alessandro Munge",
+    "landscape_architect": "Naturalficial",
+    "official_website": "https://www.rcbeachhouses.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.rcbeachhouses.com/",
+    "https://www.lionstone.net/property/the-ritz-carlton-residences-south-beach",
+    "https://www.miamibuilds.com/blog/B25",
+    "https://miamibeachhomefinder.com/ritz-carlton-south-beach-construction-timeline/",
+    "https://thea.studio/building-ritz-carlton-residences-south-beach.html"
+  ],
+  "content_hash": "d1ac6e3714e60db673420ece1ad8cde229fcc78c64e8a7040e55b709250c53f3",
   "translatable_fields": {
     "title": "The Ritz-Carlton Residences, South Beach",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned collection of oceanfront homes beside the historic Sagamore and Ritz-Carlton hotel complex. The design combines private residential living with branded hospitality and a culinary concept by José Andrés.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Ocean-facing terraces and glazing",
+      "Custom-designed interiors",
+      "Selected duplex penthouses"
+    ],
+    "amenities": [
+      "Residential hospitality services",
+      "Culinary program",
+      "Oceanfront leisure spaces"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed groundbreaking and updated completion",
+      "Full size schedule and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-05",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.rcbeachhouses.com/",
+        "supports": "Official 30 homes, bedroom types, design team, culinary concept and legal developer.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.lionstone.net/property/the-ritz-carlton-residences-south-beach",
+        "supports": "Developer 15 stories and 30 homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/blog/B25",
+        "supports": "Secondary site address, Flag Luxury and no groundbreaking as of October 2026.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://miamibeachhomefinder.com/ritz-carlton-south-beach-construction-timeline/",
+        "supports": "November broker reporting: new Q1 2027 groundbreaking target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thea.studio/building-ritz-carlton-residences-south-beach.html",
+        "supports": "November secondary site and historical completion target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier Q3 2026 groundbreaking and 2027 delivery are not confirmed; newer broker reports Q1 2027 groundbreaking. Do not present finance or schedule as confirmed by developer. Distinct from Ritz-Carlton Miami Beach residences on Surprise Lake."
+    ],
+    "missing": [
+      "Confirmed groundbreaking and updated completion",
+      "Full size schedule and verified coordinates"
+    ]
   }
 }

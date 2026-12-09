@@ -4,35 +4,97 @@
   "slug": "123-ocean",
   "route": "development-123-ocean.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "123 Ocean"
+    "name": "123 Ocean",
+    "location": "Palm Beach Shores, Singer Island",
+    "address": "123 South Ocean Avenue, Palm Beach Shores, FL",
+    "stories": 6,
+    "residences": 27,
+    "status": "Pre-construction; sales underway as of November 2026; physical start not independently confirmed",
+    "residence_types": "One- to three-bedroom homes",
+    "developers": [
+      "Lionbright Development"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Asthetique",
+    "landscape_architect": "Naturalficial",
+    "official_website": "https://123oceanpalmbeach.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://123oceanpalmbeach.com/",
+    "https://123oceanpalmbeach.com/residences",
+    "https://www.floridaluxurycondos.com/areas/singer-island",
+    "https://www.floridaluxurycondos.com/developers/lionbright-development",
+    "https://www.homes.com/news/sales-start-for-south-florida-oceanfront-condos-at-southern-end-of-singer-island/656688542/"
+  ],
+  "content_hash": "76c2c09126fad08e71917594129d81807a79118a95e703683749b450ae06019f",
   "translatable_fields": {
     "title": "123 Ocean",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A small oceanfront residential building at the southern end of Singer Island, with interiors and landscaping influenced by the coastal setting.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Floor-to-ceiling glazing",
+      "Open living spaces",
+      "Stone countertops and integrated kitchen appliances",
+      "Flexible den or media-room configurations"
+    ],
+    "amenities": []
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Verified individual amenities, construction milestone, delivery and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-05",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://123oceanpalmbeach.com/",
+        "supports": "Official six floors, 27 homes, team and features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://123oceanpalmbeach.com/residences",
+        "supports": "Official residence details.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/areas/singer-island",
+        "supports": "November 30 sales status and site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/developers/lionbright-development",
+        "supports": "October municipal MOU amendment reported.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.homes.com/news/sales-start-for-south-florida-oceanfront-condos-at-southern-end-of-singer-island/656688542/",
+        "supports": "Sales launch corroboration.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Appliance brand descriptions vary; omit brand. No confirmed construction commencement or completion."
+    ],
+    "missing": [
+      "Verified individual amenities, construction milestone, delivery and size schedule",
+      "Verified coordinates"
+    ]
   }
 }
