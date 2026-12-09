@@ -4,35 +4,113 @@
   "slug": "2200-brickell",
   "route": "development-2200-brickell.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "2200 Brickell"
+    "name": "2200 Brickell",
+    "location": "South Brickell, Miami",
+    "address": "2200 Brickell Avenue, Miami, FL",
+    "stories": 5,
+    "status": "Completed; final Certificate of Occupancy reported issued November 10, 2026",
+    "configuration": "Original marketing: 105 residences. November 2026 completion reporting: 103 condominium residences. Final condominium schedule not independently inspected.",
+    "residence_types": "One- to four-bedroom homes, including garden villas",
+    "developers": [
+      "Aria Development Group",
+      "Largo",
+      "Place Projects"
+    ],
+    "architect": "Revuelta Architecture International",
+    "interior_architect": "ODA New York",
+    "official_website": "https://2200brickell.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.2200brickellave.com/building-amenities",
+    "https://2200brickell.com/team/",
+    "https://floridayimby.com/2026/11/2200-brickell-completes-construction-receives-final-certificate-of-occupancy-at-2200-brickell-avenue-in-miami.html",
+    "https://www.hauteresidence.com/news/2200-brickell-final-certificate-of-occupancy/",
+    "https://www.wolsens.com/insights/2200-brickell-brickell-avenue-condo-now-complete",
+    "https://www.owpbrokers.com/news/2200-brickell-achieves-temporary-certificate-of-occupancy%2C-releases-final-collection-",
+    "https://www.miamicondoinvestments.com/2200-brickell-condos"
+  ],
+  "content_hash": "ac146000b10eebc9d0de435c96bb0a167f75a660465c81d861b32c469b4f1ec7",
   "translatable_fields": {
     "title": "2200 Brickell",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A completed low-rise condominium in southern Brickell, with garden villa layouts and a landscaped rooftop amenity program. The final occupancy certificate was reported in November 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Glass-fronted balconies",
+      "Garden villa configurations",
+      "Custom kitchens by ODA New York"
+    ],
+    "amenities": [
+      "Rooftop pool and cabanas",
+      "Pickleball and outdoor fitness",
+      "Resident lounge and work suites",
+      "Children’s playroom",
+      "Cycling facilities"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Final condominium unit schedule and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-07",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.2200brickellave.com/building-amenities",
+        "supports": "Original marketing 105 residences, types, team and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://2200brickell.com/team/",
+        "supports": "Official development, architecture and interior design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/2200-brickell-completes-construction-receives-final-certificate-of-occupancy-at-2200-brickell-avenue-in-miami.html",
+        "supports": "November 26 indexed completion report.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/2200-brickell-final-certificate-of-occupancy/",
+        "supports": "November 27 corroborates final occupancy certificate.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.wolsens.com/insights/2200-brickell-brickell-avenue-condo-now-complete",
+        "supports": "December 7 comparison: 105 in marketing versus 103 in completion report.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.owpbrokers.com/news/2200-brickell-achieves-temporary-certificate-of-occupancy%2C-releases-final-collection-",
+        "supports": "August 11 sales team update on temporary occupancy and delivery.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamicondoinvestments.com/2200-brickell-condos",
+        "supports": "Secondary 103-unit count and residential features.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "105 earlier marketing vs 103 completion report; omit unqualified scalar count pending condominium schedule. Completed status does not establish current unit availability."
+    ],
+    "missing": [
+      "Final condominium unit schedule and verified coordinates"
+    ]
   }
 }

@@ -1,0 +1,330 @@
+{
+  "batch": "P2-07",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "one-twenty-signature",
+      "name": "One Twenty Brickell Signature Residences",
+      "location": "Brickell, Miami",
+      "address": "120 SW 8th Street, Miami, FL 33130",
+      "stories": 40,
+      "residences": 467,
+      "status": "Pre-construction; active sales following the April 2026 launch",
+      "configuration": "Separate Signature phase; original One Twenty Brickell tower excluded.",
+      "residence_types": "Furnished studio through three-bedroom homes",
+      "developers": [
+        "Property Markets Group (PMG)"
+      ],
+      "architect": "Sieger Suarez Architects",
+      "official_website": "https://onetwentyresidences.com/",
+      "summary": "The second One Twenty Brickell residential phase pairs furnished homes with dedicated private offices. Its wellness and social facilities are organized around the Signature Owners’ Club.",
+      "features": [
+        "Finished and furnished homes",
+        "Private deeded office suite with each home",
+        "Smart-home controls as marketed"
+      ],
+      "amenities": [
+        "Signature Owners’ Club",
+        "Pool and spa",
+        "Fitness center",
+        "Juice bar and café"
+      ],
+      "sources": [
+        [
+          "https://propertymg.com/portfolio/one-twenty-brickell-signature-residences",
+          "Developer confirms 40 floors, 467 residences, site address, architect, active sales and amenities."
+        ],
+        [
+          "https://onetwentyresidences.com/",
+          "Official project confirms separate phase, furnished homes and deeded offices."
+        ],
+        [
+          "https://onetwentyresidences.com/floor-plans/",
+          "Official floor-plan index."
+        ],
+        [
+          "https://sirgroup.com/new-construction/one-twenty-brickell-signature-residences/",
+          "November 17 secondary review corroborates layout range."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/one-twenty-brickell-signature-guide",
+          "December 7 secondary review of official floor plans and pre-construction status."
+        ],
+        [
+          "https://www.miamibuilds.com/blog/B28",
+          "November reporting identifies April launch following first tower sellout."
+        ]
+      ],
+      "conflicts": [
+        "Same marketed address as original phase; preserve separate registry identities and avoid importing first-phase counts. Broker June 2028 delivery target not confirmed by developer. Office ownership and use subject to offering documents."
+      ],
+      "missing": [
+        "Confirmed physical groundbreaking and completion",
+        "Final size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "1428-brickell",
+      "name": "The Residences at 1428 Brickell",
+      "location": "Brickell, Miami",
+      "address": "1428 Brickell Avenue, Miami, FL",
+      "stories": 70,
+      "residences": 195,
+      "status": "Under construction; concrete frame reached 30 stories in October 2026",
+      "completion": "Late 2028 (secondary construction reporting target)",
+      "residence_types": "Two- to four-bedroom homes and larger penthouses",
+      "developers": [
+        "Ytech"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "ACPV Architects Antonio Citterio Patricia Viel",
+      "landscape_architect": "ArquitectonicaGEO",
+      "official_website": "https://1428brickell.com/",
+      "summary": "A private residential tower on Brickell Avenue with photovoltaic glazing integrated into its façade. The current program includes 195 homes, with private leisure and wellness spaces above the city.",
+      "features": [
+        "East-facing homes with full-height glazing",
+        "Selected two-level layouts",
+        "Ceilings from 11 feet, higher in selected residences"
+      ],
+      "amenities": [
+        "Private pools",
+        "Fitness and wellness facilities",
+        "Wine and art lounge",
+        "Private dining and workspaces",
+        "Residential concierge"
+      ],
+      "sources": [
+        [
+          "https://1428brickell.com/",
+          "Current indexed homepage: 195 homes and ACPV interior design."
+        ],
+        [
+          "https://1428brickell.com/faqs/",
+          "Current indexed FAQ: 195 homes, location and residential-only program."
+        ],
+        [
+          "https://1428brickell.com/residences/",
+          "Official residence features and ceiling heights."
+        ],
+        [
+          "https://1428brickell.com/lifestyle/",
+          "Official private amenity program."
+        ],
+        [
+          "https://1428brickell.com/news/yamal-yidios-ytech-advances-its-1-2-billion-1428-brickell-project-to-30-stories/",
+          "October 9 developer-hosted reporting: 30 stories reached and 195 residences."
+        ],
+        [
+          "https://1428brickell.com/news/1428-brickell-continues-ascent-into-miamis-brickell-skyline/",
+          "September 3 construction report: 70 stories, 195 residences and team."
+        ],
+        [
+          "https://1428brickell.com/news/ytech-reaches-sales-milestone-for-the-residences-at-1428-brickell-project-while-securing-104-million-in-financing/",
+          "Earlier 189-home program and landscape team."
+        ],
+        [
+          "https://megatalls.com/towers/1428-brickell/",
+          "October secondary construction tracker cites late 2028 target."
+        ]
+      ],
+      "conflicts": [
+        "Earlier 189 homes superseded by current official 195. Bedroom counts vary for combined layouts and penthouses; avoid a single maximum. No guarantee of solar performance or completion date."
+      ],
+      "missing": [
+        "Final delivery and full current size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "2200-brickell",
+      "name": "2200 Brickell",
+      "location": "South Brickell, Miami",
+      "address": "2200 Brickell Avenue, Miami, FL",
+      "stories": 5,
+      "status": "Completed; final Certificate of Occupancy reported issued November 10, 2026",
+      "configuration": "Original marketing: 105 residences. November 2026 completion reporting: 103 condominium residences. Final condominium schedule not independently inspected.",
+      "residence_types": "One- to four-bedroom homes, including garden villas",
+      "developers": [
+        "Aria Development Group",
+        "Largo",
+        "Place Projects"
+      ],
+      "architect": "Revuelta Architecture International",
+      "interior_architect": "ODA New York",
+      "official_website": "https://2200brickell.com/",
+      "summary": "A completed low-rise condominium in southern Brickell, with garden villa layouts and a landscaped rooftop amenity program. The final occupancy certificate was reported in November 2026.",
+      "features": [
+        "Glass-fronted balconies",
+        "Garden villa configurations",
+        "Custom kitchens by ODA New York"
+      ],
+      "amenities": [
+        "Rooftop pool and cabanas",
+        "Pickleball and outdoor fitness",
+        "Resident lounge and work suites",
+        "Children’s playroom",
+        "Cycling facilities"
+      ],
+      "sources": [
+        [
+          "https://www.2200brickellave.com/building-amenities",
+          "Original marketing 105 residences, types, team and amenities."
+        ],
+        [
+          "https://2200brickell.com/team/",
+          "Official development, architecture and interior design team."
+        ],
+        [
+          "https://floridayimby.com/2026/11/2200-brickell-completes-construction-receives-final-certificate-of-occupancy-at-2200-brickell-avenue-in-miami.html",
+          "November 26 indexed completion report."
+        ],
+        [
+          "https://www.hauteresidence.com/news/2200-brickell-final-certificate-of-occupancy/",
+          "November 27 corroborates final occupancy certificate."
+        ],
+        [
+          "https://www.wolsens.com/insights/2200-brickell-brickell-avenue-condo-now-complete",
+          "December 7 comparison: 105 in marketing versus 103 in completion report."
+        ],
+        [
+          "https://www.owpbrokers.com/news/2200-brickell-achieves-temporary-certificate-of-occupancy%2C-releases-final-collection-",
+          "August 11 sales team update on temporary occupancy and delivery."
+        ],
+        [
+          "https://www.miamicondoinvestments.com/2200-brickell-condos",
+          "Secondary 103-unit count and residential features."
+        ]
+      ],
+      "conflicts": [
+        "105 earlier marketing vs 103 completion report; omit unqualified scalar count pending condominium schedule. Completed status does not establish current unit availability."
+      ],
+      "missing": [
+        "Final condominium unit schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "alma-mila-bay-harbor",
+      "name": "Alma & Mila Bay Harbor Islands",
+      "location": "Bay Harbor Islands",
+      "status": "Both buildings marketed as now selling; physical construction start not independently confirmed",
+      "configuration": "Two separate nine-home condominiums: Alma — 1160 101st Street; Mila — 1125 97th Street, Bay Harbor Islands, FL 33154. Total 18 homes across the two buildings.",
+      "residences": 18,
+      "residence_types": "Alma: three- to five-bedroom homes; Mila: two- to four-bedroom homes (secondary plan review).",
+      "developers": [
+        "Islands Group"
+      ],
+      "architect": "Kobi Karp Architecture",
+      "official_website": "https://almamilabayharbor.com/",
+      "summary": "Two sister boutique developments in Bay Harbor Islands, each planned with nine homes. The shared design approach emphasizes privacy, spacious terraces and rooftop leisure, while each condominium has its own address and offering.",
+      "features": [
+        "Private elevator arrivals",
+        "Flow-through layouts and generous terraces",
+        "Italian kitchens with Miele appliances"
+      ],
+      "amenities": [
+        "Rooftop pool and sun shelf",
+        "Wellness space",
+        "Summer kitchen and outdoor dining"
+      ],
+      "sources": [
+        [
+          "https://almamilabayharbor.com/",
+          "Official combined marketing, Kobi Karp, kitchens and rooftop facilities."
+        ],
+        [
+          "https://almamilabayharbor.com/faq",
+          "Indexed official FAQ confirms two separate developments and private elevator arrivals."
+        ],
+        [
+          "https://islandsflorida.com/projects",
+          "Developer lists Alma and Mila separately, both now selling."
+        ],
+        [
+          "https://islandsflorida.com/projects/mila-bay-harbor",
+          "Indexed developer portfolio confirms nine Mila residences."
+        ],
+        [
+          "https://milabayharbor.com/residences",
+          "Official Mila address."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/alma-bay-harbor-islands-guide",
+          "November review confirms Alma nine homes, address, and separate Mila program."
+        ],
+        [
+          "https://www.rehubmiami.com/buildings/bay-harbor-islands/bay-harbor-islands-mila",
+          "December 7 secondary record corroborates both nine-home buildings and addresses."
+        ]
+      ],
+      "conflicts": [
+        "Combined registry entry is retained to preserve identity; do not imply one 18-unit building. No single map pin because there are two separate addresses. Construction and completion estimates vary."
+      ],
+      "missing": [
+        "Building-specific confirmed floor counts, construction milestones, completion and size schedules",
+        "Verified coordinates for both buildings"
+      ]
+    },
+    {
+      "slug": "parkside",
+      "name": "Parkside Residences Brickell",
+      "location": "South Brickell, Miami",
+      "address": "1741 SW 2nd Avenue, Miami, FL",
+      "stories": 8,
+      "residences": 187,
+      "status": "Under construction; seventh-floor progress reported November 25, 2026",
+      "completion": "Early 2028 (current project website target)",
+      "residence_types": "Finished and furnished studios, one- and two-bedroom homes",
+      "developers": [
+        "BI Group USA"
+      ],
+      "architect": "Kobi Karp Architecture",
+      "official_website": "https://parksidebrickell.com/",
+      "summary": "An eight-story residential building beside Simpson Park, designed around furnished homes and a rooftop leisure deck. Construction began in spring 2026 and reached the upper floors by November.",
+      "features": [
+        "Open living layouts",
+        "Finished and furnished homes",
+        "Glass-railed balconies",
+        "Custom lighting and integrated appliances"
+      ],
+      "amenities": [
+        "Rooftop pool and outdoor kitchen",
+        "Fitness and yoga rooms",
+        "Sauna, steam and hot/cold plunge facilities",
+        "Coworking lounge and garden"
+      ],
+      "sources": [
+        [
+          "https://parksidebrickell.com/",
+          "Official project: 187 homes, 8 floors, residence features and wellness amenities; indexed early 2028 target."
+        ],
+        [
+          "https://bi-group.us/projects/parkside/",
+          "Developer portfolio confirms 187 residences."
+        ],
+        [
+          "https://resident.com/real-estate/2026/04/17/parkside-residences-breaks-ground-in-brickell-marking-bi-groups-us-debut",
+          "April 8 groundbreaking, address and Q2 2028 target."
+        ],
+        [
+          "https://floridayimby.com/2026/04/parkside-residences-breaks-ground-at-1741-sw-2nd-avenue-in-brickell-miami.html",
+          "April 16 construction report confirms developer, 8/187 and site."
+        ],
+        [
+          "https://profilemiami.com/miamirealestate/2026/11/25/parkside-residences-brickell-reaches-sixth-floor",
+          "November 25 indexed article title/body report seventh-floor progress, Kobi Karp; sponsored coverage."
+        ],
+        [
+          "https://profilemiami.com/miamirealestate/category/Construction%20Update",
+          "Indexed current construction coverage corroborates progress and Q1 2028 target."
+        ]
+      ],
+      "conflicts": [
+        "Earlier marketing counts vary; current project and BI Group confirm 187. Q1 vs Q2 2028 targets; use current early 2028 without guarantee. Habitat Collection remains identity-hold because it may overlap this project. No unconditional rental permission asserted."
+      ],
+      "missing": [
+        "Final delivery, current size schedule and verified coordinates"
+      ]
+    }
+  ]
+}
