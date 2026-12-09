@@ -489,7 +489,7 @@
       "slug": "123-ocean",
       "name": "123 Ocean",
       "location": "Palm Beach Shores, Singer Island",
-      "address": "123 South Ocean Avenue, Palm Beach Shores, FL",
+      "address": "123 South Ocean Avenue, Palm Beach Shores, FL 33404",
       "stories": 6,
       "residences": 27,
       "status": "Pre-construction; sales underway as of November 2026; physical start not independently confirmed",
@@ -508,11 +508,17 @@
         "Stone countertops and integrated kitchen appliances",
         "Flexible den or media-room configurations"
       ],
-      "amenities": [],
+      "amenities": [
+        "Pool and sun deck",
+        "Fitness studio",
+        "Wellness suite with infrared sauna and cold plunge",
+        "Resident lounge and concierge",
+        "Children's play area"
+      ],
       "sources": [
         [
           "https://123oceanpalmbeach.com/",
-          "Official six floors, 27 homes, team and features."
+          "Official six floors, 27 homes, design team, features, site address and amenity program (homepage amenities section)."
         ],
         [
           "https://123oceanpalmbeach.com/residences",
@@ -535,7 +541,7 @@
         "Appliance brand descriptions vary; omit brand. No confirmed construction commencement or completion."
       ],
       "missing": [
-        "Verified individual amenities, construction milestone, delivery and size schedule",
+        "Confirmed construction milestone, delivery and full size schedule",
         "Verified coordinates"
       ]
     },

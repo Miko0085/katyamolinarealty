@@ -1578,64 +1578,96 @@
       "slug": "the-cloud",
       "route": "development-the-cloud.html",
       "title": "The Cloud One Hotel & Residences Wynwood",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "Wynwood, Miami",
+      "summary": "A mixed-use project in Wynwood that places loft-inspired condominiums above a design-oriented hotel. The architecture integrates neighborhood art and distinct residential and hotel entrances.",
+      "contentHash": "eb18e4b49aeb996733801cbb22148df70fb954a3d248da8520cb5e9c1ef4ab94"
     },
     {
       "projectId": "nd-fouquets-hotel-residences",
       "slug": "fouquets-hotel-residences",
       "route": "development-fouquets-hotel-residences.html",
       "title": "Fouquet's Hotel & Residences Miami Design District",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "Miami Design District",
+      "summary": "A proposed residential and hotel development in the Design District, combining Chipperfield's architectural approach with Parisian-influenced interiors and Fouquet's hospitality.",
+      "contentHash": "7ef64536af60e7e8c00c9ad58723777cd3df2f529e5925219f92350093432531"
     },
     {
       "projectId": "nd-ocean-terrace",
       "slug": "ocean-terrace",
       "route": "development-ocean-terrace.html",
       "title": "Ocean Terrace Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "North Beach, Miami Beach",
+      "summary": "An oceanfront development spanning two residential towers, a boutique hotel, landscaped grounds and an elevated amenity deck. The boutique and resort collections have different ownership and furnishing arrangements.",
+      "contentHash": "d894c287181fa14e812b4e6a52dab430da0c3e7fa3d0b3db14d641c6abc2d836"
     },
     {
       "projectId": "nd-ritz-carlton-residences-south-beach",
       "slug": "ritz-carlton-residences-south-beach",
       "route": "development-ritz-carlton-residences-south-beach.html",
       "title": "The Ritz-Carlton Residences, South Beach",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "South Beach, Miami Beach",
+      "summary": "A planned collection of oceanfront homes beside the historic Sagamore and Ritz-Carlton hotel complex. The design combines private residential living with branded hospitality and a culinary concept by José Andrés.",
+      "contentHash": "d1ac6e3714e60db673420ece1ad8cde229fcc78c64e8a7040e55b709250c53f3"
     },
     {
       "projectId": "nd-anantara",
       "slug": "anantara",
       "route": "development-anantara.html",
       "title": "Anantara Miami Resort & Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "Edgewater, Miami",
+      "summary": "A proposed tower combining private homes, resort residences and an Anantara hotel. The design places hospitality and wellness facilities within a mixed-use setting overlooking Biscayne Bay.",
+      "contentHash": "3a0893abd0199867e4d3fdedc23a7b83f83a9092e7ddff311eb702d4038978c3"
     },
     {
       "projectId": "nd-nobe-park",
       "slug": "nobe-park",
       "route": "development-nobe-park.html",
       "title": "NoBe PARC Miami Beach",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "North Beach, Miami Beach",
+      "summary": "A planned North Beach residential building with furnished homes close to local parks and the beach. The project includes retail at ground level and outdoor amenities on upper decks.",
+      "contentHash": "7fabd369da66013ad2947890892e4a34c93185d4d500e8a47ddbcd7996f37b13"
     },
     {
       "projectId": "nd-viceroy-residences-fort-lauderdale",
       "slug": "viceroy-residences-fort-lauderdale",
       "route": "development-viceroy-residences-fort-lauderdale.html",
       "title": "Viceroy Residences Fort Lauderdale",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "Flagler Village, Fort Lauderdale",
+      "summary": "A planned branded residential tower in Flagler Village, with architecture inspired by Fort Lauderdale's waterfront culture and a contemporary residential hospitality program.",
+      "contentHash": "eff739ad2140c63c0a675a6225d823ba8575f290e41b0dc2ff219932a872d252"
     },
     {
       "projectId": "nd-tula",
       "slug": "tula",
       "route": "development-tula.html",
       "title": "Tula Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "North Bay Village",
+      "summary": "A waterfront residential tower on Harbor Island, revived following a construction interruption. The residential plans emphasize corner exposures and outdoor living; the building reached its structural height in November 2026 according to construction reporting.",
+      "contentHash": "a4dc61b56efacbbb2467d2a7427abaa5c79955604a887d314af306fe6e0a9f6b"
     },
     {
       "projectId": "nd-shorecrest",
@@ -1651,16 +1683,24 @@
       "slug": "123-ocean",
       "route": "development-123-ocean.html",
       "title": "123 Ocean",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "Palm Beach Shores, Singer Island",
+      "summary": "A small oceanfront residential building at the southern end of Singer Island, with interiors and landscaping influenced by the coastal setting.",
+      "contentHash": "6516671e2919c64dfe0d04614593aebd74948f3ef4ccd2167d5a4c76d69955b0"
     },
     {
       "projectId": "nd-seven-gables",
       "slug": "seven-gables",
       "route": "development-seven-gables.html",
       "title": "Seventeen Gables",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-05",
+      "catalogLocation": "East Gables, Miami / Coral Gables",
+      "summary": "An eight-story residential development near Miracle Mile on the eastern edge of Coral Gables. The proposed homes are complemented by pool, wellness and shared work facilities.",
+      "contentHash": "f1a18f51f6e7cb67baea6aca27596abe9d4b1d634c23e76929426ad4a51384c7"
     },
     {
       "projectId": "nd-shell-bay",

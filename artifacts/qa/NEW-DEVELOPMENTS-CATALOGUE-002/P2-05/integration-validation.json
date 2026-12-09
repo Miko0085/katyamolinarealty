@@ -1,0 +1,27 @@
+{
+  "task": "ND-05",
+  "batch": "P2-05",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 10,
+    "publicCards": 20,
+    "draftCards": 88,
+    "reviewedCards": 49,
+    "allBlocked": true,
+    "noindex": true,
+    "englishOnly": true,
+    "noGallery": true,
+    "publicCatalogueUnchanged": true,
+    "allLinked": true,
+    "otherRecordsUnchanged": true,
+    "allComponents": true,
+    "conflictingCountsOmitted": true
+  },
+  "limitations": [
+    "No browser or Node CLI run in connector environment.",
+    "All pages remain blocked from publication.",
+    "Unverified facts and media omitted or attributed.",
+    "Some dated reports only available in search index."
+  ]
+}
