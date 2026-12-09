@@ -1092,32 +1092,48 @@
       "slug": "14-roc-miami",
       "route": "development-14-roc-miami.html",
       "title": "14 ROC",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Arts & Entertainment District, Downtown Miami",
+      "summary": "A residential tower in Miami’s Arts & Entertainment District with a sculptural base, compact urban homes and shared work, recreation and wellness spaces.",
+      "contentHash": "acda33ff3613c698ec98d2ce561ea23d2f9e39288442336e019a9dbf05af0c23"
     },
     {
       "projectId": "nd-120-brickell",
       "slug": "120-brickell",
       "route": "development-120-brickell.html",
       "title": "One Twenty Brickell Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "PMG’s original One Twenty Brickell condominium combines furnished homes with dedicated office suites. The first tower is distinct from the later Signature phase and has been reported sold out.",
+      "contentHash": "a2047891e20a9f1a5a474a7cdc65499a48c8aaff918e66e91689abfab0e20109"
     },
     {
       "projectId": "nd-twenty-sixth-and-2nd",
       "slug": "twenty-sixth-and-2nd",
       "route": "development-twenty-sixth-and-2nd.html",
       "title": "Twenty Sixth & 2nd Wynwood Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Wynwood, Miami",
+      "summary": "A low-rise condominium in Wynwood that integrates residential living with work facilities. The development pairs furnished homes with an office program and a wellness-oriented rooftop.",
+      "contentHash": "ba3625056fb4c8afac4c652f4b62693f4842c79dfc4f16808784a8bf691ca3d8"
     },
     {
       "projectId": "nd-palma-miami-beach",
       "slug": "palma-miami-beach",
       "route": "development-palma-miami-beach.html",
       "title": "PALMA Miami Beach Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "North Beach, Miami Beach",
+      "summary": "A residential and mixed-use building in North Beach, with private outdoor spaces and a pool-level social and wellness program. Recent construction coverage reports a revised unit count.",
+      "contentHash": "369f242efd4d9fadc1aff6f3568f8b121eb61f3bd760f70c6604f9707c469f5e"
     },
     {
       "projectId": "nd-habitat-collection",
@@ -1133,40 +1149,60 @@
       "slug": "ponce-park",
       "route": "development-ponce-park.html",
       "title": "Ponce Park",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Coral Gables",
+      "summary": "A boutique condominium near Ponce Circle Park in Coral Gables, pairing classical architectural influences with contemporary interiors and landscaped public and private spaces.",
+      "contentHash": "74c89341628d935f6e8c4d4e70f6cd163fb99959830035bfcbd9b16e61e07047"
     },
     {
       "projectId": "nd-viceroy-brickell",
       "slug": "viceroy-brickell",
       "route": "development-viceroy-brickell.html",
       "title": "Viceroy Brickell — The Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "Viceroy’s standalone residential tower at the Miami River entrance to Brickell is a completed condominium. The design combines contemporary interiors with hospitality-oriented shared facilities.",
+      "contentHash": "e94b637b4a87cad943201f997248c88bb27a4c80e09009db273d0b8b6893ac9b"
     },
     {
       "projectId": "nd-jean-georges-miami-tropic-residences",
       "slug": "jean-georges-miami-tropic-residences",
       "route": "development-jean-georges-miami-tropic-residences.html",
       "title": "Jean-Georges Miami Tropic Residences",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Midtown Miami",
+      "summary": "A planned Midtown Miami condominium with a culinary-led residential concept, designed around shared dining, wellness and outdoor spaces. The developer’s current program identifies 338 residences.",
+      "contentHash": "2e935e54260610b306777c19bcabb986350d27c7a0bfc81af9461743b27a8687"
     },
     {
       "projectId": "nd-the-standard-residences",
       "slug": "the-standard-residences",
       "route": "development-the-standard-residences.html",
       "title": "The Standard Residences, Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "Brickell / Miami River",
+      "summary": "A branded residential tower at One Brickell Riverfront, beside LOFTY Brickell. The building brings a compact urban living program together with social, leisure and hospitality-inspired facilities.",
+      "contentHash": "79c41e2abddd86d98e92a94c64da20f0db63776bc5e3efa8480f97f9c700c431"
     },
     {
       "projectId": "nd-the-william",
       "slug": "the-william",
       "route": "development-the-william.html",
       "title": "The William",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-01",
+      "catalogLocation": "North Miami Beach",
+      "summary": "A planned condominium in North Miami Beach with 374 residences and shared facilities on two levels. The design team combines Carlos Ott and Behar Font architecture with Urban Robot interiors.",
+      "contentHash": "62db3a1b18e1d2998b0903bd5eae4c5067eafc8129b547b23ca8fc8ddd4cb0df"
     },
     {
       "projectId": "nd-avenia-aventura",

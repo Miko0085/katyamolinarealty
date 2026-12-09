@@ -165,7 +165,7 @@ export function renderDevelopmentMain(originalHtml, record) {
   parts.push(section('overview', 'overview', escapeHtml(record.title), overviewBody, contentState));
   const structuredFacts = record.structuredFacts || deriveProjectFacts(facts, location);
   parts.push(section('information', 'project-facts', 'Project facts', renderFacts(structuredFacts), isVerifiedCurrent ? contentState : 'source-review'));
-  if (contentState !== 'draft') parts.push(section('gallery', 'gallery', 'Gallery', emptyGallery(), isVerifiedCurrent ? 'media-rights-review' : 'source-media-review'));
+  if (!['draft', 'content-review'].includes(contentState)) parts.push(section('gallery', 'gallery', 'Gallery', emptyGallery(), isVerifiedCurrent ? 'media-rights-review' : 'source-media-review'));
   if (features) parts.push(section('features', 'residence-features', 'Residence features', renderProjectList(features), 'source-review'));
   if (amenities) parts.push(section('amenities', 'amenities', 'Amenities', renderProjectList(amenities), 'source-review'));
   if (team) {
@@ -199,7 +199,7 @@ export function renderDevelopmentMain(originalHtml, record) {
   }
   return {
     html: next,
-    components: ['photo-hero', 'overview', 'project-facts', ...(contentState !== 'draft' ? ['gallery'] : []), ...(features ? ['residence-features'] : []), ...(amenities ? ['amenities'] : []), ...(team ? ['developer-design'] : []), ...(location ? ['location'] : []), ...(related ? ['related-developments'] : [])],
+    components: ['photo-hero', 'overview', 'project-facts', ...(!['draft', 'content-review'].includes(contentState) ? ['gallery'] : []), ...(features ? ['residence-features'] : []), ...(amenities ? ['amenities'] : []), ...(team ? ['developer-design'] : []), ...(location ? ['location'] : []), ...(related ? ['related-developments'] : [])],
     location,
     factRows: structuredFacts,
     imageCount: 0,
