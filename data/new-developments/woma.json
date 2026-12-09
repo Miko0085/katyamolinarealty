@@ -4,35 +4,98 @@
   "slug": "woma",
   "route": "development-woma.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "WOMA"
+    "name": "WOMA",
+    "location": "Wynwood Norte, Miami",
+    "address": "3223 NW 5th Avenue, Miami, FL",
+    "residences": 163,
+    "status": "Proposed; architectural design revealed September 2026",
+    "configuration": "Six numbered floors on project website; one proposal tracker reports eight stories. Final approved floor count pending.",
+    "residence_types": "Micro-units through three-bedroom homes; live-work ateliers",
+    "developers": [
+      "WOMA Wynwood LLC (formed by Uribe Schwarzkopf founders)"
+    ],
+    "architect": "MVRDV with Kobi Karp Architecture & Interior Design",
+    "official_website": "https://womamia.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://womamia.com/",
+    "https://mvrdv.com/projects/1280/woma",
+    "https://www.mvrdv.com/news/4896/pressroom",
+    "https://floridayimby.com/2026/09/ecuador-based-developer-proposes-six-story-woma-for-3223-n-w-5th-ave-miami-florida.html",
+    "https://www.groundbreak.city/miami/woma-wynwood-proposed-3223-nw-5th-avenue"
+  ],
+  "content_hash": "6f812f74c8b390794ec1b1704e95935719e14f6c7e0f84bc0ffe1760a64bb281",
   "translatable_fields": {
     "title": "WOMA",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned mixed-use development in Wynwood Norte that brings homes, workspaces, retail and a public courtyard together in a design influenced by the area's textile and creative history.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Move-in-ready kitchens, bathrooms and appliances",
+      "Micro-unit and family-sized layouts",
+      "Live-work atelier concept"
+    ],
+    "amenities": [
+      "Coworking and meeting rooms",
+      "Central courtyard and public-facing creative spaces",
+      "Mezzanine plaza"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Approved floor count, groundbreaking, delivery and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-06",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://womamia.com/",
+        "supports": "Indexed official plans, legal developer, features and work facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mvrdv.com/projects/1280/woma",
+        "supports": "Architect confirms 163 homes, mixed-use and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.mvrdv.com/news/4896/pressroom",
+        "supports": "September 1 design announcement.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/09/ecuador-based-developer-proposes-six-story-woma-for-3223-n-w-5th-ave-miami-florida.html",
+        "supports": "September 15 address and six-story proposal.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.groundbreak.city/miami/woma-wynwood-proposed-3223-nw-5th-avenue",
+        "supports": "September 9 competing eight-story proposal.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Six numbered floors versus eight-story proposal tracker; omit scalar count. Sale/rental options do not establish unconditional rental permissions."
+    ],
+    "missing": [
+      "Approved floor count, groundbreaking, delivery and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

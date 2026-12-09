@@ -4,35 +4,98 @@
   "slug": "shell-bay",
   "route": "development-shell-bay.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "The Residences at Shell Bay"
+    "name": "The Residences at Shell Bay",
+    "location": "Hallandale Beach",
+    "address": "501 Diplomat Parkway, Hallandale Beach, FL 33009",
+    "stories": 20,
+    "residences": 108,
+    "status": "Under construction; topped out March 2026",
+    "completion": "2027 (developer announcement target)",
+    "developers": [
+      "Witkoff Group",
+      "PPG Development"
+    ],
+    "architect": "Kobi Karp Architecture & Interior Design",
+    "interior_architect": "AvroKO",
+    "landscape_architect": "Nievera Williams Design"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.ppgdevelopment.com/press-post/vertical-construction-begins-at-the-residences-at-shell-bay-in-hallandale-beach",
+    "https://resident.com/press-releases/2026/03/07/shell-bays-20-story-tower-tops-off-setting-new-standard-for-luxury-living-in-south-florida",
+    "https://navatech.llc/projects/the-residences-at-shell-bay",
+    "https://www.hauteresidence.com/news/the-residences-at-shell-bay-108-auberge-residences-in-a-150-acre-hallandale-beach-club/",
+    "https://joshsteinrealtor.com/new-construction/the-residences-at-shell-bay/"
+  ],
+  "content_hash": "48efd1ec60f90a65bc9e2142ade91e037b3b6962766c41257068497389714326",
   "translatable_fields": {
     "title": "The Residences at Shell Bay",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A residential tower within the private Shell Bay golf and waterfront community. The homes are designed around outdoor living, views and Auberge Collection residential services.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Expansive glazing and wraparound terraces",
+      "Private residential and penthouse layouts"
+    ],
+    "amenities": [
+      "Greg Norman-designed golf course",
+      "Racquet and yacht club facilities",
+      "Wellness and outdoor recreation spaces",
+      "Club dining"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed delivery, full current size schedule, verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-06",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.ppgdevelopment.com/press-post/vertical-construction-begins-at-the-residences-at-shell-bay-in-hallandale-beach",
+        "supports": "Developer-hosted construction report: 20 floors, 108 homes, address, team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://resident.com/press-releases/2026/03/07/shell-bays-20-story-tower-tops-off-setting-new-standard-for-luxury-living-in-south-florida",
+        "supports": "March 2026 developer announcement: topping-off, 2027, golf and landscape.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://navatech.llc/projects/the-residences-at-shell-bay",
+        "supports": "Owner schedule consultant corroborates milestone.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/the-residences-at-shell-bay-108-auberge-residences-in-a-150-acre-hallandale-beach-club/",
+        "supports": "November review of developer facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/new-construction/the-residences-at-shell-bay/",
+        "supports": "Secondary review citing AvroKO and project sources.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some market listings describe 21 floors; developer and schedule consultant specify 20. Club access and membership terms subject to agreements."
+    ],
+    "missing": [
+      "Confirmed delivery, full current size schedule, verified coordinates"
+    ]
   }
 }

@@ -4,35 +4,80 @@
   "slug": "modern-garden-estates",
   "route": "development-modern-garden-estates.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Modern Garden Estates"
+    "name": "Modern Garden Estates",
+    "location": "Delray Beach, Palm Beach County",
+    "residences": 20,
+    "status": "Custom-estate development; individual construction and delivery schedules vary",
+    "configuration": "Twenty single-family estates, not a condominium tower.",
+    "developers": [
+      "Fury Construction & Development"
+    ],
+    "official_website": "https://moderngardenestates.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://moderngardenestates.com/",
+    "https://mgelux.com/about/",
+    "https://therealdeal.com/miami/2025/02/05/gils-tap-chad-carroll-to-market-spec-homes-near-delray-beach/"
+  ],
+  "content_hash": "c4cf349947e484f1a9c4bb59f8d3fb0e2d1a4f57121895d87a6072f705cf8fd0",
   "translatable_fields": {
     "title": "Modern Garden Estates",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A private enclave of custom single-family homes near Atlantic Avenue and Lyons Road. Buyers may select a signature design or work with the development team on an individual house.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Custom architectural and interior selections",
+      "Large landscaped homesites",
+      "Optional tailored technology and furnishing packages"
+    ],
+    "amenities": [
+      "Private gardens and pools according to home design",
+      "Concierge and estate-care services as marketed"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed community entrance address, lot-specific completion, architect attribution and coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-06",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://moderngardenestates.com/",
+        "supports": "Current developer site: 20 estates, custom design, estimated 18–22 months after permits/selections.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mgelux.com/about/",
+        "supports": "Earlier developer description: 1–2 acre lots and location.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://therealdeal.com/miami/2025/02/05/gils-tap-chad-carroll-to-market-spec-homes-near-delray-beach/",
+        "supports": "Independent confirmation of 20 single-family homes and developer.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier anticipated 2025 delivery of first four homes not independently verified. Do not treat individual parcel address as entire community."
+    ],
+    "missing": [
+      "Confirmed community entrance address, lot-specific completion, architect attribution and coordinates"
+    ]
   }
 }

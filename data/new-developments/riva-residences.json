@@ -4,35 +4,113 @@
   "slug": "riva-residences",
   "route": "development-riva-residences.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Riva Residenze"
+    "name": "Riva Residenze",
+    "location": "Harbor Beach, Fort Lauderdale",
+    "address": "3019 Harbor Drive, Fort Lauderdale, FL 33316",
+    "stories": 20,
+    "residences": 36,
+    "status": "Pre-construction; sales underway, December 2026 tracker does not confirm construction",
+    "residence_types": "Two- to six-bedroom homes",
+    "developers": [
+      "WellDuo",
+      "Vertical Developments",
+      "GCF Development"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Giuseppina Arena",
+    "landscape_architect": "ArquitectonicaGEO",
+    "official_website": "https://www.rivaresidenze.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://vertical-developments.com/iconic-italian-yacht-brand-riva-unveils-the-worlds-first-yacht-branded-residence/",
+    "https://www.rivaresidenze.com/the-team/",
+    "https://www.rivaresidenze.com/",
+    "https://www.ftlbeachestate.com/buildings/riva-residenze",
+    "https://www.rehubmiami.com/blog/riva-residenze-fort-lauderdale-guide",
+    "https://www.floridaluxurycondos.com/reports/new-development-tracker/fort-lauderdale",
+    "https://www.mardergroup.com/riva-residenze/"
+  ],
+  "content_hash": "fbe2491d6f82f0039ad2d8e91e0d8c136b4d3ef4ff746375174d013fbd4f8d98",
   "translatable_fields": {
     "title": "Riva Residenze",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A planned waterfront tower inspired by Riva yacht design. The architecture and interior palette translate maritime craftsmanship into a private residential setting beside the Intracoastal.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Mahogany and metallic design accents",
+      "Ocean and marina outlooks",
+      "Formitalia branded furnishing concept"
+    ],
+    "amenities": [
+      "Private marina",
+      "Resident beach club access as marketed"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Confirmed construction commencement, final marina allocation, completion and size schedule",
+      "Verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-06",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://vertical-developments.com/iconic-italian-yacht-brand-riva-unveils-the-worlds-first-yacht-branded-residence/",
+        "supports": "Developer confirms 20/36, partners and marina.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rivaresidenze.com/the-team/",
+        "supports": "Official design team and legal developer Ocean Harbor Properties LLC.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rivaresidenze.com/",
+        "supports": "Indexed two- to six-bedroom range.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.ftlbeachestate.com/buildings/riva-residenze",
+        "supports": "Secondary site address, seven-slip marina.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/riva-residenze-fort-lauderdale-guide",
+        "supports": "November secondary six-slip marina, 3013/3019 assembled parcels.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/reports/new-development-tracker/fort-lauderdale",
+        "supports": "December 8 sales/construction status.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.mardergroup.com/riva-residenze/",
+        "supports": "Secondary beach club access and 2028 estimate.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Six versus seven marina slips; omit count. Riva brand licensor is not legal developer. 2028 target not officially reconfirmed."
+    ],
+    "missing": [
+      "Confirmed construction commencement, final marina allocation, completion and size schedule",
+      "Verified coordinates"
+    ]
   }
 }

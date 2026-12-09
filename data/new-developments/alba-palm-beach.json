@@ -4,35 +4,100 @@
   "slug": "alba-palm-beach",
   "route": "development-alba-palm-beach.html",
   "language": "en",
-  "content_status": "draft",
-  "verified_at": null,
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "Alba Palm Beach"
+    "name": "Alba Palm Beach",
+    "location": "Northwood, West Palm Beach",
+    "address": "4714 North Flagler Drive, West Palm Beach, FL 33407",
+    "stories": 22,
+    "residences": 55,
+    "status": "Completed; completion announced June 2026",
+    "residence_types": "Two- and three-bedroom condominiums, waterfront townhomes and penthouses",
+    "developers": [
+      "BGI Companies",
+      "Blue Road Group"
+    ],
+    "architect": "Spina O’Rourke + Partners",
+    "landscape_architect": "Schmidt Nichols",
+    "official_website": "https://www.albapalmbeach.com/"
   },
-  "source_urls": [],
-  "content_hash": null,
+  "source_urls": [
+    "https://www.albapalmbeach.com/press",
+    "https://traded.co/blog/bgi-capital-and-blue-road-reach-completion-of-alba-palm-beach-in-west-palm-beach/",
+    "https://www.albapalmbeach.com/press/construction-advances-on-alba-palm-beach-at-4714-north-flagler-drive-in-west-palm-beach",
+    "https://www.albapalmbeach.com/press/alba-palm-beach-sells",
+    "https://www.albapalmbeach.com/amenities"
+  ],
+  "content_hash": "7288a1fa0f4ee86b7b90901ede105ee4a89d5e1c4a97607ebb572adfd550ef23",
   "translatable_fields": {
     "title": "Alba Palm Beach",
-    "summary": "",
-    "source_notice": ""
+    "summary": "A completed waterfront residential building in Northwood with an elevated amenity floor and four multi-level townhomes. The development connects private homes with leisure facilities overlooking the Intracoastal.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Italkraft interior cabinetry",
+      "Impact-resistant full-height glazing",
+      "Select townhomes with private plunge pools"
+    ],
+    "amenities": [
+      "Sunrise and sunset pools",
+      "Technogym fitness and movement studio",
+      "Resident day dock",
+      "Private dining and wine storage",
+      "Workspaces and screening room"
+    ]
   },
   "verification": {
     "corrected": [],
     "removed": [],
     "missing_data": [
-      "All substantive facts require source verification."
+      "Current unit-specific availability, size schedule and verified coordinates"
     ]
   },
   "media_rights": {
-    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
   },
   "translation_status": {
-    "en": "draft",
+    "en": "content_review",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
   },
   "catalogue_002": {
+    "batch": "P2-06",
     "publication_status": "blocked",
-    "identity_status": "draft"
+    "source_evidence": [
+      {
+        "url": "https://www.albapalmbeach.com/press",
+        "supports": "Indexed June completion coverage; retrieved older press listing.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://traded.co/blog/bgi-capital-and-blue-road-reach-completion-of-alba-palm-beach-in-west-palm-beach/",
+        "supports": "June 26 completion report.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.albapalmbeach.com/press/construction-advances-on-alba-palm-beach-at-4714-north-flagler-drive-in-west-palm-beach",
+        "supports": "22/55, four townhomes, team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.albapalmbeach.com/press/alba-palm-beach-sells",
+        "supports": "Types and finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.albapalmbeach.com/amenities",
+        "supports": "Official facilities.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Completion does not imply every home is available; no price or membership promises."
+    ],
+    "missing": [
+      "Current unit-specific availability, size schedule and verified coordinates"
+    ]
   }
 }
