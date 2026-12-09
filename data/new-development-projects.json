@@ -1329,80 +1329,120 @@
       "slug": "619-brickell",
       "route": "development-619-brickell.html",
       "title": "Nobu Residences at 619 Brickell",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Brickell, Miami",
+      "summary": "A planned Biscayne Bay residential tower combining Foster + Partners architecture with Nobu hospitality. Its design emphasizes natural materials, waterfront views and dedicated wellness and social spaces.",
+      "contentHash": "67deb21214b788a5934897e63d9fd2b65df397ffaf78af203223fbac917a367a"
     },
     {
       "projectId": "nd-okan-tower",
       "slug": "okan-tower",
       "route": "development-okan-tower.html",
       "title": "Okan Tower",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Downtown Miami",
+      "summary": "A tulip-inspired mixed-use tower under construction in Downtown Miami, with private Sky Residences above a separate hotel and condo-hotel program. The different residential collections have distinct amenity arrangements.",
+      "contentHash": "e02e843289d0412690fe1bcf4fe4d6f61443eeb07650baf5b73bf5235d7ce8a0"
     },
     {
       "projectId": "nd-delano",
       "slug": "delano",
       "route": "development-delano.html",
       "title": "Delano Residences Miami",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Downtown Miami",
+      "summary": "A planned 90-story Downtown Miami tower bringing the Delano brand into residential living alongside a hotel program. The design includes a high-level observation deck, dining and dedicated wellness facilities.",
+      "contentHash": "a948f18c2bf8a67eca0853daa9605cb4b8a5a9722e825dda04891ea8d06f6c04"
     },
     {
       "projectId": "nd-kempinski",
       "slug": "kempinski",
       "route": "development-kempinski.html",
       "title": "Kempinski Residences Miami Design District",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Miami Design District",
+      "summary": "A planned two-tower residential development at the gateway to the Design District, with European hospitality-inspired services and contemporary interiors. The current program includes tower residences and townhomes.",
+      "contentHash": "4fd6b5a71c0d850cc99393af89e934c4d9de92f3d322d8be3d8916c0803e8822"
     },
     {
       "projectId": "nd-seven-park",
       "slug": "seven-park",
       "route": "development-seven-park.html",
       "title": "Seven Park",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Hallandale Beach",
+      "summary": "An eight-story mixed-use condominium near Peter Bluesten Park in Hallandale Beach. The project is oriented toward flexible urban living, with designer-ready homes and shared recreation and wellness facilities.",
+      "contentHash": "51d5db7a13464953b46e6d6faa9963176974db1dc8090b066458fe06e43f5403"
     },
     {
       "projectId": "nd-four-seasons-coconut-grove",
       "slug": "four-seasons-coconut-grove",
       "route": "development-four-seasons-coconut-grove.html",
       "title": "Four Seasons Private Residences Coconut Grove",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Coconut Grove, Miami",
+      "summary": "A bayfront residential tower in Coconut Grove operated under the Four Seasons residential brand. The project combines contemporary architecture with Italian-inspired interiors, private arrival and hospitality services.",
+      "contentHash": "6b1541f82af1ac068f914bf8850bafe418ab6d93dc850967b9cc1610156a1cc6"
     },
     {
       "projectId": "nd-vista-harbour",
       "slug": "vista-harbour",
       "route": "development-vista-harbour.html",
       "title": "Vista Harbor Residences & Yacht Club",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Miami River, Miami",
+      "summary": "A planned riverfront condominium with boating-oriented facilities along the Miami River. The development is designed around waterfront access, residences of varying sizes and shared leisure spaces.",
+      "contentHash": "4b6eede6ef1168ebae492177490899b5e02f6c9998fc1d285d1c6fb9a2cd679e"
     },
     {
       "projectId": "nd-south-flagler-house",
       "slug": "south-flagler-house",
       "route": "development-south-flagler-house.html",
       "title": "South Flagler House",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "West Palm Beach",
+      "summary": "Two limestone-clad waterfront residential towers in West Palm Beach’s cultural district, designed by Robert A.M. Stern Architects with interiors by Pembrooke & Ives. Both towers have reached their structural height.",
+      "contentHash": "5e404b7885a7a45722082afd3ee21bed6e6a6a738fe6a14054e14d3ad2d4e7dd"
     },
     {
       "projectId": "nd-palm-tree-residences",
       "slug": "palm-tree-residences",
       "route": "development-palm-tree-residences.html",
       "title": "Palm Tree Residences Miami",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Arts & Entertainment District, Miami",
+      "summary": "A planned Downtown Miami tower inspired by Palm Tree Crew’s music and hospitality culture. The residential program combines furnished homes with a rooftop leisure club, sports facilities and a ground-level entertainment venue.",
+      "contentHash": "5f827e737d5e3cde75ef6e8c1ca340ce7097184b01ce35ea9abe8214c2f50a07"
     },
     {
       "projectId": "nd-ritz-carlton-residences-estero-bay",
       "slug": "ritz-carlton-residences-estero-bay",
       "route": "development-ritz-carlton-residences-estero-bay.html",
       "title": "The Ritz-Carlton Residences, Estero Bay",
-      "contentStatus": "draft",
-      "publicationStatus": "blocked"
+      "contentStatus": "content-review",
+      "publicationStatus": "blocked",
+      "researchBatch": "P2-03",
+      "catalogLocation": "Saltleaf, Bonita Springs",
+      "summary": "A two-tower waterfront residential community in Saltleaf on Estero Bay. The South Tower has been delivered and the North Tower remains under construction, with separate delivery milestones and shared resort-oriented facilities.",
+      "contentHash": "da1421b165f4fa9c5e8fbb6222a10c50f85ed47b0039d365d9007ddf5f243f5b"
     },
     {
       "projectId": "nd-ritz-carlton-residences-naples",
