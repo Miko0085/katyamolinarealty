@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-05",
-  "sourceRevision": "15323e12d6d6a0814e4ae0e9e8677aba940a4a30",
+  "batch": "2026-12-10-06",
+  "sourceRevision": "6364bcf589027962bbb888027c4431fbb8223824",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -2240,6 +2240,18 @@
       "sha256": "f7f417f12ec8251acb4ef5a86bb693bc175d2ddd30d82f44fbbe0cb1459f3db4",
       "action": "exclude",
       "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/pier-6/floorplans/p66-resort-residences-floor-plans-p1.701fb5ad2f03dc77.webp",
+      "sha256": "701fb5ad2f03dc772c0a8dc4cfeca29e0f4b34c50ba92338d3d239d9da8b3435",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/pier-6/floorplans/p66-indigo-floor-plans-p1.882753d642b2276d.webp",
+      "sha256": "882753d642b2276d7dafcc023820740468ff6694ad3495c438e4950630d17e65",
+      "action": "exclude",
+      "reason": "user-review"
     }
   ],
   "stats": [
@@ -2467,6 +2479,15 @@
       "moved": 0,
       "gallery": 25,
       "plans": 38,
+      "validated": true
+    },
+    {
+      "slug": "pier-6",
+      "primary": 2,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 54,
+      "plans": 48,
       "validated": true
     }
   ]
