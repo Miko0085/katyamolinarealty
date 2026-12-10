@@ -38,3 +38,6 @@ html body .property-catalog .catalog-search-header { width:100%; min-width:0; }
 html body .property-catalog .catalog-search-header .idx-controls,
 html body .property-catalog .catalog-search-header .idx-toolbar { width:100%; box-sizing:border-box; }
 html body .property-catalog .idx-layout.map-only > .idx-results { display:none; }
+
+/* IDX live list: no schematic map. */
+html body .property-catalog .idx-cards.idx-live-list{grid-template-columns:1fr}html body .property-catalog .idx-live-list .idx-card>a{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr)}html body .property-catalog .idx-pagination{justify-content:center;margin:24px 0}html body .property-catalog [hidden]{display:none!important}@media(max-width:520px){html body .property-catalog .idx-live-list .idx-card>a{display:flex}}
