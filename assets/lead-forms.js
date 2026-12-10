@@ -115,6 +115,16 @@ const previous=projectEnquiry||(isProperty||isLanding?main.querySelector('sectio
 if(previous){const oldId=previous.id; if(oldId&&oldId!=='final-enquiry')target.dataset.previousId=oldId; if(isProperty){const credit=previous.querySelector('.campaign-note');const back=previous.querySelector('a[href="buy.html"],a[href="rent.html"]');if(credit||back){const bottom=document.createElement('div');bottom.className='mol-lead-disclosure';if(credit)bottom.append(credit.cloneNode(true));if(back)bottom.append(back.cloneNode(true));target.append(bottom)}}if(page==='contact.html'){const address=document.createElement('p');address.className='mol-lead-office';address.textContent='1801 NE 123rd St, Suite 309, North Miami';target.querySelector('.mol-lead-contacts').append(address)}previous.replaceWith(target);}
 else {if(page!=='index.html'){const old=main.querySelector('section.quick-inquiry');if(old)old.remove();}main.append(target)}
 if(page==='landing-viceroy-conversion.html'){const top=main.querySelector('form#enquiry');if(top){const holder=document.createElement('div');holder.innerHTML=form('enquiry',true);top.replaceWith(holder.firstElementChild)}}
+
+/* Remove the redundant consultation banner only after the full enquiry form exists. */
+if(main.querySelector('#final-enquiry [data-mol-lead-form]')){
+ const labels=new Set(["private consultation","consulta privada","персональная консультация"]),headings=new Set(["let’s explore your next opportunity.","let's explore your next opportunity.","exploremos tu próxima oportunidad.","давайте рассмотрим вашу следующую возможность."]);
+ for(const cta of main.querySelectorAll('section.cta')){
+  const label=cta.querySelector('.eyebrow')?.textContent.trim().toLowerCase();
+  const heading=cta.querySelector('h2')?.textContent.trim().toLowerCase();
+  if(labels.has(label)&&headings.has(heading))cta.remove();
+ }
+}
 const oldIds=new Set(['quick-inquiry','charter-inquiry','contact-inquiry','contact','final-enquiry']);if(page==='index.html')oldIds.delete('quick-inquiry');if(main.querySelector('#contact'))oldIds.delete('contact');
 main.querySelectorAll('a[href]').forEach(a=>{const href=a.getAttribute('href');const label=a.textContent.trim();if((href.startsWith('#')&&oldIds.has(href.slice(1)))||(href==='contact.html'&&/contact|consult|inquir|request|discuss|get in touch/i.test(label)))a.setAttribute('href','#final-enquiry')});
 /* Retain home valuation teaser, passing address into the main form locally. */
