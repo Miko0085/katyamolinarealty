@@ -106,7 +106,7 @@ for(const width of [1440,390]){
  });
  for(const route of ['developments.html','developments-draft.html'])test('catalogue '+width+' '+route,async({page},info)=>{
   test.setTimeout(75000);const logs=await setup(page,width);
-  const draft=route.includes('draft'),expected=draft?87:20,active=draft?85:19;
+  const draft=route.includes('draft'),expected=draft?87:85,active=85;
   try{
    expect((await page.goto(base+route,{waitUntil:'domcontentloaded'}))?.ok()).toBe(true);
    const cards=page.locator('article.card');
