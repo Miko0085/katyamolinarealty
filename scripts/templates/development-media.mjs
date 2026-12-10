@@ -9,7 +9,7 @@ export function mediaForProject(rows,slug){
  const pick=role=>rows.filter(x=>(x.displayRole||x.role)===role);
  const heroes=pick('hero'),desktop=heroes.filter(x=>x.category==='hero-desktop'||stem(x).endsWith('-hero-desktop')),mobile=heroes.filter(x=>x.category==='hero-mobile'||stem(x).endsWith('-hero-mobile'));
  const gallery=pick('gallery'),plans=pick('floorplans'),brochures=pick('brochures'),thumbs=pick('thumbnails');
- fail(heroes.length===2&&desktop.length===1&&mobile.length===1&&gallery.length>0,'Hero/gallery contract '+slug);
+ fail(heroes.length===2&&desktop.length===1&&mobile.length===1 ,'Hero contract '+slug);
  const lookup=new Map();for(const t of thumbs){if(t.category==='catalogue-card')continue;const s=stem(t).replace(/-(thumb|thumbnail)$/,'');if(!lookup.has(s))lookup.set(s,[]);lookup.get(s).push(t)}
  const thumb=x=>{const candidates=lookup.get(stem(x).replace(/-gallery$/,''))||[];return candidates.length===1?candidates[0]:x};
  const cards=thumbs.filter(x=>x.category==='catalogue-card');
@@ -34,7 +34,7 @@ export function applyProjectMedia(html,rows,slug,title){
  fail(imagePattern.test(hero),'Hero image anchor missing '+slug);
  main=main.replace(hero,hero.replace(/data-media-state="[^"]*"/,'data-media-state="r2-verified"').replace(imagePattern,heroImage));
  const facts=main.match(/<section\b[^>]*\bid="information"[^>]*>[\s\S]*?<\/section>/)?.[0];fail(facts,'Facts missing '+slug);
- const gallery=section('gallery','Gallery',slider(m.gallery,m.thumb,title,'Gallery'));
+ const gallery=m.gallery.length?section('gallery','Gallery',slider(m.gallery,m.thumb,title,'Gallery')):'';
  const plans=m.plans.length?section('floorplans','Floor plans',slider(m.plans,m.thumb,title,'Floor plans')):'';
  const brochures=m.brochures.length?section('brochures','Brochures','<ul class="project-info-list">'+m.brochures.map((x,i)=>'<li><a href="'+esc(x.publicUrl)+'" target="_blank" rel="noopener noreferrer">Open '+esc(stem(x).replace(/-/g,' '))+' (PDF)</a></li>').join('')+'</ul>'):'';
  main=main.replace(facts,facts+gallery+plans+brochures);

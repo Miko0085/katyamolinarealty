@@ -107,7 +107,8 @@ for(const width of [1440,390]){
      fs.mkdirSync(dir,{recursive:true});
      await enquiry.screenshot({path:dir+'/'+info.project.name+'-palma-'+width+'.png',animations:'disabled'});
    }
-   await gallery(page.locator('#gallery [data-project-gallery]'),by('gallery').length);
+   if(by('gallery').length)await gallery(page.locator('#gallery [data-project-gallery]'),by('gallery').length);
+   else await expect(page.locator('#gallery')).toHaveCount(0);
    const plans=by('floorplans');
    if(plans.length){
     await expect(page.locator('#floorplans details')).toHaveCount(0);

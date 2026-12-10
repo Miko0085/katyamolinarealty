@@ -68,7 +68,7 @@ for (const record of manifest.records) {
     title: record.title,
     templateId: developmentTemplate.id,
     templateVersion: Number(developmentTemplate.version),
-    components: [...new Set([...rendered.components, 'gallery', ...(mediaBySlug[record.slug].some(x=>(x.displayRole||x.role)==='floorplans')?['floorplans']:[]), ...(mediaBySlug[record.slug].some(x=>x.role==='brochures')?['brochures']:[])])],
+    components: [...new Set([...rendered.components.filter(x=>x!=='gallery'), ...(mediaBySlug[record.slug].some(x=>(x.displayRole||x.role)==='gallery')?['gallery']:[]), ...(mediaBySlug[record.slug].some(x=>(x.displayRole||x.role)==='floorplans')?['floorplans']:[]), ...(mediaBySlug[record.slug].some(x=>x.role==='brochures')?['brochures']:[])])],
     sourcePanels: record.panels.map((panel) => panel.heading),
     facts: structuredFacts.facts,
     preservedAddress: Boolean(record.verifiedAddress),
