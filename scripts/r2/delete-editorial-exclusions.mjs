@@ -23,7 +23,8 @@ const config=loadR2Config();
 console.log(JSON.stringify({status:'LOCAL_REFERENCE_CHECK_PASS',bucket:config.bucket,objects:keys.size,filesScanned:runtime.length,mode:apply?'APPLY':'DRY_RUN',keys:[...keys]},null,2));
 if(!apply)process.exit(0);
 // Before deleting, require affected published pages and catalogues to reflect exclusions.
-const routes=[...review.stats.map(x=>'development-'+x.slug+'.html'),'developments.html','developments-draft.html',...runtime.filter(p=>/^(es|ru)\/(development-.*|developments)\.html$/.test(p)&&(/\/developments\.html$/.test(p)||review.stats.some(x=>p.endsWith('/development-'+x.slug+'.html'))))];
+const retiredRoutes=new Set(JSON.parse(fs.readFileSync('data/retired-development-routes.json','utf8')).routes);
+const routes=[...review.stats.map(x=>'development-'+x.slug+'.html').filter(r=>!retiredRoutes.has(r)),'developments.html','developments-draft.html',...runtime.filter(p=>/^(es|ru)\/(development-.*|developments)\.html$/.test(p)&&(/\/developments\.html$/.test(p)||review.stats.some(x=>p.endsWith('/development-'+x.slug+'.html'))))];
 for(const route of new Set(routes)){
  const url='https://miko0085.github.io/katyamolinarealty/'+route+'?editorial-review='+Date.now();
  const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(30000)});
