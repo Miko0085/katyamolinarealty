@@ -52,6 +52,7 @@ const safeRoute = (route) => /^development-[a-z0-9-]+\.html$/.test(route) && rou
 const results = [];
 
 for (const record of manifest.records) {
+  if (!mediaBySlug[record.slug]) continue;
   if (!safeRoute(record.route) || routes.has(record.route)) throw new Error(`Invalid or duplicate TPL-05 route: ${record.route}`);
   routes.add(record.route);
   if (!record.title || !record.summary || !Array.isArray(record.panels) || !record.panels.length) {
@@ -78,7 +79,7 @@ for (const record of manifest.records) {
 
 const catalogPath = 'developments.html';
 let catalogHtml = fs.readFileSync(catalogPath, 'utf8');
-for (const record of manifest.records) catalogHtml = syncVerifiedCatalogCard(catalogHtml, record);
+for (const record of manifest.records.filter(r=>mediaBySlug[r.slug])) catalogHtml = syncVerifiedCatalogCard(catalogHtml, record);
 fs.writeFileSync(catalogPath, applyCatalogueMedia(syncCatalogueLocationOptions(sanitizeHistoricalCatalogueCard(catalogHtml)), mediaBySlug).html);
 
 const referenceHtml = fs.readFileSync(referenceRoute, 'utf8');
@@ -100,3 +101,5 @@ const report = {
 fs.mkdirSync('artifacts/qa/IMPLEMENTATION-COMPLETION', { recursive: true });
 fs.writeFileSync('artifacts/qa/IMPLEMENTATION-COMPLETION/TPL-05-IMPLEMENTATION-RESULTS.json', `${JSON.stringify(report, null, 2)}\n`);
 console.log(JSON.stringify({ status: report.status, adaptedRoutes: report.adaptedRoutes, allRoutes: report.allRoutes, template: report.template.id, version: report.template.version }));
+
+await import('./retire-development-routes.mjs');

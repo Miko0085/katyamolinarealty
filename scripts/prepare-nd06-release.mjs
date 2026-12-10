@@ -9,8 +9,12 @@ const cleanPage=h=>h.replace(/<html lang="en" data-catalogue-draft="true">/,'<ht
  .replace(/No publication or commercial terms approved\./g,'Availability and commercial terms require direct confirmation.')
  .replace(/Internal content review\. Project availability and commercial terms are not confirmed\./g,'Contact Molina Group to confirm project information, availability and next steps.')
  .replace(/(id="final-enquiry"[^>]*data-component-state=")review-only"/g,'$1contact-link"');
+const retired=new Set(JSON.parse(fs.readFileSync('data/retired-development-routes.json','utf8')).routes);
 for(const route of active){
+ if(retired.has(route))continue;
  const h=fs.readFileSync(route,'utf8'),next=cleanPage(h);
  if(!next.includes('noindex')||!next.includes('data-template-version="2"')||!next.includes('id="final-enquiry"')||/href="developments-draft\.html"/.test(next))throw Error('Invalid release page '+route);
  fs.writeFileSync(route,next);
 }
+
+await import('./retire-development-routes.mjs');

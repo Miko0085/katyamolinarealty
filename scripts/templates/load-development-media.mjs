@@ -21,5 +21,7 @@ export function loadDevelopmentMedia(){
    bySlug[slug]=rows.filter(x=>{const d=decisions.get(x.objectKey);if(d&&d.sha256!==x.sha256)throw Error('Editorial hash mismatch '+x.objectKey);return d?.action!=='exclude'}).map(x=>{const d=decisions.get(x.objectKey);if(d?.action==='display-in-gallery'){if(x.role!=='floorplans')throw Error('Invalid display override '+x.objectKey);return {...x,displayRole:'gallery'}}return x});
    mediaForProject(bySlug[slug],slug);
  }
- return {index,bySlug};
+ const retired=new Set(JSON.parse(fs.readFileSync('data/retired-development-routes.json','utf8')).routes);
+ for(const p of index.projects)if(retired.has(p.route))delete bySlug[p.slug];
+ return {index:{...index,projects:index.projects.filter(p=>!retired.has(p.route))},bySlug};
 }

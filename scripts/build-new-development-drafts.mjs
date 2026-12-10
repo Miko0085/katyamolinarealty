@@ -63,3 +63,5 @@ for(const d of drafts){
 }
 fs.writeFileSync('developments-draft.html',applyCatalogueMedia(renderCatalogue(catalogue,drafts),mediaBySlug).html);
 console.log('Draft catalogue:',drafts.length,'entries; pages:',drafts.filter(d=>d.contentStatus!=='identity-hold').length);
+
+await import('./retire-development-routes.mjs');

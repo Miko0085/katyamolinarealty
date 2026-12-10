@@ -39,14 +39,13 @@ const pilots = [
   'developments.html',
   'development-viceroy-residences.html',
   'development-72-park-residences.html',
-  'development-888-brickell.html',
-  'development-armani-casa.html',
+
   'development-bentley-residences.html',
   'development-domus-flats.html',
   'development-edge-house.html',
   'development-icon-beach-hollywood.html',
   'development-jem-residences.html',
-  'development-mercedes-benz-places.html',
+
   'development-nomad-residences-wynwood.html',
   'development-ora-by-casa-tua.html',
   'development-pagani.html',
@@ -369,3 +368,5 @@ for (const page of generationRoutes) {
 }
 if (checkOnly && failures) process.exitCode = 1;
 else if (checkOnly) console.log('Localized pilot pages are reproducible and up to date.');
+
+await import('./retire-development-routes.mjs');
