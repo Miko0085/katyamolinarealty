@@ -37,9 +37,10 @@ npx wrangler pages secret put BRIDGE_SERVER_TOKEN --project-name YOUR_PAGES_PROJ
 # Enable ONLY AFTER IDX publication compliance is signed off:
 npx wrangler pages secret put IDX_PUBLIC_ENABLED --project-name YOUR_PAGES_PROJECT
 # Enter 'true' when prompted, only after clearance.
-npx wrangler pages deploy . --project-name YOUR_PAGES_PROJECT
+bash scripts/build-idx-pages.sh
+npx wrangler pages deploy dist --project-name YOUR_PAGES_PROJECT
 ```
-Use `IDX_PUBLIC_ENABLED=false` (or leave unset) until approval. Keep automated GitHub deployment disabled; run the manual deployment command only for a selected, reviewed commit. Ensure that uploading the repo root does not accidentally publish internal documentation/technical files: produce a sanitized build directory containing approved static assets and `functions/` in the appropriate Wrangler workflow before any production release.
+Use `IDX_PUBLIC_ENABLED=false` (or leave unset) until approval. Keep automated GitHub deployment disabled; run the manual deployment command only for a selected, reviewed commit. The build script creates the public-only `dist/` folder and excludes project documentation, raw data, repository files, and any local secrets. Pages Functions remain in the root `functions/` directory and are picked up by Wrangler.
 
 ## Expected smoke tests
 - Without `IDX_PUBLIC_ENABLED=true`, `GET /api/idx/listings?mode=buy` returns 503 and Buy/Rent remain labelled **Sample inventory**.
