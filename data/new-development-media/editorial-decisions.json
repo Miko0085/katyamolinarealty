@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-02",
-  "sourceRevision": "2598b9060180431ea2453648434aa92cf96d2731",
+  "batch": "2026-12-10-03",
+  "sourceRevision": "4522c6f5ff48c767f576a5e16b07a1f42a7db283",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -1070,6 +1070,792 @@
       "sha256": "a5ae8a4772eb6753b6cdf4fe05ee2e2a7eeee7d64abd2796e5c318fa211d65f8",
       "action": "exclude",
       "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-acqua-penthouse-p1.016e1d3c49a0cb36.webp",
+      "sha256": "016e1d3c49a0cb360345e3ee8438339770877678f2ab682a7b83da0a7b8b5e9f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-acqua-penthouse-p2.cd4b535d3deea308.webp",
+      "sha256": "cd4b535d3deea3088e36e602a0159662f3e51d2ccfeafb1c6f2d0c7da1fe9519",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-acqua-penthouse-p3.ccef4a680b013232.webp",
+      "sha256": "ccef4a680b01323231c283fccad1112026908f7edf0163ffb298768c594a68ca",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-acqua-penthouse-p5.272fa095d4439c38.webp",
+      "sha256": "272fa095d4439c386f41f169dc61e2f8ee52babc70c8c10a6c7ad39f8f4528f2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p1.d263de5d7eea8b8b.webp",
+      "sha256": "d263de5d7eea8b8bfccabd859ec42c5d20c20e11d9cdd63bb990644e653d2e59",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p2.4cfc974c8ea525ac.webp",
+      "sha256": "4cfc974c8ea525ac2b78854ef6ecc7bde216833a658c7235224bf89fc0cdf434",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p3.d1999b7363e235ba.webp",
+      "sha256": "d1999b7363e235ba26bb74fd5e458713a5ebde5f15a90ef841b9d6cf4c105465",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-kosher-kitchen-p1.674891e2a845813d.webp",
+      "sha256": "674891e2a845813dc7468ce3660a2b66ff6fa4726fdde7cf383362122ea6fecd",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p1.1f19940eedcdbd41.webp",
+      "sha256": "1f19940eedcdbd41d9910292794b3349cb5fd573c3cab3f76e1166cbc6678ba9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p2.fff8a79a69e45f65.webp",
+      "sha256": "fff8a79a69e45f658ddd1bff3e92c111065b32295293df6e93904e67760af33e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p4.9a46d597cc6f39b9.webp",
+      "sha256": "9a46d597cc6f39b9df7a250cdf5cfb121db2b31d3f5e213bcccbe32b89018231",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-terra-penthouse-p1.6de0909bb7bdb404.webp",
+      "sha256": "6de0909bb7bdb4045b33e57732d23e10bda0098261ca6e74c07779d56bd9f6e1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-terra-penthouse-p2.09464133fd8d2072.webp",
+      "sha256": "09464133fd8d2072d0ea6a8d331eab61f5cee394b10ed79515948fb8d02cd634",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-terra-penthouse-p5.a8fc660544bbc006.webp",
+      "sha256": "a8fc660544bbc006f66b9bf161fc9833e97c3968924d4441c2f008be5a10a3f2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-west-residences-p1.0b6f9b163b88b621.webp",
+      "sha256": "0b6f9b163b88b621ac359382ce75027e1425abe7834e308a4580006252f9ea82",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-west-residences-p2.d038fb6ea47b46af.webp",
+      "sha256": "d038fb6ea47b46af4c5944e7f6829dbb78c4aadc56e9918d4121673bdc069b25",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p1.7c34a5bbd9fb03e1.webp",
+      "sha256": "7c34a5bbd9fb03e1d689b535aff2adbf6654a2f19453d6067d57815e0912f67c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p2.a3bd4f6fbbdb8129.webp",
+      "sha256": "a3bd4f6fbbdb8129200387681be98c4cdc0205e06250e20073dc5f9cd7bb63dc",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p3.00f576d4cce1ce98.webp",
+      "sha256": "00f576d4cce1ce984a7798591d857a3f1176ffad10a90028ef5872f8c6ca9d80",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-mezzo-p5.6415952f59bf9149.webp",
+      "sha256": "6415952f59bf9149023de30e6333b71a53184b774d3ec0396518440286c85793",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p2.c1b7cfd0a836b375.webp",
+      "sha256": "c1b7cfd0a836b3758b0fdef1c0a5c9d57db045a1fee93ed4e869d2e26cec971b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p3.5cf8135776b16b6b.webp",
+      "sha256": "5cf8135776b16b6b08c2d437f8b04f4a79bf4b23a57b2c0419c5c04e6bf27a4f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/avenia-aventura/floorplans/avenia-horizon-rooftop-p5.9a86e7d5c25574e5.webp",
+      "sha256": "9a86e7d5c25574e53fc401f0aa60805c1136acb236eda19cfcd85ec6082e8ba4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/cassia/floorplans/communitynewspapers-com-08-12-24-p1.0a72f869dbc8e3c2.webp",
+      "sha256": "0a72f869dbc8e3c256a21b05353da45b13e705300e611430a236cbee5d62bab3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/cassia/floorplans/communitynewspapers-com-08-12-24-p2.65c0853e175b24c0.webp",
+      "sha256": "65c0853e175b24c0445a103bed69d2ca4252e9be24715de5f785d8a313ebf5f0",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/cassia/floorplans/communitynewspapers-com-11-18-24-p1.938c73899d34fbed.webp",
+      "sha256": "938c73899d34fbedc781c77e258b99bf6d45ae90fbb52600906e0660f089f3a3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/cassia/floorplans/communitynewspapers-com-11-18-24-p2.378601de459f40cd.webp",
+      "sha256": "378601de459f40cd0de34d9108eb5c492baf557fdbe5287520911cba0cf13e82",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum/floorplans/traded-continuum-company-unveils-262-unit-waterfront-wellness-tower-at-12000-nor.aac8a80e0d12b3c5.webp",
+      "sha256": "aac8a80e0d12b3c5f82a9818428da54104d05cfe600c07d83ff3ef78c16e8f26",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum/floorplans/traded-continuum-company-unveils-262-unit-waterfront-wellness-tower-at-12000-nor.1edf6d94e25dc11c.webp",
+      "sha256": "1edf6d94e25dc11cca8e0c6ee273b329e61ff448af8f834ece8a2f432a8ef486",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum/floorplans/traded-continuum-company-unveils-262-unit-waterfront-wellness-tower-at-12000-nor.8117ece8dfa8669e.webp",
+      "sha256": "8117ece8dfa8669e0f0aacbae2baadca7a8d619fe60bba0ceac482b0eff6ffea",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/619-brickell/floorplans/4-floorplates-collections-amenities-p1.860856c0c63ba2da.webp",
+      "sha256": "860856c0c63ba2daff30f09fa70a51218245809e40d3fee28c20c690fa8cba74",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/619-brickell/floorplans/4-floorplates-collections-amenities-p2.70f2aa5535012a76.webp",
+      "sha256": "70f2aa5535012a76a2d580eda992f84e75d3e23b631f74240aa4204d9c3e7921",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/619-brickell/floorplans/4-floorplates-collections-amenities-p3.451f1c4c4486b430.webp",
+      "sha256": "451f1c4c4486b43016c420cdd0cb4c025b722a4b5c10eebdbd1a9a8e4ece5893",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/619-brickell/floorplans/4-floorplates-collections-amenities-p16.640acd44e6aa4a8f.webp",
+      "sha256": "640acd44e6aa4a8fe192fb1d9e95bc87b325985bad523148f16a2781b1d31d10",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/619-brickell/floorplans/4-floorplates-collections-amenities-p17.144785007dab476b.webp",
+      "sha256": "144785007dab476b1aff3283d355c8e03fd79cd1b2031829c3de3520752fa424",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.433f4e7e87752b45.webp",
+      "sha256": "433f4e7e87752b45ee7ad32c027b4a81fbb0889800845765de429996d9feada9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.222cf428cdf5191e.webp",
+      "sha256": "222cf428cdf5191e273a78319c59fd53f37fb2a31c1bf4322f6e4133c130e538",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.9dfa02a60a27d392.webp",
+      "sha256": "9dfa02a60a27d392ae3e3d275b6a451626eef71aee9cd978ebeec79e3177eb3a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.e69fbe1d61c2c819.webp",
+      "sha256": "e69fbe1d61c2c819e036fab75c36cd7588eb692f93df676befccdba7d851e9f3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.68360984e019d6bc.webp",
+      "sha256": "68360984e019d6bccdf682983acf8db6f8aa068c8e4be53027fb6b82501c1616",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.88f2ce81c91c5a4b.webp",
+      "sha256": "88f2ce81c91c5a4bb2a5cd40a218889617c81472351752b75192efa88e8f458c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.4c1d98d12dc4f1cb.webp",
+      "sha256": "4c1d98d12dc4f1cb3e1f567e7fa06557ad192c8d4ff49592d5fcb622d1c3b853",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.19428995c1f599d3.webp",
+      "sha256": "19428995c1f599d3122bacd1039f57b34478de79d93bd6f785a4351a98774065",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/gallery/index-ub.eb2f778f5983c101.webp",
+      "sha256": "eb2f778f5983c1018a797da780513434441083b6c1ea51b9cd36fb3c371fd35d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.3a1e1ae2a1aa1239.webp",
+      "sha256": "3a1e1ae2a1aa12390f598c7046af88650da65c47cf5deee5d57997245f7bbb6f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.deaa6fa1378cf161.webp",
+      "sha256": "deaa6fa1378cf161d5fb7fed8abd75d14c60023e08092ecc51b8ea3b9b2f304f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.3e048033136cca89.webp",
+      "sha256": "3e048033136cca89a6a645a022ceb011cc33fba74cee7d768118e888f518ed1f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.5cdc62eabaf9c160.webp",
+      "sha256": "5cdc62eabaf9c1601a6bb172f802e213f25637608e3f0a0e5aea4aa0cd353ad6",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.68a3ddb78b2170c2.webp",
+      "sha256": "68a3ddb78b2170c2aeaec9109988749a7ca697a76b1e267faec4c72fef3ced95",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.1cf129c4cfed5108.webp",
+      "sha256": "1cf129c4cfed51085bcf827ca52ffa38476bd473280ddde49b801af195eca250",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.c608f32241fa4e5a.webp",
+      "sha256": "c608f32241fa4e5a53a385f18b12cbc50e4e4b1c9ae9c538b0cf12ce2d475f6d",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.72228f7b9d24a5a7.webp",
+      "sha256": "72228f7b9d24a5a70068cb599f861052cb05f1cc64821e7ee196a96129385de5",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/okan-tower/thumbnails/index-ub-thumb.574538515f83b1df.webp",
+      "sha256": "574538515f83b1dfb45c69c22348dee545afca7e6b42fe42872afed361867af9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan1-p1.231de3727fdd6a49.webp",
+      "sha256": "231de3727fdd6a49bdd1d0471052dbc3a6a3a1de652c0a2618ad77a030e56bf4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan1-p2.70dbe445a664d738.webp",
+      "sha256": "70dbe445a664d738da92846ce32fe009fd146e9a5e60f761dd02b402d099f195",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan1-p4.d86abb780250bbae.webp",
+      "sha256": "d86abb780250bbaec913777eddcd60dadef942dd93449f0d19f4654b33c7c8ec",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan3-p1.c95e90a3ee00c8f4.webp",
+      "sha256": "c95e90a3ee00c8f4dcec6fa0e42fd86b36b9c1dd9415e53cd0e85de14cc1b51e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan3-p4.53e87ad644e603aa.webp",
+      "sha256": "53e87ad644e603aa60e2ee0e3ff9753b5a2ee4a2a556c7e3825a53ae2ee23ffb",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan4-p1.c78c16c228980726.webp",
+      "sha256": "c78c16c228980726f26d9cf07710e95fb5df95799a94534a8095e0209f04c54a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan4-p4.360b0e926112334b.webp",
+      "sha256": "360b0e926112334b2a7105b07e77339d6beb3778be4cd9e7dfa25858eca1f0bb",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan5-p1.331ef980ce975bbc.webp",
+      "sha256": "331ef980ce975bbc6352f989ef5470ad5388ac68f946987e471a5ec80a717560",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan5-p4.1c6ffc6052395e7a.webp",
+      "sha256": "1c6ffc6052395e7ad9c3d075e6315c6a24689d836b24e195a049155cd8b5703c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan7-p1.f69be0c55ab107a8.webp",
+      "sha256": "f69be0c55ab107a8cb2cebdc4c3b5f1cd2a6cdd4c8ae8a7a094f68e7843f8f16",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan7-p4.c6064a7df7add13e.webp",
+      "sha256": "c6064a7df7add13e49b6e69eec718a01485d76e3123a94134b75d7fecdba2cfe",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan8-p1.3d390165c86b320b.webp",
+      "sha256": "3d390165c86b320b9c9c1eaa11d9190464800010f99341f2b5af77120fc6da08",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan8-p4.374e70b83c7965d7.webp",
+      "sha256": "374e70b83c7965d7528ed88bdf12020cc5111596d5fb127f8ad4ff90fb74ae83",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan9-p1.ce4c4ad457c65033.webp",
+      "sha256": "ce4c4ad457c65033758eb207ed8f2dd21bebdde02dcb8f7274ae240aa6e7894e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-une-floorplan9-p4.b32ab841763cf330.webp",
+      "sha256": "b32ab841763cf33005da5dc62a4a5c6e5e1f738ced8495390dd3c0ef425485f9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-deux-floorplan2-p1.a9496f41d980c040.webp",
+      "sha256": "a9496f41d980c0400e05fe9c1eafd723658e8324d77a0019205bb32ec6f660b0",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-deux-floorplan2-p4.9b688debb14e1de1.webp",
+      "sha256": "9b688debb14e1de1d31f51feb5431e77fd2ae9cdf6efea9c7404eac7621d7c79",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-deux-floorplan6-p1.fd055b2240df863f.webp",
+      "sha256": "fd055b2240df863f31b47aef29177435cd0a21d72bef2ac76bf269ecc1e35207",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/elle-deux-floorplan6-p4.2d3ea13148414b31.webp",
+      "sha256": "2d3ea13148414b3116fcfa82450f4820ba818d133cbd3d21aca4f626594425ac",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/floors-7-25-p1.763cf4f884764623.webp",
+      "sha256": "763cf4f8847646234dac704ae2ea4186e755dc799108b2d859aa1de584ba587c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/floors-7-25-p4.862ed24141181970.webp",
+      "sha256": "862ed241411819706c8924a2586e6f819dd99b7301484141746514466a79a984",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/floors-5-6-26-p1.a824d804738c410d.webp",
+      "sha256": "a824d804738c410dd385f8bc5e83855ece98569caa310d661a12964d463313c8",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/elle-residences/floorplans/floors-5-6-26-p4.c788839bd87054e3.webp",
+      "sha256": "c788839bd87054e3add50689bbb9bef61a1aca428c73a26b4c0c02fd715e0513",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ceano/gallery/ceano-sales-preview-broker-9-26-pdf-p05-410.40eda4ec12d0e4d6.webp",
+      "sha256": "40eda4ec12d0e4d6b4aad79c6e50026b4e4004fae96fafc7b8b2041bbaed731f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ceano/gallery/ceano-sales-preview-broker-9-26-pdf-p07-838.e7468cf509c29ab1.webp",
+      "sha256": "e7468cf509c29ab15567a2d147bd0422986a55233e99262904b8aa8202a0bdce",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ceano/gallery/ceano-sales-preview-broker-9-26-pdf-p08-2417.7a84350915c40ebd.webp",
+      "sha256": "7a84350915c40ebda1d33cb26bbdcc012bda466f8a92ab78e0cd82ab446f8736",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ceano/thumbnails/ceano-sales-preview-broker-9-26-pdf-p05-410-thumb.2071e6fa15a2fa96.webp",
+      "sha256": "2071e6fa15a2fa9615f7a772ec1b321e3d521bd9c07ff58e2b4b94c0cbfd8930",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/ceano/thumbnails/ceano-sales-preview-broker-9-26-pdf-p07-838-thumb.f1210d85bf35a1d1.webp",
+      "sha256": "f1210d85bf35a1d171fbe18326e534a2ddb71a0cacd22ab92c1c7ec868652464",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/ceano/thumbnails/ceano-sales-preview-broker-9-26-pdf-p08-2417-thumb.0c84d9d78cb0ab21.webp",
+      "sha256": "0c84d9d78cb0ab21dfcb54e6821d497ed80ec6a03e8a88e6d47c14095f7b498a",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/perigon/gallery/mast-capital-multi-housing-news-1-22-26-pdf-p01-10.f2a418b936dea244.webp",
+      "sha256": "f2a418b936dea2441f96c95452d2609db49a89d8866afc214809ef5063465f37",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/perigon/gallery/mast-capital-multi-housing-news-1-22-26-pdf-p01-11.8e32ace682ec9715.webp",
+      "sha256": "8e32ace682ec9715a2e6a403733413f813a6f32e50117436efb1557887619785",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/perigon/gallery/mast-capital-multi-housing-news-1-22-26-pdf-p01-12.c1c10d368d5fc53c.webp",
+      "sha256": "c1c10d368d5fc53c7063a58f69ae019121b136d6e17056ce0c1622be909bc0b3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/perigon/gallery/mast-capital-multi-housing-news-1-22-26-pdf-p02-25.45a4b542098c35d5.webp",
+      "sha256": "45a4b542098c35d510d8a7f534a0c648bc1ce08992f7d7401bd6a633ad88b40a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/perigon/gallery/mast-capital-multi-housing-news-1-22-26-pdf-p05-40.6ed3bcd9efba5bd0.webp",
+      "sha256": "6ed3bcd9efba5bd0db697713d6951f03012aca19de4e91abe206d832ac3aaa45",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/perigon/thumbnails/mast-capital-multi-housing-news-1-22-26-pdf-p01-10-thumb.f2c78bd4ede9f52a.webp",
+      "sha256": "f2c78bd4ede9f52a194c1ff8f0ddb20ebe995cc6a9810b2a73b890098d2a534b",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/perigon/thumbnails/mast-capital-multi-housing-news-1-22-26-pdf-p01-11-thumb.9ee42f1aad804b9c.webp",
+      "sha256": "9ee42f1aad804b9c373471eccb3c150705a573218bff4cdf38831b0ad0201c5d",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/perigon/thumbnails/mast-capital-multi-housing-news-1-22-26-pdf-p01-12-thumb.b7ccdc3d1a93796e.webp",
+      "sha256": "b7ccdc3d1a93796e92f52136e6a8b6c97bcae07f8fcbd1fea98e9212e678c14c",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/perigon/thumbnails/mast-capital-multi-housing-news-1-22-26-pdf-p02-25-thumb.1417e649d5cd2af3.webp",
+      "sha256": "1417e649d5cd2af3f9f926ec1d1406459034e71d961aaf7e6a99e995ac4fbd2e",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/perigon/thumbnails/mast-capital-multi-housing-news-1-22-26-pdf-p05-40-thumb.2ec3e78066830fb7.webp",
+      "sha256": "2ec3e78066830fb71b96bfb253716a3669006b02ed4097e873486b15c2f90949",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-4-s.ae863e8ee3715eec.webp",
+      "sha256": "ae863e8ee3715eecaa9885274268cd9e95ad3d9ab85816dcf0bdf1a4aa4a2196",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-4-e.03cbb332139b3b33.webp",
+      "sha256": "03cbb332139b3b3316181dd9c511865f7b30c93132386449fd36eb27487459f5",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-4-n.be58df6b43bf03be.webp",
+      "sha256": "be58df6b43bf03bed3ff75469de88bbb38227d8505ec693ab9a1ac4cf796baa5",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-4-w.e850154dbf1c56e7.webp",
+      "sha256": "e850154dbf1c56e7469ee353dacc1659bd115cf6c2f12a7397bc1e1d8ae77542",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-5-e.7522bc7e061c9f7f.webp",
+      "sha256": "7522bc7e061c9f7fa5be79c17fa7fc0e022d0a1a19a831a9a23d866950dca34a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-5-s.eed4455bd1af9856.webp",
+      "sha256": "eed4455bd1af98566e39026d11f599dfd6ca9c2ec94a2d140135f8728e48fcd7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-5-w.1cdcfff3d6edd4b1.webp",
+      "sha256": "1cdcfff3d6edd4b18c16ec1bd3081cf51b0ff05e6d4ac41dc8dfa4bb6b8265b7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-6-e.203bd78b34a98a04.webp",
+      "sha256": "203bd78b34a98a0405e5303304ada7c591d30ef998e56c2a8bf652b1b1210044",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-5-n.d18d9127089d5acf.webp",
+      "sha256": "d18d9127089d5acf277bfc35d5390f68211e311781af2c23c2da2e92e8a8b300",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-6-n.9070318082a1f01b.webp",
+      "sha256": "9070318082a1f01b0ff6623c7ad0c86032e2a6b1cd4cfeffcb8cefdcd762e25a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-6-s.9fdfc33788d382f0.webp",
+      "sha256": "9fdfc33788d382f023381f96252caa53605915421e9e18e890a1942439733d2e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/gallery/piso-6-w.ffae4ddb98ae95e7.webp",
+      "sha256": "ffae4ddb98ae95e7b6c9d6414b63889c79a94a998307be3270afa688db7b33d6",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-4-s-thumb.738c01da5bb2264b.webp",
+      "sha256": "738c01da5bb2264b40a4ee1b7796c30f839bc37bd3d8531c179731a564d598dc",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-4-e-thumb.c0d8f80dd6daa2c3.webp",
+      "sha256": "c0d8f80dd6daa2c3797a89dd561418f8048c90cd09e200a650c3732d218e5783",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-4-n-thumb.957726d416dd476b.webp",
+      "sha256": "957726d416dd476bb13304d876601d8794c31aad7314c211e028b1f8f6aa921b",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-4-w-thumb.67a26e011bfcfc93.webp",
+      "sha256": "67a26e011bfcfc93256234ad66ffea404a6a5a302fb8d516d992964a9ae3cdd9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-5-e-thumb.5e7ae82f7076c71a.webp",
+      "sha256": "5e7ae82f7076c71a74ea88f135fe3658995dd07544d5fd4146b302bc77d0c0a5",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-5-s-thumb.c491c5266983b875.webp",
+      "sha256": "c491c5266983b875f27d078a19aed8160238c7eec5ec3abbf2d9d7c14a184197",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-5-w-thumb.18eb4e6a1f265ac5.webp",
+      "sha256": "18eb4e6a1f265ac5129ddba45b41f38de8a349b3b7b766e8fddc24f537d64b0c",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-6-e-thumb.edc0f04c9715f66c.webp",
+      "sha256": "edc0f04c9715f66cb591456e98c3688befa317c61df8602679e7b64474906c88",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-5-n-thumb.fab1ec841e447865.webp",
+      "sha256": "fab1ec841e447865d0e4ba50366ab85d440a343fea6a0c34ca207ce31007157c",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-6-n-thumb.f5d489d003802f57.webp",
+      "sha256": "f5d489d003802f57c79a03943d0f20b27d6520e736c2e63e1dad1d23f5c29a57",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-6-s-thumb.02fd19bb558c079f.webp",
+      "sha256": "02fd19bb558c079f66be68dfd8ff94ff34d6957f103869a21a03c4c3cf79dc9f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/woma/thumbnails/piso-6-w-thumb.eecdabd7749c2251.webp",
+      "sha256": "eecdabd7749c2251ca0f4063b2f0a5cf54147e9ce9327408aea17fc669974ded",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-15f-p1.9ce670993ab45704.webp",
+      "sha256": "9ce670993ab457041988e1f16a6d5229d03584f54d7ea656aa027230fc9851ee",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-15f-p3.68485ec4075c390f.webp",
+      "sha256": "68485ec4075c390f5a06bb23fdd967d461448ade3e4e1aeedd9562acd162c81f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-15f-p5.8136289322dc27c2.webp",
+      "sha256": "8136289322dc27c2fe87eae5291f226ac4395ab27a302db2e8627c8e4bbfcb7a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-16-18f-p1.c62b0511db27d78f.webp",
+      "sha256": "c62b0511db27d78fd44294e72099083d6ca4326907ec26be60c32337259fca07",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4b-p1.485de261aac11812.webp",
+      "sha256": "485de261aac11812fb95d03b9837ae4dcb9211b5a52933980554e1ac81a76088",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4c-p1.8eb44b28e7d0e122.webp",
+      "sha256": "8eb44b28e7d0e1225d25d3f6db7cc8a41678cf2feebb56d6c793c1b63faf5631",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4d-p1.b6222ed51e470973.webp",
+      "sha256": "b6222ed51e470973bf6eb634d39797f0eba457647f5783186f679af08695433f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4e-p1.1423ff95536f3673.webp",
+      "sha256": "1423ff95536f3673b90d4ffec5f7063f372b16d8e484ac1843dea9204b55d7b3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4f-p1.f5c633c76cd48dab.webp",
+      "sha256": "f5c633c76cd48dabe7cddb9812217f75adeca7d1ad153511a83579c3d00d63ed",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3-4g-p1.da2ae9e307759926.webp",
+      "sha256": "da2ae9e3077599267f68542133fa63bf97ff2a19f1e4aad5fe06d1cb57ebff3e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3a-p1.49ab5a820dc1da11.webp",
+      "sha256": "49ab5a820dc1da11797a57ec1dd5d6cbcad6b08d1d69cfb79c4d3b229213f292",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-3h-p1.a6801b0a3bae97df.webp",
+      "sha256": "a6801b0a3bae97df098bd8fbd3a4874f11c437fd22a2a390cd54dcf127f84f87",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-6-14f-p1.4cba6b76fffd91b6.webp",
+      "sha256": "4cba6b76fffd91b617ad915ec551cdc50dfc5c8faceee26e845c1536ada2f0a1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/shell-bay/floorplans/shellbay-residences-floorplans-letter-digital-15c-p1.8117c65d2215015e.webp",
+      "sha256": "8117c65d2215015e44d9a388038c4ae8424c6281f168581ebdf069ae8e7e8870",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/beach-house/floorplans/beach-house-master-plan-rendering-p1.a78647de6c27027d.webp",
+      "sha256": "a78647de6c27027d9ca49b17b2bae7a0dc508732251261bd9cd3e6d9e2e6e513",
+      "action": "exclude",
+      "reason": "user-review"
     }
   ],
   "stats": [
@@ -1192,6 +1978,94 @@
       "gallery": 8,
       "plans": 22,
       "validated": true
+    },
+    {
+      "slug": "avenia-aventura",
+      "primary": 23,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 31,
+      "plans": 15
+    },
+    {
+      "slug": "cassia",
+      "primary": 4,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 41,
+      "plans": 23
+    },
+    {
+      "slug": "continuum",
+      "primary": 3,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 8,
+      "plans": 36
+    },
+    {
+      "slug": "619-brickell",
+      "primary": 5,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 21,
+      "plans": 15
+    },
+    {
+      "slug": "okan-tower",
+      "primary": 9,
+      "thumbs": 9,
+      "moved": 0,
+      "gallery": 20,
+      "plans": 40
+    },
+    {
+      "slug": "elle-residences",
+      "primary": 23,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 42,
+      "plans": 12
+    },
+    {
+      "slug": "ceano",
+      "primary": 3,
+      "thumbs": 3,
+      "moved": 0,
+      "gallery": 0,
+      "plans": 6
+    },
+    {
+      "slug": "perigon",
+      "primary": 5,
+      "thumbs": 5,
+      "moved": 0,
+      "gallery": 0,
+      "plans": 2
+    },
+    {
+      "slug": "woma",
+      "primary": 12,
+      "thumbs": 12,
+      "moved": 0,
+      "gallery": 0,
+      "plans": 9
+    },
+    {
+      "slug": "shell-bay",
+      "primary": 14,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 25,
+      "plans": 13
+    },
+    {
+      "slug": "beach-house",
+      "primary": 1,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 4,
+      "plans": 16
     }
   ]
 }
