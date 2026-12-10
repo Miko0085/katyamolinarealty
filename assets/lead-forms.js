@@ -56,12 +56,13 @@
 'use strict';
 const main=document.querySelector('main');if(!main)return;
 const page=MolinaRoute.page;
-// TPL-05 v2 owns its final-enquiry component. Preserve the review-only contact link,
-// never append a second #final-enquiry or rewrite its Contact us link into a self-anchor.
-// The legacy v1 reference and other site-wide preview forms retain their original behavior.
-if(/^development-[a-z0-9-]+\.html$/.test(page)&&
-   main.dataset.templateId==='TPL-05-VICEROY-INFORMATION'&&main.dataset.templateVersion==='2'&&
-   main.querySelector(':scope > #final-enquiry[data-template-component="final-enquiry"]'))return;
+// Hydrate the renderer-owned enquiry placeholder in place instead of appending a duplicate.
+// Keep its static contact fallback when JS is unavailable. Use the same Luxury Portrait
+// component as other pages; the preview submit handler never transmits or stores data.
+const projectEnquiry=/^development-[a-z0-9-]+\.html$/.test(page)&&
+   main.dataset.templateId==='TPL-05-VICEROY-INFORMATION'&&main.dataset.templateVersion==='2'
+   ?main.querySelector(':scope > #final-enquiry[data-template-component="final-enquiry"]'):null;
+if(projectEnquiry?.querySelector('[data-mol-lead-form]'))return;
 const portraitUrl=new URL('https://media.molinagroup.co/agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg',document.currentScript.src).href;
 const yachtMode=main.dataset.yachtMode;
 const isProperty=/^property-.*\.html$/.test(page);
@@ -97,6 +98,7 @@ else if(page==='agent-hybrid.html'){interests=general;heading='Speak with Katya 
 function form(id,compact=false){return '<form class="mol-lead-form" id="'+id+'" data-mol-lead-form><h3 class="mol-type-h3">Request information</h3>'+(context?'<p class="mol-lead-context">'+esc(context)+'</p>':'')+'<div class="mol-lead-fields">'+input('Full name *','fullName','text','Your name','required autocomplete="name"')+input('Email *','email','email','Email address','required autocomplete="email"')+input('Phone','phone','tel','+1 Phone number','autocomplete="tel"')+(main.dataset.yachtInquiry==='compact'?'':select("I'm interested in",'interest',interests,true)+(compact?'':extra))+'<label>Message<textarea data-lead-field="message" rows="4" placeholder="Tell us about your requirements"></textarea></label><label class="mol-lead-consent"><input type="checkbox" required><span>I agree to the Privacy Policy (preview only).</span></label></div><button class="btn mol-lead-submit" type="submit" disabled>Submit request</button><p class="mol-lead-status form-result" role="status">Design preview only. No information is collected or sent.</p></form>'}
 function section(id='final-enquiry'){const s=document.createElement('section');s.className='mol-lead-section';s.id=id;s.innerHTML='<div class="mol-lead-inner"><div class="mol-lead-advisor"><span class="eyebrow">PERSONAL ADVISORY</span><h2>'+esc(heading)+'</h2><p>Personal guidance at every step of your journey.</p><img class="mol-lead-portrait" src="'+portraitUrl+'" alt="Katya Molina" loading="lazy" decoding="async"><div class="mol-lead-identity"><h3>Katya Molina</h3><p>Real Estate Advisor</p><p class="mol-lead-license">License ID: 3388141</p><div class="mol-lead-contacts"><a href="tel:+19176759832">+1 (917) 675-9832</a><a href="mailto:miami@katyamolinarealty.com">miami@katyamolinarealty.com</a></div></div></div>'+form(id+'-form')+'</div>';return s}
 const target=section();
+if(projectEnquiry){target.dataset.templateComponent='final-enquiry';target.dataset.componentState='preview-form';target.dataset.projectRoute=page;}
 if(isMedia){target.dataset.contentId=main.dataset.mediaId;target.dataset.contentKind=main.dataset.mediaKind;target.dataset.contentTopic=main.dataset.mediaTopic;target.dataset.contentTitle=title;}
 /* Approved site-wide Luxury Portrait layout for full inquiry sections. */
 {
@@ -109,7 +111,7 @@ if(isMedia){target.dataset.contentId=main.dataset.mediaId;target.dataset.content
   formEl.querySelector('h3').replaceWith(intro);
   inner.prepend(formEl);
 }
-const previous=isProperty||isLanding?main.querySelector('section#contact'):page==='contact.html'?main.querySelector('#contact-inquiry')||main.querySelector(':scope > .section'):page==='yacht-charter.html'?main.querySelector('#charter-inquiry'):null;
+const previous=projectEnquiry||(isProperty||isLanding?main.querySelector('section#contact'):page==='contact.html'?main.querySelector('#contact-inquiry')||main.querySelector(':scope > .section'):page==='yacht-charter.html'?main.querySelector('#charter-inquiry'):null);
 if(previous){const oldId=previous.id; if(oldId&&oldId!=='final-enquiry')target.dataset.previousId=oldId; if(isProperty){const credit=previous.querySelector('.campaign-note');const back=previous.querySelector('a[href="buy.html"],a[href="rent.html"]');if(credit||back){const bottom=document.createElement('div');bottom.className='mol-lead-disclosure';if(credit)bottom.append(credit.cloneNode(true));if(back)bottom.append(back.cloneNode(true));target.append(bottom)}}if(page==='contact.html'){const address=document.createElement('p');address.className='mol-lead-office';address.textContent='1801 NE 123rd St, Suite 309, North Miami';target.querySelector('.mol-lead-contacts').append(address)}previous.replaceWith(target);}
 else {if(page!=='index.html'){const old=main.querySelector('section.quick-inquiry');if(old)old.remove();}main.append(target)}
 if(page==='landing-viceroy-conversion.html'){const top=main.querySelector('form#enquiry');if(top){const holder=document.createElement('div');holder.innerHTML=form('enquiry',true);top.replaceWith(holder.firstElementChild)}}
@@ -119,5 +121,5 @@ main.querySelectorAll('a[href]').forEach(a=>{const href=a.getAttribute('href');c
 if(page==='index.html'){const quick=main.querySelector('form.quick-form');if(quick){quick.addEventListener('submit',e=>{e.preventDefault();const address=quick.querySelector('input')?.value.trim();const interest=target.querySelector('[data-lead-field="interest"]');const msg=target.querySelector('[data-lead-field="message"]');if(interest)interest.value='Sell a property';if(msg&&address)msg.value='Property valuation request: '+address;target.scrollIntoView({behavior:'smooth'});target.querySelector('[data-lead-field="fullName"]')?.focus({preventScroll:true});const status=quick.querySelector('.form-result');if(status)status.textContent='Continue with your contact details below.'});const b=quick.querySelector('button');if(b)b.textContent='Submit';}}
 main.querySelectorAll('[data-mol-lead-form]').forEach(f=>{f.addEventListener('submit',e=>{e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}const start=f.querySelector('[data-lead-field="start"]'),end=f.querySelector('[data-lead-field="end"]');if(start?.value&&end?.value&&end.value<start.value){end.setCustomValidity('End date must be on or after start date.');end.reportValidity();return}f.reset();f.querySelector('.mol-lead-status').textContent='Preview complete. No information was collected or sent.'});f.querySelector('[data-lead-field="end"]')?.addEventListener('input',e=>e.target.setCustomValidity(''));f.querySelector('[data-lead-field="start"]')?.addEventListener('input',()=>f.querySelector('[data-lead-field="end"]')?.setCustomValidity(''));f.querySelector('button[type="submit"]').disabled=false});
 main.querySelectorAll('[data-service-interest]').forEach(a=>a.addEventListener('click',()=>{const field=target.querySelector('[data-lead-field="interest"]');if(field)field.value=a.dataset.serviceInterest}));
-const hash=location.hash.slice(1);if(oldIds.has(hash)&&hash!=='final-enquiry')requestAnimationFrame(()=>target.scrollIntoView());
+const hash=location.hash.slice(1);if(oldIds.has(hash)&&(hash!=='final-enquiry'||projectEnquiry))requestAnimationFrame(()=>target.scrollIntoView());
 })();

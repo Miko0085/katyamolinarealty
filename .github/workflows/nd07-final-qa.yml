@@ -1,7 +1,7 @@
 name: ND-07 final catalogue QA
 on:
   push:
-    branches: [feature/new-developments-catalogue-002]
+    branches: [main, feature/new-developments-catalogue-002]
     paths:
       - 'tests/nd07-final-qa.spec.mjs'
       - '.github/workflows/nd07-final-qa.yml'

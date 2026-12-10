@@ -17,13 +17,14 @@ test('image audit still identifies a genuinely broken local image',async({page})
  const finding=failures.find(image=>image.src.includes(src));
  expect(finding?.loaded).toBe(false);
 });
-test('TPL-05 gallery empty state contains no image placeholder',async({page})=>{
- const manifest=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
- for(const {route} of manifest.records){
+test('TPL-05 verified gallery contains real project media',async({page})=>{
+ test.setTimeout(120000);
+ const index=JSON.parse(fs.readFileSync('data/new-development-media/index.json','utf8'));
+ for(const {route} of index.projects.slice(0,19)){
   await page.goto(base+route,{waitUntil:'domcontentloaded'});
   const gallery=page.locator('[data-template-component="gallery"] [data-project-gallery]');
-  await expect(gallery.locator('.pg-empty-state')).toBeVisible();
-  await expect(gallery.locator('img')).toHaveCount(0);
+  await expect(gallery.locator('.pg-empty-state')).toHaveCount(0);
+  await expect(gallery.locator('.pg-slide img').first()).toHaveAttribute('src',/^https:\/\/media\.molinagroup\.co\/developments\//);
  }
 });
 for(const width of [390,1440]) for(const route of routes) test('route audit '+width+' '+route,async({page},info)=>{

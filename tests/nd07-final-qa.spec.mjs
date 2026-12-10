@@ -81,16 +81,30 @@ for(const width of [1440,390]){
    expect(res?.ok()).toBe(true);
    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content',/noindex/i);
    await loadImage(page.locator('main .project-info-hero picture img'),hero.publicUrl);
-   // Runtime must preserve the generator's single enquiry section and real contact link.
+   // Preserve exactly one anchor target, hydrate the approved shared form in place.
    const heroCta=page.locator('main .project-info-hero a[href="#final-enquiry"]');
    await expect(heroCta).toHaveCount(1);
    await expect(page.locator('[id="final-enquiry"]')).toHaveCount(1);
-   await expect(page.locator('main #final-enquiry[data-template-component="final-enquiry"]')).toHaveCount(1);
-   await expect(page.locator('#final-enquiry a[href="contact.html"]')).toHaveCount(1);
+   const enquiry=page.locator('main #final-enquiry[data-template-component="final-enquiry"]');
+   await expect(enquiry).toHaveClass(/mol-lead-luxury/);
+   await expect(enquiry).toHaveAttribute('data-component-state','preview-form');
    await expect(page.locator('main a[href="#final-enquiry"]')).toHaveCount(1);
-   await expect(page.locator('main [data-mol-lead-form]')).toHaveCount(0);
+   await expect(page.locator('main [data-mol-lead-form]')).toHaveCount(1);
+   await expect(enquiry.locator('[data-lead-field="fullName"]')).toBeVisible();
+   await expect(enquiry.locator('[data-lead-field="email"]')).toBeVisible();
+   await expect(enquiry.locator('[data-lead-field="interest"]')).toBeVisible();
+   await expect(enquiry.locator('[data-lead-field="budget"]')).toBeVisible();
+   await expect(enquiry.locator('[data-lead-field="residence"]')).toBeVisible();
+   await expect(enquiry.locator('.mol-lead-context')).toHaveText(await page.locator('main h1').innerText());
+   await expect(enquiry.locator('.mol-lead-status')).toContainText('No information is collected or sent');
    await heroCta.click();
    await expect(page).toHaveURL(/#final-enquiry$/);
+   await loadImage(enquiry.locator('.mol-lead-portrait'),'https://media.molinagroup.co/agents/katya-molina/katya-molina-portrait.d2b877ed10241791.jpg');
+   if(slug==='palma-miami-beach'){
+     const dir=output+'/lead-form-screenshots';
+     fs.mkdirSync(dir,{recursive:true});
+     await enquiry.screenshot({path:dir+'/'+info.project.name+'-palma-'+width+'.png',animations:'disabled'});
+   }
    await gallery(page.locator('#gallery [data-project-gallery]'),by('gallery').length);
    const plans=by('floorplans');
    if(plans.length){
@@ -134,3 +148,27 @@ for(const width of [1440,390]){
   }finally{await evidence(page,info,logs,{route,width})}
  });
 }
+
+for(const width of [1440,390])test('palma direct enquiry '+width,async({page},info)=>{
+ const logs=await setup(page,width);
+ await page.goto(base+'development-palma-miami-beach.html#final-enquiry',{waitUntil:'domcontentloaded'});
+ const enquiry=page.locator('#final-enquiry');
+ await expect(enquiry).toHaveCount(1);
+ await expect(enquiry).toHaveClass(/mol-lead-luxury/);
+ await expect.poll(()=>enquiry.evaluate(el=>{const b=el.getBoundingClientRect();return b.top<innerHeight&&b.bottom>0})).toBe(true);
+ const form=enquiry.locator('form[data-mol-lead-form]');
+ await expect(form.locator('button[type="submit"]')).toBeEnabled();
+ // Synthetic preview submission must not cause any POST, navigation or storage.
+ const posts=[];page.on('request',r=>{if(r.method()!=='GET'&&r.method()!=='HEAD')posts.push(r.url())});
+ const storage=await page.evaluate(()=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]));
+ await form.locator('[data-lead-field="fullName"]').fill('QA Preview');
+ await form.locator('[data-lead-field="email"]').fill('qa@example.invalid');
+ await form.locator('[data-lead-field="interest"]').selectOption('Pricing and availability');
+ await form.locator('input[type="checkbox"]').check();
+ await form.locator('button[type="submit"]').click();
+ await expect(form.locator('.mol-lead-status')).toHaveText('Preview complete. No information was collected or sent.');
+ await expect(page).toHaveURL(/#final-enquiry$/);
+ expect(posts).toEqual([]);
+ expect(await page.evaluate(()=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]))).toBe(storage);
+ await finish(page,logs);
+});
