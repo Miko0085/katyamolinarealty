@@ -35,7 +35,7 @@ export function applyProjectMedia(html,rows,slug,title){
  main=main.replace(hero,hero.replace(/data-media-state="[^"]*"/,'data-media-state="r2-verified"').replace(imagePattern,heroImage));
  const facts=main.match(/<section\b[^>]*\bid="information"[^>]*>[\s\S]*?<\/section>/)?.[0];fail(facts,'Facts missing '+slug);
  const gallery=section('gallery','Gallery',slider(m.gallery,m.thumb,title,'Gallery'));
- const plans=m.plans.length?section('floorplans','Floor plans','<details class="project-media-details"><summary>View '+m.plans.length+' floor plan'+(m.plans.length===1?'':'s')+'</summary>'+slider(m.plans,m.thumb,title,'Floor plans')+'</details>'):'';
+ const plans=m.plans.length?section('floorplans','Floor plans',slider(m.plans,m.thumb,title,'Floor plans')):'';
  const brochures=m.brochures.length?section('brochures','Brochures','<ul class="project-info-list">'+m.brochures.map((x,i)=>'<li><a href="'+esc(x.publicUrl)+'" target="_blank" rel="noopener noreferrer">Open '+esc(stem(x).replace(/-/g,' '))+' (PDF)</a></li>').join('')+'</ul>'):'';
  main=main.replace(facts,facts+gallery+plans+brochures);
  return html.replace(original,main);
