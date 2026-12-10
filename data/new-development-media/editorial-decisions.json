@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-03",
-  "sourceRevision": "4522c6f5ff48c767f576a5e16b07a1f42a7db283",
+  "batch": "2026-12-10-04",
+  "sourceRevision": "9d716d83fb31bfc80835b9c483661fd8135af7dd",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -1856,6 +1856,114 @@
       "sha256": "a78647de6c27027d9ca49b17b2bae7a0dc508732251261bd9cd3e6d9e2e6e513",
       "action": "exclude",
       "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/poi.7bc0e80fb85edf5e.webp",
+      "sha256": "7bc0e80fb85edf5e03a99c3eb4a16d9160f0b2092213bd85bdf5b14c96698a54",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-brochure-v6-tur-r-pdf-p01-497.e74e452f7db1210a.webp",
+      "sha256": "e74e452f7db1210aad2c4e6a486398ae3be194641fd5f515d6ff0a1118013777",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-brochure-v6-tur-r-pdf-p09-51.b1ddca43f444c6d9.webp",
+      "sha256": "b1ddca43f444c6d9de67fc4f3138c534516e82ee49860957c2d248235f156760",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-brochure-v6-tur-r-pdf-p29-215.453683cce70fc1c1.webp",
+      "sha256": "453683cce70fc1c1e8d5b9ddf1b6815e0a39600a6eb9b72c4eaaa4d536fd0f46",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-brochure-v6-tur-r-pdf-p35-244.3645200d7168be09.webp",
+      "sha256": "3645200d7168be0983a9cc449dc1936f34136da62bca7354024fb06246514058",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-miami-newsweek-5-5-26-copy-pdf-p01-16.f6ad9e257324fe30.webp",
+      "sha256": "f6ad9e257324fe30eb27a6b0bce3d464231b280fd3f6275656be9142223d6b28",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-miami-newsweek-5-5-26-copy-pdf-p03-34.9048bcbb11b53462.webp",
+      "sha256": "9048bcbb11b5346292fcad80acf12a4fbbd47cde1a33082c7f6fa458ce883cd8",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-miami-newsweek-5-5-26-copy-pdf-p03-35.30fd4204154362f3.webp",
+      "sha256": "30fd4204154362f3a5cb803e3a1aa2e6e384409f1abb8f052d69ace04e766110",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/gallery/anantara-miami-robb-report-brasil-4-23-26-copy-pdf-p01-10.55ff78d3e466a1f9.webp",
+      "sha256": "55ff78d3e466a1f9d91663b9f6f0079e7602e98c5198655c06d2befe751906e4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/poi-thumb.13a8463203e392de.webp",
+      "sha256": "13a8463203e392deb7a75690060878933a9e6980fcef2c0e9b344737e0a5e759",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-brochure-v6-tur-r-pdf-p01-497-thumb.eac96bac27e6a968.webp",
+      "sha256": "eac96bac27e6a968c4b5b0e6a84baa6e42ec881cccf96d1050c31de1718a9217",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-brochure-v6-tur-r-pdf-p09-51-thumb.a4f71cfdcc679a58.webp",
+      "sha256": "a4f71cfdcc679a58e01e47488c94262bbbdcae80ba101b522b7d0daa6b43a090",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-brochure-v6-tur-r-pdf-p29-215-thumb.ab05f1d1cb21259a.webp",
+      "sha256": "ab05f1d1cb21259a3f4ab40ee1ef0015672fa05b0e40efad0da2e3d715e3eeb4",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-brochure-v6-tur-r-pdf-p35-244-thumb.553bfed7ad308811.webp",
+      "sha256": "553bfed7ad3088111c41b6d1a55deb231356f7b36c0b27a5cf6b47ea4f804804",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-miami-newsweek-5-5-26-copy-pdf-p01-16-thumb.e045b83f32e2d22b.webp",
+      "sha256": "e045b83f32e2d22b8d95e93e128f86faaf058b4cf55794b29224fe91f41de076",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-miami-newsweek-5-5-26-copy-pdf-p03-34-thumb.c7a68f51689aa876.webp",
+      "sha256": "c7a68f51689aa876081473094920cdde88fefb380b6ab5b872b31f3bcf562630",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-miami-newsweek-5-5-26-copy-pdf-p03-35-thumb.0759ae983c3c63f2.webp",
+      "sha256": "0759ae983c3c63f297cbabc9e438e67c832ae70c4c794a1428eb2ef92f3a90ae",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/anantara/thumbnails/anantara-miami-robb-report-brasil-4-23-26-copy-pdf-p01-10-thumb.5e2e63a3f97e6f48.webp",
+      "sha256": "5e2e63a3f97e6f48207f6d852faa5e0776505a71c027db820d57141757483230",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
     }
   ],
   "stats": [
@@ -2066,6 +2174,15 @@
       "moved": 0,
       "gallery": 4,
       "plans": 16
+    },
+    {
+      "slug": "anantara",
+      "primary": 9,
+      "thumbs": 9,
+      "moved": 0,
+      "gallery": 15,
+      "plans": 40,
+      "validated": true
     }
   ]
 }
