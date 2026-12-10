@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-04",
-  "sourceRevision": "9d716d83fb31bfc80835b9c483661fd8135af7dd",
+  "batch": "2026-12-10-05",
+  "sourceRevision": "15323e12d6d6a0814e4ae0e9e8677aba940a4a30",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -1964,6 +1964,282 @@
       "sha256": "5e2e63a3f97e6f48207f6d852faa5e0776505a71c027db820d57141757483230",
       "action": "exclude",
       "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/townhouse-c.4a8fc3e53e931252.webp",
+      "sha256": "4a8fc3e53e9312523faa109b4a0d630cc41c5492e298b5546bb632254d9e19b2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/lph-b-20-screen-1-east.207080af37bd5302.webp",
+      "sha256": "207080af37bd5302d33038a7fa40d4c5e5432d7b092e40a7f5781a61611bd41d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/lph-b-20-screen-2-south.474ae61a293f3948.webp",
+      "sha256": "474ae61a293f39485aa2971980341ecb85e277442baf52d6d1ea334d2d8b0313",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/lph-b-21-screen-1-east.d231d50a676b65e9.webp",
+      "sha256": "d231d50a676b65e9f1b7765f99964bbb0d2fb0854d46a285d4ee0c17ef80777c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/lph-b-21-screen-2-south.22ddef46dfa14027.webp",
+      "sha256": "22ddef46dfa140276f6d8200399571893c8047454ed054fefa8a917b87f820a9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-a-floor-14-1-north.84bd12d51663b556.webp",
+      "sha256": "84bd12d51663b55693d5fe85cf1e164bf6a517600d23a91337acadb4e1e96268",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-07-screen-1-east.abf3beed8d60c33a.webp",
+      "sha256": "abf3beed8d60c33ad321e99398b2f929891ca923c741dc5689725dbe4cbb9780",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-08-screen-1-east.77a7a106b0f38cfe.webp",
+      "sha256": "77a7a106b0f38cfe928010447d2aab29ed084dec3cb12acbfb3ffb0e8b6cfa90",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-07-screen-2-south.6a2630c7a3852341.webp",
+      "sha256": "6a2630c7a3852341e96e1951e56a7d7d3824c1d2fa78c3145b6e59e5a05a17ef",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-08-screen-2-south.c91c224e9e5abd93.webp",
+      "sha256": "c91c224e9e5abd93e5be5b093f675ddf2ab5e58d682e833a6e5ac748ae55d14c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-12-screen-1-east.8f8ab3dcbe99fcee.webp",
+      "sha256": "8f8ab3dcbe99fcee90412a436efce3d45272400b3f187c30ca30a623b3ed68df",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-12-screen-2-south.b72fccc6dad1b6f2.webp",
+      "sha256": "b72fccc6dad1b6f2863dca34410de5b3982336d00f041ad817a8246e486188a3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-14-screen-1-east.61a36a7145c5455f.webp",
+      "sha256": "61a36a7145c5455f9f76d12c24635161562c5dee4d29f2fe70e57d6fb1fff26e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-b-14-screen-2-south.5e7d00d7ebd89920.webp",
+      "sha256": "5e7d00d7ebd89920eb5e7cd65f47fcedbc5aecf07d986fb4c34b2d7a5d9a8205",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-c-07-screen-1-southeast.173b28d3a6fdced1.webp",
+      "sha256": "173b28d3a6fdced1004e857827cf8b067a6930e1a5de8afdd8323abc98ebc008",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-7-1-north.459aa5c13f832204.webp",
+      "sha256": "459aa5c13f83220485019ca9599bdd174627151e7e411d861c1aaabfa58cec9d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-8-1-north.344471857b2f889f.webp",
+      "sha256": "344471857b2f889f2207e3de4dc4af6a96264679e3a8df07cfd33bfbf68962cc",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-9-1-north.09a4343009e7861d.webp",
+      "sha256": "09a4343009e7861d374c2be3511fddf3e0f7a9b5d22b34758541cee5a55bbc4d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-10-1-north.dc3f020d8f2aa06c.webp",
+      "sha256": "dc3f020d8f2aa06ce8fbb91b5178ca82e817a9a24be99f75bec3279639c32571",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-12-1-north.2ad27caf2d19fc5a.webp",
+      "sha256": "2ad27caf2d19fc5acac0e84ece0fea4d88547d9fa86bf663b019340e15b037be",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-11-1-north.afadfd82f3a8da20.webp",
+      "sha256": "afadfd82f3a8da20a9487c306ca8aeefff9c6866ec2a19e701a0fc534e9002b0",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-14-1-north.e1a7bf0bbd258d14.webp",
+      "sha256": "e1a7bf0bbd258d140e5813a8adb17a4233676d90d631267c57559ee2788b4c03",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/gallery/unit-d-floor-15-1-north.b7cc65bb8e084d3c.webp",
+      "sha256": "b7cc65bb8e084d3c272ca206faa2dc635b3423e82cc2069d68639bef39de2bb0",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/townhouse-c-thumb.3fff8c72e09d1987.webp",
+      "sha256": "3fff8c72e09d19872b9a589fb41501db75da54dcd4a721a6f58be84a8ca7ee97",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/lph-b-20-screen-1-east-thumb.9c4a101b0d79a979.webp",
+      "sha256": "9c4a101b0d79a979c7320fafef76f7050c5eee0e023a5cfa6f7dc1ace439e2aa",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/lph-b-20-screen-2-south-thumb.a797bef370edf2af.webp",
+      "sha256": "a797bef370edf2af7c24142a787a98cf7e2d54655ef11cffd576e09b6be4baf9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/lph-b-21-screen-1-east-thumb.e312ea891eba40f7.webp",
+      "sha256": "e312ea891eba40f7ba7df6b6742fafd2678fd0312cc2cc2d1be239fd5fecc9c0",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/lph-b-21-screen-2-south-thumb.bd40553ca4fa4dd7.webp",
+      "sha256": "bd40553ca4fa4dd726ca6234552aa34d8a47059737af6775462034e4b3d7f233",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-a-floor-14-1-north-thumb.8e29a6dfcaed37aa.webp",
+      "sha256": "8e29a6dfcaed37aa18ffacc561e4bda873f42f6d2837ef11b1559cd8d37f7813",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-07-screen-1-east-thumb.30eb51692516dd09.webp",
+      "sha256": "30eb51692516dd09a58ea87515e0c20fb63a60d26bf769853b0195f5932f72e2",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-08-screen-1-east-thumb.df7d096ecf6455cf.webp",
+      "sha256": "df7d096ecf6455cf90e3fd64d2b9e3be86c0e05013b5171c33e019d7861a117f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-07-screen-2-south-thumb.5077fb9598bc066b.webp",
+      "sha256": "5077fb9598bc066b6be4faffe1b47ce4d3f1d04c24d8393b9510a765ab9f9748",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-08-screen-2-south-thumb.a9e1a01b5516d126.webp",
+      "sha256": "a9e1a01b5516d1266d5c824b3bba0e9167e48c2575dc373a07ce921255855801",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-12-screen-1-east-thumb.bdc535f1e6a68d5a.webp",
+      "sha256": "bdc535f1e6a68d5a09284bf9715805af8eb8c2ffc642a0160abef703ea0cbdb6",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-12-screen-2-south-thumb.331e53d79c72e9c9.webp",
+      "sha256": "331e53d79c72e9c95bdc2a7656c93d6512dccda8d9ca36d4d3bdc4618a850fd8",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-14-screen-1-east-thumb.3c2542566f7fc562.webp",
+      "sha256": "3c2542566f7fc5628cba5ba43996271bba63b5e929c7203cbfd385d51f18793d",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-b-14-screen-2-south-thumb.0cd387d157e79fc2.webp",
+      "sha256": "0cd387d157e79fc297f5dbbd94f9dd337265146ddb792320eaeb1725975fd112",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-c-07-screen-1-southeast-thumb.2ed2ab5048056f0d.webp",
+      "sha256": "2ed2ab5048056f0d1c18a121085628915b3df0be01f848d93476ea2ecaeee445",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-7-1-north-thumb.eab8b8042eb2627e.webp",
+      "sha256": "eab8b8042eb2627efd07e54df04263c79d7bf0b872e3713c2675314ea0af3840",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-8-1-north-thumb.014a29d70a735ea6.webp",
+      "sha256": "014a29d70a735ea6e0f79d4a2acfe790da3e13276d4707f99984ed124c103175",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-9-1-north-thumb.72bb4b3eaece420a.webp",
+      "sha256": "72bb4b3eaece420a67b3c00560a44c4e6fee3acea57727070e910a45bfc0b6aa",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-10-1-north-thumb.84a07c9158a38172.webp",
+      "sha256": "84a07c9158a3817236832c6e0b90f7d7fd78d814bfd439a36b24cbfa9faece20",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-12-1-north-thumb.db4ac4e7fefd484e.webp",
+      "sha256": "db4ac4e7fefd484e0c939972842ff8e12da2885b6a72f73d74413f3a406ebfbe",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-11-1-north-thumb.1aaccaec82d49d92.webp",
+      "sha256": "1aaccaec82d49d928978a71187bbfe873547c1b739d4d8268ba5befb818d186e",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-14-1-north-thumb.2367d73c2626e62e.webp",
+      "sha256": "2367d73c2626e62e12deab3d994241eae56a5d92e78c0b2ff814f3b85da64937",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/alba-palm-beach/thumbnails/unit-d-floor-15-1-north-thumb.f7f417f12ec8251a.webp",
+      "sha256": "f7f417f12ec8251acb4ef5a86bb693bc175d2ddd30d82f44fbbe0cb1459f3db4",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
     }
   ],
   "stats": [
@@ -2182,6 +2458,15 @@
       "moved": 0,
       "gallery": 15,
       "plans": 40,
+      "validated": true
+    },
+    {
+      "slug": "alba-palm-beach",
+      "primary": 23,
+      "thumbs": 23,
+      "moved": 0,
+      "gallery": 25,
+      "plans": 38,
       "validated": true
     }
   ]
