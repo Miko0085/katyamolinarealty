@@ -1,0 +1,151 @@
+{
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "start": 36,
+  "count": 9,
+  "rows": [
+    {
+      "slug": "continuum-north-bay-village",
+      "route": "development-continuum-north-bay-village.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "la-mare-9781-signature",
+      "route": "development-la-mare-9781-signature.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "72-carlyle",
+      "route": "development-72-carlyle.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "619-brickell",
+      "route": "development-619-brickell.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "okan-tower",
+      "route": "development-okan-tower.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "delano",
+      "route": "development-delano.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "kempinski",
+      "route": "development-kempinski.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "seven-park",
+      "route": "development-seven-park.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "four-seasons-coconut-grove",
+      "route": "development-four-seasons-coconut-grove.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    }
+  ]
+}

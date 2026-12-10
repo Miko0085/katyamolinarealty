@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-shoma-bay",
+  "slug": "shoma-bay",
+  "route": "development-shoma-bay.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Shoma Bay",
+    "location": "North Bay Village",
+    "address": "1850 John F Kennedy Causeway, North Bay Village, FL 33141",
+    "stories": 24,
+    "residences": 333,
+    "status": "Under construction; September 2026 construction financing announced",
+    "residence_types": "Studios to three-bedroom homes and penthouses",
+    "developers": [
+      "Shoma Group"
+    ],
+    "architect": "MSA Architects",
+    "interior_architect": "Adriana Hoyos",
+    "official_website": "https://www.shomabay.com/"
+  },
+  "source_urls": [
+    "https://www.shomabay.com/press/shoma-group-reveals-new-look-and-updated-project-plans-for-24-story-shoma-bay-in-north-bay-village",
+    "https://www.shomabay.com/press/shoma-group-obtains-1725m-c-pace-loan-for-north-bay-village-development",
+    "https://www.shomabay.com/",
+    "https://www.shomagroup.com/en/press"
+  ],
+  "content_hash": "3440b62bf423c20f62b7fc0a3443789e4fb8b9896775d989c035baa3f55076aa",
+  "translatable_fields": {
+    "title": "Shoma Bay",
+    "summary": "A mixed-use waterfront condominium in North Bay Village with residential amenities above a retail promenade. September 2026 financing confirms continued development of the 333-home program.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Studio through three-bedroom layouts",
+      "Penthouse collection",
+      "Interiors by Adriana Hoyos"
+    ],
+    "amenities": [
+      "Pool deck with cabanas and summer kitchen",
+      "Resident bar and lounge",
+      "Hammam and fitness center",
+      "Golf simulator, pet spa and children's club"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed delivery date",
+      "Size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.shomabay.com/press/shoma-group-reveals-new-look-and-updated-project-plans-for-24-story-shoma-bay-in-north-bay-village",
+        "supports": "Developer: 24 stories, 333 homes and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shomabay.com/press/shoma-group-obtains-1725m-c-pace-loan-for-north-bay-village-development",
+        "supports": "September 2026 financing, count and layouts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shomabay.com/",
+        "supports": "Project amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.shomagroup.com/en/press",
+        "supports": "Developer press confirms 2024 construction start and September 2026 financing.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some secondary materials mention additional townhomes; do not aggregate with 333 without current condominium schedule. Older target dates not reconfirmed."
+    ],
+    "missing": [
+      "Confirmed delivery date",
+      "Size schedule and verified coordinates"
+    ]
+  }
+}

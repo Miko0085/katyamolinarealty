@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-1428-brickell",
+  "slug": "1428-brickell",
+  "route": "development-1428-brickell.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "The Residences at 1428 Brickell",
+    "location": "Brickell, Miami",
+    "address": "1428 Brickell Avenue, Miami, FL",
+    "stories": 70,
+    "residences": 195,
+    "status": "Under construction; concrete frame reached 30 stories in October 2026",
+    "completion": "Late 2028 (secondary construction reporting target)",
+    "residence_types": "Two- to four-bedroom homes and larger penthouses",
+    "developers": [
+      "Ytech"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "ACPV Architects Antonio Citterio Patricia Viel",
+    "landscape_architect": "ArquitectonicaGEO",
+    "official_website": "https://1428brickell.com/"
+  },
+  "source_urls": [
+    "https://1428brickell.com/",
+    "https://1428brickell.com/faqs/",
+    "https://1428brickell.com/residences/",
+    "https://1428brickell.com/lifestyle/",
+    "https://1428brickell.com/news/yamal-yidios-ytech-advances-its-1-2-billion-1428-brickell-project-to-30-stories/",
+    "https://1428brickell.com/news/1428-brickell-continues-ascent-into-miamis-brickell-skyline/",
+    "https://1428brickell.com/news/ytech-reaches-sales-milestone-for-the-residences-at-1428-brickell-project-while-securing-104-million-in-financing/",
+    "https://megatalls.com/towers/1428-brickell/"
+  ],
+  "content_hash": "a403fcbf5ea5435e5a662b327d91e83a9606561bcd6dedb2687652fe15129c59",
+  "translatable_fields": {
+    "title": "The Residences at 1428 Brickell",
+    "summary": "A private residential tower on Brickell Avenue with photovoltaic glazing integrated into its façade. The current program includes 195 homes, with private leisure and wellness spaces above the city.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "East-facing homes with full-height glazing",
+      "Selected two-level layouts",
+      "Ceilings from 11 feet, higher in selected residences"
+    ],
+    "amenities": [
+      "Private pools",
+      "Fitness and wellness facilities",
+      "Wine and art lounge",
+      "Private dining and workspaces",
+      "Residential concierge"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final delivery and full current size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-07",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://1428brickell.com/",
+        "supports": "Current indexed homepage: 195 homes and ACPV interior design.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/faqs/",
+        "supports": "Current indexed FAQ: 195 homes, location and residential-only program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/residences/",
+        "supports": "Official residence features and ceiling heights.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/lifestyle/",
+        "supports": "Official private amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/news/yamal-yidios-ytech-advances-its-1-2-billion-1428-brickell-project-to-30-stories/",
+        "supports": "October 9 developer-hosted reporting: 30 stories reached and 195 residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/news/1428-brickell-continues-ascent-into-miamis-brickell-skyline/",
+        "supports": "September 3 construction report: 70 stories, 195 residences and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://1428brickell.com/news/ytech-reaches-sales-milestone-for-the-residences-at-1428-brickell-project-while-securing-104-million-in-financing/",
+        "supports": "Earlier 189-home program and landscape team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://megatalls.com/towers/1428-brickell/",
+        "supports": "October secondary construction tracker cites late 2028 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier 189 homes superseded by current official 195. Bedroom counts vary for combined layouts and penthouses; avoid a single maximum. No guarantee of solar performance or completion date."
+    ],
+    "missing": [
+      "Final delivery and full current size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

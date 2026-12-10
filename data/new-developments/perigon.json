@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-perigon",
+  "slug": "perigon",
+  "route": "development-perigon.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "The Perigon Miami Beach",
+    "location": "Mid-Beach, Miami Beach",
+    "address": "5333 Collins Avenue, Miami Beach, FL 33140",
+    "stories": 17,
+    "residences": 73,
+    "status": "Under construction; topping-off reported March 6, 2026",
+    "completion": "2027 (construction and market reporting target)",
+    "residence_types": "Two- to four-bedroom homes and penthouses",
+    "developers": [
+      "Mast Capital",
+      "Starwood Capital Group affiliate"
+    ],
+    "architect": "OMA",
+    "interior_architect": "Tara Bernerd & Partners",
+    "landscape_architect": "Gustafson Porter + Bowman",
+    "official_website": "https://theperigonmiamibeach.com/"
+  },
+  "source_urls": [
+    "https://theperigonmiamibeach.com/",
+    "https://theperigonmiamibeach.com/vision",
+    "https://theperigonmiamibeach.com/news",
+    "https://floridayimby.com/2026/03/the-perigon-miami-beach-tops-out-at-5333-collins-avenue-in-mid-beach.html",
+    "https://www.prnewswire.com/news-releases/the-perigon-unveils-78-million-upper-penthouse-302957268.html",
+    "https://www.miamiluxurywaterfront.com/buildings/the-perigon"
+  ],
+  "content_hash": "ef2aea3277563e1b570a732338c9ec9d94e9400158a6b0809e79da085b101400",
+  "translatable_fields": {
+    "title": "The Perigon Miami Beach",
+    "summary": "An oceanfront residential building in Mid-Beach, with layered glass volumes designed by OMA and interiors influenced by the coastal palette. The tower reached its structural height in March 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Generous private terraces",
+      "Flow-through living and dining layouts",
+      "Professional-style kitchens"
+    ],
+    "amenities": [
+      "Resident oceanfront dining",
+      "Beachside pool and outdoor spa",
+      "Beach service",
+      "Wine room and screening room"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://theperigonmiamibeach.com/",
+        "supports": "Official: 73 residences and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://theperigonmiamibeach.com/vision",
+        "supports": "Official design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://theperigonmiamibeach.com/news",
+        "supports": "Project press: types and features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/03/the-perigon-miami-beach-tops-out-at-5333-collins-avenue-in-mid-beach.html",
+        "supports": "March 6: 17-story topping-off and address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/the-perigon-unveils-78-million-upper-penthouse-302957268.html",
+        "supports": "December 3 developer release: penthouse and developer identity.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamiluxurywaterfront.com/buildings/the-perigon",
+        "supports": "Secondary 2027 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some secondary sources use 18 stories or 83 units; use official 73 and construction report 17. Final floor convention and count subject to condo documents."
+    ],
+    "missing": [
+      "Final delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

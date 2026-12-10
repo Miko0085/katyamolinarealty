@@ -5,30 +5,47 @@
   "route": "development-domus-flats.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Domus FLATS",
-    "location": "Brickell",
-    "configuration": "Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center",
+    "location": "West Brickell, Miami",
+    "status": "Brickell Park completed in 2026; Brickell Center under construction",
+    "configuration": "Brickell Park: 12 stories, 171 homes, 1611 SW 2nd Avenue. Brickell Center: 35 stories, 579 homes, separate site on SW 2nd Avenue.",
     "developers": [
       "North Development (Oak Capital and Edifica joint venture)"
-    ]
+    ],
+    "official_website": "https://brickellpark.domusflats.com/"
   },
   "source_urls": [
-    "https://profilemiamire.com/miamirealestate/2024/3/4/domus-brickell-park-now-over-50-sold-as-developer-converts-contracts-to-reservations",
-    "https://www.miamicondoinvestments.com/wp-content/uploads/2023/03/Domus-Brickell-Park-Fact-Sheet-English.pdf"
+    "https://brickellpark.domusflats.com/",
+    "https://floridayimby.com/2026/07/how-domus-brickell-park-blends-hospitality-technology-and-flexible-ownership-in-brickell.html",
+    "https://www.miamibuilds.com/listings/L29",
+    "https://adidotanz.com/developments/domus-brickell-park/",
+    "https://brickellcenter.domusflats.com/residences/",
+    "https://own.miami/brickell/news/domus-brickell-center-status-october-2026"
   ],
-  "content_hash": "3b356110e25ae5a91c95b7b1125ef8553ca172afb4b6c51615f5211a72da32fe",
+  "content_hash": "9f07041779fff1c2dd0fedc07519d325d64243f552672c2abd84b72178b60ce8",
   "translatable_fields": {
     "title": "Domus Flats",
-    "summary": "Domus FLATS by North Development: furnished, flexible-stay residences in Brickell, presented as Domus Brickell Park and Domus Brickell Center.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A portfolio of two distinct West Brickell residential developments offering furnished homes with a hospitality-oriented service model. Brickell Park is completed; Brickell Center remains under construction.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Furnished residence layouts",
+      "Flexible-stay design concept"
+    ],
+    "amenities": [
+      "Brickell Park fitness, stretching studio and steam room",
+      "Brickell Park treatment room"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Do not combine two buildings into one floor/unit count or single map. Center street number differs between sources. Rental permissions subject to legal documents."
+    ],
     "removed": [],
     "missing_data": [
-      "per-building address, stories and residence counts (sources disagree)"
+      "Center verified site address, current delivery and full design team",
+      "Building-specific sizes and coordinates"
     ]
   },
   "media_urls": [],
@@ -40,5 +57,56 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://brickellpark.domusflats.com/",
+        "supports": "Official Park: 171 homes and wellness facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/07/how-domus-brickell-park-blends-hospitality-technology-and-flexible-ownership-in-brickell.html",
+        "supports": "July: Park completed.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L29",
+        "supports": "Park 12/171 and March opening.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://adidotanz.com/developments/domus-brickell-park/",
+        "supports": "Park address and developer partnership.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://brickellcenter.domusflats.com/residences/",
+        "supports": "Indexed official Center: 579 furnished homes; full page inaccessible.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://own.miami/brickell/news/domus-brickell-center-status-october-2026",
+        "supports": "October Center status, 35 stories and separate location.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Do not combine two buildings into one floor/unit count or single map. Center street number differs between sources. Rental permissions subject to legal documents."
+    ],
+    "missing": [
+      "Center verified site address, current delivery and full design team",
+      "Building-specific sizes and coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Domus FLATS",
+      "location": "Brickell",
+      "configuration": "Domus FLATS (Flexible Apartments for Temporary Stays): Domus Brickell Park and Domus Brickell Center",
+      "developers": [
+        "North Development (Oak Capital and Edifica joint venture)"
+      ]
+    }
   }
 }

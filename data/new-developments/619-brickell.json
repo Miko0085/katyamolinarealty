@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-619-brickell",
+  "slug": "619-brickell",
+  "route": "development-619-brickell.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Nobu Residences at 619 Brickell",
+    "location": "Brickell, Miami",
+    "address": "619 Brickell Avenue, Miami, FL 33131",
+    "status": "Pre-construction; development review ongoing in 2026",
+    "configuration": "Nobu brand announcement describes 74 stories and 300 residences; revised approval reporting describes 75 stories and 321 units. Final scope pending.",
+    "developers": [
+      "13th Floor Investments",
+      "Key International"
+    ],
+    "architect": "Foster + Partners with Sieger Suarez Architects",
+    "official_website": "https://619brickell.com/"
+  },
+  "source_urls": [
+    "https://www.nobuhotels.com/residences/brickell/",
+    "https://619brickell.com/",
+    "https://www.groundbreak.city/miami/619-brickell-by-nobu-approved-in-brickell",
+    "https://www.hauteresidence.com/news/brickell-new-towers-by-delivery-year/"
+  ],
+  "content_hash": "67deb21214b788a5934897e63d9fd2b65df397ffaf78af203223fbac917a367a",
+  "translatable_fields": {
+    "title": "Nobu Residences at 619 Brickell",
+    "summary": "A planned Biscayne Bay residential tower combining Foster + Partners architecture with Nobu hospitality. Its design emphasizes natural materials, waterfront views and dedicated wellness and social spaces.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Floor-to-ceiling glazing",
+      "Expansive terraces",
+      "Natural-material interior finishes"
+    ],
+    "amenities": [
+      "Spa and wellness retreat",
+      "Fitness center",
+      "Poolside café",
+      "Resident social spaces and Nobu hospitality programming"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final approved residential count and floor convention",
+      "Confirmed construction start and completion",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.nobuhotels.com/residences/brickell/",
+        "supports": "Brand announcement: 74 stories, 300 residences, team and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://619brickell.com/",
+        "supports": "Official project design, terrace features and amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.groundbreak.city/miami/619-brickell-by-nobu-approved-in-brickell",
+        "supports": "November 2026 reporting: 75 stories, 321 units, historic preservation proceedings.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/brickell-new-towers-by-delivery-year/",
+        "supports": "November 10 permit check found no new-construction permit at 619 Brickell.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Brand release 74/300 versus development review 75/321; omit scalar floor and unit counts. Do not equate development approval with groundbreaking."
+    ],
+    "missing": [
+      "Final approved residential count and floor convention",
+      "Confirmed construction start and completion",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

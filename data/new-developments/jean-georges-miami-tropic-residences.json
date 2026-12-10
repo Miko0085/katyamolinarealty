@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-jean-georges-miami-tropic-residences",
+  "slug": "jean-georges-miami-tropic-residences",
+  "route": "development-jean-georges-miami-tropic-residences.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Jean-Georges Miami Tropic Residences",
+    "location": "Midtown Miami",
+    "address": "3501 NE 1st Avenue, Miami, FL 33137",
+    "stories": 49,
+    "residences": 338,
+    "status": "Planned; general contractor Moss announced December 2026; groundbreaking targeted first half of 2027",
+    "developers": [
+      "Terra",
+      "Lion Development Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Yabu Pushelberg",
+    "official_website": "https://www.miamitropic.com/"
+  },
+  "source_urls": [
+    "https://www.terragroup.com/projects/miami-tropic/",
+    "https://www.miamitropic.com/",
+    "https://floridayimby.com/2026/12/moss-named-general-contractor-for-jean-georges-miami-tropic-residences-in-midtown-miami.html",
+    "https://hoodline.com/2026/12/jean-georges-tower-lands-builder-as-midtown-miami-s-49-story-condo-push-advances/"
+  ],
+  "content_hash": "2e935e54260610b306777c19bcabb986350d27c7a0bfc81af9461743b27a8687",
+  "translatable_fields": {
+    "title": "Jean-Georges Miami Tropic Residences",
+    "summary": "A planned Midtown Miami condominium with a culinary-led residential concept, designed around shared dining, wellness and outdoor spaces. The developer’s current program identifies 338 residences.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private or semi-private elevator access",
+      "Generous glazed openings and balconies",
+      "Kitchens inspired by Jean-Georges",
+      "Finished primary closets"
+    ],
+    "amenities": [
+      "Rooftop pool and library",
+      "Resident dining and lounges",
+      "Outdoor theater",
+      "Family pool and gardens"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed completion",
+      "Complete residence types and size range",
+      "Current landscape attribution",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.terragroup.com/projects/miami-tropic/",
+        "supports": "Indexed developer portfolio: 49 stories and 338 residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamitropic.com/",
+        "supports": "Official project: levels and features, Yabu Pushelberg, dining and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/12/moss-named-general-contractor-for-jean-georges-miami-tropic-residences-in-midtown-miami.html",
+        "supports": "December 8, 2026: Moss appointment, 49/338, Terra/Lion and address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://hoodline.com/2026/12/jean-georges-tower-lands-builder-as-midtown-miami-s-49-story-condo-push-advances/",
+        "supports": "December 8: first-half 2027 groundbreaking target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier sources 48/49 and 328/329/338; current Terra program and December 8 construction reporting corroborate 49/338. No firm completion date."
+    ],
+    "missing": [
+      "Confirmed completion",
+      "Complete residence types and size range",
+      "Current landscape attribution",
+      "Verified coordinates"
+    ]
+  }
+}

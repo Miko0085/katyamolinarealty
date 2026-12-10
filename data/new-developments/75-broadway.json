@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-75-broadway",
+  "slug": "75-broadway",
+  "route": "development-75-broadway.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "75 Broadway",
+    "location": "South Brickell, Miami",
+    "address": "75 SW 15th Road, Miami, FL 33129",
+    "stories": 52,
+    "residences": 106,
+    "status": "Pre-construction; design unveiled November 2026",
+    "configuration": "106 homes including seven penthouses; no hotel component in launch materials.",
+    "developers": [
+      "Ytech"
+    ],
+    "architect": "Kohn Pedersen Fox (KPF)",
+    "interior_architect": "ACPV Architects Antonio Citterio Patricia Viel",
+    "landscape_architect": "Enzo Enea (secondary launch coverage)"
+  },
+  "source_urls": [
+    "https://www.kpf.com/news/kpf-and-ytech-unveil-design-for-75-broadway",
+    "https://linkvestcapital.com/linkvest-capital-closes-42-million-financing-for-ytechs-75-broadway-luxury-residential-development-in-miamis-brickell/",
+    "https://ytech.com/portfolio/",
+    "https://resident.com/real-estate/2026/11/15/ytech-75-broadway-brickell-boutique-residential-tower",
+    "https://www.miamicondoinvestments.com/75-broadway-condos",
+    "https://www.sumaluxuryrealty.com/brickell-condos/75-broadway.htm",
+    "https://www.varunhemraj.com/coming-soon/75-broadway"
+  ],
+  "content_hash": "19fbae7369cfe725fc45f8dc7e37e722806323a62e015c6fa06c62d491482010",
+  "translatable_fields": {
+    "title": "75 Broadway",
+    "summary": "A planned residential tower facing Simpson Park, designed with a softly curved facade and a limited number of homes per typical floor. November financing supports pre-development rather than confirmed vertical construction.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator foyers",
+      "Expansive glazing",
+      "Natural stone finishes and custom kitchens"
+    ],
+    "amenities": [
+      "Resident-only leisure and wellness spaces",
+      "Pool deck and fitness facilities",
+      "Garden and lounge areas"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed groundbreaking, completion, final size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-06",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.kpf.com/news/kpf-and-ytech-unveil-design-for-75-broadway",
+        "supports": "November 2 architect announcement (indexed).",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://linkvestcapital.com/linkvest-capital-closes-42-million-financing-for-ytechs-75-broadway-luxury-residential-development-in-miamis-brickell/",
+        "supports": "November 13 lender confirms 52/106 and assembled site at 41–75 SW 15th Road.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://ytech.com/portfolio/",
+        "supports": "Developer portfolio.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://resident.com/real-estate/2026/11/15/ytech-75-broadway-brickell-boutique-residential-tower",
+        "supports": "November 15 launch, interior designer and residential-only program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamicondoinvestments.com/75-broadway-condos",
+        "supports": "Secondary finishes and layout details.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.sumaluxuryrealty.com/brickell-condos/75-broadway.htm",
+        "supports": "Secondary landscape attribution.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.varunhemraj.com/coming-soon/75-broadway",
+        "supports": "Secondary amenity list.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "99 standard residences plus seven penthouses equals 106, not 113. Late 2029 secondary target not confirmed by developer."
+    ],
+    "missing": [
+      "Confirmed groundbreaking, completion, final size schedule and verified coordinates"
+    ]
+  }
+}

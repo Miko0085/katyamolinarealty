@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-the-william",
+  "slug": "the-william",
+  "route": "development-the-william.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "The William",
+    "location": "North Miami Beach",
+    "address": "2040 NE 163rd Street, North Miami Beach, FL 33162",
+    "stories": 26,
+    "residences": 374,
+    "status": "Planned; revised site plan approved June 2026; groundbreaking not independently confirmed",
+    "residence_types": "Studio to three-bedroom homes",
+    "developers": [
+      "Blue Road",
+      "Ilia Development Group"
+    ],
+    "architect": "Carlos Ott and Behar Font & Partners",
+    "interior_architect": "Urban Robot",
+    "official_website": "https://www.thewilliamresidencesmiami.com/"
+  },
+  "source_urls": [
+    "https://www.thewilliamresidencesmiami.com/",
+    "https://blueroad.us/portfolio-items/the-william/",
+    "https://www.thewilliamresidencesmiami.com/the-amenities/",
+    "https://therealdeal.com/miami/2026/06/23/blue-road-ilia-development-group-north-miami-beach-condos/",
+    "https://www.rehubmiami.com/blog/the-william-residences-north-miami-beach-guide"
+  ],
+  "content_hash": "62db3a1b18e1d2998b0903bd5eae4c5067eafc8129b547b23ca8fc8ddd4cb0df",
+  "translatable_fields": {
+    "title": "The William",
+    "summary": "A planned condominium in North Miami Beach with 374 residences and shared facilities on two levels. The design team combines Carlos Ott and Behar Font architecture with Urban Robot interiors.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Full-height windows",
+      "Balconies with glass railings",
+      "Porcelain flooring",
+      "In-home laundry"
+    ],
+    "amenities": [
+      "Resort pool and sun deck",
+      "Pickleball court",
+      "Wellness and social facilities across two levels"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Verified groundbreaking and completion",
+      "Full size range",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.thewilliamresidencesmiami.com/",
+        "supports": "Official developer site: 26/374, types, team and features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://blueroad.us/portfolio-items/the-william/",
+        "supports": "Developer portfolio: 26 floors, 374 units and amenity levels.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.thewilliamresidencesmiami.com/the-amenities/",
+        "supports": "Official amenity list.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://therealdeal.com/miami/2026/06/23/blue-road-ilia-development-group-north-miami-beach-condos/",
+        "supports": "June 23 approved expansion 344→374; reports 25 stories and early 2027 construction target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/the-william-residences-north-miami-beach-guide",
+        "supports": "October 26 secondary review: no confirmed groundbreaking.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Developer 26 floors vs approved-site-plan reporting 25. Retain developer figure explicitly.",
+      "Earlier 344 units superseded by approved 374.",
+      "Construction tracker labels under construction but dated reporting has no confirmed groundbreaking; omit firm completion."
+    ],
+    "missing": [
+      "Verified groundbreaking and completion",
+      "Full size range",
+      "Verified coordinates"
+    ]
+  }
+}

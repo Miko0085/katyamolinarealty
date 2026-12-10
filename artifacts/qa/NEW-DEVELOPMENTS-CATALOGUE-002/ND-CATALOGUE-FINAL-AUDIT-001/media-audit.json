@@ -1,0 +1,1199 @@
+{
+  "classification": "LOCAL_MANIFEST_METADATA_ONLY",
+  "baseline": "bdcf329a281ae6cd8e8926567224b16049f6b82d",
+  "manifest_sha256": "e118f7521d7d050dda15e9701a952c6fd55986825cd9d58334ae4457a8d498d1",
+  "original_import_byte_identical": true,
+  "media_import_byte_identical": true,
+  "objects": 4185,
+  "unique_sha256": 4185,
+  "unique_keys": 4185,
+  "bytes": 1234209188,
+  "usage_relations": 4348,
+  "invalid_hashes": 0,
+  "invalid_bytes": 0,
+  "invalid_keys": 0,
+  "invalid_urls": 0,
+  "unsafe_package_paths": 0,
+  "orphan_usages": 0,
+  "rights_required": 4185,
+  "planned": 4185,
+  "actual_files_verified": 0,
+  "r2_verified": 0,
+  "millux_mapping_exact": true,
+  "millux_objects": 35,
+  "nonhistorical": {
+    "projects": 85,
+    "objects": 4124,
+    "bytes": 1215358527,
+    "with_media": 57,
+    "with_hero": 54,
+    "with_gallery": 54,
+    "no_media": [
+      "72-park-residences",
+      "888-brickell",
+      "armani-casa",
+      "bentley-residences",
+      "domus-flats",
+      "edge-house",
+      "icon-beach-hollywood",
+      "mercedes-benz-places",
+      "nomad-residences-wynwood",
+      "ora-by-casa-tua",
+      "pagani",
+      "the-well-bay-harbour-islands",
+      "villa-miami",
+      "la-mare-9781-signature",
+      "four-seasons-coconut-grove",
+      "south-flagler-house",
+      "ritz-carlton-residences-estero-bay",
+      "ritz-carlton-residences-naples",
+      "mandarin-oriental-west-palm-beach",
+      "faena",
+      "ritz-carlton-residences-south-beach",
+      "viceroy-residences-fort-lauderdale",
+      "shorecrest",
+      "123-ocean",
+      "riva-residences",
+      "ola-bay-harbor",
+      "1428-brickell",
+      "alma-mila-bay-harbor"
+    ],
+    "media_but_no_hero": [
+      "the-residences-at-mandarin-oriental-miami",
+      "viceroy-brickell",
+      "ocean-terrace"
+    ]
+  },
+  "historical": {
+    "slug": "viceroy-residences",
+    "objects": 61,
+    "bytes": 18850661,
+    "recommendation": "quarantine from active release queue; retain original records"
+  },
+  "rows": [
+    {
+      "slug": "viceroy-residences",
+      "objects": 61,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 16,
+        "floorplans": 24,
+        "thumbnails": 17,
+        "brochures": 2
+      },
+      "historical": true,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "72-park-residences",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "888-brickell",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "armani-casa",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "bentley-residences",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "domus-flats",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "edge-house",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "icon-beach-hollywood",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "jem-residences",
+      "objects": 90,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 24,
+        "floorplans": 39,
+        "thumbnails": 25,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "mercedes-benz-places",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "nomad-residences-wynwood",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "ora-by-casa-tua",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "pagani",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "rivage-bal-harbour",
+      "objects": 91,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 33,
+        "floorplans": 21,
+        "thumbnails": 34,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "st-regis-brickell",
+      "objects": 79,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 24,
+        "floorplans": 27,
+        "thumbnails": 25,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "st-regis-sunny-isles",
+      "objects": 91,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 35,
+        "floorplans": 8,
+        "thumbnails": 44,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "objects": 1,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 1,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "the-rider",
+      "objects": 155,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 59,
+        "floorplans": 33,
+        "thumbnails": 60,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "the-well-bay-harbour-islands",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "villa-miami",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "14-roc-miami",
+      "objects": 68,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 24,
+        "floorplans": 15,
+        "thumbnails": 25,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "120-brickell",
+      "objects": 49,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 20,
+        "floorplans": 6,
+        "thumbnails": 21,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "twenty-sixth-and-2nd",
+      "objects": 80,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 60,
+        "thumbnails": 9,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "palma-miami-beach",
+      "objects": 69,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 24,
+        "floorplans": 17,
+        "thumbnails": 25,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "millux-place",
+      "objects": 35,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 7,
+        "floorplans": 16,
+        "thumbnails": 8,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "ponce-park",
+      "objects": 122,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 44,
+        "floorplans": 29,
+        "thumbnails": 45,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "viceroy-brickell",
+      "objects": 78,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 68,
+        "thumbnails": 8,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "jean-georges-miami-tropic-residences",
+      "objects": 85,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 27,
+        "floorplans": 44,
+        "thumbnails": 28,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "the-standard-residences",
+      "objects": 25,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 2,
+        "floorplans": 18,
+        "thumbnails": 3,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "the-william",
+      "objects": 70,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 19,
+        "floorplans": 46,
+        "thumbnails": 20,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "avenia-aventura",
+      "objects": 105,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 31,
+        "floorplans": 45,
+        "thumbnails": 32,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "colette",
+      "objects": 39,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 18,
+        "thumbnails": 11,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "frida-kahlo-residences",
+      "objects": 16,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 4,
+        "floorplans": 4,
+        "thumbnails": 5,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "house-of-wellness",
+      "objects": 103,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 20,
+        "floorplans": 60,
+        "thumbnails": 21,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "cassia",
+      "objects": 115,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 41,
+        "floorplans": 27,
+        "thumbnails": 43,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "eturna-beachside",
+      "objects": 44,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 23,
+        "thumbnails": 9,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "continuum",
+      "objects": 60,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 39,
+        "thumbnails": 9,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "continuum-north-bay-village",
+      "objects": 139,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 28,
+        "floorplans": 39,
+        "thumbnails": 68,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "la-mare-9781-signature",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "72-carlyle",
+      "objects": 31,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 11,
+        "thumbnails": 9,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "619-brickell",
+      "objects": 65,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 21,
+        "floorplans": 38,
+        "thumbnails": 22,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "okan-tower",
+      "objects": 103,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 29,
+        "floorplans": 40,
+        "thumbnails": 30,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "delano",
+      "objects": 70,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 26,
+        "floorplans": 15,
+        "thumbnails": 27,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "kempinski",
+      "objects": 31,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 12,
+        "floorplans": 4,
+        "thumbnails": 13,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "seven-park",
+      "objects": 32,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 23,
+        "thumbnails": 9,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "four-seasons-coconut-grove",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "vista-harbour",
+      "objects": 37,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 7,
+        "floorplans": 18,
+        "thumbnails": 8,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "south-flagler-house",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "palm-tree-residences",
+      "objects": 48,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 27,
+        "thumbnails": 9,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "ritz-carlton-residences-estero-bay",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "ritz-carlton-residences-naples",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "mandarin-oriental-west-palm-beach",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "shoma-bay",
+      "objects": 129,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 40,
+        "floorplans": 46,
+        "thumbnails": 41,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "elle-residences",
+      "objects": 123,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 42,
+        "floorplans": 45,
+        "thumbnails": 43,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "one-park-tower",
+      "objects": 120,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 43,
+        "floorplans": 44,
+        "thumbnails": 44,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "ceano",
+      "objects": 15,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 3,
+        "floorplans": 6,
+        "thumbnails": 4,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "cove",
+      "objects": 124,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 52,
+        "floorplans": 15,
+        "thumbnails": 53,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "midtown-park",
+      "objects": 55,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 47,
+        "thumbnails": 9,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "perigon",
+      "objects": 15,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 5,
+        "floorplans": 2,
+        "thumbnails": 6,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "faena",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "the-cloud",
+      "objects": 33,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 11,
+        "floorplans": 7,
+        "thumbnails": 12,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "fouquets-hotel-residences",
+      "objects": 59,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 12,
+        "floorplans": 32,
+        "thumbnails": 13,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "ocean-terrace",
+      "objects": 26,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 26,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "ritz-carlton-residences-south-beach",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "anantara",
+      "objects": 92,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 24,
+        "floorplans": 40,
+        "thumbnails": 25,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "nobe-park",
+      "objects": 63,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 5,
+        "floorplans": 47,
+        "thumbnails": 7,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "viceroy-residences-fort-lauderdale",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "tula",
+      "objects": 36,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 10,
+        "thumbnails": 16,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "shorecrest",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "123-ocean",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "seven-gables",
+      "objects": 61,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 7,
+        "floorplans": 53,
+        "thumbnails": 8,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "shell-bay",
+      "objects": 81,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 25,
+        "floorplans": 60,
+        "thumbnails": 26,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "modern-garden-estates",
+      "objects": 32,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 14,
+        "floorplans": 0,
+        "thumbnails": 15,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "woma",
+      "objects": 37,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 12,
+        "floorplans": 9,
+        "thumbnails": 13,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "alba-palm-beach",
+      "objects": 159,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 49,
+        "floorplans": 38,
+        "thumbnails": 72,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "pier-6",
+      "objects": 194,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 54,
+        "floorplans": 51,
+        "thumbnails": 86,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "edition",
+      "objects": 33,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 8,
+        "floorplans": 21,
+        "thumbnails": 9,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "beach-house",
+      "objects": 30,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 4,
+        "floorplans": 17,
+        "thumbnails": 5,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "75-broadway",
+      "objects": 90,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 17,
+        "floorplans": 27,
+        "thumbnails": 42,
+        "brochures": 2
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "riva-residences",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "ola-bay-harbor",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "one-twenty-signature",
+      "objects": 74,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 16,
+        "floorplans": 38,
+        "thumbnails": 17,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "1428-brickell",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "2200-brickell",
+      "objects": 127,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 42,
+        "floorplans": 39,
+        "thumbnails": 43,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    },
+    {
+      "slug": "alma-mila-bay-harbor",
+      "objects": 0,
+      "usage_by_role": {
+        "hero": 0,
+        "gallery": 0,
+        "floorplans": 0,
+        "thumbnails": 0,
+        "brochures": 0
+      },
+      "historical": false,
+      "rights": "NO_MEDIA_IN_IMPORT"
+    },
+    {
+      "slug": "parkside",
+      "objects": 90,
+      "usage_by_role": {
+        "hero": 2,
+        "gallery": 38,
+        "floorplans": 5,
+        "thumbnails": 44,
+        "brochures": 1
+      },
+      "historical": false,
+      "rights": "RIGHTS_CONFIRMATION_REQUIRED"
+    }
+  ],
+  "limitations": [
+    "Original binary media unavailable; do not infer actual file existence, checksum integrity, actual dimensions, licenses or R2 availability from manifest.",
+    "No publication or R2 changes."
+  ],
+  "transferred_per_project_rows_sha256": "bf05afdeb3c655f42b3b0d32118da76109f7333be652c150355d17e2cd6e75b0",
+  "transferred_per_project_rows_match_local": true
+}

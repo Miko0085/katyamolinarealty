@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-pier-6",
+  "slug": "pier-6",
+  "route": "development-pier-6.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Pier Sixty-Six Residences",
+    "location": "Harbor Beach, Fort Lauderdale",
+    "address": "2301 SE 17th Street, Fort Lauderdale, FL 33316",
+    "residences": 88,
+    "status": "Completed; developer reports all 88 homes completed in 2025",
+    "configuration": "Four residential buildings, including Azul and Indigo. Separate Phase II proposal for 339 homes excluded.",
+    "developers": [
+      "Tavistock Development Company"
+    ],
+    "official_website": "https://piersixtysixresidences.com/"
+  },
+  "source_urls": [
+    "https://piersixtysixresidences.com/press/",
+    "https://www.pier66resortresidences.com/",
+    "https://www.info-piersixtysix.com/latest-news",
+    "https://www.ftlbeachestate.com/buildings/pier-sixty-six-residences"
+  ],
+  "content_hash": "dfbbf5a451875e6ffa8065188141ca43e8fce3e2877883c7cbda696bf3be791a",
+  "translatable_fields": {
+    "title": "Pier Sixty-Six Residences",
+    "summary": "The completed first residential collection within the Pier Sixty-Six waterfront resort and marina. The development includes distinct condominium and villa buildings with access to resort-oriented services.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private plunge pools in Azul and Indigo homes",
+      "Villa layouts with selected double-height living spaces and garden retreats"
+    ],
+    "amenities": [
+      "Marina and waterfront dining",
+      "Residential concierge",
+      "Resort fitness and leisure facilities"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Building-specific addresses, floor counts, current residence size schedule, design-team attribution and coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-06",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://piersixtysixresidences.com/press/",
+        "supports": "Official press listing: occupancy certificate for Indigo and completion of 88 homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pier66resortresidences.com/",
+        "supports": "Official resort address and facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.info-piersixtysix.com/latest-news",
+        "supports": "June 2026 separate Phase II proposal.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.ftlbeachestate.com/buildings/pier-sixty-six-residences",
+        "supports": "Secondary first-phase four buildings and address.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "2301 SE 17th Street is resort site address, not every condominium entrance. Phase II 339 homes not included. Amenity access depends on ownership and club terms."
+    ],
+    "missing": [
+      "Building-specific addresses, floor counts, current residence size schedule, design-team attribution and coordinates"
+    ]
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "batch": "P1",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "viceroy-residences",
+      "name": "Viceroy Residences Aventura",
+      "location": "Aventura",
+      "address": "2999 NE 191st Street, Aventura, FL 33180",
+      "status": "Historical concept — not a current offer",
+      "configuration": "Original Viceroy concept superseded by Aventura City Center; do not combine the two projects.",
+      "developers": [
+        "Related Group",
+        "BH Group"
+      ],
+      "summary": "The former Viceroy Aventura concept was proposed for 2999 NE 191st Street. The site has since changed ownership and development plans. The historical concept is retained for reference, not as a current sales offering.",
+      "sources": [
+        [
+          "https://www.bhgroupmiami.com/projects/aventura-mixed-use/",
+          "Current replacement development at the same address; the indexed current version names BH Group and Apollo Companies."
+        ],
+        [
+          "https://therealdeal.com/miami/2026/07/07/bh-group-apollo-cos-buy-out-aventura-city-center-stake/",
+          "July 7, 2026: original Viceroy sales launch and later buyout of Related stake."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L89",
+          "Secondary corroboration of replacement plan; differing historical unit and floor counts."
+        ]
+      ],
+      "conflicts": [
+        "Historical baseline 28 stories / 274 residences; alternative historical approved plan 26 stories / 295 units. Neither is a current Viceroy offer. Retain figures only as historical baseline, not verified current facts."
+      ],
+      "missing": [
+        "Current Viceroy completion, availability, sizes, amenities and website: not applicable to discontinued concept."
+      ]
+    },
+    {
+      "slug": "st-regis-brickell",
+      "name": "The St. Regis Residences, Miami",
+      "location": "South Brickell, Miami",
+      "address": "1809 Brickell Avenue, Miami, FL 33129",
+      "status": "Under construction; East Tower scope",
+      "configuration": "154-residence tower described by Integra; a separately documented West Tower is not included in these counts.",
+      "stories": 48,
+      "residences": 154,
+      "residence_types": [
+        "Residences",
+        "Villas and sky villas",
+        "Penthouses"
+      ],
+      "developers": [
+        "Related Group",
+        "Integra Investments"
+      ],
+      "architect": "Robert A.M. Stern Architects (RAMSA)",
+      "interior_architect": "Rockwell Group",
+      "landscape_architect": "Enea Garden Design",
+      "official_website": "https://miamisrr.com/",
+      "summary": "On the South Brickell waterfront, the East Tower pairs classical architectural proportions with contemporary residential interiors. The original 154-home program includes villas, sky villas and penthouses, with a waterfront amenity and hospitality program.",
+      "features": [
+        "Selected multi-level homes and penthouses",
+        "Private pools in select signature homes",
+        "Smart climate and lighting controls"
+      ],
+      "amenities": [
+        "Bayfront infinity pool and indoor lap pool",
+        "Private marina and beach club access",
+        "Fitness, yoga and Pilates spaces",
+        "Saunas, steam rooms and treatment facilities",
+        "Dining and social lounges, including the 31st-floor lounge",
+        "Business center and children's recreation"
+      ],
+      "sources": [
+        [
+          "https://www.integrafl.com/properties/st-regis-residences/",
+          "Developer: 48 floors, 154 residences, address, design team and Related partnership."
+        ],
+        [
+          "https://miamisrr.com/residences/",
+          "Residence types and pools in selected signature homes."
+        ],
+        [
+          "https://miamisrr.com/amenities/",
+          "Amenity program, landscape designer, technology and project location."
+        ],
+        [
+          "https://miamisrr.com/disclaimer/",
+          "East and West Tower legal distinction; amenities and features vary."
+        ]
+      ],
+      "conflicts": [
+        "New legal materials describe two separately developed towers. 154 / 48 must not be presented as the whole two-tower development."
+      ],
+      "missing": [
+        "West Tower counts, phase-specific completion dates, current floor-plan sizes, geocoordinates."
+      ]
+    },
+    {
+      "slug": "jem-residences",
+      "name": "JEM Private Residences",
+      "location": "Miami Worldcenter, Downtown Miami",
+      "address": "1016 NE 2nd Avenue, Miami, FL 33132",
+      "status": "Under construction; groundbreaking April 2024",
+      "stories": 67,
+      "residences": 259,
+      "residence_types": "Studios to four-bedroom condominiums and a penthouse collection",
+      "developers": [
+        "Naftali Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Rockwell Group; select Sky Villas by FENDI Casa",
+      "landscape_architect": "ESDA",
+      "official_website": "https://www.thejem.com/",
+      "summary": "JEM occupies the upper residential portion of a 67-story mixed-use tower in Miami Worldcenter. Naftali Group's 259 private condominiums combine wave-shaped terraces with Rockwell Group interiors and a dedicated resort amenity floor.",
+      "features": [
+        "Wraparound terraces and expansive glazing",
+        "Custom kitchen cabinetry with integrated Miele appliances",
+        "Calacatta kitchen surfaces",
+        "Select residences with freestanding soaking tubs"
+      ],
+      "amenities": [
+        "50th-floor JEM Resort Club",
+        "Pool with cabanas and indoor-outdoor lounges",
+        "Fitness and wellness facilities",
+        "Private dining and spirits tasting space",
+        "Children's room and coworking areas"
+      ],
+      "sources": [
+        [
+          "https://naftaligroup.com/press/naftali-group-launches-sales-for-jem-private-residences-in-miami-worldcenter/",
+          "Developer announcement: 67 stories, 259 condos, design and landscape team, residence types and finishes."
+        ],
+        [
+          "https://www.thejem.com/faqs",
+          "Project FAQ indexed: address, amenity floor and current development."
+        ],
+        [
+          "https://naftaligroup.com/press/miki-naftali-shrugs-at-south-florida-boom-talk-after-mamdani-win/",
+          "Construction started April 2024; 259 condos distinct from rental apartments."
+        ],
+        [
+          "https://naftaligroup.com/press/sharon-and-ozzy-osbourne-sell-their-la-condo-a-historic-los-feliz-remodel-lists-and-more-real-estate-news/",
+          "Developer-hosted press: FENDI Casa Sky Villas."
+        ]
+      ],
+      "conflicts": [
+        "Lower rental apartments are separate from the 259 private condominiums; do not report the combined building count."
+      ],
+      "missing": [
+        "Current comprehensive size range, completion date, coordinates."
+      ]
+    },
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "name": "The Residences at Mandarin Oriental, Miami",
+      "location": "Brickell Key, Miami",
+      "address": "750 Claughton Island Drive, Miami, FL 33131",
+      "status": "Under construction; groundbreaking announced October 6, 2026",
+      "configuration": "South Tower: 66 stories and 228 private residences. North Tower: 33 stories, 70 private residences, 28 hotel residences and 121 hotel rooms.",
+      "residence_types": "South: 2–5 bedrooms and duplex penthouses; North private residences: 2–4 bedrooms; North hotel residences: 1–2 bedrooms",
+      "developers": [
+        "Swire Properties"
+      ],
+      "architect": "Kohn Pedersen Fox (KPF)",
+      "interior_architect": "Tristan Auer (South); Laura Gonzalez (North private residences)",
+      "official_website": "https://mo-residencesmiami.com/",
+      "summary": "At the southern end of Brickell Key, Swire Properties is developing two distinct towers. The South Tower is dedicated to private homes; the North Tower combines private and hotel residences with the new Mandarin Oriental hotel.",
+      "features": [
+        "Open layouts with generous windows and private terraces",
+        "South Tower two- to five-bedroom homes and duplex penthouses",
+        "North Tower private homes and separately designated turnkey hotel residences"
+      ],
+      "amenities": [
+        "Landscaped resort podium with multiple pools and cabanas",
+        "Wellness and fitness facilities",
+        "Work lounges and private dining spaces",
+        "Hotel services for eligible North Tower residents; access varies by residence type"
+      ],
+      "sources": [
+        [
+          "https://press.mandarinoriental.com/miami-ground-breaking/?lang=eng",
+          "Brand release dated October 6, 2026: groundbreaking, tower-specific counts, KPF, Auer and Gonzalez."
+        ],
+        [
+          "https://swirepropertiesusa.com/construction/",
+          "Developer construction page: South/North counts and hotel keys."
+        ],
+        [
+          "https://www.swireproperties.com/en/portfolio/current-developments/the-residences-at-mandarin-oriental-miami/",
+          "Developer portfolio: address, baywalk and amenity program."
+        ],
+        [
+          "https://mo-residencesmiami.com/residences/",
+          "Official residence types, private terraces and tower-specific interiors."
+        ],
+        [
+          "https://mo-residencesmiami.com/amenities-and-services/",
+          "Official tower-specific access and services."
+        ]
+      ],
+      "conflicts": [
+        "Do not combine 121 hotel rooms with private condominium counts; published amenity areas differ by source/date, omit numeric area."
+      ],
+      "missing": [
+        "Current comprehensive residence size ranges, exact completion date, landscape architect and coordinates."
+      ]
+    },
+    {
+      "slug": "rivage-bal-harbour",
+      "name": "Rivage Bal Harbour",
+      "location": "Bal Harbour",
+      "address": "10245 Collins Avenue, Bal Harbour, FL 33154",
+      "status": "Under construction (baseline; completion date not reconfirmed)",
+      "developers": [
+        "Related Group",
+        "Two Roads Development"
+      ],
+      "architect": "Skidmore, Owings & Merrill (SOM)",
+      "interior_architect": "Rottet Studio",
+      "landscape_architect": "Enea Garden Design",
+      "official_website": "https://rivagebalharbour.com/",
+      "summary": "Rivage is an oceanfront residential development on Collins Avenue. SOM's curved architectural forms frame views of the coast, while Rottet Studio interiors and Enea landscapes connect the homes with the beachfront setting.",
+      "features": [
+        "Private elevator arrival",
+        "Large windows and generous ocean-facing terraces",
+        "Custom kitchens with Sub-Zero and Wolf appliances",
+        "Rottet Studio bathroom and wardrobe design"
+      ],
+      "amenities": [
+        "Beach club and swimming pools",
+        "Spa with hot and cold plunges and hammam",
+        "Fitness pavilion",
+        "Resident dining and social spaces",
+        "Concierge and butler services"
+      ],
+      "sources": [
+        [
+          "https://rivagebalharbour.com/residences/",
+          "Official developer site: address, residence features and finishes."
+        ],
+        [
+          "https://rivagebalharbour.com/team/",
+          "Official development and design team."
+        ],
+        [
+          "https://rivagebalharbour.com/amenities-beaches-pools/",
+          "Pools, beach club, amenity program."
+        ],
+        [
+          "https://rivagebalharbour.com/wellness-fitness/",
+          "Spa and fitness."
+        ],
+        [
+          "https://rivagebalharbour.com/services/",
+          "Butler and concierge."
+        ],
+        [
+          "https://www.som.com/projects/rivage-bal-harbour/",
+          "Architect: 24 stories, 61 units."
+        ],
+        [
+          "https://sirgroup.com/new-construction/rivage-bal-harbour/",
+          "Secondary November 2026 source: 25 stories, 56 residences."
+        ]
+      ],
+      "conflicts": [
+        "Baseline 25 stories / 56 residences conflicts with SOM 24 / 61; omit both scalar fields pending current developer fact sheet.",
+        "Rockpoint retained only in original baseline; official team page names Related and Two Roads."
+      ],
+      "missing": [
+        "Confirmed latest counts, completion date, residence size/type ranges, coordinates."
+      ]
+    },
+    {
+      "slug": "st-regis-sunny-isles",
+      "name": "The St. Regis Residences, Sunny Isles Beach",
+      "location": "Sunny Isles Beach",
+      "address": "18801 Collins Avenue, Sunny Isles Beach, FL 33160",
+      "status": "Under construction; Phase I 2028 / Phase II 2029 targeted by Fortune",
+      "configuration": "Two private residential towers; current project-site overview describes 62 stories per tower. Unit counts remain under review.",
+      "residence_types": "Two- to five-bedroom homes, Sky Villas and penthouses; configurations vary by tower",
+      "developers": [
+        "Fortune International Group",
+        "Château Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Anastassiadis",
+      "landscape_architect": "EDSA",
+      "official_website": "https://www.srresidencessunnyislesbeach.com/",
+      "summary": "Two oceanfront residential towers by Fortune and Château Group occupy a 4.7-acre site in Sunny Isles Beach. Arquitectonica's elliptical design and Anastassiadis interiors are paired with a private beach resort amenity program.",
+      "features": [
+        "Floor-to-ceiling windows and generous layouts",
+        "Private outdoor spaces",
+        "Sky Villas and penthouses with tower-specific configurations"
+      ],
+      "amenities": [
+        "Private beach club with cabanas and beach dining",
+        "Beachside pools and sunset pool deck",
+        "Wellness and fitness facilities",
+        "Private dining and social spaces",
+        "Business club and coworking facilities"
+      ],
+      "sources": [
+        [
+          "https://fortuneintlgroup.com/property/st-regis-residences/",
+          "Developer: location, team, completion targets 2028/2029."
+        ],
+        [
+          "https://www.srresidencessunnyislesbeach.com/",
+          "Official project site: construction, site, residence features, amenities and development partners."
+        ],
+        [
+          "https://srresidencessunnyislesbeach.com/",
+          "Newer indexed tower overview: 62 stories each; 170 South and 150 North."
+        ],
+        [
+          "https://www.srresidencessunnyislesbeach.com/press/first-look-into-sales-gallery-at-the-st-regis-residences-sunny-isles-beach-miami",
+          "Earlier official press: 175 South and 199 North."
+        ],
+        [
+          "https://www.srresidencessunnyislesbeach.com/press/faa-approves-heights-for-st-regis-residences-in-sunny-isles-beach",
+          "Historical design team; earlier count 194 South and 180 North."
+        ]
+      ],
+      "conflicts": [
+        "Different official publications report different counts (170/150, 175/199, 194/180); do not display a combined count or unqualified per-tower counts."
+      ],
+      "missing": [
+        "Latest legally controlling tower counts, complete tower-specific size schedules, coordinates."
+      ]
+    },
+    {
+      "slug": "the-rider",
+      "name": "The Rider Residences",
+      "location": "Wynwood / Midtown, Miami",
+      "address": "94 NE 29th Street, Miami, FL",
+      "status": "Topped off September 2026; completion targeted for 2027",
+      "stories": 12,
+      "residences": 152,
+      "residence_types": "Furnished studios, one- to three-bedroom homes and penthouses",
+      "developers": [
+        "Ciprés",
+        "Rilea Group"
+      ],
+      "architect": "Deforma Studio",
+      "interior_architect": "RADYCA",
+      "official_website": "https://www.theriderresidences.com/",
+      "summary": "The Rider is a 12-story condominium where Wynwood meets Midtown. The project offers 152 furnished residences with a design influenced by art and music; the building reached its construction topping-off milestone in September 2026.",
+      "features": [
+        "Fully furnished and finished homes",
+        "Bertazzoni appliances and custom kitchen cabinetry",
+        "Cosentino Dekton surfaces and Porcelanosa fixtures",
+        "Keyless access and smart-home technology"
+      ],
+      "amenities": [
+        "Rooftop pool and lounge",
+        "Fitness center and hammam",
+        "Vinyl listening room",
+        "Pet care facilities",
+        "Golf simulator and bicycle storage"
+      ],
+      "sources": [
+        [
+          "https://www.theriderresidences.com/",
+          "Current project site: 152 residences."
+        ],
+        [
+          "https://www.theriderresidences.com/residences",
+          "Current project site: 152 furnished residences and finishes."
+        ],
+        [
+          "https://www.theriderresidences.com/amenities",
+          "Current project site: amenities."
+        ],
+        [
+          "https://floridayimby.com/2026/09/the-rider-residences-tops-off-at-94-ne-29th-street-in-miami.html",
+          "September 15, 2026: topped off, 12 stories, 152 units and team."
+        ],
+        [
+          "https://communitynewspapers.com/biscayne-bay/vertical-construction-commences-at-the-rider-residences-in-miami/",
+          "March 2026 construction release: features and 2027 target."
+        ],
+        [
+          "https://www.hauteresidence.com/news/the-rider-residences-tops-off-in-wynwood/",
+          "October 2026 comparison: official project site 152 versus corporate Ciprés site 146."
+        ]
+      ],
+      "conflicts": [
+        "146 older baseline and corporate site vs 152 current project site and September 2026 construction reporting. Adopt 152 for review, retain 146 as superseded candidate; confirm condo documents before release."
+      ],
+      "missing": [
+        "Full current size schedule, precise coordinates, landscape architect."
+      ]
+    }
+  ]
+}

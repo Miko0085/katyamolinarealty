@@ -1,0 +1,151 @@
+{
+  "baseline": "7e6a4f0bd5eb29ba1a79690ed540734c70d1eb6b",
+  "start": 63,
+  "count": 9,
+  "rows": [
+    {
+      "slug": "anantara",
+      "route": "development-anantara.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "nobe-park",
+      "route": "development-nobe-park.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "viceroy-residences-fort-lauderdale",
+      "route": "development-viceroy-residences-fort-lauderdale.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "tula",
+      "route": "development-tula.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "shorecrest",
+      "route": "development-shorecrest.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "123-ocean",
+      "route": "development-123-ocean.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "seven-gables",
+      "route": "development-seven-gables.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "shell-bay",
+      "route": "development-shell-bay.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    },
+    {
+      "slug": "modern-garden-estates",
+      "route": "development-modern-garden-estates.html",
+      "kind": "new",
+      "checks": {
+        "changed": true,
+        "onlyEnquiryAdded": true,
+        "oneTarget": true,
+        "oneHeroCTA": true,
+        "contactLink": true,
+        "noEmbeddedForm": true,
+        "noindex": true,
+        "noLofty": true,
+        "regeneration": true
+      }
+    }
+  ]
+}

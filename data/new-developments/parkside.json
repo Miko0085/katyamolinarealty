@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-parkside",
+  "slug": "parkside",
+  "route": "development-parkside.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Parkside Residences Brickell",
+    "location": "South Brickell, Miami",
+    "address": "1741 SW 2nd Avenue, Miami, FL",
+    "stories": 8,
+    "residences": 187,
+    "status": "Under construction; seventh-floor progress reported November 25, 2026",
+    "completion": "Early 2028 (current project website target)",
+    "residence_types": "Finished and furnished studios, one- and two-bedroom homes",
+    "developers": [
+      "BI Group USA"
+    ],
+    "architect": "Kobi Karp Architecture",
+    "official_website": "https://parksidebrickell.com/"
+  },
+  "source_urls": [
+    "https://parksidebrickell.com/",
+    "https://bi-group.us/projects/parkside/",
+    "https://resident.com/real-estate/2026/04/17/parkside-residences-breaks-ground-in-brickell-marking-bi-groups-us-debut",
+    "https://floridayimby.com/2026/04/parkside-residences-breaks-ground-at-1741-sw-2nd-avenue-in-brickell-miami.html",
+    "https://profilemiami.com/miamirealestate/2026/11/25/parkside-residences-brickell-reaches-sixth-floor",
+    "https://profilemiami.com/miamirealestate/category/Construction%20Update"
+  ],
+  "content_hash": "9269377271d1d1b5106e24b62dfd6dffa266a6dddf4db77ba317828d4f1bdfa6",
+  "translatable_fields": {
+    "title": "Parkside Residences Brickell",
+    "summary": "An eight-story residential building beside Simpson Park, designed around furnished homes and a rooftop leisure deck. Construction began in spring 2026 and reached the upper floors by November.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Open living layouts",
+      "Finished and furnished homes",
+      "Glass-railed balconies",
+      "Custom lighting and integrated appliances"
+    ],
+    "amenities": [
+      "Rooftop pool and outdoor kitchen",
+      "Fitness and yoga rooms",
+      "Sauna, steam and hot/cold plunge facilities",
+      "Coworking lounge and garden"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final delivery, current size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-07",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://parksidebrickell.com/",
+        "supports": "Official project: 187 homes, 8 floors, residence features and wellness amenities; indexed early 2028 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://bi-group.us/projects/parkside/",
+        "supports": "Developer portfolio confirms 187 residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://resident.com/real-estate/2026/04/17/parkside-residences-breaks-ground-in-brickell-marking-bi-groups-us-debut",
+        "supports": "April 8 groundbreaking, address and Q2 2028 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/04/parkside-residences-breaks-ground-at-1741-sw-2nd-avenue-in-brickell-miami.html",
+        "supports": "April 16 construction report confirms developer, 8/187 and site.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.com/miamirealestate/2026/11/25/parkside-residences-brickell-reaches-sixth-floor",
+        "supports": "November 25 indexed article title/body report seventh-floor progress, Kobi Karp; sponsored coverage.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.com/miamirealestate/category/Construction%20Update",
+        "supports": "Indexed current construction coverage corroborates progress and Q1 2028 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier marketing counts vary; current project and BI Group confirm 187. Q1 vs Q2 2028 targets; use current early 2028 without guarantee. Habitat Collection remains identity-hold because it may overlap this project. No unconditional rental permission asserted."
+    ],
+    "missing": [
+      "Final delivery, current size schedule and verified coordinates"
+    ]
+  }
+}

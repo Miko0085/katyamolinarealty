@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-vista-harbour",
+  "slug": "vista-harbour",
+  "route": "development-vista-harbour.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Vista Harbor Residences & Yacht Club",
+    "location": "Miami River, Miami",
+    "address": "555 NW South River Drive, Miami, FL",
+    "status": "Pre-construction; no groundbreaking reported as of November 2026",
+    "configuration": "Recent project index describes 15 stories and 253 homes; earlier readable project page describes two 12-story towers and 242 homes. Final scope pending.",
+    "residence_types": "Studios and one- to four-bedroom homes",
+    "developers": [
+      "555 Alta Development LLC (ALTA Development)"
+    ],
+    "architect": "FormGroup Architects",
+    "official_website": "https://www.vistaharborresidences.com/"
+  },
+  "source_urls": [
+    "https://www.vistaharborresidences.com/",
+    "https://www.vistaharborresidences.com/team",
+    "https://www.vistaharborresidences.com/privacy-policy",
+    "https://nextsouthflorida.com/vista-harbor-residences-and-yacht-club-miami/"
+  ],
+  "content_hash": "4b6eede6ef1168ebae492177490899b5e02f6c9998fc1d285d1c6fb9a2cd679e",
+  "translatable_fields": {
+    "title": "Vista Harbor Residences & Yacht Club",
+    "summary": "A planned riverfront condominium with boating-oriented facilities along the Miami River. The development is designed around waterfront access, residences of varying sizes and shared leisure spaces.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "River-oriented residential layouts",
+      "Studio to four-bedroom configurations"
+    ],
+    "amenities": [
+      "Private dockage",
+      "Proposed boat-sharing program",
+      "Riverfront leisure spaces"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final approved building and unit configuration, completion, sizes",
+      "Interior and landscape attribution",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.vistaharborresidences.com/",
+        "supports": "Current search index 15/253; readable older page 12-story pair/242; layouts and marina.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.vistaharborresidences.com/team",
+        "supports": "Developer and FormGroup team, address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.vistaharborresidences.com/privacy-policy",
+        "supports": "Legal developer entity.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nextsouthflorida.com/vista-harbor-residences-and-yacht-club-miami/",
+        "supports": "November 2026 status and older 12/234 proposal.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Official versions 15/253 vs two 12-story towers/242; 2025 reporting 12/234. Omit scalar counts, do not guarantee dock rights."
+    ],
+    "missing": [
+      "Final approved building and unit configuration, completion, sizes",
+      "Interior and landscape attribution",
+      "Verified coordinates"
+    ]
+  }
+}

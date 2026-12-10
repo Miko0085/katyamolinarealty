@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-midtown-park",
+  "slug": "midtown-park",
+  "route": "development-midtown-park.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Midtown Park Residences by Proper",
+    "location": "Midtown, Miami",
+    "address": "3055 North Miami Avenue, Miami, FL",
+    "stories": 28,
+    "status": "Pre-construction; master plan special permit approved November 19, 2026",
+    "completion": "2029 (November/December 2026 approval reporting target)",
+    "configuration": "First residential tower within Midtown Park; marketing lists 288 homes, recent approval reporting describes approximately 280. Master plan permits up to 924 homes across phases.",
+    "developers": [
+      "Rosso Development",
+      "Midtown Development"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Meyer Davis Studio",
+    "landscape_architect": "Naturalficial",
+    "official_website": "https://www.midtownparkbyproper.com/"
+  },
+  "source_urls": [
+    "https://www.midtownparkbyproper.com/",
+    "https://www.properhotel.com/midtown-park/",
+    "https://midtownparkliving.com/",
+    "https://floridayimby.com/2026/11/miami-city-commission-approves-2-billion-midtown-park-mixed-use-development-in-midtown-miami.html",
+    "https://www.hauteresidence.com/news/midtown-park-wins-miami-approval-proper-residences/",
+    "https://southfloridaagentmagazine.com/2026/12/02/miami-approves-midtown-park/"
+  ],
+  "content_hash": "1c17c64a6c4d173ff9c85bd659c30b3a9f8045a62c4112a1314f9deedfcd7c39",
+  "translatable_fields": {
+    "title": "Midtown Park Residences by Proper",
+    "summary": "The first residential tower within a planned mixed-use district linking Midtown, Wynwood and the Design District. Proper Hospitality brings its design and service concept to a setting with landscaped public spaces.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Meyer Davis-designed interiors",
+      "Wraparound balconies in marketed layouts",
+      "Junior suites through larger homes and penthouses"
+    ],
+    "amenities": [
+      "Resident fitness and social spaces",
+      "Rooftop retreat",
+      "Proper hospitality-inspired services",
+      "District parks and proposed padel facilities"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final condominium count, building permit and groundbreaking",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.midtownparkbyproper.com/",
+        "supports": "Official developer site: master plan and amenity concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.properhotel.com/midtown-park/",
+        "supports": "Brand: 28 stories and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://midtownparkliving.com/",
+        "supports": "Marketing: 288 homes, layouts, interiors and older 2028 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/miami-city-commission-approves-2-billion-midtown-park-mixed-use-development-in-midtown-miami.html",
+        "supports": "November 27 approval and 2029 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/midtown-park-wins-miami-approval-proper-residences/",
+        "supports": "November 29: approximately 280 homes, approval November 19.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://southfloridaagentmagazine.com/2026/12/02/miami-approves-midtown-park/",
+        "supports": "December 2 confirmation of 2029 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "288 marketing vs approximately 280 recent reporting; omit scalar count. 924 is entire district, not first tower. Older 2028 target superseded by recent 2029 reports."
+    ],
+    "missing": [
+      "Final condominium count, building permit and groundbreaking",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

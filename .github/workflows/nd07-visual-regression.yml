@@ -1,0 +1,58 @@
+name: ND-07 visual regression
+on:
+  push:
+    branches: [feature/new-developments-catalogue-002]
+    paths:
+      - '.github/workflows/nd07-visual-regression.yml'
+      - 'scripts/qa/nd07-visual-regression.mjs'
+      - 'development-*.html'
+      - 'developments*.html'
+      - 'assets/**'
+      - 'tests/nd07-final-qa.spec.mjs'
+      - 'data/new-development-media/**'
+      - 'scripts/templates/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      VISUAL_REFERENCE_SHA: 69868e2c8c732f6b8c0c7f5080931cc1e786ac58
+      VISUAL_CANDIDATE_SHA: ${{ github.sha }}
+      VISUAL_BASELINE_STATUS: REVIEW_REQUIRED
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.VISUAL_REFERENCE_SHA }}
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned visual test dependencies
+        working-directory: candidate
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1 pixelmatch@6.0.0 pngjs@7.0.0
+          npx playwright install --with-deps chromium
+      - name: Compare screenshots
+        working-directory: candidate
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 >/tmp/mol-candidate.log 2>&1 &
+          python3 -m http.server 4174 --bind 127.0.0.1 --directory ../reference >/tmp/mol-reference.log 2>&1 &
+          for port in 4173 4174; do
+            for attempt in $(seq 1 30); do curl -fsS http://127.0.0.1:$port/ >/dev/null && break; sleep 1; done
+            curl -fsS http://127.0.0.1:$port/ >/dev/null
+          done
+          node scripts/qa/nd07-visual-regression.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nd07-visual-review
+          path: candidate/artifacts/qa/ND-07-VISUAL/
+          retention-days: 14

@@ -5,47 +5,109 @@
   "route": "development-the-residences-at-mandarin-oriental-miami.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "The Residences at Mandarin Oriental, Miami",
-    "location": "Brickell Key",
-    "configuration": "Two towers combining a Mandarin Oriental hotel and private residences",
+    "location": "Brickell Key, Miami",
+    "address": "750 Claughton Island Drive, Miami, FL 33131",
+    "status": "Under construction; groundbreaking announced October 6, 2026",
+    "configuration": "South Tower: 66 stories and 228 private residences. North Tower: 33 stories, 70 private residences, 28 hotel residences and 121 hotel rooms.",
+    "residence_types": "South: 2–5 bedrooms and duplex penthouses; North private residences: 2–4 bedrooms; North hotel residences: 1–2 bedrooms",
     "developers": [
-      "Swire Properties (with Mandarin Oriental Hotel Group)"
+      "Swire Properties"
     ],
     "architect": "Kohn Pedersen Fox (KPF)",
-    "interior_architect": "Tristan Auer (residences)"
+    "interior_architect": "Tristan Auer (South); Laura Gonzalez (North private residences)",
+    "official_website": "https://mo-residencesmiami.com/"
   },
   "source_urls": [
-    "https://www.kpf.com/project/rmomia",
-    "https://www.hospitalitynet.org/announcement/41015211/mandarin-oriental-marks-groundbreaking-of-mandarin-oriental-miami-hotel-and-residences"
+    "https://press.mandarinoriental.com/miami-ground-breaking/?lang=eng",
+    "https://swirepropertiesusa.com/construction/",
+    "https://www.swireproperties.com/en/portfolio/current-developments/the-residences-at-mandarin-oriental-miami/",
+    "https://mo-residencesmiami.com/residences/",
+    "https://mo-residencesmiami.com/amenities-and-services/"
   ],
-  "content_hash": "fc1fd62494882c04e568dadff3dd99963497f7142c237f9cbc5a30f09ffc178a",
+  "content_hash": "213bf3ba66b98a287c3c4ab0d1099d5822c8e0619ff6aa91c27d046dd4d864fb",
   "translatable_fields": {
     "title": "The Residences at Mandarin Oriental Miami",
-    "summary": "Two KPF-designed towers on Brickell Key by Swire Properties with Mandarin Oriental, combining a hotel with private residences.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "At the southern end of Brickell Key, Swire Properties is developing two distinct towers. The South Tower is dedicated to private homes; the North Tower combines private and hotel residences with the new Mandarin Oriental hotel.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Open layouts with generous windows and private terraces",
+      "South Tower two- to five-bedroom homes and duplex penthouses",
+      "North Tower private homes and separately designated turnkey hotel residences"
+    ],
+    "amenities": [
+      "Landscaped resort podium with multiple pools and cabanas",
+      "Wellness and fitness facilities",
+      "Work lounges and private dining spaces",
+      "Hotel services for eligible North Tower residents; access varies by residence type"
+    ]
   },
   "verification": {
     "corrected": [
-      "Location narrowed from \"Miami waterfront\" to Brickell Key"
+      "Do not combine 121 hotel rooms with private condominium counts; published amenity areas differ by source/date, omit numeric area."
     ],
-    "removed": [
-      "Shma landscape credit (not confirmed in current sources)"
-    ],
+    "removed": [],
     "missing_data": [
-      "stories and residence counts",
-      "completion date (2029–2030 across sources)"
+      "Current comprehensive residence size ranges, exact completion date, landscape architect and coordinates."
     ]
   },
   "media_urls": [],
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
-    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+    "note": "No new media approved, uploaded or linked."
   },
   "translation_status": {
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://press.mandarinoriental.com/miami-ground-breaking/?lang=eng",
+        "supports": "Brand release dated October 6, 2026: groundbreaking, tower-specific counts, KPF, Auer and Gonzalez.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://swirepropertiesusa.com/construction/",
+        "supports": "Developer construction page: South/North counts and hotel keys.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.swireproperties.com/en/portfolio/current-developments/the-residences-at-mandarin-oriental-miami/",
+        "supports": "Developer portfolio: address, baywalk and amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mo-residencesmiami.com/residences/",
+        "supports": "Official residence types, private terraces and tower-specific interiors.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://mo-residencesmiami.com/amenities-and-services/",
+        "supports": "Official tower-specific access and services.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Do not combine 121 hotel rooms with private condominium counts; published amenity areas differ by source/date, omit numeric area."
+    ],
+    "missing": [
+      "Current comprehensive residence size ranges, exact completion date, landscape architect and coordinates."
+    ],
+    "prior_source_facts": {
+      "name": "The Residences at Mandarin Oriental, Miami",
+      "location": "Brickell Key",
+      "configuration": "Two towers combining a Mandarin Oriental hotel and private residences",
+      "developers": [
+        "Swire Properties (with Mandarin Oriental Hotel Group)"
+      ],
+      "architect": "Kohn Pedersen Fox (KPF)",
+      "interior_architect": "Tristan Auer (residences)"
+    }
   }
 }

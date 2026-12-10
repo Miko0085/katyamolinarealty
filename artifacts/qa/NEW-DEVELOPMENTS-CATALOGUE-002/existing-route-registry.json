@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "task": "NEW-DEVELOPMENTS-CATALOGUE-002",
+  "status": "BLOCKED_MISSING_IMPORT_SOURCE",
+  "baseline": "6c6e8b6f516b84328250d919a79cb5aeab23f165",
+  "expected_counts": {
+    "existing": 20,
+    "new": 68,
+    "total": 88
+  },
+  "validation": {
+    "catalogue_cards": 20,
+    "unique_routes": 20,
+    "project_model": 19,
+    "facts_model": 19,
+    "missing_facts": 0,
+    "import_reconciliation": "NOT_RUN",
+    "new_pages_created": 0
+  },
+  "records": [
+    {
+      "route": "development-viceroy-residences.html",
+      "title": "Viceroy Residences",
+      "project_id": "nd-viceroy-residences",
+      "slug": "viceroy-residences",
+      "existing": true,
+      "template_role": "reference",
+      "identity_source": "repository-route; ID from prior import example, pending exact import reconciliation"
+    },
+    {
+      "route": "development-888-brickell.html",
+      "title": "888 Brickell",
+      "project_id": "nd-888-brickell",
+      "slug": "888-brickell",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-the-rider.html",
+      "title": "The Rider",
+      "project_id": "nd-the-rider",
+      "slug": "the-rider",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-domus-flats.html",
+      "title": "Domus Flats",
+      "project_id": "nd-domus-flats",
+      "slug": "domus-flats",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-edge-house.html",
+      "title": "Edge House",
+      "project_id": "nd-edge-house",
+      "slug": "edge-house",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-jem-residences.html",
+      "title": "Jem Residences",
+      "project_id": "nd-jem-residences",
+      "slug": "jem-residences",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-armani-casa.html",
+      "title": "Armani Casa",
+      "project_id": "nd-armani-casa",
+      "slug": "armani-casa",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-pagani.html",
+      "title": "Pagani",
+      "project_id": "nd-pagani",
+      "slug": "pagani",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-st-regis-brickell.html",
+      "title": "St Regis Brickell",
+      "project_id": "nd-st-regis-brickell",
+      "slug": "st-regis-brickell",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-ora-by-casa-tua.html",
+      "title": "ORA by Casa Tua",
+      "project_id": "nd-ora-by-casa-tua",
+      "slug": "ora-by-casa-tua",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-nomad-residences-wynwood.html",
+      "title": "NoMad Residences Wynwood",
+      "project_id": "nd-nomad-residences-wynwood",
+      "slug": "nomad-residences-wynwood",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "title": "The Residences at Mandarin Oriental Miami",
+      "project_id": "nd-the-residences-at-mandarin-oriental-miami",
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-villa-miami.html",
+      "title": "Villa Miami",
+      "project_id": "nd-villa-miami",
+      "slug": "villa-miami",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-rivage-bal-harbour.html",
+      "title": "Rivage Bal Harbour",
+      "project_id": "nd-rivage-bal-harbour",
+      "slug": "rivage-bal-harbour",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-st-regis-sunny-isles.html",
+      "title": "St Regis Sunny Isles",
+      "project_id": "nd-st-regis-sunny-isles",
+      "slug": "st-regis-sunny-isles",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-mercedes-benz-places.html",
+      "title": "Mercedes-Benz Places",
+      "project_id": "nd-mercedes-benz-places",
+      "slug": "mercedes-benz-places",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-icon-beach-hollywood.html",
+      "title": "Icon Beach Hollywood",
+      "project_id": "nd-icon-beach-hollywood",
+      "slug": "icon-beach-hollywood",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-72-park-residences.html",
+      "title": "72 Park Residences",
+      "project_id": "nd-72-park-residences",
+      "slug": "72-park-residences",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-the-well-bay-harbour-islands.html",
+      "title": "The Well Bay Harbour Islands",
+      "project_id": "nd-the-well-bay-harbour-islands",
+      "slug": "the-well-bay-harbour-islands",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    },
+    {
+      "route": "development-bentley-residences.html",
+      "title": "Bentley Residences",
+      "project_id": "nd-bentley-residences",
+      "slug": "bentley-residences",
+      "existing": true,
+      "template_role": "adapted",
+      "identity_source": "repository-model"
+    }
+  ]
+}

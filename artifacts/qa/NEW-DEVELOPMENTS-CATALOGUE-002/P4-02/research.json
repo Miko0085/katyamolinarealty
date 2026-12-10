@@ -1,0 +1,354 @@
+{
+  "batch": "P4-02",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "mercedes-benz-places",
+      "name": "Mercedes-Benz Places Miami",
+      "location": "Brickell, Miami",
+      "address": "1133 SW 2nd Avenue, Miami, FL (JDS site address)",
+      "stories": 67,
+      "status": "Partially built; construction stalled. Rescue financing reported in progress; November 2026 reporting did not confirm restart.",
+      "configuration": "Two-tower mixed-use scheme; project site markets 791 residences, JDS portfolio lists 821 units without matching scope.",
+      "residence_types": "Studio to three-bedroom condominiums",
+      "developers": [
+        "JDS Development Group",
+        "Fontainebleau Development (partner reported September 2026)"
+      ],
+      "architect": "SHoP Architects with ODP",
+      "interior_architect": "Woods Bagot",
+      "landscape_architect": "Field Operations",
+      "official_website": "https://mbzplaces.com/",
+      "summary": "A partially built mixed-use residential development in Brickell with Mercedes-Benz design input and a planned connection to Southside Park. Construction has stalled; the proposed financing package and any restart require confirmation.",
+      "features": [
+        "Studio to three-bedroom layouts",
+        "Woods Bagot residential interiors"
+      ],
+      "amenities": [
+        "Planned rooftop and garden pools",
+        "Wellness facilities",
+        "Screening room",
+        "Connection to redesigned Southside Park"
+      ],
+      "sources": [
+        [
+          "https://jdsdevelopment.com/portfolio/mercedes-benz-places-miami",
+          "Developer portfolio updated August 6: 821 units, 67 stories, address and team."
+        ],
+        [
+          "https://mbzplaces.com/",
+          "Project marketing: 791 residences, 67 stories and layouts."
+        ],
+        [
+          "https://cottonwoodmgmt.com/lender-moves-to-foreclose-on-jds-affiliates-mercedes-benz-miami-project/",
+          "April 6 lender foreclosure announcement."
+        ],
+        [
+          "https://commercialobserver.com/2026/09/mercedes-benz-miami-construction-jpmorgan/",
+          "September 30 financing negotiations and Fontainebleau partnership."
+        ],
+        [
+          "https://www.hauteresidence.com/news/mercedes-benz-places-miami-construction-financing-brickell/",
+          "November 13 reporting of continuing stoppage quoted; no restart confirmation."
+        ]
+      ],
+      "conflicts": [
+        "791 marketed condos vs 821 developer portfolio units; do not infer scope or final count. Prior 191 SW 12th Street address differs from JDS site address. JDS lists under construction but dated reporting identifies a stoppage."
+      ],
+      "missing": [
+        "Confirmed financing close, restart, delivery, unit count reconciliation, sizes and coordinates"
+      ]
+    },
+    {
+      "slug": "nomad-residences-wynwood",
+      "name": "NoMad Residences Wynwood",
+      "location": "Wynwood, Miami",
+      "address": "2700 NW 2nd Avenue, Miami, FL 33127",
+      "stories": 9,
+      "residences": 329,
+      "status": "Completed; completion announced May 6, 2026",
+      "residence_types": "Studio to two-bedroom homes",
+      "developers": [
+        "Related Group",
+        "Tricap",
+        "Sydell Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "DesignAgency",
+      "landscape_architect": "Naturalficial",
+      "official_website": "https://nomadwynwood.com/",
+      "summary": "A completed nine-story condominium in Wynwood that brings NoMad hospitality-inspired design into a residential setting. The development includes a Casa Tua Cucina dining concept and residential services.",
+      "features": [
+        "Private balconies and glazed sliding doors",
+        "Bosch kitchen appliances",
+        "Italian-designed cabinetry and stone countertops"
+      ],
+      "amenities": [
+        "Rooftop leisure facilities",
+        "Hospitality-oriented guest services",
+        "Casa Tua Cucina dining concept"
+      ],
+      "sources": [
+        [
+          "https://profilemiami.squarespace.com/miamirealestate/2026/5/6/related-group-tricap-and-sydell-group-complete-nomad-residences-wynwood-miamis-arts-district-first-hospitality-infused-condominium",
+          "May 6 completion, nine stories, 329 homes and partners."
+        ],
+        [
+          "https://fortuneintlgroup.com/property/nomad-residences/",
+          "Sales partner confirms 329 homes and 2026 completion."
+        ],
+        [
+          "https://nomadwynwood.com/residences/",
+          "Official residence features."
+        ],
+        [
+          "https://nomadwynwood.com/nomad-residences-wynwood/",
+          "Official service and Casa Tua concept."
+        ],
+        [
+          "https://www.mannpublications.com/mannreport/2026/06/09/new-york-born-miami-style/",
+          "June completion corroboration."
+        ]
+      ],
+      "conflicts": [
+        "Marketing describes flexible ownership; no blanket rental permission or current inventory guarantee. Furnishing inclusions require contract confirmation."
+      ],
+      "missing": [
+        "Current size schedule, individual availability and verified coordinates"
+      ]
+    },
+    {
+      "slug": "ora-by-casa-tua",
+      "name": "ORA by Casa Tua",
+      "location": "Brickell, Miami",
+      "address": "1210 Brickell Avenue, Miami, FL",
+      "status": "Pre-construction; pre-development financing reported December 8, 2026",
+      "configuration": "Marketed 77 stories and 540 homes; later permit reporting describes 78 stories and 533 residences.",
+      "completion": "2030 (Fortune developer portfolio target)",
+      "residence_types": "Furnished studio to four-bedroom homes",
+      "developers": [
+        "Fortune International Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "m2atelier",
+      "official_website": "https://orabycasatua.com/",
+      "summary": "A planned residential tower in Brickell organized around Casa Tua dining, social spaces and a planted sky park. Recent pre-development financing does not establish a physical construction start.",
+      "features": [
+        "Open living spaces and terraces",
+        "Italian bathroom finishes",
+        "Smart-home technology"
+      ],
+      "amenities": [
+        "Dining and gourmet market concepts",
+        "Sky park",
+        "Rooftop pools",
+        "Spa and fitness spaces"
+      ],
+      "sources": [
+        [
+          "https://fortuneintlgroup.com/property/ora-by-casa-tua/",
+          "Developer: 2030 target, layouts and design team; 1300 Brickell is sales gallery."
+        ],
+        [
+          "https://orabycasatua.com/",
+          "Official dining and leisure concept."
+        ],
+        [
+          "https://orabycasatua.com/the-residences",
+          "Indexed residence features; direct page inaccessible."
+        ],
+        [
+          "https://orabycasatua.com/amenities",
+          "Indexed amenities."
+        ],
+        [
+          "https://www.22miami.com/article/ora-by-casa-tua-50m-pre-development-loan-banesco-pacific-national-brickell-2026",
+          "December 8 pre-development loan and 533/540 count difference."
+        ],
+        [
+          "https://www.miamibuilds.com/listings/L85",
+          "Permit reporting: 78/533 versus earlier marketed figures."
+        ],
+        [
+          "https://www.hauteresidence.com/news/ora-by-casa-tua-540-residences-in-a-77-story-brickell-tower/",
+          "November marketing count and floors."
+        ]
+      ],
+      "conflicts": [
+        "77/78 stories and 533/540 residences remain unresolved; omit scalar counts. 2030 developer target differs from older 2029 estimates. No guaranteed rental rights."
+      ],
+      "missing": [
+        "Final approved counts, actual construction start, current size schedule and coordinates"
+      ]
+    },
+    {
+      "slug": "pagani",
+      "name": "Pagani Residences",
+      "location": "North Bay Village",
+      "address": "7940 West Drive, North Bay Village, FL 33141",
+      "stories": 30,
+      "residences": 70,
+      "status": "Groundbreaking announced May 2026; later physical progress not independently confirmed",
+      "configuration": "All-corner residential layouts",
+      "developers": [
+        "Riviera Horizons"
+      ],
+      "architect": "Revuelta Architecture International",
+      "interior_architect": "A++ with Pagani Arte",
+      "official_website": "https://paganiresidences.com/",
+      "summary": "A waterfront residential tower in North Bay Village with architecture by Revuelta and interiors curated with Pagani Arte. The developer announced groundbreaking in May 2026.",
+      "features": [
+        "Corner layouts with expansive terraces",
+        "Custom materials and furniture concept by Pagani Arte"
+      ],
+      "amenities": [
+        "Rooftop pool",
+        "Wellness level",
+        "Private marina and waterfront boardwalk",
+        "Automotive concierge concept"
+      ],
+      "sources": [
+        [
+          "https://paganiresidences.com/press-release/pagani-residences-breaks-ground-in-north-bay-village-defining-a-new-era-of-ultra-luxury-waterfront-living/",
+          "Official groundbreaking, 30/70, team and amenities."
+        ],
+        [
+          "https://paganiresidences.com/residences/",
+          "Official residence concept and address."
+        ],
+        [
+          "https://paganiresidences.com/amenities-services/",
+          "Official facilities and optional services."
+        ],
+        [
+          "https://paganiresidences.com/press-release/the-first-pagani-residences-in-the-world-is-set-to-launch-in-miamis-north-bay-village/",
+          "Original 2027 target, older launch program."
+        ],
+        [
+          "https://www.thepaganigroup.com/new-development/pagani-residences",
+          "Secondary 2028 estimate."
+        ],
+        [
+          "https://www.miamiluxurywaterfront.com/updates/north-bay-village",
+          "May 15 groundbreaking chronology."
+        ]
+      ],
+      "conflicts": [
+        "Original 2027 vs secondary 2028 delivery estimates; no current developer commitment verified. Optional private garages and memberships are not included automatically."
+      ],
+      "missing": [
+        "Latest physical construction milestone, confirmed completion and current sizes, coordinates"
+      ]
+    },
+    {
+      "slug": "the-well-bay-harbour-islands",
+      "name": "THE WELL Bay Harbor Islands",
+      "location": "Bay Harbor Islands",
+      "address": "1177 Kane Concourse, Bay Harbor Islands, FL",
+      "status": "Residential TCO and opening reported April 2026; final certificate not verified",
+      "configuration": "Terra portfolio describes 66 condominiums; October office refinancing coverage reports 65, earlier marketing 54. Floor counts also differ.",
+      "developers": [
+        "Terra (1177 Bay Harbor Islands, LLC)"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis",
+      "official_website": "https://www.terragroup.com/projects/the-well-bay-harbor-islands/",
+      "summary": "A wellness-oriented residential and office development in Bay Harbor Islands. The residential component received temporary occupancy approval in 2026, with a wellness club and separate office space integrated into the wider project.",
+      "features": [
+        "Wellness-oriented interior design",
+        "Meyer Davis residential interiors"
+      ],
+      "amenities": [
+        "Fitness and wellness center",
+        "Treatment facilities",
+        "Rooftop leisure spaces"
+      ],
+      "sources": [
+        [
+          "https://www.terragroup.com/projects/the-well-bay-harbor-islands/",
+          "Terra lists 66 homes and wellness facilities, developer and team."
+        ],
+        [
+          "https://www.costar.com/article/743388635/new-york-based-wellness-company-opens-its-first-branded-condos-in-miami-area-island-town?edition=us",
+          "April 3 opening and TCO, 1177 Kane Concourse."
+        ],
+        [
+          "https://www.connectcre.com/stories/terra-secures-183-75m-refi-on-bay-harbor-islands-office-venture/",
+          "October 14 office refinancing; reports eight floors and 65 homes."
+        ],
+        [
+          "https://www.edgewaterbay.com/the-well/",
+          "Earlier marketing lists 54 homes."
+        ],
+        [
+          "https://joshsteinrealtor.com/miami-luxury-condos/the-well-bay-harbor-islands/",
+          "Source chronology notes nine floors and 66 homes in Terra portfolio."
+        ]
+      ],
+      "conflicts": [
+        "54/65/66 homes; eight vs nine floors; retain attributed figures rather than scalar count. Office completion is distinct from residential TCO."
+      ],
+      "missing": [
+        "Final residential CO, condominium declaration counts, current residence sizes and coordinates"
+      ]
+    },
+    {
+      "slug": "villa-miami",
+      "name": "Villa Miami",
+      "location": "Edgewater, Miami",
+      "address": "710 NE 29th Street, Miami, FL 33137",
+      "residences": 70,
+      "status": "Topped out October 2026; milestone celebrated November 11, 2026",
+      "configuration": "Terra portfolio lists 55 stories; construction reports and official project press describe 56.",
+      "completion": "2027 (Terra target)",
+      "residence_types": "Half-floor and full-floor residences",
+      "developers": [
+        "Terra",
+        "One Thousand Group",
+        "Major Food Group (hospitality partner)"
+      ],
+      "architect": "ODP Architecture & Design",
+      "interior_architect": "Charles & Co. (Vicky Charles)",
+      "official_website": "https://villamiami.com/",
+      "summary": "A bayfront residential tower in Edgewater with half-floor and full-floor homes and a hospitality program shaped by Major Food Group. The building reached its full structural height in October 2026.",
+      "features": [
+        "Chef-oriented kitchens",
+        "Spacious half-floor and full-floor layouts"
+      ],
+      "amenities": [
+        "Copper Club private residential facilities",
+        "Dining and culinary services",
+        "Fitness and spa spaces"
+      ],
+      "sources": [
+        [
+          "https://www.terragroup.com/projects/villa-miami",
+          "Terra: 55 stories, 2027 target and residential concept."
+        ],
+        [
+          "https://villamiami.com/press/major-food-group-breaks-ground-on-miami-condo/?article_id=30",
+          "Official project press: 56 stories and layout types."
+        ],
+        [
+          "https://villamiami.com/press/nba-player-brandon-knight-purchases-at-villa-miami-major-food-groups-first-branded-residence/?article_id=37",
+          "Official press: 70 homes, 2027 target and Copper Club."
+        ],
+        [
+          "https://floridayimby.com/2026/10/villa-miami-stands-topped-out-at-710-ne-29th-street-in-edgewater.html",
+          "Indexed October 28 topping out, 56/70; direct page unavailable."
+        ],
+        [
+          "https://worldredeye.com/2026/11/villa-miami-residences-top-out-celebration-at-zzs-club/",
+          "November 11 topping-out event confirms milestone."
+        ]
+      ],
+      "conflicts": [
+        "55/56 stories; omit scalar count. Approximate layout sizes are not an exhaustive current size schedule."
+      ],
+      "missing": [
+        "Final floor count convention, full sizes and verified coordinates"
+      ]
+    }
+  ]
+}

@@ -5,39 +5,54 @@
   "route": "development-villa-miami.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Villa Miami",
-    "location": "Edgewater",
+    "location": "Edgewater, Miami",
     "address": "710 NE 29th Street, Miami, FL 33137",
-    "status": "Under construction",
+    "residences": 70,
+    "status": "Topped out October 2026; milestone celebrated November 11, 2026",
+    "configuration": "Terra portfolio lists 55 stories; construction reports and official project press describe 56.",
+    "completion": "2027 (Terra target)",
+    "residence_types": "Half-floor and full-floor residences",
     "developers": [
       "Terra",
       "One Thousand Group",
-      "Major Food Group"
+      "Major Food Group (hospitality partner)"
     ],
     "architect": "ODP Architecture & Design",
-    "interior_architect": "Charles & Co. (Vicky Charles)"
+    "interior_architect": "Charles & Co. (Vicky Charles)",
+    "official_website": "https://villamiami.com/"
   },
   "source_urls": [
-    "https://terragroup.com/projects/villa-miami",
-    "https://hospitalitydesign.com/news/villa-edgewater-miami/148977"
+    "https://www.terragroup.com/projects/villa-miami",
+    "https://villamiami.com/press/major-food-group-breaks-ground-on-miami-condo/?article_id=30",
+    "https://villamiami.com/press/nba-player-brandon-knight-purchases-at-villa-miami-major-food-groups-first-branded-residence/?article_id=37",
+    "https://floridayimby.com/2026/10/villa-miami-stands-topped-out-at-710-ne-29th-street-in-edgewater.html",
+    "https://worldredeye.com/2026/11/villa-miami-residences-top-out-celebration-at-zzs-club/"
   ],
-  "content_hash": "d2ccd33efdce230bc8054e9c2fe1b6632b80d18861d57052fc5ebf8c67863fae",
+  "content_hash": "9f066201eecbccc9f662e2c0b18d0c386c87839078136d151f71228cc92d1b33",
   "translatable_fields": {
     "title": "Villa Miami",
-    "summary": "A bayfront Edgewater tower at 710 NE 29th Street by Terra, One Thousand Group and Major Food Group, with ODP architecture and Charles & Co. interiors.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A bayfront residential tower in Edgewater with half-floor and full-floor homes and a hospitality program shaped by Major Food Group. The building reached its full structural height in October 2026.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Chef-oriented kitchens",
+      "Spacious half-floor and full-floor layouts"
+    ],
+    "amenities": [
+      "Copper Club private residential facilities",
+      "Dining and culinary services",
+      "Fitness and spa spaces"
+    ]
   },
   "verification": {
     "corrected": [
-      "Address 710 NE 29th Street (previously 700 NE 29th St)"
+      "55/56 stories; omit scalar count. Approximate layout sizes are not an exhaustive current size schedule."
     ],
-    "removed": [
-      "55 stories and 70 units (sources give 55–58 stories and 50–72 residences)"
-    ],
+    "removed": [],
     "missing_data": [
-      "story and residence counts"
+      "Final floor count convention, full sizes and verified coordinates"
     ]
   },
   "media_urls": [],
@@ -49,5 +64,55 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.terragroup.com/projects/villa-miami",
+        "supports": "Terra: 55 stories, 2027 target and residential concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://villamiami.com/press/major-food-group-breaks-ground-on-miami-condo/?article_id=30",
+        "supports": "Official project press: 56 stories and layout types.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://villamiami.com/press/nba-player-brandon-knight-purchases-at-villa-miami-major-food-groups-first-branded-residence/?article_id=37",
+        "supports": "Official press: 70 homes, 2027 target and Copper Club.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/10/villa-miami-stands-topped-out-at-710-ne-29th-street-in-edgewater.html",
+        "supports": "Indexed October 28 topping out, 56/70; direct page unavailable.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://worldredeye.com/2026/11/villa-miami-residences-top-out-celebration-at-zzs-club/",
+        "supports": "November 11 topping-out event confirms milestone.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "55/56 stories; omit scalar count. Approximate layout sizes are not an exhaustive current size schedule."
+    ],
+    "missing": [
+      "Final floor count convention, full sizes and verified coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Villa Miami",
+      "location": "Edgewater",
+      "address": "710 NE 29th Street, Miami, FL 33137",
+      "status": "Under construction",
+      "developers": [
+        "Terra",
+        "One Thousand Group",
+        "Major Food Group"
+      ],
+      "architect": "ODP Architecture & Design",
+      "interior_architect": "Charles & Co. (Vicky Charles)"
+    }
   }
 }

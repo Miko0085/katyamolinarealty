@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-delano",
+  "slug": "delano",
+  "route": "development-delano.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Delano Residences & Hotel Miami",
+    "location": "Downtown Miami",
+    "address": "400 Biscayne Boulevard, Miami, FL 33132",
+    "stories": 90,
+    "status": "Pre-construction; active sales; no groundbreaking independently confirmed",
+    "configuration": "PMG narrative describes 421 residences; structured portfolio field lists 431. Separate hotel and residential collections.",
+    "developers": [
+      "Property Markets Group (PMG)"
+    ],
+    "architect": "Carlos Ott and CUBE 3",
+    "interior_architect": "Meyer Davis",
+    "official_website": "https://www.delanomiamiresidences.com/"
+  },
+  "source_urls": [
+    "https://propertymg.com/portfolio/delano-residences-residences-hotel",
+    "https://ennismore.com/ennismore-announces-first-ever-delano-branded-residences/",
+    "https://pro.groundbreak.city/miami/projects/80b507a0-535a-4f97-85df-0cfef7cc142b",
+    "https://www.bisnow.com/news/south-florida/construction-development/pmg-supertall-ennismore-delano-waldorf-astoria-133324"
+  ],
+  "content_hash": "a948f18c2bf8a67eca0853daa9605cb4b8a5a9722e825dda04891ea8d06f6c04",
+  "translatable_fields": {
+    "title": "Delano Residences Miami",
+    "summary": "A planned 90-story Downtown Miami tower bringing the Delano brand into residential living alongside a hotel program. The design includes a high-level observation deck, dining and dedicated wellness facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Finished residences in distinct collections",
+      "Expansive city and water views",
+      "Interiors by Meyer Davis"
+    ],
+    "amenities": [
+      "Garden-level resort pool and sky pool",
+      "Delano members club and cultural programming",
+      "Spa and fitness studio",
+      "Observation deck and restaurants"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final residential count, construction start, completion and size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/delano-residences-residences-hotel",
+        "supports": "PMG: 90 floors, 421 in narrative and 431 in fact field, team and amenities; active sales.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://ennismore.com/ennismore-announces-first-ever-delano-branded-residences/",
+        "supports": "February 2026 brand launch, distinct from Miami Beach hotel.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://pro.groundbreak.city/miami/projects/80b507a0-535a-4f97-85df-0cfef7cc142b",
+        "supports": "Proposed project at 400 Biscayne Boulevard.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.bisnow.com/news/south-florida/construction-development/pmg-supertall-ennismore-delano-waldorf-astoria-133324",
+        "supports": "February 2026 launch reporting: 421 units and 90 stories.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "PMG portfolio has 421 vs 431 within same page; omit scalar count. Do not confuse with existing Delano Miami Beach hotel or adjacent Waldorf Astoria."
+    ],
+    "missing": [
+      "Final residential count, construction start, completion and size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

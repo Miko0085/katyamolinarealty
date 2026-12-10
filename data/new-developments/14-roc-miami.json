@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-14-roc-miami",
+  "slug": "14-roc-miami",
+  "route": "development-14-roc-miami.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "14 ROC",
+    "location": "Arts & Entertainment District, Downtown Miami",
+    "address": "125 NE 14th Street, Miami, FL 33132",
+    "stories": 31,
+    "residences": 283,
+    "status": "Under construction; groundbreaking reported in 2026",
+    "residence_types": "Studio, one- and two-bedroom residences",
+    "residence_sizes": "418–951 sq ft (official residence page)",
+    "developers": [
+      "14th Street Miami Investments (GFO Investments affiliate)"
+    ],
+    "architect": "RSP Architects",
+    "interior_architect": "March and White Design (MAWD)",
+    "official_website": "https://14roc.com/"
+  },
+  "source_urls": [
+    "https://14roc.com/",
+    "https://14roc.com/residences/",
+    "https://14roc.com/amenities/",
+    "https://lefferts.com/portfolio/14-roc/",
+    "https://www.miamitodaynews.com/2026/07/22/tower-of-small-condos-rising-in-arts-entertainment-district/",
+    "https://www.miamibuilds.com/listings/L42"
+  ],
+  "content_hash": "acda33ff3613c698ec98d2ce561ea23d2f9e39288442336e019a9dbf05af0c23",
+  "translatable_fields": {
+    "title": "14 ROC",
+    "summary": "A residential tower in Miami’s Arts & Entertainment District with a sculptural base, compact urban homes and shared work, recreation and wellness spaces.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Open living layouts",
+      "Balconies with full-height glazed doors",
+      "Ten-foot ceilings",
+      "Smart-home controls"
+    ],
+    "amenities": [
+      "Rooftop swimming pool",
+      "Shared work lounges",
+      "Fitness and yoga spaces",
+      "Indoor entertainment areas"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed completion date",
+      "Current landscape architect",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://14roc.com/",
+        "supports": "Current indexed project homepage: 31 floors and 283 homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://14roc.com/residences/",
+        "supports": "Indexed residence page: sizes, configurations and finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://14roc.com/amenities/",
+        "supports": "Indexed amenities page: work, wellness and recreation.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://lefferts.com/portfolio/14-roc/",
+        "supports": "Portfolio: RSP and MAWD.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamitodaynews.com/2026/07/22/tower-of-small-condos-rising-in-arts-entertainment-district/",
+        "supports": "July 22 report: construction and building counts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L42",
+        "supports": "Secondary address and development entity confirmation.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Older marketing describes 32 floors and varying size ranges. Use current project site 31 and 418–951; completion 2027/2028 remains unconfirmed."
+    ],
+    "missing": [
+      "Confirmed completion date",
+      "Current landscape architect",
+      "Verified coordinates"
+    ]
+  }
+}

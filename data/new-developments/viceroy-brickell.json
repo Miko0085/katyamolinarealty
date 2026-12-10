@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-viceroy-brickell",
+  "slug": "viceroy-brickell",
+  "route": "development-viceroy-brickell.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Viceroy Brickell — The Residences",
+    "location": "Brickell, Miami",
+    "address": "77 SE 5th Street, Miami, FL 33131",
+    "stories": 45,
+    "status": "Completed; opening reported May 6, 2026",
+    "configuration": "Standalone residential tower with city flats and penthouse levels; final total unit count under review.",
+    "residence_types": "Studios to two-bedroom homes, city flats and penthouses",
+    "developers": [
+      "Related Group",
+      "GTIS Partners"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Meyer Davis",
+    "official_website": "https://viceroybrickellresidences.com/"
+  },
+  "source_urls": [
+    "https://viceroybrickellresidences.com/",
+    "https://viceroybrickellresidences.com/amenities/",
+    "https://floridayimby.com/2026/05/viceroy-brickell-the-residences-opens-in-miamis-brickell-district-as-brands-first-standalone-residential-tower-globally.html",
+    "https://joshsteinrealtor.com/miami-luxury-condos/viceroy-brickell-residences/"
+  ],
+  "content_hash": "e94b637b4a87cad943201f997248c88bb27a4c80e09009db273d0b8b6893ac9b",
+  "translatable_fields": {
+    "title": "Viceroy Brickell — The Residences",
+    "summary": "Viceroy’s standalone residential tower at the Miami River entrance to Brickell is a completed condominium. The design combines contemporary interiors with hospitality-oriented shared facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Open Italian-style kitchens",
+      "Water and skyline outlooks depending on unit",
+      "City flats and penthouse configurations"
+    ],
+    "amenities": [
+      "Resort pool and café",
+      "Fitness and spa facilities",
+      "Screening room",
+      "Wine tasting salon",
+      "Sports simulator and billiards lounge"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final condo unit count",
+      "Full size schedule including penthouses",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://viceroybrickellresidences.com/",
+        "supports": "Official project site: Meyer Davis, residence and amenity details.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://viceroybrickellresidences.com/amenities/",
+        "supports": "Official amenities and 45-story description.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/05/viceroy-brickell-the-residences-opens-in-miamis-brickell-district-as-brands-first-standalone-residential-tower-globally.html",
+        "supports": "May 6 opening report, team, 420 residences and 56 city flats description.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/miami-luxury-condos/viceroy-brickell-residences/",
+        "supports": "Independent comparison and project address.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "420, 442 and 498 appear in source history; opening report also mentions 56 city flats. Do not aggregate or publish a scalar total."
+    ],
+    "missing": [
+      "Final condo unit count",
+      "Full size schedule including penthouses",
+      "Verified coordinates"
+    ]
+  }
+}

@@ -5,35 +5,52 @@
   "route": "development-edge-house.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Edge House Miami",
-    "location": "Edgewater",
+    "location": "Edgewater, Miami",
     "address": "1837 NE 4th Avenue, Miami, FL",
-    "status": "Under construction",
     "stories": 57,
+    "residences": 608,
+    "status": "Under construction; vertical construction reported in 2026",
     "developers": [
       "Grupo T&C"
     ],
-    "architect": "Kobi Karp",
-    "interior_architect": "Adriana Hoyos Design Studio"
+    "architect": "Kobi Karp Architecture & Interior Design",
+    "interior_architect": "Adriana Hoyos Design Studio",
+    "official_website": "https://edgehousemiami.com/"
   },
   "source_urls": [
-    "https://floridayimby.com/2025/04/57-story-edge-house-miami-breaks-ground-at-1837-ne-4th-avenue-in-edgewater-miami.html",
-    "https://profilemiamire.com/miamirealestate/2025/3/28/grupo-tampc-breaks-ground-on-edge-house-miami-in-edgewater"
+    "https://edgehousemiami.com/amenities/",
+    "https://thornton-inc.com/projects/edge-house-miami",
+    "https://floridayimby.com/2026/05/foundation-work-advances-for-edge-house-miami-at-1825-ne-4th-avenue-in-edgewater.html",
+    "https://theconstructionbroadsheet.com/edge-house-miami-starts-vertical-construction-p2285-174.htm",
+    "https://www.miamicondoinvestments.com/edge-house-condos",
+    "https://thea.studio/building-edge-house-miami.html"
   ],
-  "content_hash": "b6683691c4275ad305dfe91f75f9dcc2c8c820c1c93fae9b58487089de65d6ab",
+  "content_hash": "eec3540c9c0bcb7428cc8c20b3113fbaae91ec8687b1c3c6d14400508870f0ad",
   "translatable_fields": {
     "title": "Edge House",
-    "summary": "A 57-story Edgewater tower under construction at 1837 NE 4th Avenue by Grupo T&C, with Kobi Karp architecture and furnished, home-sharing-friendly residences.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A planned furnished residential tower in Edgewater with a flexible-stay concept and shared wellness, social and work facilities. Foundation work advanced in 2026 and vertical construction has been reported.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Finished and furnished homes",
+      "Studio through three-bedroom layout options"
+    ],
+    "amenities": [
+      "Two pools and poolside bar",
+      "Fitness and wellness facilities",
+      "Lobby lounge and gourmet market",
+      "Resident lounge and library"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "1825 and 1837 NE 4th Avenue appear for same site; retain baseline 1837 pending parcel confirmation. Earlier 55/592 superseded by construction reporting 57/608. No guaranteed rental rights."
+    ],
     "removed": [],
     "missing_data": [
-      "residence count (592–608 across sources)",
-      "completion date"
+      "Parcel-specific address, current delivery target, size schedule and coordinates"
     ]
   },
   "media_urls": [],
@@ -45,5 +62,59 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://edgehousemiami.com/amenities/",
+        "supports": "Official amenities and service concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thornton-inc.com/projects/edge-house-miami",
+        "supports": "Contractor: 57 stories and Grupo T&C.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/05/foundation-work-advances-for-edge-house-miami-at-1825-ne-4th-avenue-in-edgewater.html",
+        "supports": "May construction report: 57/608, alternate site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://theconstructionbroadsheet.com/edge-house-miami-starts-vertical-construction-p2285-174.htm",
+        "supports": "September construction reporting: foundation completed and vertical start.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamicondoinvestments.com/edge-house-condos",
+        "supports": "608 furnished homes and layouts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://thea.studio/building-edge-house-miami.html",
+        "supports": "Secondary 1837 address, July vertical start and 2028 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "1825 and 1837 NE 4th Avenue appear for same site; retain baseline 1837 pending parcel confirmation. Earlier 55/592 superseded by construction reporting 57/608. No guaranteed rental rights."
+    ],
+    "missing": [
+      "Parcel-specific address, current delivery target, size schedule and coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Edge House Miami",
+      "location": "Edgewater",
+      "address": "1837 NE 4th Avenue, Miami, FL",
+      "status": "Under construction",
+      "stories": 57,
+      "developers": [
+        "Grupo T&C"
+      ],
+      "architect": "Kobi Karp",
+      "interior_architect": "Adriana Hoyos Design Studio"
+    }
   }
 }

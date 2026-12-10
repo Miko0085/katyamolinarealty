@@ -5,35 +5,54 @@
   "route": "development-72-park-residences.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "72 Park",
     "location": "North Beach, Miami Beach",
     "address": "580 72nd Street, Miami Beach, FL 33141",
-    "status": "Completed (2025)",
     "stories": 22,
+    "residences": 206,
+    "status": "Completed in 2025; operating",
+    "residence_types": "Studio to three-bedroom homes (confirm individual layouts)",
     "developers": [
       "Lefferts"
     ],
     "architect": "Built Form",
-    "interior_architect": "Urban Robot Associates"
+    "interior_architect": "Urban Robot Associates",
+    "official_website": "https://72park.com/"
   },
   "source_urls": [
+    "https://72park.com/",
+    "https://72park.com/amenities/",
     "https://www.multihousingnews.com/lefferts-delivers-miami-beach-condo-tower/",
-    "https://floridayimby.com/2023/08/72-park-residences-continues-construction-at-580-72nd-st-miami-beach-florida-33141.html"
+    "https://www.hauteresidence.com/72-park/",
+    "https://joshsteinrealtor.com/miami-luxury-condos/72-park-miami-beach/"
   ],
-  "content_hash": "199b8932c400e1c16cbc957f2b5a9fbdc9672e452e01c13a56f837cf1324c9f4",
+  "content_hash": "90f11772e7c72179cfcb8243655768dc0c2495b7b314ef4acc62d0dec5ea2d14",
   "translatable_fields": {
     "title": "72 Park Residences",
-    "summary": "A completed 22-story residential tower at 580 72nd Street in North Beach, developed by Lefferts with architecture by Built Form.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A completed residential tower in North Beach with open layouts and an extensive fifth-floor leisure deck. Its amenities connect indoor work and fitness spaces with outdoor recreation near the beach.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Open living layouts",
+      "Floor-to-ceiling glazing"
+    ],
+    "amenities": [
+      "150-foot pool and cabanas",
+      "Fitness center and yoga lounge",
+      "Coworking and social lounge",
+      "Children’s playroom and pet spa",
+      "Beach service subject to membership terms"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "206 adopted as completion-report count, not independently reconciled against condominium declaration; prior source snapshot omitted conflicting counts. No unconditional rental permission asserted."
+    ],
     "removed": [],
     "missing_data": [
-      "residence count (sources disagree)",
-      "current residence sizes and layouts"
+      "Condominium declaration count and current full layout/size schedule",
+      "Verified coordinates"
     ]
   },
   "media_urls": [],
@@ -45,5 +64,55 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://72park.com/",
+        "supports": "Official 22 stories, developer and residence concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://72park.com/amenities/",
+        "supports": "Official amenity program and building address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.multihousingnews.com/lefferts-delivers-miami-beach-condo-tower/",
+        "supports": "2025 delivery reporting.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/72-park/",
+        "supports": "November 2026 review corroborates 206 units and 22 stories.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/miami-luxury-condos/72-park-miami-beach/",
+        "supports": "References March 2025 closing reports, 206 units and published size range.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "206 adopted as completion-report count, not independently reconciled against condominium declaration; prior source snapshot omitted conflicting counts. No unconditional rental permission asserted."
+    ],
+    "missing": [
+      "Condominium declaration count and current full layout/size schedule",
+      "Verified coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "72 Park",
+      "location": "North Beach, Miami Beach",
+      "address": "580 72nd Street, Miami Beach, FL 33141",
+      "status": "Completed (2025)",
+      "stories": 22,
+      "developers": [
+        "Lefferts"
+      ],
+      "architect": "Built Form",
+      "interior_architect": "Urban Robot Associates"
+    }
   }
 }

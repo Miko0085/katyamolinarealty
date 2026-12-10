@@ -5,15 +5,15 @@
   "route": "development-nomad-residences-wynwood.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "NoMad Residences Wynwood",
-    "location": "Wynwood",
-    "address": "2700 NW 2nd Avenue, Miami, FL",
-    "status": "Completed and open",
+    "location": "Wynwood, Miami",
+    "address": "2700 NW 2nd Avenue, Miami, FL 33127",
     "stories": 9,
     "residences": 329,
-    "residence_types": "Studio to two bedrooms",
+    "status": "Completed; completion announced May 6, 2026",
+    "residence_types": "Studio to two-bedroom homes",
     "developers": [
       "Related Group",
       "Tricap",
@@ -21,25 +21,40 @@
     ],
     "architect": "Arquitectonica",
     "interior_architect": "DesignAgency",
-    "landscape_architect": "Naturalficial"
+    "landscape_architect": "Naturalficial",
+    "official_website": "https://nomadwynwood.com/"
   },
   "source_urls": [
-    "https://hospitalitydesign.com/news/nomad-residences-wynwood-miami/630239",
-    "https://arquitectonica.com/architecture/?p=17307"
+    "https://profilemiami.squarespace.com/miamirealestate/2026/5/6/related-group-tricap-and-sydell-group-complete-nomad-residences-wynwood-miamis-arts-district-first-hospitality-infused-condominium",
+    "https://fortuneintlgroup.com/property/nomad-residences/",
+    "https://nomadwynwood.com/residences/",
+    "https://nomadwynwood.com/nomad-residences-wynwood/",
+    "https://www.mannpublications.com/mannreport/2026/06/09/new-york-born-miami-style/"
   ],
-  "content_hash": "277e7435b7d136c9765090fe8e8063c1548d0dc24f628950f24920c5e63ef632",
+  "content_hash": "ed860ed0050a2448dc07322f457e86099f193f37625e3c627b149cbda53f456d",
   "translatable_fields": {
     "title": "NoMad Residences Wynwood",
-    "summary": "A completed nine-story NoMad-branded condominium at 2700 NW 2nd Avenue next to the Wynwood Walls, with 329 studio to two-bedroom residences and a Casa Tua Cucina.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+    "summary": "A completed nine-story condominium in Wynwood that brings NoMad hospitality-inspired design into a residential setting. The development includes a Casa Tua Cucina dining concept and residential services.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Private balconies and glazed sliding doors",
+      "Bosch kitchen appliances",
+      "Italian-designed cabinetry and stone countertops"
+    ],
     "amenities": [
-      "Casa Tua Cucina on the ground floor"
+      "Rooftop leisure facilities",
+      "Hospitality-oriented guest services",
+      "Casa Tua Cucina dining concept"
     ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Marketing describes flexible ownership; no blanket rental permission or current inventory guarantee. Furnishing inclusions require contract confirmation."
+    ],
     "removed": [],
-    "missing_data": []
+    "missing_data": [
+      "Current size schedule, individual availability and verified coordinates"
+    ]
   },
   "media_urls": [],
   "media_rights": {
@@ -50,5 +65,59 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://profilemiami.squarespace.com/miamirealestate/2026/5/6/related-group-tricap-and-sydell-group-complete-nomad-residences-wynwood-miamis-arts-district-first-hospitality-infused-condominium",
+        "supports": "May 6 completion, nine stories, 329 homes and partners.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://fortuneintlgroup.com/property/nomad-residences/",
+        "supports": "Sales partner confirms 329 homes and 2026 completion.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nomadwynwood.com/residences/",
+        "supports": "Official residence features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nomadwynwood.com/nomad-residences-wynwood/",
+        "supports": "Official service and Casa Tua concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.mannpublications.com/mannreport/2026/06/09/new-york-born-miami-style/",
+        "supports": "June completion corroboration.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Marketing describes flexible ownership; no blanket rental permission or current inventory guarantee. Furnishing inclusions require contract confirmation."
+    ],
+    "missing": [
+      "Current size schedule, individual availability and verified coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "NoMad Residences Wynwood",
+      "location": "Wynwood",
+      "address": "2700 NW 2nd Avenue, Miami, FL",
+      "status": "Completed and open",
+      "stories": 9,
+      "residences": 329,
+      "residence_types": "Studio to two bedrooms",
+      "developers": [
+        "Related Group",
+        "Tricap",
+        "Sydell Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "DesignAgency",
+      "landscape_architect": "Naturalficial"
+    }
   }
 }

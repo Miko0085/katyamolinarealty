@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-avenia-aventura",
+  "slug": "avenia-aventura",
+  "route": "development-avenia-aventura.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Avenia by FENDI Casa",
+    "location": "Aventura",
+    "address": "20605 NE 34th Avenue, Aventura, FL 33180",
+    "residences": 22,
+    "status": "Pre-construction; permitting reported in 2025, no later groundbreaking confirmed",
+    "residence_types": "Three- and four-bedroom homes and penthouses",
+    "developers": [
+      "Vertical Developments"
+    ],
+    "architect": "Kobi Karp",
+    "interior_architect": "FENDI Casa and The One Atelier",
+    "landscape_architect": "L&ND Design",
+    "official_website": "https://aveniaaventura.com/"
+  },
+  "source_urls": [
+    "https://aveniaaventura.com/",
+    "https://www.rehubmiami.com/blog/avenia-aventura-guide",
+    "https://www.miamicondoinvestments.com/avenia-aventura-condos",
+    "https://realvista.com/new-developments/avenia-by-fendi-casa/"
+  ],
+  "content_hash": "cf318480e90fcc8849f247693acb854c4a82289a6059b37128afbae8ffd0b153",
+  "translatable_fields": {
+    "title": "Avenia by FENDI Casa",
+    "summary": "A limited collection of waterfront homes in Aventura, with Italian interiors, marina access and a rooftop leisure program. The residences are conceived around generous living spaces and views of the surrounding waterways.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator arrival",
+      "Italian kitchens with quartz worktops and Sub-Zero/Wolf appliances",
+      "Ten-foot ceilings; higher ceilings in penthouses",
+      "Integrated home technology"
+    ],
+    "amenities": [
+      "Rooftop pool, dining and relaxation areas",
+      "Private marina (14 slips in current marketing)",
+      "Fitness and spa with sauna, steam and cold plunge",
+      "Screening room and golf simulator"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed floor count and completion",
+      "Full size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-02",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://aveniaaventura.com/",
+        "supports": "Official: 22 homes, features, amenity program, Kobi Karp, FENDI Casa, The One Atelier and L&ND.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/avenia-aventura-guide",
+        "supports": "November 2026 secondary review: Vertical Developments, preconstruction and permitting history.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamicondoinvestments.com/avenia-aventura-condos",
+        "supports": "Secondary layouts and development attribution.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://realvista.com/new-developments/avenia-by-fendi-casa/",
+        "supports": "December 7 secondary status and address/target date comparison.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Older delivery 2026/2027 versus recent 2028 expectations; omit date until confirmed by developer. Floor counts differ; no scalar stories. Site address retained from import and secondary project record."
+    ],
+    "missing": [
+      "Confirmed floor count and completion",
+      "Full size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

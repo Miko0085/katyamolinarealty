@@ -5,34 +5,53 @@
   "route": "development-888-brickell.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
-    "name": "888 Brickell by Dolce&Gabbana",
-    "location": "Brickell",
-    "address": "888 Brickell Avenue, Miami, FL",
-    "stories": 90,
+    "name": "888 Brickell Dolce&Gabbana Miami",
+    "location": "Brickell, Miami",
+    "address": "888 Brickell Avenue, Miami, FL 33131",
     "residences": 259,
+    "status": "Planned; developer lists under construction, but physical tower construction not independently confirmed; equity investor search reported October 2026",
+    "configuration": "Marketed 90-story condominium-hotel; differing floor counts reported in filings.",
+    "residence_types": "One- to four-bedroom hybrid residences",
     "developers": [
       "JDS Development Group"
     ],
-    "architect": "Studio Sofield (design); ODP Architecture & Design (architect of record)",
-    "interior_architect": "Dolce&Gabbana"
+    "architect": "Studio Sofield (facade concept); ODP Architecture & Design (executive architect)",
+    "interior_architect": "Dolce&Gabbana",
+    "landscape_architect": "Kimley-Horn",
+    "official_website": "https://888.dolcegabbana.com/"
   },
   "source_urls": [
-    "https://floridayimby.com/2023/09/dolce-gabbana-joins-forces-with-jds-for-supertall-tower-at-888-brickell-avenue-in-miami.html",
-    "https://www.dezeen.com/2024/04/03/dolce-gabbana-first-branded-supertall-hotel-miami/amp/"
+    "https://jdsdevelopment.com/portfolio/888-brickell-avenue",
+    "https://www.hauteresidence.com/news/jds-seeks-minority-equity-investor-for-dolce-gabbana-branded-brickell-supertall-at-888-brickell/",
+    "https://www.groundbreak.city/miami/888-brickell-dolce-gabbana-approved-brickell",
+    "https://joshsteinrealtor.com/new-construction/888-brickell-dolce-gabbana-miami/"
   ],
-  "content_hash": "95d7b2a680fe80c948773868a285860e936caeb6f4d991c7d446fe1524281158",
+  "content_hash": "f8c81eaa727368dc6ec029bf8ea725d15b4ef056af22f77e1c09c4a4c06971fd",
   "translatable_fields": {
     "title": "888 Brickell",
-    "summary": "A planned 90-story Dolce&Gabbana-branded tower at 888 Brickell Avenue by JDS Development Group, with 259 residences, a hotel and design by Studio Sofield.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A planned Dolce&Gabbana-branded condominium-hotel in Brickell. JDS describes furnished residences with flexible internal configurations and separate hotel-style and private residential amenities.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Furnished one- to four-bedroom layouts",
+      "Flexible suite configurations",
+      "Stone and custom-designed interior finishes"
+    ],
+    "amenities": [
+      "Pool club",
+      "Resident lounge",
+      "Hotel hospitality and private resident facilities"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Developer labels phase under construction; independent reporting does not confirm physical start. 81/90 stories and 250/259 homes reported; 259 attributed to current developer site, floor count only described as marketed. No revised delivery commitment verified."
+    ],
     "removed": [],
     "missing_data": [
-      "completion date (sources disagree)"
+      "Physical start, financing close, approved floor/unit schedule, final delivery",
+      "Verified coordinates and sizes"
     ]
   },
   "media_urls": [],
@@ -44,5 +63,50 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://jdsdevelopment.com/portfolio/888-brickell-avenue",
+        "supports": "Developer update August 6: 259 homes, hybrid configurations, team and amenities; phase labeled Under Construction.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/jds-seeks-minority-equity-investor-for-dolce-gabbana-branded-brickell-supertall-at-888-brickell/",
+        "supports": "October 12 report, updated November 20: equity investor search.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.groundbreak.city/miami/888-brickell-dolce-gabbana-approved-brickell",
+        "supports": "November tracker: 90 stories and financing not confirmed.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/new-construction/888-brickell-dolce-gabbana-miami/",
+        "supports": "Different filing and marketing floor/unit counts.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Developer labels phase under construction; independent reporting does not confirm physical start. 81/90 stories and 250/259 homes reported; 259 attributed to current developer site, floor count only described as marketed. No revised delivery commitment verified."
+    ],
+    "missing": [
+      "Physical start, financing close, approved floor/unit schedule, final delivery",
+      "Verified coordinates and sizes"
+    ],
+    "prior_source_facts": {
+      "name": "888 Brickell by Dolce&Gabbana",
+      "location": "Brickell",
+      "address": "888 Brickell Avenue, Miami, FL",
+      "stories": 90,
+      "residences": 259,
+      "developers": [
+        "JDS Development Group"
+      ],
+      "architect": "Studio Sofield (design); ODP Architecture & Design (architect of record)",
+      "interior_architect": "Dolce&Gabbana"
+    }
   }
 }

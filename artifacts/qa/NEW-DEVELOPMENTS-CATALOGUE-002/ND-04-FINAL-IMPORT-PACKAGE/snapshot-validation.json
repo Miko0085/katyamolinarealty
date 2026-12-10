@@ -1,0 +1,22 @@
+{
+  "task": "ND-04-FINAL-IMPORT-PACKAGE",
+  "source_revision": "9ff409d754dc5817283642226e49fc66a2863011",
+  "status": "COMPLETE_REVIEW_DATA_SNAPSHOT_LOCAL_SYNC_PENDING",
+  "checks": {
+    "native_records": 89,
+    "reviewed_content_hashes": 86,
+    "unique_project_ids": 89,
+    "identity_hold": 1,
+    "archive_records": 2,
+    "auxiliary_files": 9,
+    "source_references_reviewed": 425,
+    "native_path_coverage": "PASS",
+    "source_blob_identity": "PASS",
+    "local_binary_upload": "NOT_PERFORMED",
+    "local_sync": "NOT_RUN"
+  },
+  "bundle_sha256": "8269e35b6c69201682e6d295d51be538b185c3fd7e9df98decdb3dee95a0e3f3",
+  "limitations": [
+    "All native records and nine supporting files are embedded as exact UTF-8 text returned by the connector. Original user-supplied imports and local binary audit are not published to GitHub. Local sync verifies git blob IDs and preserves original media paths. This is a data snapshot, not release approval."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-faena",
+  "slug": "faena",
+  "route": "development-faena.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "FAENA Residences Miami",
+    "location": "Miami River, Downtown Miami",
+    "address": "24 SW 4th Street, Miami, FL 33130",
+    "residences": 434,
+    "status": "Under construction; groundbreaking announced November 12, 2026",
+    "completion": "2030 (November 2026 groundbreaking announcement target)",
+    "configuration": "Two 68-story towers connected by elevated cultural and amenity spaces.",
+    "developers": [
+      "Fortune International Group",
+      "KAR Properties"
+    ],
+    "architect": "Rafael Viñoly Architects",
+    "interior_architect": "Bryan O’Sullivan Studio",
+    "official_website": "https://www.faenaresidencesmiami.com/"
+  },
+  "source_urls": [
+    "https://www.faenaresidencesmiami.com/",
+    "https://faenaresidencesmiami.com/press/",
+    "https://www.citybiz.co/article/933094/faena-residences-miami-breaks-ground-advancing-development-of-14-acre-miami-river-district/",
+    "https://floridayimby.com/2026/11/faena-residences-miami-breaks-ground-on-68-story-twin-towers-along-miami-river.html",
+    "https://www.floridaconstructionnews.com/construction-begins-on-817-million-faena-residences-project-in-miami/?noamp=mobile",
+    "https://www.hauteresidence.com/news/faena-residences-miami-breaks-ground/"
+  ],
+  "content_hash": "d8a3a738a494c94a8601f47ef9d0996766a029cf362e3b0d600e9beb2de302c5",
+  "translatable_fields": {
+    "title": "FAENA Residences Miami",
+    "summary": "A two-tower riverfront residential project within the wider Faena District Miami River. The development connects residential life with art, cultural programming and waterfront leisure; construction commenced in November 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Light-filled interiors using natural materials",
+      "River and skyline views",
+      "Duplex penthouse configurations"
+    ],
+    "amenities": [
+      "Faena Rose cultural and social spaces",
+      "Elevated amenity connection",
+      "Private residential dockage",
+      "Wellness and resident leisure spaces"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final residence type and size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.faenaresidencesmiami.com/",
+        "supports": "Official riverfront concept and development team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://faenaresidencesmiami.com/press/",
+        "supports": "Project press: earlier 440 units, financing and interior design.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.citybiz.co/article/933094/faena-residences-miami-breaks-ground-advancing-development-of-14-acre-miami-river-district/",
+        "supports": "November 12 developer release: 434 homes, two 68-story towers and 2030 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/faena-residences-miami-breaks-ground-on-68-story-twin-towers-along-miami-river.html",
+        "supports": "November 13 groundbreaking corroboration.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaconstructionnews.com/construction-begins-on-817-million-faena-residences-project-in-miami/?noamp=mobile",
+        "supports": "November 4 construction start and site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/faena-residences-miami-breaks-ground/",
+        "supports": "November review of developer release, cultural program and dockage.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier 440 and 67-story coverage vs latest developer groundbreaking 434 and 68 per tower. Use latest attributed program; do not add per-tower counts."
+    ],
+    "missing": [
+      "Final residence type and size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

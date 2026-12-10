@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-viceroy-residences-fort-lauderdale",
+  "slug": "viceroy-residences-fort-lauderdale",
+  "route": "development-viceroy-residences-fort-lauderdale.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Viceroy Residences Fort Lauderdale",
+    "location": "Flagler Village, Fort Lauderdale",
+    "address": "201 N Federal Highway, Fort Lauderdale, FL",
+    "stories": 45,
+    "residences": 251,
+    "status": "Pre-construction; foundation permit application reported November 10, 2026",
+    "residence_types": "Studios to four-bedroom homes and penthouses",
+    "developers": [
+      "Naftali Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Rockwell Group",
+    "official_website": "https://viceroyfortlauderdale.com/"
+  },
+  "source_urls": [
+    "https://viceroyfortlauderdale.com/building/",
+    "https://viceroyfortlauderdale.com/amenities-services/",
+    "https://viceroyfortlauderdale.com/press/",
+    "https://floridayimby.com/2026/11/foundation-permit-filed-for-45-story-viceroy-residences-fort-lauderdale.html",
+    "https://naftaligroup.com/press/viceroy-branded-condos-coming-to-fort-lauderdale/",
+    "https://www.floridaluxurycondos.com/news/what-to-ask-about-the-developer-before-buying-at-viceroy-residences-fort-lauderdale"
+  ],
+  "content_hash": "eff739ad2140c63c0a675a6225d823ba8575f290e41b0dc2ff219932a872d252",
+  "translatable_fields": {
+    "title": "Viceroy Residences Fort Lauderdale",
+    "summary": "A planned branded residential tower in Flagler Village, with architecture inspired by Fort Lauderdale's waterfront culture and a contemporary residential hospitality program.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Studio through four-bedroom plans",
+      "Penthouse collection",
+      "Landscaped arrival and Rockwell-designed interiors"
+    ],
+    "amenities": [
+      "Pool and resident leisure areas",
+      "Fitness and wellness facilities",
+      "Hospitality-oriented resident services"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Foundation permit issuance, groundbreaking and confirmed delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-05",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://viceroyfortlauderdale.com/building/",
+        "supports": "Official residential types, architecture, interiors and arrival.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://viceroyfortlauderdale.com/amenities-services/",
+        "supports": "Official amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://viceroyfortlauderdale.com/press/",
+        "supports": "Official press lists November foundation permit filing.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/foundation-permit-filed-for-45-story-viceroy-residences-fort-lauderdale.html",
+        "supports": "November 10: 45-story, 251 condo program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://naftaligroup.com/press/viceroy-branded-condos-coming-to-fort-lauderdale/",
+        "supports": "Historical master development site at 201 N Federal Highway.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/news/what-to-ask-about-the-developer-before-buying-at-viceroy-residences-fort-lauderdale",
+        "supports": "December 8 secondary: legal seller and permit chronology.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "824 homes in earlier two-tower master plan must not be assigned to Viceroy condo tower. Sales gallery at 451 NE 4th Street is separate. Permit application not approval or construction start."
+    ],
+    "missing": [
+      "Foundation permit issuance, groundbreaking and confirmed delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

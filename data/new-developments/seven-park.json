@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-seven-park",
+  "slug": "seven-park",
+  "route": "development-seven-park.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Seven Park",
+    "location": "Hallandale Beach",
+    "address": "218 SE 7th Street, Hallandale Beach, FL 33009",
+    "stories": 8,
+    "residences": 121,
+    "status": "Under construction; construction financing announced November 2026",
+    "residence_types": "Studios to three-bedroom homes",
+    "developers": [
+      "Kadima Developers"
+    ],
+    "interior_architect": "Interiors by Steven G.",
+    "official_website": "https://sevenparkresidences.com/"
+  },
+  "source_urls": [
+    "https://kadimadevelopers.com/all_projects/seven-park-residences/",
+    "https://sevenparkresidences.com/",
+    "https://floridayimby.com/2026/11/kadima-developers-secures-32-5-million-construction-loan-for-seven-park-in-hallandale-beach.html",
+    "https://www.connectcre.com/stories/kadima-inks-financing-for-121-unit-hallandale-beach-condo-project/",
+    "https://www.bizjournals.com/southflorida/news/2026/11/09/seven-park-construction-loan-kadima-hallandale.html"
+  ],
+  "content_hash": "51d5db7a13464953b46e6d6faa9963176974db1dc8090b066458fe06e43f5403",
+  "translatable_fields": {
+    "title": "Seven Park",
+    "summary": "An eight-story mixed-use condominium near Peter Bluesten Park in Hallandale Beach. The project is oriented toward flexible urban living, with designer-ready homes and shared recreation and wellness facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Open living layouts",
+      "Designer-ready residences",
+      "Contemporary interior finishes"
+    ],
+    "amenities": [
+      "Wellness facilities",
+      "Social lounges",
+      "Outdoor recreation and pool deck"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed completion date, architect, full size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://kadimadevelopers.com/all_projects/seven-park-residences/",
+        "supports": "Developer: 121 homes, studio to three-bedroom layouts, over 30,000 sq ft amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sevenparkresidences.com/",
+        "supports": "Official address, finishes, team branding and amenity categories.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/kadima-developers-secures-32-5-million-construction-loan-for-seven-park-in-hallandale-beach.html",
+        "supports": "November 7 construction financing, eight stories and site.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.connectcre.com/stories/kadima-inks-financing-for-121-unit-hallandale-beach-condo-project/",
+        "supports": "November 9 confirms 121 and eight stories.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.bizjournals.com/southflorida/news/2026/11/09/seven-park-construction-loan-kadima-hallandale.html",
+        "supports": "November 9 confirms under construction.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some secondary records list 124; developer and November lender reporting agree on 121. No unconditional rental entitlement stated."
+    ],
+    "missing": [
+      "Confirmed completion date, architect, full size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

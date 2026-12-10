@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-fouquets-hotel-residences",
+  "slug": "fouquets-hotel-residences",
+  "route": "development-fouquets-hotel-residences.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Fouquet's Hotel & Residences Miami",
+    "location": "Miami Design District",
+    "address": "39 NE 39th Street, Miami, FL 33137",
+    "stories": 25,
+    "residences": 143,
+    "status": "Pre-construction; construction and demolition permit applications reported October 22, 2026",
+    "completion": "2030 (architect announcement target)",
+    "configuration": "25-story residential tower and separately planned 12-story, 85-room hotel.",
+    "residence_types": "One- to four-bedroom homes",
+    "developers": [
+      "Fort Partners",
+      "Raycliff Capital",
+      "Miami Design District Associates",
+      "Constellation Hotels Holding"
+    ],
+    "architect": "David Chipperfield Architects",
+    "interior_architect": "RDAI",
+    "landscape_architect": "Perry Guillot",
+    "official_website": "https://www.fouquetsmiami.com/"
+  },
+  "source_urls": [
+    "https://www.fouquetsmiami.com/",
+    "https://www.fouquetsmiami.com/team/",
+    "https://www.fortpartners.com/projects/design-district",
+    "https://davidchipperfield.com/news/2026/new-project-in-miami-design-district",
+    "https://floridayimby.com/2026/10/permits-filed-for-fouquets-miami-at-3995-n-miami-avenue-in-miami-design-district.html",
+    "https://www.mansionglobal.com/amp/articles/inside-the-first-residential-development-to-land-in-miamis-design-district-05377e89",
+    "https://www.zilbert.com/fl/miami/building/fouquet-s-hotel-and-residences-miami"
+  ],
+  "content_hash": "7ef64536af60e7e8c00c9ad58723777cd3df2f529e5925219f92350093432531",
+  "translatable_fields": {
+    "title": "Fouquet's Hotel & Residences Miami Design District",
+    "summary": "A proposed residential and hotel development in the Design District, combining Chipperfield's architectural approach with Parisian-influenced interiors and Fouquet's hospitality.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "One- to four-bedroom floor plans",
+      "RDAI-designed interiors"
+    ],
+    "amenities": [
+      "Rooftop swimming pool",
+      "Fitness center",
+      "Executive lounge",
+      "Hospitality services"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed groundbreaking and final delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-05",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.fouquetsmiami.com/",
+        "supports": "Official 143 homes, residential address, layouts, amenities and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.fouquetsmiami.com/team/",
+        "supports": "Project team and hospitality brand.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.fortpartners.com/projects/design-district",
+        "supports": "Developer confirms 25/143 and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://davidchipperfield.com/news/2026/new-project-in-miami-design-district",
+        "supports": "Architect March 23 announcement and 2030 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/10/permits-filed-for-fouquets-miami-at-3995-n-miami-avenue-in-miami-design-district.html",
+        "supports": "Indexed October 22 permit filing at alternate site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.mansionglobal.com/amp/articles/inside-the-first-residential-development-to-land-in-miamis-design-district-05377e89",
+        "supports": "September 11 reporting: separate hotel, 25/143, permit-stage target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.zilbert.com/fl/miami/building/fouquet-s-hotel-and-residences-miami",
+        "supports": "Corroboration of development partners.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some earlier sources report 145 condos; current developer confirms 143. 3995 N Miami Avenue is the permit-site address; 39 NE 39th Street is official project address, not the sales gallery."
+    ],
+    "missing": [
+      "Confirmed groundbreaking and final delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

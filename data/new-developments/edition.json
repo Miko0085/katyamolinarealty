@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-edition",
+  "slug": "edition",
+  "route": "development-edition.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "EDITION Residences, Miami Edgewater",
+    "location": "Edgewater, Miami",
+    "address": "2121 North Bayshore Drive, Miami, FL 33137",
+    "stories": 55,
+    "residences": 185,
+    "status": "Site demolition commenced November 2026; new tower construction start not confirmed",
+    "residence_types": "One-bedroom-plus-den to four-bedroom homes",
+    "residence_sizes": "Approximately 1,922–3,760 sq ft (November 2026 developer-reported standard layouts)",
+    "developers": [
+      "Two Roads Development"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Studio Munge",
+    "landscape_architect": "EDSA",
+    "official_website": "https://tworoadsre.com/projects/edition-residences-miami-edgewater/"
+  },
+  "source_urls": [
+    "https://tworoadsre.com/projects/edition-residences-miami-edgewater/",
+    "https://tworoadsre.com/press/miami-market-2/",
+    "https://floridayimby.com/2026/11/demolition-begins-at-site-of-649-foot-edition-residences-in-miamis-edgewater.html",
+    "https://profilemiami.squarespace.com/miamirealestate?offset=1794950157957"
+  ],
+  "content_hash": "b4690f93007a8c5f3b1fd2fac85f89110d384a0733a36865f9ea938460404171",
+  "translatable_fields": {
+    "title": "EDITION Residences, Miami Edgewater",
+    "summary": "A planned bayfront residential tower north of Margaret Pace Park. Following settlement of the Biscayne 21 ownership dispute, demolition of the former condominium commenced in November 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private terraces",
+      "Floor-to-ceiling glazing",
+      "EDITION residential service concept"
+    ],
+    "amenities": [
+      "Fitness and yoga studios",
+      "Two pickleball courts",
+      "Spa treatment facilities"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed new-construction start and revised delivery",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-06",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://tworoadsre.com/projects/edition-residences-miami-edgewater/",
+        "supports": "Developer confirms 55/185, address and design.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://tworoadsre.com/press/miami-market-2/",
+        "supports": "Developer press confirms September settlement.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/11/demolition-begins-at-site-of-649-foot-edition-residences-in-miamis-edgewater.html",
+        "supports": "November 12 demolition, landscape and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.squarespace.com/miamirealestate?offset=1794950157957",
+        "supports": "November 11 developer announcement, sizes, layouts and amenities.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Older construction and delivery schedules superseded by litigation and demolition milestone. Do not conflate with completed Miami Beach EDITION."
+    ],
+    "missing": [
+      "Confirmed new-construction start and revised delivery",
+      "Verified coordinates"
+    ]
+  }
+}

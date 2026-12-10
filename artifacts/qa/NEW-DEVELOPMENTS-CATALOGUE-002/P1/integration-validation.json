@@ -1,0 +1,116 @@
+{
+  "task": "ND-05",
+  "batch": "P1",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 7,
+    "reference_preserved": true,
+    "existing_nonbatch_records_unchanged": true,
+    "existing_nonbatch_facts_unchanged": true,
+    "draft_records_unchanged": true,
+    "existing_record_count": 19,
+    "existing_fact_count": 19,
+    "public_catalogue_cards": 20,
+    "draft_catalogue_cards": 88,
+    "noindex": true,
+    "no_new_r2_project_urls": true,
+    "all_page_routes_in_both_catalogues": true,
+    "rivage_conflicting_counts_omitted": true,
+    "rider_current_count": true,
+    "mandarin_towers_separate": true,
+    "no_seo_changes": true
+  },
+  "records": [
+    {
+      "route": "development-st-regis-brickell.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 7
+    },
+    {
+      "route": "development-jem-residences.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 6
+    },
+    {
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 5
+    },
+    {
+      "route": "development-rivage-bal-harbour.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 3
+    },
+    {
+      "route": "development-st-regis-sunny-isles.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 5
+    },
+    {
+      "route": "development-the-rider.html",
+      "components": [
+        "photo-hero",
+        "overview",
+        "project-facts",
+        "gallery",
+        "residence-features",
+        "amenities",
+        "developer-design",
+        "location"
+      ],
+      "factRows": 6
+    }
+  ],
+  "limitations": [
+    "Existing Viceroy archival imagery retained from baseline; no new media URLs.",
+    "Renderer executed in JavaScript environment, Node CLI and browser tests not run.",
+    "Existing English SEO metadata unchanged by scope; ES/RU translations not updated.",
+    "Unverified fields omitted; publication remains blocked."
+  ]
+}

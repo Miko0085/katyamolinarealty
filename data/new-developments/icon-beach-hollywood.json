@@ -5,41 +5,57 @@
   "route": "development-icon-beach-hollywood.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Icon Beach Waterfront Residences",
-    "location": "Hollywood",
+    "location": "Hollywood Beach",
     "address": "3724 South Ocean Drive, Hollywood, FL",
     "stories": 38,
+    "residences": 350,
+    "status": "Under construction; June 2026 groundbreaking reported",
+    "residence_types": "One- to three-bedroom residences",
     "developers": [
       "Related Group",
       "BH Group"
     ],
     "architect": "Cohen Freedman Encinosa & Associates",
     "interior_architect": "Meyer Davis",
-    "landscape_architect": "Witkin Hults + Partners"
+    "landscape_architect": "Witkin Hults + Partners",
+    "official_website": "https://iconbeachresidences.com/"
   },
   "source_urls": [
-    "https://floridayimby.com/2025/11/groundbreaking-expected-in-2026-for-icon-beach-waterfront-residences-in-hollywood-florida.html",
-    "https://www.mannpublications.com/mannreport/2026/06/18/hollywoods-defining-address-breaks-ground-icon-beach-waterfront-residences-arrives-on-the-citys-shoreline-with-a-new-standard-of-understated-coastal-luxury/"
+    "https://relatedgroup.com/properties/icon-beach/",
+    "https://commercialobserver.com/2026/04/related-group-bh-icon-beach-waterfront-residences-hollywood-tyko/",
+    "https://southfloridaagentmagazine.com/2026/07/27/icon-beach-waterfront-residences-breaks-ground/",
+    "https://www.connectcre.com/stories/work-underway-on-relateds-hollywood-highrise/",
+    "https://www.floridaluxurycondos.com/news/new-condos-in-hollywood-and-hallandale-beach-building-by-building",
+    "https://iconbeachresidences.com/location/"
   ],
-  "content_hash": "a8a0198df4c745515d41984894fc3440d423c1ee62937456baf21438a4046bcb",
+  "content_hash": "8f4a9123396fe04a1483a83939faf6b7439ed1a5446558193b0b8f6af7034bb7",
   "translatable_fields": {
     "title": "Icon Beach Hollywood",
-    "summary": "A 38-story waterfront tower at 3724 South Ocean Drive by Related Group and BH Group, with Meyer Davis interiors, a private marina and a resident beach club.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation.",
+    "summary": "A residential tower under construction on the Intracoastal side of Hollywood Beach, with marina and beach club facilities. The development is designed around waterfront views, outdoor leisure and wellness.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Water-oriented residence layouts",
+      "One- to three-bedroom configurations"
+    ],
     "amenities": [
-      "Private 32-slip marina",
-      "Resident beach club"
+      "Dedicated marina",
+      "Full-service beach club",
+      "Pool with sun shelf",
+      "Spa and wellness center",
+      "Fitness club"
     ]
   },
   "verification": {
-    "corrected": [],
-    "removed": [
-      "40,000 sq ft outdoor amenities (not supported by current sources)"
+    "corrected": [
+      "3660 is contact location, not construction site. Published upper size limits differ; omit range. 2028 is reported estimate, not guaranteed."
     ],
+    "removed": [],
     "missing_data": [
-      "residence count (one source only)"
+      "Current delivery confirmation, final size schedule and coordinates",
+      "Current primary design team confirmation"
     ]
   },
   "media_urls": [],
@@ -51,5 +67,61 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://relatedgroup.com/properties/icon-beach/",
+        "supports": "Developer confirms marina and beach club; 3660 S Ocean Drive contact location.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://commercialobserver.com/2026/04/related-group-bh-icon-beach-waterfront-residences-hollywood-tyko/",
+        "supports": "April 23 financing, site address, 38/350.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://southfloridaagentmagazine.com/2026/07/27/icon-beach-waterfront-residences-breaks-ground/",
+        "supports": "July report of groundbreaking, 38/350.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.connectcre.com/stories/work-underway-on-relateds-hollywood-highrise/",
+        "supports": "June 24 construction and wellness amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.floridaluxurycondos.com/news/new-condos-in-hollywood-and-hallandale-beach-building-by-building",
+        "supports": "December review: June 18 groundbreaking and 2028 estimated finish.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://iconbeachresidences.com/location/",
+        "supports": "Official location and developer.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "3660 is contact location, not construction site. Published upper size limits differ; omit range. 2028 is reported estimate, not guaranteed."
+    ],
+    "missing": [
+      "Current delivery confirmation, final size schedule and coordinates",
+      "Current primary design team confirmation"
+    ],
+    "prior_source_facts": {
+      "name": "Icon Beach Waterfront Residences",
+      "location": "Hollywood",
+      "address": "3724 South Ocean Drive, Hollywood, FL",
+      "stories": 38,
+      "developers": [
+        "Related Group",
+        "BH Group"
+      ],
+      "architect": "Cohen Freedman Encinosa & Associates",
+      "interior_architect": "Meyer Davis",
+      "landscape_architect": "Witkin Hults + Partners"
+    }
   }
 }

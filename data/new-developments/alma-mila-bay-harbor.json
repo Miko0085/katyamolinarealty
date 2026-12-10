@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-alma-mila-bay-harbor",
+  "slug": "alma-mila-bay-harbor",
+  "route": "development-alma-mila-bay-harbor.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Alma & Mila Bay Harbor Islands",
+    "location": "Bay Harbor Islands",
+    "status": "Both buildings marketed as now selling; physical construction start not independently confirmed",
+    "configuration": "Two separate nine-home condominiums: Alma — 1160 101st Street; Mila — 1125 97th Street, Bay Harbor Islands, FL 33154. Total 18 homes across the two buildings.",
+    "residences": 18,
+    "residence_types": "Alma: three- to five-bedroom homes; Mila: two- to four-bedroom homes (secondary plan review).",
+    "developers": [
+      "Islands Group"
+    ],
+    "architect": "Kobi Karp Architecture",
+    "official_website": "https://almamilabayharbor.com/"
+  },
+  "source_urls": [
+    "https://almamilabayharbor.com/",
+    "https://almamilabayharbor.com/faq",
+    "https://islandsflorida.com/projects",
+    "https://islandsflorida.com/projects/mila-bay-harbor",
+    "https://milabayharbor.com/residences",
+    "https://www.rehubmiami.com/blog/alma-bay-harbor-islands-guide",
+    "https://www.rehubmiami.com/buildings/bay-harbor-islands/bay-harbor-islands-mila"
+  ],
+  "content_hash": "2feaba0c6e759771b03f1686242a3e5a4263fca04d3db03d804aa0a6eebec4b9",
+  "translatable_fields": {
+    "title": "Alma & Mila Bay Harbor Islands",
+    "summary": "Two sister boutique developments in Bay Harbor Islands, each planned with nine homes. The shared design approach emphasizes privacy, spacious terraces and rooftop leisure, while each condominium has its own address and offering.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator arrivals",
+      "Flow-through layouts and generous terraces",
+      "Italian kitchens with Miele appliances"
+    ],
+    "amenities": [
+      "Rooftop pool and sun shelf",
+      "Wellness space",
+      "Summer kitchen and outdoor dining"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Building-specific confirmed floor counts, construction milestones, completion and size schedules",
+      "Verified coordinates for both buildings"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-07",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://almamilabayharbor.com/",
+        "supports": "Official combined marketing, Kobi Karp, kitchens and rooftop facilities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://almamilabayharbor.com/faq",
+        "supports": "Indexed official FAQ confirms two separate developments and private elevator arrivals.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://islandsflorida.com/projects",
+        "supports": "Developer lists Alma and Mila separately, both now selling.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://islandsflorida.com/projects/mila-bay-harbor",
+        "supports": "Indexed developer portfolio confirms nine Mila residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://milabayharbor.com/residences",
+        "supports": "Official Mila address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/alma-bay-harbor-islands-guide",
+        "supports": "November review confirms Alma nine homes, address, and separate Mila program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/buildings/bay-harbor-islands/bay-harbor-islands-mila",
+        "supports": "December 7 secondary record corroborates both nine-home buildings and addresses.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Combined registry entry is retained to preserve identity; do not imply one 18-unit building. No single map pin because there are two separate addresses. Construction and completion estimates vary."
+    ],
+    "missing": [
+      "Building-specific confirmed floor counts, construction milestones, completion and size schedules",
+      "Verified coordinates for both buildings"
+    ]
+  }
+}

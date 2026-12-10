@@ -5,46 +5,116 @@
   "route": "development-st-regis-sunny-isles.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "The St. Regis Residences, Sunny Isles Beach",
     "location": "Sunny Isles Beach",
-    "address": "18801 Collins Avenue, Sunny Isles Beach, FL",
-    "status": "Under construction",
-    "configuration": "Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage",
+    "address": "18801 Collins Avenue, Sunny Isles Beach, FL 33160",
+    "status": "Under construction; Phase I 2028 / Phase II 2029 targeted by Fortune",
+    "configuration": "Two private residential towers; current project-site overview describes 62 stories per tower. Unit counts remain under review.",
+    "residence_types": "Two- to five-bedroom homes, Sky Villas and penthouses; configurations vary by tower",
     "developers": [
       "Fortune International Group",
       "Château Group"
     ],
     "architect": "Arquitectonica",
     "interior_architect": "Anastassiadis",
-    "landscape_architect": "EDSA"
+    "landscape_architect": "EDSA",
+    "official_website": "https://www.srresidencessunnyislesbeach.com/"
   },
   "source_urls": [
-    "https://www.citybiz.co/?p=779592",
-    "https://therealdeal.com/miami/2025/12/02/st-regis-sunny-isles-developers-boost-construction-loan/"
+    "https://fortuneintlgroup.com/property/st-regis-residences/",
+    "https://www.srresidencessunnyislesbeach.com/",
+    "https://srresidencessunnyislesbeach.com/",
+    "https://www.srresidencessunnyislesbeach.com/press/first-look-into-sales-gallery-at-the-st-regis-residences-sunny-isles-beach-miami",
+    "https://www.srresidencessunnyislesbeach.com/press/faa-approves-heights-for-st-regis-residences-in-sunny-isles-beach"
   ],
-  "content_hash": "fcdef5544b3d0cdc3e30937a5a43d5813e3486f3a00655215016c523bf15add0",
+  "content_hash": "150d3c4cc1db231841d5b2bd42f8d113ec7e0c2f6e20343f7f8f4ac382558757",
   "translatable_fields": {
     "title": "St Regis Sunny Isles",
-    "summary": "Two oceanfront towers under construction at 18801 Collins Avenue by Fortune International Group and Château Group, designed by Arquitectonica on a 4.7-acre site.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "Two oceanfront residential towers by Fortune and Château Group occupy a 4.7-acre site in Sunny Isles Beach. Arquitectonica's elliptical design and Anastassiadis interiors are paired with a private beach resort amenity program.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Floor-to-ceiling windows and generous layouts",
+      "Private outdoor spaces",
+      "Sky Villas and penthouses with tower-specific configurations"
+    ],
+    "amenities": [
+      "Private beach club with cabanas and beach dining",
+      "Beachside pools and sunset pool deck",
+      "Wellness and fitness facilities",
+      "Private dining and social spaces",
+      "Business club and coworking facilities"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Different official publications report different counts (170/150, 175/199, 194/180); do not display a combined count or unqualified per-tower counts."
+    ],
     "removed": [],
     "missing_data": [
-      "story and residence counts (sources disagree)"
+      "Latest legally controlling tower counts, complete tower-specific size schedules, coordinates."
     ]
   },
   "media_urls": [],
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
-    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+    "note": "No new media approved, uploaded or linked."
   },
   "translation_status": {
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://fortuneintlgroup.com/property/st-regis-residences/",
+        "supports": "Developer: location, team, completion targets 2028/2029.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.srresidencessunnyislesbeach.com/",
+        "supports": "Official project site: construction, site, residence features, amenities and development partners.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://srresidencessunnyislesbeach.com/",
+        "supports": "Newer indexed tower overview: 62 stories each; 170 South and 150 North.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.srresidencessunnyislesbeach.com/press/first-look-into-sales-gallery-at-the-st-regis-residences-sunny-isles-beach-miami",
+        "supports": "Earlier official press: 175 South and 199 North.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.srresidencessunnyislesbeach.com/press/faa-approves-heights-for-st-regis-residences-in-sunny-isles-beach",
+        "supports": "Historical design team; earlier count 194 South and 180 North.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Different official publications report different counts (170/150, 175/199, 194/180); do not display a combined count or unqualified per-tower counts."
+    ],
+    "missing": [
+      "Latest legally controlling tower counts, complete tower-specific size schedules, coordinates."
+    ],
+    "prior_source_facts": {
+      "name": "The St. Regis Residences, Sunny Isles Beach",
+      "location": "Sunny Isles Beach",
+      "address": "18801 Collins Avenue, Sunny Isles Beach, FL",
+      "status": "Under construction",
+      "configuration": "Two oceanfront towers on a 4.7-acre site with 435 feet of ocean frontage",
+      "developers": [
+        "Fortune International Group",
+        "Château Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Anastassiadis",
+      "landscape_architect": "EDSA"
+    }
   }
 }

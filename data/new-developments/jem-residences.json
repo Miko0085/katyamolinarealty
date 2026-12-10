@@ -5,44 +5,109 @@
   "route": "development-jem-residences.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "JEM Private Residences",
-    "location": "Miami Worldcenter",
-    "address": "1016 NE 2nd Avenue, Miami, FL",
-    "status": "Under construction (ground broken April 2024)",
+    "location": "Miami Worldcenter, Downtown Miami",
+    "address": "1016 NE 2nd Avenue, Miami, FL 33132",
+    "status": "Under construction; groundbreaking April 2024",
     "stories": 67,
+    "residences": 259,
+    "residence_types": "Studios to four-bedroom condominiums and a penthouse collection",
     "developers": [
       "Naftali Group"
     ],
     "architect": "Arquitectonica",
-    "interior_architect": "Rockwell Group (Sky Villas by FENDI Casa)"
+    "interior_architect": "Rockwell Group; select Sky Villas by FENDI Casa",
+    "landscape_architect": "ESDA",
+    "official_website": "https://www.thejem.com/"
   },
   "source_urls": [
     "https://naftaligroup.com/press/naftali-group-launches-sales-for-jem-private-residences-in-miami-worldcenter/",
-    "https://naftaligroup.com/press/naftali-group-breaks-ground-on-67-story-jem-private-residences-at-miami-worldcenter/"
+    "https://www.thejem.com/faqs",
+    "https://naftaligroup.com/press/miki-naftali-shrugs-at-south-florida-boom-talk-after-mamdani-win/",
+    "https://naftaligroup.com/press/sharon-and-ozzy-osbourne-sell-their-la-condo-a-historic-los-feliz-remodel-lists-and-more-real-estate-news/"
   ],
-  "content_hash": "49b18986cc95fb953141db3f0c2a75998f10c110c2992a5a42a70d58ab219c07",
+  "content_hash": "63fff63614d0317f06952dd809043633de0ba5e7ac2b5507f1c86c1ddef47921",
   "translatable_fields": {
     "title": "Jem Residences",
-    "summary": "A 67-story tower under construction at 1016 NE 2nd Avenue in Miami Worldcenter by Naftali Group, with Arquitectonica architecture and Rockwell Group interiors.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "JEM occupies the upper residential portion of a 67-story mixed-use tower in Miami Worldcenter. Naftali Group's 259 private condominiums combine wave-shaped terraces with Rockwell Group interiors and a dedicated resort amenity floor.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Wraparound terraces and expansive glazing",
+      "Custom kitchen cabinetry with integrated Miele appliances",
+      "Calacatta kitchen surfaces",
+      "Select residences with freestanding soaking tubs"
+    ],
+    "amenities": [
+      "50th-floor JEM Resort Club",
+      "Pool with cabanas and indoor-outdoor lounges",
+      "Fitness and wellness facilities",
+      "Private dining and spirits tasting space",
+      "Children's room and coworking areas"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "Lower rental apartments are separate from the 259 private condominiums; do not report the combined building count."
+    ],
     "removed": [],
     "missing_data": [
-      "residence count"
+      "Current comprehensive size range, completion date, coordinates."
     ]
   },
   "media_urls": [],
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
-    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+    "note": "No new media approved, uploaded or linked."
   },
   "translation_status": {
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://naftaligroup.com/press/naftali-group-launches-sales-for-jem-private-residences-in-miami-worldcenter/",
+        "supports": "Developer announcement: 67 stories, 259 condos, design and landscape team, residence types and finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.thejem.com/faqs",
+        "supports": "Project FAQ indexed: address, amenity floor and current development.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://naftaligroup.com/press/miki-naftali-shrugs-at-south-florida-boom-talk-after-mamdani-win/",
+        "supports": "Construction started April 2024; 259 condos distinct from rental apartments.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://naftaligroup.com/press/sharon-and-ozzy-osbourne-sell-their-la-condo-a-historic-los-feliz-remodel-lists-and-more-real-estate-news/",
+        "supports": "Developer-hosted press: FENDI Casa Sky Villas.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Lower rental apartments are separate from the 259 private condominiums; do not report the combined building count."
+    ],
+    "missing": [
+      "Current comprehensive size range, completion date, coordinates."
+    ],
+    "prior_source_facts": {
+      "name": "JEM Private Residences",
+      "location": "Miami Worldcenter",
+      "address": "1016 NE 2nd Avenue, Miami, FL",
+      "status": "Under construction (ground broken April 2024)",
+      "stories": 67,
+      "developers": [
+        "Naftali Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Rockwell Group (Sky Villas by FENDI Casa)"
+    }
   }
 }

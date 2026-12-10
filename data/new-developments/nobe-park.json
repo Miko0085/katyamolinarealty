@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-nobe-park",
+  "slug": "nobe-park",
+  "route": "development-nobe-park.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "NoBe PARC Miami Beach",
+    "location": "North Beach, Miami Beach",
+    "address": "7140 Abbott Avenue, Miami Beach, FL 33141",
+    "stories": 15,
+    "residences": 232,
+    "status": "Pre-construction; sales launched in 2026",
+    "configuration": "14 levels plus rooftop deck counted as level 15 in official materials.",
+    "residence_types": "Studios, junior one-bedroom and one- to three-bedroom homes",
+    "developers": [
+      "Abbott Avenue Partners LLC (Robert Finvarb Companies affiliate)"
+    ],
+    "architect": "Arquitectonica with TAG (The Architects Group)",
+    "interior_architect": "V Starr",
+    "official_website": "https://nobeparcmiamibeach.com/"
+  },
+  "source_urls": [
+    "https://nobeparcmiamibeach.com/",
+    "https://nobeparcmiamibeach.com/residences/",
+    "https://nobeparcmiamibeach.com/press/florida-yimby-15-story-nobe-parc-2028-completion/",
+    "https://nobeparcmiamibeach.com/press/traded-nobe-parc-inhouse-retail-leasing-agent/",
+    "https://www.pfsrealty.com/en/nobe/"
+  ],
+  "content_hash": "7fabd369da66013ad2947890892e4a34c93185d4d500e8a47ddbcd7996f37b13",
+  "translatable_fields": {
+    "title": "NoBe PARC Miami Beach",
+    "summary": "A planned North Beach residential building with furnished homes close to local parks and the beach. The project includes retail at ground level and outdoor amenities on upper decks.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Finished and furnished homes",
+      "Porcelain flooring",
+      "Contemporary layouts"
+    ],
+    "amenities": [
+      "Rooftop deck",
+      "Fifth-floor amenity deck",
+      "Wellness and social spaces",
+      "Proposed beach service"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed construction start, delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-05",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://nobeparcmiamibeach.com/",
+        "supports": "Official 15/232, mix and level convention.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nobeparcmiamibeach.com/residences/",
+        "supports": "Official finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nobeparcmiamibeach.com/press/florida-yimby-15-story-nobe-parc-2028-completion/",
+        "supports": "Address and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://nobeparcmiamibeach.com/press/traded-nobe-parc-inhouse-retail-leasing-agent/",
+        "supports": "Legal development entity and interiors.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pfsrealty.com/en/nobe/",
+        "supports": "Secondary Q1 2027 start and Q2 2029 delivery targets.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "2028 versus 2029 delivery targets; no confirmed schedule. No guarantee of rental permissions."
+    ],
+    "missing": [
+      "Confirmed construction start, delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

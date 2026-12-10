@@ -1,0 +1,45 @@
+{
+  "task": "IDENTITY-DECISIONS-001",
+  "date": "2026-12-09",
+  "owner_decisions": {
+    "habitat_collection": "REPLACE_WITH_MILLUX_PLACE",
+    "claridge_homes": "WAIT_FOR_ORIGINAL_BOX_LINK",
+    "crescent_seas": "EXCLUDE_AND_ARCHIVE"
+  },
+  "status": "IMPLEMENTED_STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "counts": {
+    "original_source_slots": 88,
+    "active_catalogue_entries": 87,
+    "content_reviewed": 86,
+    "identity_hold": 1,
+    "excluded": 1,
+    "superseded_identity_snapshots": 1
+  },
+  "checks": {
+    "activeCards": 87,
+    "publicCards": 20,
+    "reviewedNew": 66,
+    "holds": 1,
+    "archiveRecords": 2,
+    "originalSlots": 88,
+    "uniqueIds": true,
+    "unchangedOthers": true,
+    "noOldCards": true,
+    "milluxLinked": true,
+    "claridgeUnlinked": true,
+    "counterCorrect": true,
+    "noindex": true,
+    "noGallery": true,
+    "noPlannedMedia": true,
+    "reproducible": true,
+    "allBlocked": true,
+    "archiveVerificationNoPendingOwnerDecision": true,
+    "catalogueRegenerationMatches": true
+  },
+  "limitations": [
+    "Existing media-import preserved; only SHA-256 mapping created. No rights or uploads approved.",
+    "Millux construction and delivery require further verification; October permit status is secondary reporting.",
+    "Node CLI and browser not executed.",
+    "No production, localization or SEO changes."
+  ]
+}

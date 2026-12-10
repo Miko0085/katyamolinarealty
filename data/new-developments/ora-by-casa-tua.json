@@ -5,35 +5,55 @@
   "route": "development-ora-by-casa-tua.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "ORA by Casa Tua",
-    "location": "Brickell",
+    "location": "Brickell, Miami",
+    "address": "1210 Brickell Avenue, Miami, FL",
+    "status": "Pre-construction; pre-development financing reported December 8, 2026",
+    "configuration": "Marketed 77 stories and 540 homes; later permit reporting describes 78 stories and 533 residences.",
+    "completion": "2030 (Fortune developer portfolio target)",
+    "residence_types": "Furnished studio to four-bedroom homes",
     "developers": [
       "Fortune International Group"
     ],
     "architect": "Arquitectonica",
-    "interior_architect": "m2atelier"
+    "interior_architect": "m2atelier",
+    "official_website": "https://orabycasatua.com/"
   },
   "source_urls": [
-    "https://www.mannpublications.com/mannreport/2023/03/09/fortune-international-groups-newest-development-in-miami-ora-by-casa-tua-launches-sought-after-short-term-rental-residences/",
-    "https://profilemiamire.com/miamirealestate/2023/3/9/fortune-international-group-launches-sales-of-ora-by-casa-tua-short-term-rental-residences?format=amp"
+    "https://fortuneintlgroup.com/property/ora-by-casa-tua/",
+    "https://orabycasatua.com/",
+    "https://orabycasatua.com/the-residences",
+    "https://orabycasatua.com/amenities",
+    "https://www.22miami.com/article/ora-by-casa-tua-50m-pre-development-loan-banesco-pacific-national-brickell-2026",
+    "https://www.miamibuilds.com/listings/L85",
+    "https://www.hauteresidence.com/news/ora-by-casa-tua-540-residences-in-a-77-story-brickell-tower/"
   ],
-  "content_hash": "bf094e2f1c68d8ad98b16d67f792f87a72083303c5d49d422d49499aae2d0307",
+  "content_hash": "5c919ed0c9a6cd07322ebf136d3b4ba65436144d6ebe4540370a06c92be30168",
   "translatable_fields": {
     "title": "ORA by Casa Tua",
-    "summary": "A Casa Tua-curated residential tower in Brickell by Fortune International Group, designed by Arquitectonica with m2atelier interiors and short-term rental eligibility.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A planned residential tower in Brickell organized around Casa Tua dining, social spaces and a planted sky park. Recent pre-development financing does not establish a physical construction start.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Open living spaces and terraces",
+      "Italian bathroom finishes",
+      "Smart-home technology"
+    ],
+    "amenities": [
+      "Dining and gourmet market concepts",
+      "Sky park",
+      "Rooftop pools",
+      "Spa and fitness spaces"
+    ]
   },
   "verification": {
-    "corrected": [],
-    "removed": [
-      "Address 1300 Brickell Ave, 76 stories and 540 units (sources disagree: 1210 or 1300 Brickell Ave, 70–77 stories, 460–540 units)"
+    "corrected": [
+      "77/78 stories and 533/540 residences remain unresolved; omit scalar counts. 2030 developer target differs from older 2029 estimates. No guaranteed rental rights."
     ],
+    "removed": [],
     "missing_data": [
-      "address",
-      "stories",
-      "residence count"
+      "Final approved counts, actual construction start, current size schedule and coordinates"
     ]
   },
   "media_urls": [],
@@ -45,5 +65,61 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://fortuneintlgroup.com/property/ora-by-casa-tua/",
+        "supports": "Developer: 2030 target, layouts and design team; 1300 Brickell is sales gallery.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://orabycasatua.com/",
+        "supports": "Official dining and leisure concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://orabycasatua.com/the-residences",
+        "supports": "Indexed residence features; direct page inaccessible.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://orabycasatua.com/amenities",
+        "supports": "Indexed amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.22miami.com/article/ora-by-casa-tua-50m-pre-development-loan-banesco-pacific-national-brickell-2026",
+        "supports": "December 8 pre-development loan and 533/540 count difference.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L85",
+        "supports": "Permit reporting: 78/533 versus earlier marketed figures.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.hauteresidence.com/news/ora-by-casa-tua-540-residences-in-a-77-story-brickell-tower/",
+        "supports": "November marketing count and floors.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "77/78 stories and 533/540 residences remain unresolved; omit scalar counts. 2030 developer target differs from older 2029 estimates. No guaranteed rental rights."
+    ],
+    "missing": [
+      "Final approved counts, actual construction start, current size schedule and coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "ORA by Casa Tua",
+      "location": "Brickell",
+      "developers": [
+        "Fortune International Group"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "m2atelier"
+    }
   }
 }

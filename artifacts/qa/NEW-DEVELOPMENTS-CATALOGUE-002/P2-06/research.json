@@ -1,0 +1,546 @@
+{
+  "batch": "P2-06",
+  "date": "2026-12-09",
+  "status": "CONTENT_REVIEW_REQUIRED",
+  "records": [
+    {
+      "slug": "shell-bay",
+      "name": "The Residences at Shell Bay",
+      "location": "Hallandale Beach",
+      "address": "501 Diplomat Parkway, Hallandale Beach, FL 33009",
+      "stories": 20,
+      "residences": 108,
+      "status": "Under construction; topped out March 2026",
+      "completion": "2027 (developer announcement target)",
+      "developers": [
+        "Witkoff Group",
+        "PPG Development"
+      ],
+      "architect": "Kobi Karp Architecture & Interior Design",
+      "interior_architect": "AvroKO",
+      "landscape_architect": "Nievera Williams Design",
+      "summary": "A residential tower within the private Shell Bay golf and waterfront community. The homes are designed around outdoor living, views and Auberge Collection residential services.",
+      "features": [
+        "Expansive glazing and wraparound terraces",
+        "Private residential and penthouse layouts"
+      ],
+      "amenities": [
+        "Greg Norman-designed golf course",
+        "Racquet and yacht club facilities",
+        "Wellness and outdoor recreation spaces",
+        "Club dining"
+      ],
+      "sources": [
+        [
+          "https://www.ppgdevelopment.com/press-post/vertical-construction-begins-at-the-residences-at-shell-bay-in-hallandale-beach",
+          "Developer-hosted construction report: 20 floors, 108 homes, address, team."
+        ],
+        [
+          "https://resident.com/press-releases/2026/03/07/shell-bays-20-story-tower-tops-off-setting-new-standard-for-luxury-living-in-south-florida",
+          "March 2026 developer announcement: topping-off, 2027, golf and landscape."
+        ],
+        [
+          "https://navatech.llc/projects/the-residences-at-shell-bay",
+          "Owner schedule consultant corroborates milestone."
+        ],
+        [
+          "https://www.hauteresidence.com/news/the-residences-at-shell-bay-108-auberge-residences-in-a-150-acre-hallandale-beach-club/",
+          "November review of developer facilities."
+        ],
+        [
+          "https://joshsteinrealtor.com/new-construction/the-residences-at-shell-bay/",
+          "Secondary review citing AvroKO and project sources."
+        ]
+      ],
+      "conflicts": [
+        "Some market listings describe 21 floors; developer and schedule consultant specify 20. Club access and membership terms subject to agreements."
+      ],
+      "missing": [
+        "Confirmed delivery, full current size schedule, verified coordinates"
+      ]
+    },
+    {
+      "slug": "modern-garden-estates",
+      "name": "Modern Garden Estates",
+      "location": "Delray Beach, Palm Beach County",
+      "residences": 20,
+      "status": "Custom-estate development; individual construction and delivery schedules vary",
+      "configuration": "Twenty single-family estates, not a condominium tower.",
+      "developers": [
+        "Fury Construction & Development"
+      ],
+      "official_website": "https://moderngardenestates.com/",
+      "summary": "A private enclave of custom single-family homes near Atlantic Avenue and Lyons Road. Buyers may select a signature design or work with the development team on an individual house.",
+      "features": [
+        "Custom architectural and interior selections",
+        "Large landscaped homesites",
+        "Optional tailored technology and furnishing packages"
+      ],
+      "amenities": [
+        "Private gardens and pools according to home design",
+        "Concierge and estate-care services as marketed"
+      ],
+      "sources": [
+        [
+          "https://moderngardenestates.com/",
+          "Current developer site: 20 estates, custom design, estimated 18–22 months after permits/selections."
+        ],
+        [
+          "https://mgelux.com/about/",
+          "Earlier developer description: 1–2 acre lots and location."
+        ],
+        [
+          "https://therealdeal.com/miami/2025/02/05/gils-tap-chad-carroll-to-market-spec-homes-near-delray-beach/",
+          "Independent confirmation of 20 single-family homes and developer."
+        ]
+      ],
+      "conflicts": [
+        "Earlier anticipated 2025 delivery of first four homes not independently verified. Do not treat individual parcel address as entire community."
+      ],
+      "missing": [
+        "Confirmed community entrance address, lot-specific completion, architect attribution and coordinates"
+      ]
+    },
+    {
+      "slug": "woma",
+      "name": "WOMA",
+      "location": "Wynwood Norte, Miami",
+      "address": "3223 NW 5th Avenue, Miami, FL",
+      "residences": 163,
+      "status": "Proposed; architectural design revealed September 2026",
+      "configuration": "Six numbered floors on project website; one proposal tracker reports eight stories. Final approved floor count pending.",
+      "residence_types": "Micro-units through three-bedroom homes; live-work ateliers",
+      "developers": [
+        "WOMA Wynwood LLC (formed by Uribe Schwarzkopf founders)"
+      ],
+      "architect": "MVRDV with Kobi Karp Architecture & Interior Design",
+      "official_website": "https://womamia.com/",
+      "summary": "A planned mixed-use development in Wynwood Norte that brings homes, workspaces, retail and a public courtyard together in a design influenced by the area's textile and creative history.",
+      "features": [
+        "Move-in-ready kitchens, bathrooms and appliances",
+        "Micro-unit and family-sized layouts",
+        "Live-work atelier concept"
+      ],
+      "amenities": [
+        "Coworking and meeting rooms",
+        "Central courtyard and public-facing creative spaces",
+        "Mezzanine plaza"
+      ],
+      "sources": [
+        [
+          "https://womamia.com/",
+          "Indexed official plans, legal developer, features and work facilities."
+        ],
+        [
+          "https://mvrdv.com/projects/1280/woma",
+          "Architect confirms 163 homes, mixed-use and team."
+        ],
+        [
+          "https://www.mvrdv.com/news/4896/pressroom",
+          "September 1 design announcement."
+        ],
+        [
+          "https://floridayimby.com/2026/09/ecuador-based-developer-proposes-six-story-woma-for-3223-n-w-5th-ave-miami-florida.html",
+          "September 15 address and six-story proposal."
+        ],
+        [
+          "https://www.groundbreak.city/miami/woma-wynwood-proposed-3223-nw-5th-avenue",
+          "September 9 competing eight-story proposal."
+        ]
+      ],
+      "conflicts": [
+        "Six numbered floors versus eight-story proposal tracker; omit scalar count. Sale/rental options do not establish unconditional rental permissions."
+      ],
+      "missing": [
+        "Approved floor count, groundbreaking, delivery and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "alba-palm-beach",
+      "name": "Alba Palm Beach",
+      "location": "Northwood, West Palm Beach",
+      "address": "4714 North Flagler Drive, West Palm Beach, FL 33407",
+      "stories": 22,
+      "residences": 55,
+      "status": "Completed; completion announced June 2026",
+      "residence_types": "Two- and three-bedroom condominiums, waterfront townhomes and penthouses",
+      "developers": [
+        "BGI Companies",
+        "Blue Road Group"
+      ],
+      "architect": "Spina O’Rourke + Partners",
+      "landscape_architect": "Schmidt Nichols",
+      "official_website": "https://www.albapalmbeach.com/",
+      "summary": "A completed waterfront residential building in Northwood with an elevated amenity floor and four multi-level townhomes. The development connects private homes with leisure facilities overlooking the Intracoastal.",
+      "features": [
+        "Italkraft interior cabinetry",
+        "Impact-resistant full-height glazing",
+        "Select townhomes with private plunge pools"
+      ],
+      "amenities": [
+        "Sunrise and sunset pools",
+        "Technogym fitness and movement studio",
+        "Resident day dock",
+        "Private dining and wine storage",
+        "Workspaces and screening room"
+      ],
+      "sources": [
+        [
+          "https://www.albapalmbeach.com/press",
+          "Indexed June completion coverage; retrieved older press listing."
+        ],
+        [
+          "https://traded.co/blog/bgi-capital-and-blue-road-reach-completion-of-alba-palm-beach-in-west-palm-beach/",
+          "June 26 completion report."
+        ],
+        [
+          "https://www.albapalmbeach.com/press/construction-advances-on-alba-palm-beach-at-4714-north-flagler-drive-in-west-palm-beach",
+          "22/55, four townhomes, team."
+        ],
+        [
+          "https://www.albapalmbeach.com/press/alba-palm-beach-sells",
+          "Types and finishes."
+        ],
+        [
+          "https://www.albapalmbeach.com/amenities",
+          "Official facilities."
+        ]
+      ],
+      "conflicts": [
+        "Completion does not imply every home is available; no price or membership promises."
+      ],
+      "missing": [
+        "Current unit-specific availability, size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "pier-6",
+      "name": "Pier Sixty-Six Residences",
+      "location": "Harbor Beach, Fort Lauderdale",
+      "address": "2301 SE 17th Street, Fort Lauderdale, FL 33316",
+      "residences": 88,
+      "status": "Completed; developer reports all 88 homes completed in 2025",
+      "configuration": "Four residential buildings, including Azul and Indigo. Separate Phase II proposal for 339 homes excluded.",
+      "developers": [
+        "Tavistock Development Company"
+      ],
+      "official_website": "https://piersixtysixresidences.com/",
+      "summary": "The completed first residential collection within the Pier Sixty-Six waterfront resort and marina. The development includes distinct condominium and villa buildings with access to resort-oriented services.",
+      "features": [
+        "Private plunge pools in Azul and Indigo homes",
+        "Villa layouts with selected double-height living spaces and garden retreats"
+      ],
+      "amenities": [
+        "Marina and waterfront dining",
+        "Residential concierge",
+        "Resort fitness and leisure facilities"
+      ],
+      "sources": [
+        [
+          "https://piersixtysixresidences.com/press/",
+          "Official press listing: occupancy certificate for Indigo and completion of 88 homes."
+        ],
+        [
+          "https://www.pier66resortresidences.com/",
+          "Official resort address and facilities."
+        ],
+        [
+          "https://www.info-piersixtysix.com/latest-news",
+          "June 2026 separate Phase II proposal."
+        ],
+        [
+          "https://www.ftlbeachestate.com/buildings/pier-sixty-six-residences",
+          "Secondary first-phase four buildings and address."
+        ]
+      ],
+      "conflicts": [
+        "2301 SE 17th Street is resort site address, not every condominium entrance. Phase II 339 homes not included. Amenity access depends on ownership and club terms."
+      ],
+      "missing": [
+        "Building-specific addresses, floor counts, current residence size schedule, design-team attribution and coordinates"
+      ]
+    },
+    {
+      "slug": "edition",
+      "name": "EDITION Residences, Miami Edgewater",
+      "location": "Edgewater, Miami",
+      "address": "2121 North Bayshore Drive, Miami, FL 33137",
+      "stories": 55,
+      "residences": 185,
+      "status": "Site demolition commenced November 2026; new tower construction start not confirmed",
+      "residence_types": "One-bedroom-plus-den to four-bedroom homes",
+      "residence_sizes": "Approximately 1,922–3,760 sq ft (November 2026 developer-reported standard layouts)",
+      "developers": [
+        "Two Roads Development"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Studio Munge",
+      "landscape_architect": "EDSA",
+      "official_website": "https://tworoadsre.com/projects/edition-residences-miami-edgewater/",
+      "summary": "A planned bayfront residential tower north of Margaret Pace Park. Following settlement of the Biscayne 21 ownership dispute, demolition of the former condominium commenced in November 2026.",
+      "features": [
+        "Private terraces",
+        "Floor-to-ceiling glazing",
+        "EDITION residential service concept"
+      ],
+      "amenities": [
+        "Fitness and yoga studios",
+        "Two pickleball courts",
+        "Spa treatment facilities"
+      ],
+      "sources": [
+        [
+          "https://tworoadsre.com/projects/edition-residences-miami-edgewater/",
+          "Developer confirms 55/185, address and design."
+        ],
+        [
+          "https://tworoadsre.com/press/miami-market-2/",
+          "Developer press confirms September settlement."
+        ],
+        [
+          "https://floridayimby.com/2026/11/demolition-begins-at-site-of-649-foot-edition-residences-in-miamis-edgewater.html",
+          "November 12 demolition, landscape and team."
+        ],
+        [
+          "https://profilemiami.squarespace.com/miamirealestate?offset=1794950157957",
+          "November 11 developer announcement, sizes, layouts and amenities."
+        ]
+      ],
+      "conflicts": [
+        "Older construction and delivery schedules superseded by litigation and demolition milestone. Do not conflate with completed Miami Beach EDITION."
+      ],
+      "missing": [
+        "Confirmed new-construction start and revised delivery",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "beach-house",
+      "name": "Beach House by Turnberry",
+      "location": "SoLé Mia, North Miami",
+      "address": "2391 Sole Mia Way, North Miami, FL 33181",
+      "stories": 36,
+      "residences": 310,
+      "status": "Pre-construction; reservations reported October 2026",
+      "residence_types": "One- to four-bedroom homes including penthouses (broker materials)",
+      "developers": [
+        "Turnberry",
+        "LeFrak"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "MAED Collective",
+      "landscape_architect": "Design Studio Boca",
+      "official_website": "https://beachhousebyturnberry.com/",
+      "summary": "A planned residential tower in the SoLé Mia community, beside the lagoon. Early sales materials describe a collection of homes with indoor wellness spaces and outdoor recreation across multiple levels.",
+      "features": [
+        "Lagoon-oriented residential layouts",
+        "Penthouse collection"
+      ],
+      "amenities": [
+        "Lagoon-level pool and cabanas",
+        "Upper-level lap and leisure pool",
+        "Fitness, yoga and thermal wellness facilities",
+        "Concierge and recreation equipment storage"
+      ],
+      "sources": [
+        [
+          "https://beachhousebyturnberry.com/",
+          "Official registration site; full specifications not published in accessible page."
+        ],
+        [
+          "https://www.rehubmiami.com/buildings/north-miami/north-miami-beach-house-turnberry",
+          "November broker record: 36/310, address, reservation status and amenities."
+        ],
+        [
+          "https://www.echofineproperties.com/beach-house-by-turnberry-a-new-lagoon-front-condo-tower-coming-to-sole-mia-in-north-miami/",
+          "December 2026 broker publication corroborates team, count and layouts."
+        ],
+        [
+          "https://www.pfsrealty.com/en/beach-house-by-turnberry/",
+          "Independent brokerage record confirms early reservations and counts."
+        ]
+      ],
+      "conflicts": [
+        "Counts, address, team and amenities primarily corroborated by secondary sales materials, not full official offering documents. Separate from ONE Park Tower."
+      ],
+      "missing": [
+        "Official current fact sheet, construction commencement, completion and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "75-broadway",
+      "name": "75 Broadway",
+      "location": "South Brickell, Miami",
+      "address": "75 SW 15th Road, Miami, FL 33129",
+      "stories": 52,
+      "residences": 106,
+      "status": "Pre-construction; design unveiled November 2026",
+      "configuration": "106 homes including seven penthouses; no hotel component in launch materials.",
+      "developers": [
+        "Ytech"
+      ],
+      "architect": "Kohn Pedersen Fox (KPF)",
+      "interior_architect": "ACPV Architects Antonio Citterio Patricia Viel",
+      "landscape_architect": "Enzo Enea (secondary launch coverage)",
+      "summary": "A planned residential tower facing Simpson Park, designed with a softly curved facade and a limited number of homes per typical floor. November financing supports pre-development rather than confirmed vertical construction.",
+      "features": [
+        "Private elevator foyers",
+        "Expansive glazing",
+        "Natural stone finishes and custom kitchens"
+      ],
+      "amenities": [
+        "Resident-only leisure and wellness spaces",
+        "Pool deck and fitness facilities",
+        "Garden and lounge areas"
+      ],
+      "sources": [
+        [
+          "https://www.kpf.com/news/kpf-and-ytech-unveil-design-for-75-broadway",
+          "November 2 architect announcement (indexed)."
+        ],
+        [
+          "https://linkvestcapital.com/linkvest-capital-closes-42-million-financing-for-ytechs-75-broadway-luxury-residential-development-in-miamis-brickell/",
+          "November 13 lender confirms 52/106 and assembled site at 41–75 SW 15th Road."
+        ],
+        [
+          "https://ytech.com/portfolio/",
+          "Developer portfolio."
+        ],
+        [
+          "https://resident.com/real-estate/2026/11/15/ytech-75-broadway-brickell-boutique-residential-tower",
+          "November 15 launch, interior designer and residential-only program."
+        ],
+        [
+          "https://www.miamicondoinvestments.com/75-broadway-condos",
+          "Secondary finishes and layout details."
+        ],
+        [
+          "https://www.sumaluxuryrealty.com/brickell-condos/75-broadway.htm",
+          "Secondary landscape attribution."
+        ],
+        [
+          "https://www.varunhemraj.com/coming-soon/75-broadway",
+          "Secondary amenity list."
+        ]
+      ],
+      "conflicts": [
+        "99 standard residences plus seven penthouses equals 106, not 113. Late 2029 secondary target not confirmed by developer."
+      ],
+      "missing": [
+        "Confirmed groundbreaking, completion, final size schedule and verified coordinates"
+      ]
+    },
+    {
+      "slug": "riva-residences",
+      "name": "Riva Residenze",
+      "location": "Harbor Beach, Fort Lauderdale",
+      "address": "3019 Harbor Drive, Fort Lauderdale, FL 33316",
+      "stories": 20,
+      "residences": 36,
+      "status": "Pre-construction; sales underway, December 2026 tracker does not confirm construction",
+      "residence_types": "Two- to six-bedroom homes",
+      "developers": [
+        "WellDuo",
+        "Vertical Developments",
+        "GCF Development"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Giuseppina Arena",
+      "landscape_architect": "ArquitectonicaGEO",
+      "official_website": "https://www.rivaresidenze.com/",
+      "summary": "A planned waterfront tower inspired by Riva yacht design. The architecture and interior palette translate maritime craftsmanship into a private residential setting beside the Intracoastal.",
+      "features": [
+        "Mahogany and metallic design accents",
+        "Ocean and marina outlooks",
+        "Formitalia branded furnishing concept"
+      ],
+      "amenities": [
+        "Private marina",
+        "Resident beach club access as marketed"
+      ],
+      "sources": [
+        [
+          "https://vertical-developments.com/iconic-italian-yacht-brand-riva-unveils-the-worlds-first-yacht-branded-residence/",
+          "Developer confirms 20/36, partners and marina."
+        ],
+        [
+          "https://www.rivaresidenze.com/the-team/",
+          "Official design team and legal developer Ocean Harbor Properties LLC."
+        ],
+        [
+          "https://www.rivaresidenze.com/",
+          "Indexed two- to six-bedroom range."
+        ],
+        [
+          "https://www.ftlbeachestate.com/buildings/riva-residenze",
+          "Secondary site address, seven-slip marina."
+        ],
+        [
+          "https://www.rehubmiami.com/blog/riva-residenze-fort-lauderdale-guide",
+          "November secondary six-slip marina, 3013/3019 assembled parcels."
+        ],
+        [
+          "https://www.floridaluxurycondos.com/reports/new-development-tracker/fort-lauderdale",
+          "December 8 sales/construction status."
+        ],
+        [
+          "https://www.mardergroup.com/riva-residenze/",
+          "Secondary beach club access and 2028 estimate."
+        ]
+      ],
+      "conflicts": [
+        "Six versus seven marina slips; omit count. Riva brand licensor is not legal developer. 2028 target not officially reconfirmed."
+      ],
+      "missing": [
+        "Confirmed construction commencement, final marina allocation, completion and size schedule",
+        "Verified coordinates"
+      ]
+    },
+    {
+      "slug": "ola-bay-harbor",
+      "name": "ola Bay Harbor Islands",
+      "location": "Bay Harbor Islands",
+      "address": "9720 West Bay Harbor Drive, Bay Harbor Islands, FL 33154",
+      "stories": 7,
+      "residences": 9,
+      "status": "In development (developer portfolio); construction milestone not confirmed",
+      "residence_types": "Two- to four-bedroom homes",
+      "developers": [
+        "Islands Group"
+      ],
+      "architect": "Kobi Karp Architecture",
+      "official_website": "https://olabayharbor.com/",
+      "summary": "A boutique waterfront condominium proposed on West Bay Harbor Drive. Nine residences are planned around bay views, a marina and rooftop leisure.",
+      "features": [
+        "Two- to four-bedroom floor plans",
+        "Water-oriented residential layouts"
+      ],
+      "amenities": [
+        "Private marina",
+        "Rooftop pool"
+      ],
+      "sources": [
+        [
+          "https://islandsflorida.com/projects/ola-bay-harbor",
+          "Indexed developer portfolio: 7/9, bedrooms and in-development status."
+        ],
+        [
+          "https://olabayharbor.com/privacy",
+          "Project address and developer."
+        ],
+        [
+          "https://olabayharbor.com/",
+          "Indexed project homepage: marina, pool and Kobi Karp branding."
+        ]
+      ],
+      "conflicts": [
+        "Do not infer construction start or delivery from in-development label. Full pages partly unavailable; architectural attribution based on indexed project branding."
+      ],
+      "missing": [
+        "Confirmed permits, construction stage, completion, full size schedule and coordinates"
+      ]
+    }
+  ]
+}

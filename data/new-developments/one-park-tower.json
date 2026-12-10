@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-one-park-tower",
+  "slug": "one-park-tower",
+  "route": "development-one-park-tower.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "ONE Park Tower by Turnberry",
+    "location": "SoLé Mia, North Miami",
+    "address": "2411 Laguna Circle, North Miami, FL",
+    "stories": 33,
+    "residences": 292,
+    "status": "Topped out April 2025; completion and occupancy not independently confirmed",
+    "residence_types": "One- to three-bedroom homes and penthouses",
+    "developers": [
+      "Turnberry"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Meyer Davis Studio",
+    "landscape_architect": "DS Boca",
+    "official_website": "https://turnberryoneparktower.com/"
+  },
+  "source_urls": [
+    "https://www.turnberry.com/news/one-park-tower-by-turnberry-secures-usd172m-construction-loan",
+    "https://www.turnberry.com/news/so-real-it-s-surreal-one-park-tower-topping-off-celebration",
+    "https://turnberryoneparktower.com/",
+    "https://www.miamibuilds.com/listings/L84",
+    "https://joshsteinrealtor.com/new-construction/one-park-tower/"
+  ],
+  "content_hash": "74148a742d6f330aef3d0db64ba96cb263004441ba57a4eac95e083bcea5ac05",
+  "translatable_fields": {
+    "title": "ONE Park Tower by Turnberry",
+    "summary": "A residential tower within SoLé Mia, with views toward the lagoon and surrounding natural landscape. The building has reached full structural height and includes an extensive recreation and wellness program.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "One- to three-bedroom layouts",
+      "Penthouse collection",
+      "Direct elevator access in selected corner homes"
+    ],
+    "amenities": [
+      "Lagoon beach access",
+      "Pool and pickleball courts",
+      "Fitness, spa and movement studios",
+      "Library, coworking and children's playroom"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Current occupancy certificate and actual delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.turnberry.com/news/one-park-tower-by-turnberry-secures-usd172m-construction-loan",
+        "supports": "Developer: address, 33/292, team and amenities; spring/summer 2026 original target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.turnberry.com/news/so-real-it-s-surreal-one-park-tower-topping-off-celebration",
+        "supports": "Developer topping-off and 292 residences.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://turnberryoneparktower.com/",
+        "supports": "Current program, layouts, elevators and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/listings/L84",
+        "supports": "October 2026 status review: no confirmed occupancy.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/new-construction/one-park-tower/",
+        "supports": "Historical 303/299 counts compared with current 292.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier 303/299 counts superseded by developer 292. Spring/summer 2026 target passed; no confirmed handover found."
+    ],
+    "missing": [
+      "Current occupancy certificate and actual delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

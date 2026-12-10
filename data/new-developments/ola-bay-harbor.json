@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ola-bay-harbor",
+  "slug": "ola-bay-harbor",
+  "route": "development-ola-bay-harbor.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "ola Bay Harbor Islands",
+    "location": "Bay Harbor Islands",
+    "address": "9720 West Bay Harbor Drive, Bay Harbor Islands, FL 33154",
+    "stories": 7,
+    "residences": 9,
+    "status": "In development (developer portfolio); construction milestone not confirmed",
+    "residence_types": "Two- to four-bedroom homes",
+    "developers": [
+      "Islands Group"
+    ],
+    "architect": "Kobi Karp Architecture",
+    "official_website": "https://olabayharbor.com/"
+  },
+  "source_urls": [
+    "https://islandsflorida.com/projects/ola-bay-harbor",
+    "https://olabayharbor.com/privacy",
+    "https://olabayharbor.com/"
+  ],
+  "content_hash": "573de81cc188bb19fc31f11d0eb07e27d51d26945cb264db92f830d545182ed8",
+  "translatable_fields": {
+    "title": "ola Bay Harbor Islands",
+    "summary": "A boutique waterfront condominium proposed on West Bay Harbor Drive. Nine residences are planned around bay views, a marina and rooftop leisure.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Two- to four-bedroom floor plans",
+      "Water-oriented residential layouts"
+    ],
+    "amenities": [
+      "Private marina",
+      "Rooftop pool"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed permits, construction stage, completion, full size schedule and coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-06",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://islandsflorida.com/projects/ola-bay-harbor",
+        "supports": "Indexed developer portfolio: 7/9, bedrooms and in-development status.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://olabayharbor.com/privacy",
+        "supports": "Project address and developer.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://olabayharbor.com/",
+        "supports": "Indexed project homepage: marina, pool and Kobi Karp branding.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Do not infer construction start or delivery from in-development label. Full pages partly unavailable; architectural attribution based on indexed project branding."
+    ],
+    "missing": [
+      "Confirmed permits, construction stage, completion, full size schedule and coordinates"
+    ]
+  }
+}

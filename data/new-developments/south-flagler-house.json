@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-south-flagler-house",
+  "slug": "south-flagler-house",
+  "route": "development-south-flagler-house.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "South Flagler House",
+    "location": "West Palm Beach",
+    "address": "1355 South Flagler Drive, West Palm Beach, FL 33401",
+    "stories": 28,
+    "status": "Under construction; both towers topped out November 2025",
+    "completion": "2027 (construction reporting target)",
+    "configuration": "Two 28-story towers; Related Ross residential portfolio describes 108 homes, while June 2025 financing release lists 105.",
+    "developers": [
+      "Related Ross"
+    ],
+    "architect": "Robert A.M. Stern Architects",
+    "interior_architect": "Pembrooke & Ives",
+    "official_website": "https://www.southflaglerhouse.com/"
+  },
+  "source_urls": [
+    "https://www.relatedross.com/residential",
+    "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+    "https://floridayimby.com/2025/11/south-flagler-house-tops-out-at-1355-south-flagler-drive-in-west-palm-beach.html",
+    "https://www.southflaglerhouse.com/residences",
+    "https://www.southflaglerhouse.com/amenities",
+    "https://www.southflaglerhouse.com/contact"
+  ],
+  "content_hash": "5e404b7885a7a45722082afd3ee21bed6e6a6a738fe6a14054e14d3ad2d4e7dd",
+  "translatable_fields": {
+    "title": "South Flagler House",
+    "summary": "Two limestone-clad waterfront residential towers in West Palm Beach’s cultural district, designed by Robert A.M. Stern Architects with interiors by Pembrooke & Ives. Both towers have reached their structural height.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Full-height great room windows",
+      "Freestanding bathtubs and refined finishes",
+      "Full-floor and duplex penthouse configurations"
+    ],
+    "amenities": [
+      "Lakefront lap pool",
+      "Private spa and fitness center",
+      "Golf simulator, Pilates and yoga",
+      "Private dining and wine lounge",
+      "Guest suites"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final unit count, full size schedule and exact handover",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.relatedross.com/residential",
+        "supports": "Developer portfolio: 108 homes and RAMSA.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.relatedross.com/press-releases/2025-06-11/related-ross-secures-600-million-construction-loan-south-flagler-house",
+        "supports": "June 2025: 105 residences and address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2025/11/south-flagler-house-tops-out-at-1355-south-flagler-drive-in-west-palm-beach.html",
+        "supports": "November 2025 topping-out and 2027 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.southflaglerhouse.com/residences",
+        "supports": "Official interiors and residential features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.southflaglerhouse.com/amenities",
+        "supports": "Official recreation and wellness program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.southflaglerhouse.com/contact",
+        "supports": "Official amenity specifics.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "108 in current portfolio vs 105 in financing release; do not double 108 as a per-tower figure. No final scalar count."
+    ],
+    "missing": [
+      "Final unit count, full size schedule and exact handover",
+      "Verified coordinates"
+    ]
+  }
+}

@@ -5,50 +5,130 @@
   "route": "development-rivage-bal-harbour.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Rivage Bal Harbour",
     "location": "Bal Harbour",
-    "address": "10245 Collins Avenue, Bal Harbour, FL",
-    "status": "Under construction",
-    "stories": 25,
-    "residences": 56,
+    "address": "10245 Collins Avenue, Bal Harbour, FL 33154",
+    "status": "Under construction (baseline; completion date not reconfirmed)",
     "developers": [
       "Related Group",
-      "Two Roads Development",
-      "Rockpoint"
+      "Two Roads Development"
     ],
     "architect": "Skidmore, Owings & Merrill (SOM)",
-    "interior_architect": "Rottet Studio"
+    "interior_architect": "Rottet Studio",
+    "landscape_architect": "Enea Garden Design",
+    "official_website": "https://rivagebalharbour.com/"
   },
   "source_urls": [
+    "https://rivagebalharbour.com/residences/",
+    "https://rivagebalharbour.com/team/",
+    "https://rivagebalharbour.com/amenities-beaches-pools/",
+    "https://rivagebalharbour.com/wellness-fitness/",
+    "https://rivagebalharbour.com/services/",
     "https://www.som.com/projects/rivage-bal-harbour/",
-    "https://www.citybiz.co/article/872441/miami-beach-bal-harbours-only-new-construction-condominium-achieves-250-million-in-sales-in-90-days/"
+    "https://sirgroup.com/new-construction/rivage-bal-harbour/"
   ],
-  "content_hash": "ab578ff0ff05af36631c0f35396182f843df7e9183c75849783f056c802ebbe7",
+  "content_hash": "fad07ccc529ab220f36c1cb254493eae48a189c47a640902925465435eb1f20b",
   "translatable_fields": {
     "title": "Rivage Bal Harbour",
-    "summary": "A 25-story oceanfront building under construction at 10245 Collins Avenue with 56 residences, architecture by SOM and interiors by Rottet Studio.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "Rivage is an oceanfront residential development on Collins Avenue. SOM's curved architectural forms frame views of the coast, while Rottet Studio interiors and Enea landscapes connect the homes with the beachfront setting.",
+    "source_notice": "Sources reviewed December 9, 2026. Features are proposed and may change; conflicting figures are omitted or explicitly scoped. Availability and commercial terms require direct confirmation.",
+    "residence_features": [
+      "Private elevator arrival",
+      "Large windows and generous ocean-facing terraces",
+      "Custom kitchens with Sub-Zero and Wolf appliances",
+      "Rottet Studio bathroom and wardrobe design"
+    ],
+    "amenities": [
+      "Beach club and swimming pools",
+      "Spa with hot and cold plunges and hammam",
+      "Fitness pavilion",
+      "Resident dining and social spaces",
+      "Concierge and butler services"
+    ]
   },
   "verification": {
-    "corrected": [],
-    "removed": [
-      "3–6 bedroom layouts and 3,300–12,600 sq ft range (not confirmed in current sources)"
+    "corrected": [
+      "Baseline 25 stories / 56 residences conflicts with SOM 24 / 61; omit both scalar fields pending current developer fact sheet.",
+      "Rockpoint retained only in original baseline; official team page names Related and Two Roads."
     ],
+    "removed": [],
     "missing_data": [
-      "current residence sizes and layouts",
-      "completion date"
+      "Confirmed latest counts, completion date, residence size/type ranges, coordinates."
     ]
   },
   "media_urls": [],
   "media_rights": {
     "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
-    "note": "No documented reuse authorization for official project imagery; no project media downloaded or uploaded. Catalogue and page use the owner-licensed illustrative image only."
+    "note": "No new media approved, uploaded or linked."
   },
   "translation_status": {
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P1",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://rivagebalharbour.com/residences/",
+        "supports": "Official developer site: address, residence features and finishes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://rivagebalharbour.com/team/",
+        "supports": "Official development and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://rivagebalharbour.com/amenities-beaches-pools/",
+        "supports": "Pools, beach club, amenity program.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://rivagebalharbour.com/wellness-fitness/",
+        "supports": "Spa and fitness.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://rivagebalharbour.com/services/",
+        "supports": "Butler and concierge.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.som.com/projects/rivage-bal-harbour/",
+        "supports": "Architect: 24 stories, 61 units.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sirgroup.com/new-construction/rivage-bal-harbour/",
+        "supports": "Secondary November 2026 source: 25 stories, 56 residences.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Baseline 25 stories / 56 residences conflicts with SOM 24 / 61; omit both scalar fields pending current developer fact sheet.",
+      "Rockpoint retained only in original baseline; official team page names Related and Two Roads."
+    ],
+    "missing": [
+      "Confirmed latest counts, completion date, residence size/type ranges, coordinates."
+    ],
+    "prior_source_facts": {
+      "name": "Rivage Bal Harbour",
+      "location": "Bal Harbour",
+      "address": "10245 Collins Avenue, Bal Harbour, FL",
+      "status": "Under construction",
+      "stories": 25,
+      "residences": 56,
+      "developers": [
+        "Related Group",
+        "Two Roads Development",
+        "Rockpoint"
+      ],
+      "architect": "Skidmore, Owings & Merrill (SOM)",
+      "interior_architect": "Rottet Studio"
+    }
   }
 }

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ceano",
+  "slug": "ceano",
+  "route": "development-ceano.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "CEANO Residences & Private Yacht Marina",
+    "location": "Eastern Shores, North Miami Beach",
+    "status": "Municipal approval listed in 2025; project preview May 7, 2026; construction start not confirmed",
+    "developers": [
+      "Omega Real Estate"
+    ],
+    "architect": "Robert Behar (Behar Font & Partners)",
+    "interior_architect": "Curated.Art (interior design partner)",
+    "address": "3800 NE 168th Street, North Miami Beach, FL",
+    "configuration": "Five stories and 30 dwellings in the 2025 municipal approval; 24 homes presented at the May 2026 developer preview. Final scope pending."
+  },
+  "source_urls": [
+    "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
+    "https://www.linkedin.com/in/neilarudden",
+    "https://www.citynmb.com/DocumentCenter/View/13827/2025-List-of-Approved-Development-Projects"
+  ],
+  "content_hash": "88601a4dfa1031fecf5e17b881e328755cf916aa98a3908ad2330f9e1e977330",
+  "translatable_fields": {
+    "title": "CEANO",
+    "summary": "A proposed boutique waterfront collection in Eastern Shores, with a marina-oriented lifestyle. The current marketing preview describes 24 homes; the earlier municipal approval lists a different unit count.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Expansive living spaces",
+      "Generous balconies",
+      "Interior customization concept"
+    ],
+    "amenities": [
+      "Private yacht marina",
+      "Rooftop pool deck",
+      "Spa and wellness club"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Official current project website, approved amendment and final unit schedule",
+      "Full layouts, size schedule and construction date",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://worldredeye.com/2023/05/a-first-look-at-ceano-residences-at-curated-art/",
+        "supports": "Article body dates developer preview May 7, 2026; 24 homes, Omega, Robert Behar, Curated.Art and amenities. URL path has older year.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.linkedin.com/in/neilarudden",
+        "supports": "Indexed broker description corroborates 24 homes and marina concept; secondary source.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.citynmb.com/DocumentCenter/View/13827/2025-List-of-Approved-Development-Projects",
+        "supports": "City of North Miami Beach 2025 Approved Development Projects, page 4: LeBaie Residential Redevelopment aka Ceano, 3800 NE 168th Street, five stories and 30 dwellings.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Preview article URL date differs from body date; event date explicitly attributed.",
+      "2025 municipal approved scope: 5 stories and 30 dwellings; May 2026 marketing describes 24 homes. Final approved amendment and marketed unit schedule not verified.",
+      "Municipal PDF text accessible; screenshot retrieval failed. No independently verified current official project website."
+    ],
+    "missing": [
+      "Official current project website, approved amendment and final unit schedule",
+      "Full layouts, size schedule and construction date",
+      "Verified coordinates"
+    ]
+  }
+}

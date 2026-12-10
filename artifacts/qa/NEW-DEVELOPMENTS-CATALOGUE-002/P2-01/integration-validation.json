@@ -1,0 +1,30 @@
+{
+  "task": "ND-05",
+  "batch": "P2-01",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 9,
+    "public_cards": 20,
+    "draft_cards": 88,
+    "reviewed_cards": 9,
+    "draft_records": 68,
+    "holds": 4,
+    "nonbatch_records_unchanged": true,
+    "existing_records_unchanged": true,
+    "english_only": true,
+    "noindex": true,
+    "no_unapproved_media": true,
+    "all_components": true,
+    "all_review_routes_linked": true,
+    "no_empty_facts": true,
+    "conflicting_scalar_counts_omitted": true,
+    "regeneration_matches": true
+  },
+  "limitations": [
+    "No browser or Node CLI run in connector environment.",
+    "Source review is not publication approval. No planned media URLs linked.",
+    "New content-review sources kept separate from existing source application workflow.",
+    "Static generator helper evaluated with reconstructed native source fields from the committed research record."
+  ]
+}

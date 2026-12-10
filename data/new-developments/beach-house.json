@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-beach-house",
+  "slug": "beach-house",
+  "route": "development-beach-house.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Beach House by Turnberry",
+    "location": "SoLé Mia, North Miami",
+    "address": "2391 Sole Mia Way, North Miami, FL 33181",
+    "stories": 36,
+    "residences": 310,
+    "status": "Pre-construction; reservations reported October 2026",
+    "residence_types": "One- to four-bedroom homes including penthouses (broker materials)",
+    "developers": [
+      "Turnberry",
+      "LeFrak"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "MAED Collective",
+    "landscape_architect": "Design Studio Boca",
+    "official_website": "https://beachhousebyturnberry.com/"
+  },
+  "source_urls": [
+    "https://beachhousebyturnberry.com/",
+    "https://www.rehubmiami.com/buildings/north-miami/north-miami-beach-house-turnberry",
+    "https://www.echofineproperties.com/beach-house-by-turnberry-a-new-lagoon-front-condo-tower-coming-to-sole-mia-in-north-miami/",
+    "https://www.pfsrealty.com/en/beach-house-by-turnberry/"
+  ],
+  "content_hash": "8b122fb3ed17d9cbd19b662f8de56cf632c2eadf4e7d8d40aa14ca8597862159",
+  "translatable_fields": {
+    "title": "Beach House by Turnberry",
+    "summary": "A planned residential tower in the SoLé Mia community, beside the lagoon. Early sales materials describe a collection of homes with indoor wellness spaces and outdoor recreation across multiple levels.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Lagoon-oriented residential layouts",
+      "Penthouse collection"
+    ],
+    "amenities": [
+      "Lagoon-level pool and cabanas",
+      "Upper-level lap and leisure pool",
+      "Fitness, yoga and thermal wellness facilities",
+      "Concierge and recreation equipment storage"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Official current fact sheet, construction commencement, completion and size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-06",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://beachhousebyturnberry.com/",
+        "supports": "Official registration site; full specifications not published in accessible page.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/buildings/north-miami/north-miami-beach-house-turnberry",
+        "supports": "November broker record: 36/310, address, reservation status and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.echofineproperties.com/beach-house-by-turnberry-a-new-lagoon-front-condo-tower-coming-to-sole-mia-in-north-miami/",
+        "supports": "December 2026 broker publication corroborates team, count and layouts.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pfsrealty.com/en/beach-house-by-turnberry/",
+        "supports": "Independent brokerage record confirms early reservations and counts.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Counts, address, team and amenities primarily corroborated by secondary sales materials, not full official offering documents. Separate from ONE Park Tower."
+    ],
+    "missing": [
+      "Official current fact sheet, construction commencement, completion and size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

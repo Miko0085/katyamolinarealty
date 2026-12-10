@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ritz-carlton-residences-estero-bay",
+  "slug": "ritz-carlton-residences-estero-bay",
+  "route": "development-ritz-carlton-residences-estero-bay.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "The Ritz-Carlton Residences, Estero Bay",
+    "location": "Saltleaf, Bonita Springs",
+    "address": "5100 Seagrass Boulevard, Bonita Springs, FL 34134",
+    "stories": 22,
+    "residences": 224,
+    "status": "South Tower opened April 2026; North Tower under construction",
+    "completion": "North Tower: 2027 (developer target)",
+    "configuration": "Two 22-story towers with 224 residences in total. South Tower address shown; North Tower separately identified at 5200 Seagrass Boulevard in market records.",
+    "residence_types": "Two-, three- and four-bedroom homes with den; penthouses",
+    "residence_sizes": "2,628–3,885 sq ft for standard residences (developer opening release); penthouses vary",
+    "developers": [
+      "London Bay Development Group"
+    ],
+    "architect": "Arquitectonica",
+    "interior_architect": "Meyer Davis",
+    "official_website": "https://www.theresidencesesterobay.com/"
+  },
+  "source_urls": [
+    "https://www.londonbay.com/our-company/latest-news/london-bay-development-group-announces-the-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+    "https://www.theresidencesesterobay.com/news/london-bay-development-group-announces-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+    "https://www.saltleaf.com/the-ritz-carlton-residences",
+    "https://www.theresidencesesterobay.com/",
+    "https://www.alpizarrealestate.com/bonita-springs/ritz-carlton-residences-estero-bay/"
+  ],
+  "content_hash": "da1421b165f4fa9c5e8fbb6222a10c50f85ed47b0039d365d9007ddf5f243f5b",
+  "translatable_fields": {
+    "title": "The Ritz-Carlton Residences, Estero Bay",
+    "summary": "A two-tower waterfront residential community in Saltleaf on Estero Bay. The South Tower has been delivered and the North Tower remains under construction, with separate delivery milestones and shared resort-oriented facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator lobbies",
+      "Expansive waterfront terraces",
+      "European-inspired cabinetry and Sub-Zero/Wolf appliances",
+      "Spa-style primary bathrooms"
+    ],
+    "amenities": [
+      "Three pools and lagoon with shaded pavilions",
+      "Wellness center, spa and salon",
+      "Private dining and wine and whiskey lounge",
+      "Residential concierge services",
+      "Tower-specific facilities"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final North Tower delivery, confirmed tower address and coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.londonbay.com/our-company/latest-news/london-bay-development-group-announces-the-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+        "supports": "April 1 opening release: 224 across two 22-story towers, features, team and sizes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.theresidencesesterobay.com/news/london-bay-development-group-announces-opening-of-the-first-tower-for-the-ritz-carlton-residences-estero-bay",
+        "supports": "North Tower 2027 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.saltleaf.com/the-ritz-carlton-residences",
+        "supports": "North construction underway; lagoon and marina open.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.theresidencesesterobay.com/",
+        "supports": "Official project and current South Tower opening; 5000 Coconut Road is sales gallery.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.alpizarrealestate.com/bonita-springs/ritz-carlton-residences-estero-bay/",
+        "supports": "Secondary tower-specific addresses; South 5100 and North 5200 Seagrass Boulevard.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Do not describe both towers as completed. 5000 Coconut Road is sales gallery, not tower street address; secondary tower addresses require final verification."
+    ],
+    "missing": [
+      "Final North Tower delivery, confirmed tower address and coordinates"
+    ]
+  }
+}

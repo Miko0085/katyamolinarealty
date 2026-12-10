@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ponce-park",
+  "slug": "ponce-park",
+  "route": "development-ponce-park.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Ponce Park",
+    "location": "Coral Gables",
+    "address": "3000 Ponce de Leon Boulevard, Coral Gables, FL 33134",
+    "stories": 11,
+    "residences": 58,
+    "status": "Under construction; groundbreaking December 2025",
+    "completion": "Early 2028 (developer announcement target)",
+    "residence_types": "Two- to five-bedroom residences and penthouses",
+    "residence_sizes": "About 1,900 to more than 6,500 sq ft (groundbreaking announcement)",
+    "developers": [
+      "The Allen Morris Company"
+    ],
+    "architect": "John Cunningham; Zyscovich Architects",
+    "interior_architect": "Meyer Davis",
+    "landscape_architect": "Andres Arcila",
+    "official_website": "https://poncepark.com/"
+  },
+  "source_urls": [
+    "https://poncepark.com/",
+    "https://poncepark.com/the-residences/",
+    "https://poncepark.com/building-amenities/",
+    "https://resident.com/press-releases/2025/12/25/allen-morris-co-breaks-ground-on-ponce-park-coral-gables-transformative-mixed-use-development",
+    "https://floridayimby.com/2026/08/new-amenity-renderings-revealed-for-ponce-park-at-3000-ponce-de-leon-boulevard-in-coral-gables.html"
+  ],
+  "content_hash": "74c89341628d935f6e8c4d4e70f6cd163fb99959830035bfcbd9b16e61e07047",
+  "translatable_fields": {
+    "title": "Ponce Park",
+    "summary": "A boutique condominium near Ponce Circle Park in Coral Gables, pairing classical architectural influences with contemporary interiors and landscaped public and private spaces.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator entrances",
+      "Oak and stone finishes",
+      "Deep terraces with summer kitchens",
+      "Custom kitchens and integrated home technology"
+    ],
+    "amenities": [
+      "Rooftop pools and lounge",
+      "Spa, sauna and treatment suites",
+      "Fitness facilities",
+      "Meditation courtyard",
+      "Wine cellar and screening lounge"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://poncepark.com/",
+        "supports": "Official counts, types, location.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://poncepark.com/the-residences/",
+        "supports": "Official interior details and features.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://poncepark.com/building-amenities/",
+        "supports": "Official amenity and design information.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://resident.com/press-releases/2025/12/25/allen-morris-co-breaks-ground-on-ponce-park-coral-gables-transformative-mixed-use-development",
+        "supports": "Developer announcement: groundbreaking, sizes and early 2028 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/08/new-amenity-renderings-revealed-for-ponce-park-at-3000-ponce-de-leon-boulevard-in-coral-gables.html",
+        "supports": "August 2026 construction and architecture attribution.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Some broker material lists 2027; use explicitly attributed early 2028 announcement, not a guarantee."
+    ],
+    "missing": [
+      "Verified coordinates"
+    ]
+  }
+}

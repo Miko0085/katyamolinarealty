@@ -5,33 +5,49 @@
   "route": "development-the-well-bay-harbour-islands.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "THE WELL Bay Harbor Islands",
     "location": "Bay Harbor Islands",
     "address": "1177 Kane Concourse, Bay Harbor Islands, FL",
+    "status": "Residential TCO and opening reported April 2026; final certificate not verified",
+    "configuration": "Terra portfolio describes 66 condominiums; October office refinancing coverage reports 65, earlier marketing 54. Floor counts also differ.",
     "developers": [
-      "Terra (with THE WELL)"
+      "Terra (1177 Bay Harbor Islands, LLC)"
     ],
     "architect": "Arquitectonica",
-    "interior_architect": "Meyer Davis"
+    "interior_architect": "Meyer Davis",
+    "official_website": "https://www.terragroup.com/projects/the-well-bay-harbor-islands/"
   },
   "source_urls": [
-    "https://terragroup.com/projects/the-well-bay-harbor-islands",
-    "https://www.mannpublications.com/mannreport/2023/05/24/a-look-inside-the-well-bay-harbor-islands-designed-by-arquitectonica-and-meyer-davis/"
+    "https://www.terragroup.com/projects/the-well-bay-harbor-islands/",
+    "https://www.costar.com/article/743388635/new-york-based-wellness-company-opens-its-first-branded-condos-in-miami-area-island-town?edition=us",
+    "https://www.connectcre.com/stories/terra-secures-183-75m-refi-on-bay-harbor-islands-office-venture/",
+    "https://www.edgewaterbay.com/the-well/",
+    "https://joshsteinrealtor.com/miami-luxury-condos/the-well-bay-harbor-islands/"
   ],
-  "content_hash": "38f4fe5a364a8f7ff91050406cdce658d6c215b2d294bbf16ae34ee9203034d4",
+  "content_hash": "5e796673a2145ac38e49ef183d83becce5a3f2845b24cb4e3bb6e8123a8b1f02",
   "translatable_fields": {
     "title": "The Well Bay Harbour Islands",
-    "summary": "THE WELL-branded wellness residences at 1177 Kane Concourse in Bay Harbor Islands by Terra, with Arquitectonica architecture and Meyer Davis interiors.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "A wellness-oriented residential and office development in Bay Harbor Islands. The residential component received temporary occupancy approval in 2026, with a wellness club and separate office space integrated into the wider project.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Wellness-oriented interior design",
+      "Meyer Davis residential interiors"
+    ],
+    "amenities": [
+      "Fitness and wellness center",
+      "Treatment facilities",
+      "Rooftop leisure spaces"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "54/65/66 homes; eight vs nine floors; retain attributed figures rather than scalar count. Office completion is distinct from residential TCO."
+    ],
     "removed": [],
     "missing_data": [
-      "story and residence counts (sources disagree)",
-      "completion status"
+      "Final residential CO, condominium declaration counts, current residence sizes and coordinates"
     ]
   },
   "media_urls": [],
@@ -43,5 +59,52 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-02",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.terragroup.com/projects/the-well-bay-harbor-islands/",
+        "supports": "Terra lists 66 homes and wellness facilities, developer and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.costar.com/article/743388635/new-york-based-wellness-company-opens-its-first-branded-condos-in-miami-area-island-town?edition=us",
+        "supports": "April 3 opening and TCO, 1177 Kane Concourse.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.connectcre.com/stories/terra-secures-183-75m-refi-on-bay-harbor-islands-office-venture/",
+        "supports": "October 14 office refinancing; reports eight floors and 65 homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.edgewaterbay.com/the-well/",
+        "supports": "Earlier marketing lists 54 homes.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://joshsteinrealtor.com/miami-luxury-condos/the-well-bay-harbor-islands/",
+        "supports": "Source chronology notes nine floors and 66 homes in Terra portfolio.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "54/65/66 homes; eight vs nine floors; retain attributed figures rather than scalar count. Office completion is distinct from residential TCO."
+    ],
+    "missing": [
+      "Final residential CO, condominium declaration counts, current residence sizes and coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "THE WELL Bay Harbor Islands",
+      "location": "Bay Harbor Islands",
+      "address": "1177 Kane Concourse, Bay Harbor Islands, FL",
+      "developers": [
+        "Terra (with THE WELL)"
+      ],
+      "architect": "Arquitectonica",
+      "interior_architect": "Meyer Davis"
+    }
   }
 }

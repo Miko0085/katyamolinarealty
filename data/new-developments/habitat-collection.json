@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-habitat-collection",
+  "slug": "habitat-collection",
+  "route": "development-habitat-collection.html",
+  "language": "en",
+  "content_status": "superseded",
+  "verified_at": null,
+  "source_facts": {
+    "name": "Habitat Collection (Habitat Group portfolio)"
+  },
+  "source_urls": [
+    "https://habitatgroup.com/about-us/",
+    "https://habitatgroup.com/millux-place/",
+    "https://habitatgroup.com/parkside/",
+    "https://habitatgroup.com/season-one/",
+    "https://habitatgroup.com/smart-brickell-luxe/"
+  ],
+  "content_hash": null,
+  "translatable_fields": {
+    "title": "Habitat Collection (Habitat Group portfolio)",
+    "summary": "",
+    "source_notice": ""
+  },
+  "verification": {
+    "corrected": [
+      "Owner approved replacement by Millux Place; historical portfolio research retained."
+    ],
+    "removed": [],
+    "missing_data": []
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION"
+  },
+  "translation_status": {
+    "en": "draft",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "publication_status": "blocked",
+    "identity_status": "superseded",
+    "identity_reviewed_at": "2026-12-09",
+    "identity_resolution": {
+      "slug": "habitat-collection",
+      "decision": "PORTFOLIO_CONFIRMED_SCOPE_APPROVAL_REQUIRED",
+      "recommended_action": "Replace the portfolio slot with a separately identified Millux Place record only after owner approves ID/route and media reassignment; Parkside stays unchanged. Season One and Smart Brickell Luxe are expansion candidates outside the current 88-entry scope.",
+      "hold_reason": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement.",
+      "local_evidence": {
+        "source_row": 8,
+        "source_type": "dropbox-folder",
+        "planned_media_entries": 35,
+        "all_paths_prefix": "1. MILLUX PLACE/",
+        "named_documents": [
+          "ENG_Millux Fact Sheet.pdf",
+          "Millux June 2025_ENG.pdf"
+        ],
+        "note": "Manifest path metadata inspected, not original file contents. All 35 entries relate to Millux; no ownership reassignment or licence implied."
+      },
+      "candidates": [
+        {
+          "name": "Millux Place",
+          "address": "239 SW 12th Street, Miami, FL 33130",
+          "stories": 9,
+          "residences": 99,
+          "developers": [
+            "Habitat Group",
+            "BI Group USA"
+          ],
+          "architect": "Kobi Karp",
+          "status": "Current project in developer portfolio; physical construction status not independently verified",
+          "features": [
+            "Furnished homes",
+            "Rooftop pool, fitness center and lounge"
+          ],
+          "recommendation": "Proposed replacement of portfolio slot, approval pending"
+        },
+        {
+          "name": "Parkside Brickell",
+          "existing_catalogue_id": "nd-parkside",
+          "route": "development-parkside.html",
+          "recommendation": "Keep existing record; never duplicate"
+        },
+        {
+          "name": "Season One",
+          "address": "1200 SW 2nd Avenue, Miami, FL 33130",
+          "stories": 21,
+          "residences": 80,
+          "recommendation": "Optional scope expansion"
+        },
+        {
+          "name": "Smart Brickell Luxe",
+          "address": "885 SW 3rd Avenue, Miami, FL 33130",
+          "recommendation": "Optional scope expansion"
+        }
+      ],
+      "source_evidence": [
+        {
+          "url": "https://habitatgroup.com/about-us/",
+          "supports": "Official portfolio membership: four separate developments.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://habitatgroup.com/millux-place/",
+          "supports": "Millux identity, address, 9 floors, 99 units, design team and features.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://habitatgroup.com/parkside/",
+          "supports": "Parkside project and address match existing nd-parkside.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://habitatgroup.com/season-one/",
+          "supports": "Season One separate identity, 21 floors and 80 residences.",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "url": "https://habitatgroup.com/smart-brickell-luxe/",
+          "supports": "Smart Brickell Luxe separate identity and site address.",
+          "checked_at": "2026-12-09"
+        }
+      ],
+      "missing": [
+        "Owner approval of scope and replacement identity",
+        "Rights clearance and explicit media reassignment",
+        "Current Millux construction milestone and delivery"
+      ]
+    },
+    "owner_decision": {
+      "date": "2026-12-09",
+      "batch": "IDENTITY-DECISIONS-001",
+      "decision": "OWNER_APPROVED_REPLACEMENT",
+      "replacement_project_id": "nd-millux-place",
+      "replacement_slug": "millux-place",
+      "replacement_route": "development-millux-place.html"
+    },
+    "prior_verification": {
+      "corrected": [],
+      "removed": [],
+      "missing_data": [
+        "Owner approval of scope and replacement identity",
+        "Rights clearance and explicit media reassignment",
+        "Current Millux construction milestone and delivery"
+      ],
+      "identity_hold": "Portfolio of four projects. Parkside already exists; imported media points to Millux Place. Owner approval required for replacement."
+    }
+  }
+}

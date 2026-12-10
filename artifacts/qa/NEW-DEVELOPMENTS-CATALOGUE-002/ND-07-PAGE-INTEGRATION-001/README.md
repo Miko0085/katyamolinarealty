@@ -1,0 +1,3 @@
+ND-07 verified media integration
+
+The 85 active projects use the per-project verified R2 records under data/new-development-media/. The historical Viceroy Aventura and unresolved Claridge Homes retain their previous review-only treatment. No release authorization is implied. Run node scripts/build-new-development-pages.mjs then node scripts/build-new-development-drafts.mjs to regenerate, and node scripts/qa/audit-new-development-catalogue.mjs for static QA. Browser QA remains pending. The media registry contains only verified public URLs, roles, sizes, dimensions and hashes; no local credentials or private source links. Native research rights fields describe the older snapshot; index.json records the current agency attestation.

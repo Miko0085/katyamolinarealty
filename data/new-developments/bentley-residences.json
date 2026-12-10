@@ -5,34 +5,49 @@
   "route": "development-bentley-residences.html",
   "language": "en",
   "content_status": "sources-verified",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-09",
   "source_facts": {
     "name": "Bentley Residences Miami",
     "location": "Sunny Isles Beach",
     "address": "18401 Collins Avenue, Sunny Isles Beach, FL",
-    "status": "Under construction",
     "residences": 216,
+    "status": "Under construction; vertical structure reported at approximately level 13 in August 2026",
+    "configuration": "Bentley brand page lists 61 storeys; construction coverage uses 62.",
+    "residence_types": "Three- to five-bedroom residences (construction reporting)",
     "developers": [
-      "Dezer Development (with Bentley Motors)"
+      "Dezer Development"
     ],
-    "architect": "Sieger Suarez Architects"
+    "architect": "Sieger Suarez Architects",
+    "official_website": "https://www.bentleymotors.com/en/collaborations/residences/miami.html"
   },
   "source_urls": [
-    "https://www.e-architect.com/miami/bentley-residences-sunny-isles-beach",
-    "https://www.dezeen.com/?p=1974262"
+    "https://www.bentleymotors.com/en/collaborations/residences/miami.html",
+    "https://floridayimby.com/2026/08/vertical-construction-progresses-on-62-story-bentley-residences-in-sunny-isles-beach.html",
+    "https://profilemiami.com/miamirealestate/2026/6/11/construction-on-dezer-developments-bentley-residences-miami-passes-level-7-in-sunny-isles-beach"
   ],
-  "content_hash": "6ac72d62cee8a2f373d7f8447f1ed03795b141a5dc1decb990ecf1332d3af80f",
+  "content_hash": "8bbe3f38778b661f4905f92c5069b7760bd6c1009d404d61a7aaa2bfc43ee883",
   "translatable_fields": {
     "title": "Bentley Residences",
-    "summary": "A Bentley-branded oceanfront tower under construction at 18401 Collins Avenue by Dezer Development, with 216 residences and Sieger Suarez architecture.",
-    "source_notice": "Current project facts were checked against developer, architect and trade-press sources on December 7, 2026. Figures on which sources disagree are omitted. Availability and commercial terms require direct confirmation."
+    "summary": "An oceanfront Bentley-branded tower under construction in Sunny Isles Beach. Homes are designed with private terraces, pools and in-residence vehicle garages served by the building's car elevator.",
+    "source_notice": "Sources reviewed December 9, 2026. Features and dates may change; conflicting figures are omitted or explicitly attributed. Availability and commercial terms require direct confirmation. Internal review only.",
+    "residence_features": [
+      "Private terrace pools and outdoor kitchens",
+      "Floor-to-ceiling glazing",
+      "Private sky garages accessed by Dezervator"
+    ],
+    "amenities": [
+      "Resident dining concept",
+      "Wellness and leisure facilities"
+    ]
   },
   "verification": {
-    "corrected": [],
+    "corrected": [
+      "61 vs 62 stories; 2027 on brand page vs 2028 in later construction reporting. Omit unqualified floor count and delivery."
+    ],
     "removed": [],
     "missing_data": [
-      "story count (sources give 60–63)",
-      "completion date"
+      "Final approved floor convention, updated delivery, unit-specific size schedule",
+      "Verified coordinates"
     ]
   },
   "media_urls": [],
@@ -44,5 +59,44 @@
     "en": "source_updated",
     "es": "pending_l10n_integration",
     "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P4-01",
+    "publication_status": "BLOCKED_PENDING_RIGHTS_AND_CONTENT_REVIEW",
+    "source_evidence": [
+      {
+        "url": "https://www.bentleymotors.com/en/collaborations/residences/miami.html",
+        "supports": "Brand: 216 homes, 61 stories, team, older 2027 target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/08/vertical-construction-progresses-on-62-story-bentley-residences-in-sunny-isles-beach.html",
+        "supports": "August 6: vertical progress, 62 stories, layouts and private garages.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://profilemiami.com/miamirealestate/2026/6/11/construction-on-dezer-developments-bentley-residences-miami-passes-level-7-in-sunny-isles-beach",
+        "supports": "June 11: 216 homes, 62 stories, 2028 target and resident restaurant.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "61 vs 62 stories; 2027 on brand page vs 2028 in later construction reporting. Omit unqualified floor count and delivery."
+    ],
+    "missing": [
+      "Final approved floor convention, updated delivery, unit-specific size schedule",
+      "Verified coordinates"
+    ],
+    "prior_source_facts": {
+      "name": "Bentley Residences Miami",
+      "location": "Sunny Isles Beach",
+      "address": "18401 Collins Avenue, Sunny Isles Beach, FL",
+      "status": "Under construction",
+      "residences": 216,
+      "developers": [
+        "Dezer Development (with Bentley Motors)"
+      ],
+      "architect": "Sieger Suarez Architects"
+    }
   }
 }

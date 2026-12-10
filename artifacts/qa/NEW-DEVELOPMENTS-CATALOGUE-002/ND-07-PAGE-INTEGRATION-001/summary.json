@@ -1,0 +1,544 @@
+{
+  "task": "ND-07-PAGE-INTEGRATION-001",
+  "status": "STATIC_PASS_BROWSER_QA_PENDING",
+  "base": "e02ba65430e0dd9d027d4eac2c0e7e59711eec5d",
+  "sourceMapSha256": "d2bb88160c2593fe0d0f7c88f5ce5c4a6c1b74fa0d88d8aefd7cb4966a6fa1b4",
+  "verifiedObjects": 4660,
+  "bytes": 1296295867,
+  "held": 63,
+  "activeProjects": 85,
+  "overlayValidationPassed": 85,
+  "catalogueCards": {
+    "existing": 19,
+    "draft": 85,
+    "allDraft": 87
+  },
+  "referencedUnique": 4575,
+  "registeredButNotReferenced": 85,
+  "projectsWithFloorplans": 57,
+  "projectsWithBrochures": 41,
+  "syntaxChecks": 4,
+  "sampleRegenerationPassed": 2,
+  "catalogueRegenerationPassed": true,
+  "historicalAndIdentityHoldCardsUnchanged": true,
+  "releaseApproved": false,
+  "r2Changes": false,
+  "limitations": [
+    "All 85 overlays validated for required URLs and idempotence using connector execution; full Node generator and browser QA not run.",
+    "Media public availability and SHA-256 are based on supplied local upload verification, not a new network sweep.",
+    "Some verified thumbnails are not used; no catalogue-card-specific thumbnail uses the verified mobile Hero fallback.",
+    "Native research snapshots remain unchanged; current rights and media state are recorded in the verified media index."
+  ],
+  "projects": {
+    "72-park-residences": {
+      "gallery": 7,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "888-brickell": {
+      "gallery": 1,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "armani-casa": {
+      "gallery": 10,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "bentley-residences": {
+      "gallery": 3,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "domus-flats": {
+      "gallery": 4,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "edge-house": {
+      "gallery": 10,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "icon-beach-hollywood": {
+      "gallery": 9,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "jem-residences": {
+      "gallery": 24,
+      "floorplans": 39,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "mercedes-benz-places": {
+      "gallery": 2,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "nomad-residences-wynwood": {
+      "gallery": 11,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "ora-by-casa-tua": {
+      "gallery": 10,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "pagani": {
+      "gallery": 4,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "rivage-bal-harbour": {
+      "gallery": 33,
+      "floorplans": 21,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "st-regis-brickell": {
+      "gallery": 24,
+      "floorplans": 27,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "st-regis-sunny-isles": {
+      "gallery": 35,
+      "floorplans": 8,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "the-residences-at-mandarin-oriental-miami": {
+      "gallery": 6,
+      "floorplans": 1,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "the-rider": {
+      "gallery": 59,
+      "floorplans": 33,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "the-well-bay-harbour-islands": {
+      "gallery": 4,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "villa-miami": {
+      "gallery": 8,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "14-roc-miami": {
+      "gallery": 24,
+      "floorplans": 15,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "120-brickell": {
+      "gallery": 20,
+      "floorplans": 6,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "twenty-sixth-and-2nd": {
+      "gallery": 8,
+      "floorplans": 60,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "palma-miami-beach": {
+      "gallery": 24,
+      "floorplans": 17,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "millux-place": {
+      "gallery": 7,
+      "floorplans": 16,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "ponce-park": {
+      "gallery": 44,
+      "floorplans": 29,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "viceroy-brickell": {
+      "gallery": 14,
+      "floorplans": 66,
+      "brochures": 2,
+      "cardSource": "hero-mobile"
+    },
+    "jean-georges-miami-tropic-residences": {
+      "gallery": 27,
+      "floorplans": 27,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "the-standard-residences": {
+      "gallery": 2,
+      "floorplans": 18,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "the-william": {
+      "gallery": 19,
+      "floorplans": 27,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "avenia-aventura": {
+      "gallery": 31,
+      "floorplans": 38,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "colette": {
+      "gallery": 8,
+      "floorplans": 18,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "frida-kahlo-residences": {
+      "gallery": 4,
+      "floorplans": 4,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "house-of-wellness": {
+      "gallery": 20,
+      "floorplans": 60,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "cassia": {
+      "gallery": 41,
+      "floorplans": 27,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "eturna-beachside": {
+      "gallery": 8,
+      "floorplans": 23,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "continuum": {
+      "gallery": 8,
+      "floorplans": 39,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "continuum-north-bay-village": {
+      "gallery": 28,
+      "floorplans": 39,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "la-mare-9781-signature": {
+      "gallery": 6,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "72-carlyle": {
+      "gallery": 8,
+      "floorplans": 11,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "619-brickell": {
+      "gallery": 21,
+      "floorplans": 20,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "okan-tower": {
+      "gallery": 29,
+      "floorplans": 40,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "delano": {
+      "gallery": 26,
+      "floorplans": 14,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "kempinski": {
+      "gallery": 12,
+      "floorplans": 4,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "seven-park": {
+      "gallery": 8,
+      "floorplans": 13,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "four-seasons-coconut-grove": {
+      "gallery": 10,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "vista-harbour": {
+      "gallery": 7,
+      "floorplans": 18,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "south-flagler-house": {
+      "gallery": 4,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "palm-tree-residences": {
+      "gallery": 8,
+      "floorplans": 27,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "ritz-carlton-residences-estero-bay": {
+      "gallery": 3,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "ritz-carlton-residences-naples": {
+      "gallery": 12,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "mandarin-oriental-west-palm-beach": {
+      "gallery": 4,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "shoma-bay": {
+      "gallery": 40,
+      "floorplans": 46,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "elle-residences": {
+      "gallery": 42,
+      "floorplans": 35,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "one-park-tower": {
+      "gallery": 43,
+      "floorplans": 29,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "ceano": {
+      "gallery": 3,
+      "floorplans": 6,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "cove": {
+      "gallery": 52,
+      "floorplans": 15,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "midtown-park": {
+      "gallery": 8,
+      "floorplans": 35,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "perigon": {
+      "gallery": 5,
+      "floorplans": 2,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "faena": {
+      "gallery": 10,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "the-cloud": {
+      "gallery": 11,
+      "floorplans": 7,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "fouquets-hotel-residences": {
+      "gallery": 12,
+      "floorplans": 32,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "ocean-terrace": {
+      "gallery": 8,
+      "floorplans": 26,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "ritz-carlton-residences-south-beach": {
+      "gallery": 7,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "anantara": {
+      "gallery": 24,
+      "floorplans": 40,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "nobe-park": {
+      "gallery": 5,
+      "floorplans": 47,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "viceroy-residences-fort-lauderdale": {
+      "gallery": 29,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "tula": {
+      "gallery": 8,
+      "floorplans": 10,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "shorecrest": {
+      "gallery": 3,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "123-ocean": {
+      "gallery": 4,
+      "floorplans": 6,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "seven-gables": {
+      "gallery": 7,
+      "floorplans": 43,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "shell-bay": {
+      "gallery": 25,
+      "floorplans": 27,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "modern-garden-estates": {
+      "gallery": 14,
+      "floorplans": 0,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "woma": {
+      "gallery": 12,
+      "floorplans": 9,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "alba-palm-beach": {
+      "gallery": 48,
+      "floorplans": 38,
+      "brochures": 0,
+      "cardSource": "catalogue-card"
+    },
+    "pier-6": {
+      "gallery": 54,
+      "floorplans": 50,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "edition": {
+      "gallery": 8,
+      "floorplans": 13,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "beach-house": {
+      "gallery": 4,
+      "floorplans": 17,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "75-broadway": {
+      "gallery": 17,
+      "floorplans": 27,
+      "brochures": 2,
+      "cardSource": "catalogue-card"
+    },
+    "riva-residences": {
+      "gallery": 1,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "ola-bay-harbor": {
+      "gallery": 5,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "one-twenty-signature": {
+      "gallery": 16,
+      "floorplans": 38,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "1428-brickell": {
+      "gallery": 20,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "2200-brickell": {
+      "gallery": 42,
+      "floorplans": 39,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    },
+    "alma-mila-bay-harbor": {
+      "gallery": 6,
+      "floorplans": 0,
+      "brochures": 0,
+      "cardSource": "hero-mobile"
+    },
+    "parkside": {
+      "gallery": 38,
+      "floorplans": 5,
+      "brochures": 1,
+      "cardSource": "catalogue-card"
+    }
+  }
+}

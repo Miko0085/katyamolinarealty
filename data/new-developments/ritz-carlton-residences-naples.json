@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-ritz-carlton-residences-naples",
+  "slug": "ritz-carlton-residences-naples",
+  "route": "development-ritz-carlton-residences-naples.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "The Ritz-Carlton Residences, Naples",
+    "location": "Vanderbilt Beach, Naples",
+    "status": "Residential opening reported December 5, 2026; temporary occupancy certificate reported in October",
+    "configuration": "Five buildings: two 12-story Tower Residences, two Bay Residences buildings and one Park Residences building.",
+    "residences": 128,
+    "developers": [
+      "STOCK Residences"
+    ],
+    "architect": "CGHJ Architects",
+    "interior_architect": "Cristian Pinedo",
+    "official_website": "https://www.rcrnaples.com/"
+  },
+  "source_urls": [
+    "https://www.rcrnaples.com/stock-residences-unveils-the-ritz-carlton-residences-naples/",
+    "https://www.rcrnaples.com/team/",
+    "https://www.rcrnaples.com/residences/",
+    "https://www.rcrnaples.com/news/",
+    "https://www.stockdevelopment.com/hub/news/read/2026/10/20/ritz-carlton-expands-florida-luxury-footprint-with-more-rising-high/",
+    "https://naplesjamie.com/blog/the-ritz-carlton-residences-naples-is-officially-open-a-new-era-of-luxury-waterfront-living"
+  ],
+  "content_hash": "d8053e40a631ada649ed530783a1a2cd7583c910d181d426421c1248d35eb1aa",
+  "translatable_fields": {
+    "title": "The Ritz-Carlton Residences, Naples",
+    "summary": "A coastal residential enclave between Vanderbilt Beach and Vanderbilt Lagoon, with three distinct home collections and a private club. Initial occupancy has been reported in December 2026.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Spacious coastal homes",
+      "Tower, Bay and Park residence collections",
+      "Penthouse layouts in selected buildings"
+    ],
+    "amenities": [
+      "Vanderbilt Club",
+      "Marina with 22 slips",
+      "Private landscaped park",
+      "Fitness and spa facilities",
+      "Resident dining and business lounge"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Building-specific verified addresses and final occupancy certificates",
+      "Full residence size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.rcrnaples.com/stock-residences-unveils-the-ritz-carlton-residences-naples/",
+        "supports": "Developer announcement: 128 homes, five buildings, two 12-story towers and site intersection.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rcrnaples.com/team/",
+        "supports": "Developer and design team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rcrnaples.com/residences/",
+        "supports": "Three residence collections.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rcrnaples.com/news/",
+        "supports": "Developer news: amenities, marina and club.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.stockdevelopment.com/hub/news/read/2026/10/20/ritz-carlton-expands-florida-luxury-footprint-with-more-rising-high/",
+        "supports": "Indexed October report of temporary certificate of occupancy.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://naplesjamie.com/blog/the-ritz-carlton-residences-naples-is-officially-open-a-new-era-of-luxury-waterfront-living",
+        "supports": "December 8 broker report of December 5 opening and December 4 closing.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "December opening is broker-reported; final building-specific certificates not independently inspected. Sales office address is not site address."
+    ],
+    "missing": [
+      "Building-specific verified addresses and final occupancy certificates",
+      "Full residence size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

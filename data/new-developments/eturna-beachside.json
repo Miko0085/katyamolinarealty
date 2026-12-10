@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-eturna-beachside",
+  "slug": "eturna-beachside",
+  "route": "development-eturna-beachside.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Eturna Beachside Residences",
+    "location": "Hollywood Beach",
+    "address": "3319 North Ocean Drive, Hollywood, FL 33019",
+    "stories": 7,
+    "residences": 36,
+    "status": "Under construction in October 2026 reporting; completion and occupancy not independently confirmed",
+    "residence_types": "One- to four-bedroom residences and villas",
+    "developers": [
+      "Condra Property Group",
+      "Hansford Boca LLC"
+    ],
+    "architect": "Kaller Architecture",
+    "official_website": "https://eturnabeach.com/"
+  },
+  "source_urls": [
+    "https://eturnabeach.com/",
+    "https://www.eturnabeachside.com/",
+    "https://www.rehubmiami.com/blog/eturna-beachside-residences-hollywood-beach-guide",
+    "https://realvista.com/new-developments/eturna-beachside/"
+  ],
+  "content_hash": "3f71e8040bd03839bcf757a624ff1e2b020a47cedc60fa311f57e5862dd34a39",
+  "translatable_fields": {
+    "title": "Eturna Beachside Residences",
+    "summary": "A small residential building near the Hollywood Beach Broadwalk, with homes oriented toward the ocean and Intracoastal Waterway. Construction has advanced, but delivery and occupancy remain to be confirmed.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Impact glazing and private balconies",
+      "Open-plan interiors",
+      "Kitchens with stone and porcelain finishes and Fisher & Paykel appliances"
+    ],
+    "amenities": [
+      "Level-three pool deck and spa",
+      "Fitness center",
+      "Concierge and proposed beach services",
+      "Bicycle storage and electric vehicle charging"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Actual delivery or certificate of occupancy",
+      "Current size schedule",
+      "Interior and landscape attribution",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-02",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://eturnabeach.com/",
+        "supports": "Project branding and location; site has limited readable content.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.eturnabeachside.com/",
+        "supports": "Sales information: 7/36, development team, layouts, features and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/eturna-beachside-residences-hollywood-beach-guide",
+        "supports": "November 2026 review: October MLS construction status, address, expired delivery estimates.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://realvista.com/new-developments/eturna-beachside/",
+        "supports": "December 5 market record corroborates seven floors and 36 homes.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "February and Q2 2026 marketing targets passed. No confirmed CO or handover; do not mark complete."
+    ],
+    "missing": [
+      "Actual delivery or certificate of occupancy",
+      "Current size schedule",
+      "Interior and landscape attribution",
+      "Verified coordinates"
+    ]
+  }
+}

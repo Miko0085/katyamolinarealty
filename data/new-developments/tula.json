@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-tula",
+  "slug": "tula",
+  "route": "development-tula.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Tula Residences",
+    "location": "North Bay Village",
+    "address": "7918 West Drive, North Bay Village, FL 33141",
+    "stories": 21,
+    "residences": 54,
+    "status": "Under construction; topping-off reported November 2026",
+    "completion": "2027 (December 2025 construction reporting target)",
+    "developers": [
+      "Bayshore Grove Capital",
+      "Pacific & Orient Properties"
+    ],
+    "architect": "M77R",
+    "interior_architect": "Shannon Farrell Design",
+    "official_website": "https://tularesidences.com/"
+  },
+  "source_urls": [
+    "https://tularesidences.com/",
+    "https://tularesidences.com/tula-residences-in-miami-beachs-north-bay-village-begins-sales/",
+    "https://tularesidences.com/wre-news-tula-residences-bring-old-hollywood-glamour-back-to-north-bay-village/",
+    "https://tularesidences.com/?section=residences",
+    "https://www.groundbreak.city/miami/tula-residences-tops-out-north-bay-village",
+    "https://floridayimby.com/2025/12/tula-residences-set-for-2027-completion-at-7918-west-dr-north-bay-village-fl.html"
+  ],
+  "content_hash": "a4dc61b56efacbbb2467d2a7427abaa5c79955604a887d314af306fe6e0a9f6b",
+  "translatable_fields": {
+    "title": "Tula Residences",
+    "summary": "A waterfront residential tower on Harbor Island, revived following a construction interruption. The residential plans emphasize corner exposures and outdoor living; the building reached its structural height in November 2026 according to construction reporting.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Corner homes",
+      "Wraparound terraces",
+      "Ten-foot ceilings"
+    ],
+    "amenities": [
+      "Sixth-floor infinity pool and cabanas",
+      "Fitness center",
+      "Resident lounge and private dining room",
+      "Media room"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Final delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-05",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://tularesidences.com/",
+        "supports": "Official tower and corner-residence concept.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://tularesidences.com/tula-residences-in-miami-beachs-north-bay-village-begins-sales/",
+        "supports": "Official press: 21/54, partners and amenity level.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://tularesidences.com/wre-news-tula-residences-bring-old-hollywood-glamour-back-to-north-bay-village/",
+        "supports": "Design team and terraces.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://tularesidences.com/?section=residences",
+        "supports": "Official Shannon Farrell spelling and design.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.groundbreak.city/miami/tula-residences-tops-out-north-bay-village",
+        "supports": "Indexed November 2026 topping-out report; full page inaccessible.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2025/12/tula-residences-set-for-2027-completion-at-7918-west-dr-north-bay-village-fl.html",
+        "supports": "December 2025 financing and 2027 target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Earlier 2026 delivery superseded by later 2027 target; actual handover not confirmed. Distinct from former project name at same address."
+    ],
+    "missing": [
+      "Final delivery and full size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

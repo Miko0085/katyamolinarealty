@@ -1,0 +1,53 @@
+name: ND-07 final catalogue QA
+on:
+  push:
+    branches: [feature/new-developments-catalogue-002]
+    paths:
+      - 'tests/nd07-final-qa.spec.mjs'
+      - '.github/workflows/nd07-final-qa.yml'
+      - 'development-*.html'
+      - 'developments*.html'
+      - 'data/new-development-media/**'
+      - 'assets/project-gallery.*'
+      - 'assets/project-information.css'
+      - 'assets/lead-forms.js'
+      - 'assets/site.js'
+      - 'assets/site.css'
+      - 'scripts/templates/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Static catalogue regression
+        run: node scripts/qa/nd06-release-audit.mjs
+      - name: Browser catalogue regression
+        if: always()
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 >/tmp/mol-server.log 2>&1 &
+          for attempt in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
+          curl -fsS http://127.0.0.1:4173/ >/dev/null
+          npx playwright test tests/nd07-final-qa.spec.mjs --browser=${{ matrix.browser }} --workers=4 --reporter=list,json --trace=retain-on-failure
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_NAME: artifacts/qa/ND-07-FINAL-QA/playwright.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nd07-final-qa-${{ matrix.browser }}
+          retention-days: 7
+          path: |
+            artifacts/qa/ND-07-FINAL-QA/
+            test-results/

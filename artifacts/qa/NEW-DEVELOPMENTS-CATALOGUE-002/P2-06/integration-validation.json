@@ -1,0 +1,28 @@
+{
+  "task": "ND-05",
+  "batch": "P2-06",
+  "status": "STATIC_QA_PASS_BROWSER_QA_PENDING",
+  "date": "2026-12-09",
+  "checks": {
+    "pages": 10,
+    "publicCards": 20,
+    "draftCards": 88,
+    "reviewedCards": 59,
+    "allBlocked": true,
+    "noindex": true,
+    "englishOnly": true,
+    "noGallery": true,
+    "publicCatalogueUnchanged": true,
+    "allLinked": true,
+    "otherRecordsUnchanged": true,
+    "allComponents": true,
+    "womaConflictingFloorOmitted": true,
+    "modernGardenNoMap": true
+  },
+  "limitations": [
+    "No browser or Node CLI run in connector environment.",
+    "All pages remain blocked from publication.",
+    "Unverified facts and media omitted or attributed.",
+    "Modern Garden Estates has no confirmed common entrance address; map omitted. Beach House specifications are secondary-source candidates. Some official pages only accessible via index."
+  ]
+}

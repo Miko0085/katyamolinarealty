@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-twenty-sixth-and-2nd",
+  "slug": "twenty-sixth-and-2nd",
+  "route": "development-twenty-sixth-and-2nd.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Twenty Sixth & 2nd Wynwood Residences",
+    "location": "Wynwood, Miami",
+    "address": "2600 NW 2nd Avenue, Miami, FL 33127",
+    "stories": 8,
+    "residences": 233,
+    "status": "Under construction; foundation completion reported July 2026",
+    "completion": "Q2 2028 (target reported July 2026)",
+    "residence_types": "Furnished homes with dedicated or shared workspaces depending on layout",
+    "developers": [
+      "Property Markets Group (PMG)",
+      "LNDMRK Development"
+    ],
+    "architect": "CUBE 3",
+    "interior_architect": "Cotofana Designs",
+    "official_website": "https://26thand2ndwynwood.com/"
+  },
+  "source_urls": [
+    "https://propertymg.com/portfolio/26th-and-Second-Wynwood",
+    "https://www.twentysixthand2ndwynwood.com/",
+    "https://floridayimby.com/2026/07/foundation-pour-completed-for-twenty-sixth-2nd-wynwood-residences-at-2600-nw-2nd-avenue-in-miami.html",
+    "https://www.constructionowners.com/news/twenty-sixth-2nd-wynwood-residences-completes-foundation-pour-marking-major-milestone-for-miamis-arts-district"
+  ],
+  "content_hash": "ba3625056fb4c8afac4c652f4b62693f4842c79dfc4f16808784a8bf691ca3d8",
+  "translatable_fields": {
+    "title": "Twenty Sixth & 2nd Wynwood Residences",
+    "summary": "A low-rise condominium in Wynwood that integrates residential living with work facilities. The development pairs furnished homes with an office program and a wellness-oriented rooftop.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Furnished homes",
+      "Dedicated office suites or shared workspace according to layout",
+      "Office conference and lounge facilities"
+    ],
+    "amenities": [
+      "Rooftop pool and bar",
+      "Fitness center",
+      "Sauna, steam and cold-plunge circuit",
+      "Meditation space"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Complete bedroom and size schedule",
+      "Verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-01",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/26th-and-Second-Wynwood",
+        "supports": "Developer: 8 floors, 233 residences, team and amenities; lists alternative address 223 NW 26th Street.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.twentysixthand2ndwynwood.com/",
+        "supports": "Project marketing: office and shared workspace distinction, furnishings, amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/07/foundation-pour-completed-for-twenty-sixth-2nd-wynwood-residences-at-2600-nw-2nd-avenue-in-miami.html",
+        "supports": "July 15 construction milestone, site address and team.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.constructionowners.com/news/twenty-sixth-2nd-wynwood-residences-completes-foundation-pour-marking-major-milestone-for-miamis-arts-district",
+        "supports": "July 18 target Q2 2028.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "PMG lists 223 NW 26th Street; construction reporting identifies same corner as 2600 NW 2nd Avenue. Use construction site address; retain alternative.",
+      "No guarantee of rental permissions or independently rentable offices."
+    ],
+    "missing": [
+      "Complete bedroom and size schedule",
+      "Verified coordinates"
+    ]
+  }
+}

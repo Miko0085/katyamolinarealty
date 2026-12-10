@@ -3080,6 +3080,8 @@ Object.assign(translations, {
   "Landscape: EDSA":["Paisajismo: EDSA","Ландшафт: EDSA"],
   // INTEGRATION-001:development-delta:end
 });
+// ND-01/02: English-only review drafts must not inherit locale redirects.
+if (document.documentElement.dataset.catalogueDraft === 'true') return;
 const supported = new Set(['en','es','ru']);
 const locales = {en:'en-US',es:'es-419',ru:'ru-RU'};
 const localizedPages = new Set(["index.html","real-estate.html","yachting.html","aviation.html","investments.html","partnerships.html","private-client.html","academy.html","about.html","contact.html","yacht-charter.html","private-jet-charter.html","sell.html","developments.html","blog.html","articles.html","videos.html","developer-representation.html","development-marketing.html","sales-team-management.html","realtor-collaborations.html","luxury-brand-partnerships.html","journal-miami-buyers-guide.html","journal-branded-residences-guide.html","journal-yacht-acquisition-guide.html","journal-investment-checklist.html","journal-miami-video-library.html","video-brickell.html","video-investment.html","video-market.html","video-miami-reference.html","video-waterfront.html","video-yachting.html","yacht-details.html","yachts-for-sale.html","yacht-charter-details.html"]);

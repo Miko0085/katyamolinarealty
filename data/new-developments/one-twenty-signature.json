@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-one-twenty-signature",
+  "slug": "one-twenty-signature",
+  "route": "development-one-twenty-signature.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "One Twenty Brickell Signature Residences",
+    "location": "Brickell, Miami",
+    "address": "120 SW 8th Street, Miami, FL 33130",
+    "stories": 40,
+    "residences": 467,
+    "status": "Pre-construction; active sales following the April 2026 launch",
+    "configuration": "Separate Signature phase; original One Twenty Brickell tower excluded.",
+    "residence_types": "Furnished studio through three-bedroom homes",
+    "developers": [
+      "Property Markets Group (PMG)"
+    ],
+    "architect": "Sieger Suarez Architects",
+    "official_website": "https://onetwentyresidences.com/"
+  },
+  "source_urls": [
+    "https://propertymg.com/portfolio/one-twenty-brickell-signature-residences",
+    "https://onetwentyresidences.com/",
+    "https://onetwentyresidences.com/floor-plans/",
+    "https://sirgroup.com/new-construction/one-twenty-brickell-signature-residences/",
+    "https://www.rehubmiami.com/blog/one-twenty-brickell-signature-guide",
+    "https://www.miamibuilds.com/blog/B28"
+  ],
+  "content_hash": "c314b31e7b81601f875af3fa89bbd52f65a5806a1daaed18018759201bc70a84",
+  "translatable_fields": {
+    "title": "One Twenty Brickell Signature Residences",
+    "summary": "The second One Twenty Brickell residential phase pairs furnished homes with dedicated private offices. Its wellness and social facilities are organized around the Signature Owners’ Club.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Finished and furnished homes",
+      "Private deeded office suite with each home",
+      "Smart-home controls as marketed"
+    ],
+    "amenities": [
+      "Signature Owners’ Club",
+      "Pool and spa",
+      "Fitness center",
+      "Juice bar and café"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed physical groundbreaking and completion",
+      "Final size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-07",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://propertymg.com/portfolio/one-twenty-brickell-signature-residences",
+        "supports": "Developer confirms 40 floors, 467 residences, site address, architect, active sales and amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://onetwentyresidences.com/",
+        "supports": "Official project confirms separate phase, furnished homes and deeded offices.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://onetwentyresidences.com/floor-plans/",
+        "supports": "Official floor-plan index.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://sirgroup.com/new-construction/one-twenty-brickell-signature-residences/",
+        "supports": "November 17 secondary review corroborates layout range.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.rehubmiami.com/blog/one-twenty-brickell-signature-guide",
+        "supports": "December 7 secondary review of official floor plans and pre-construction status.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.miamibuilds.com/blog/B28",
+        "supports": "November reporting identifies April launch following first tower sellout.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Same marketed address as original phase; preserve separate registry identities and avoid importing first-phase counts. Broker June 2028 delivery target not confirmed by developer. Office ownership and use subject to offering documents."
+    ],
+    "missing": [
+      "Confirmed physical groundbreaking and completion",
+      "Final size schedule and verified coordinates"
+    ]
+  }
+}

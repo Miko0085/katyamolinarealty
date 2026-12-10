@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-four-seasons-coconut-grove",
+  "slug": "four-seasons-coconut-grove",
+  "route": "development-four-seasons-coconut-grove.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "Four Seasons Private Residences Coconut Grove",
+    "location": "Coconut Grove, Miami",
+    "address": "2699 South Bayshore Drive, Miami, FL 33133",
+    "stories": 20,
+    "residences": 70,
+    "status": "Under construction; vertical construction began July 2026",
+    "completion": "2028 (Four Seasons development listing)",
+    "residence_types": "Two- to four-bedroom homes and penthouse collection",
+    "developers": [
+      "CMC Group",
+      "Fort Partners"
+    ],
+    "architect": "Luis Revuelta",
+    "interior_architect": "Michele Bönan",
+    "official_website": "https://www.fourseasons.com/residences/private_residences/coconut-grove/"
+  },
+  "source_urls": [
+    "https://www.fourseasons.com/residences/private_residences/coconut-grove/",
+    "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2024%2Fnew_four_seasons_pri_1864350245",
+    "https://floridayimby.com/2026/07/construction-goes-vertical-on-20-story-four-seasons-private-residences-coconut-grove.html",
+    "https://www.fourseasons.com/residences/private_residences/in-development/",
+    "https://own.miami/coconut-grove/news/four-seasons-coconut-grove-construction-70-residences"
+  ],
+  "content_hash": "6b1541f82af1ac068f914bf8850bafe418ab6d93dc850967b9cc1610156a1cc6",
+  "translatable_fields": {
+    "title": "Four Seasons Private Residences Coconut Grove",
+    "summary": "A bayfront residential tower in Coconut Grove operated under the Four Seasons residential brand. The project combines contemporary architecture with Italian-inspired interiors, private arrival and hospitality services.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Private elevator arrival",
+      "In-home automation and lighting controls",
+      "Interiors designed by Michele Bönan"
+    ],
+    "amenities": [
+      "Four Seasons residential services",
+      "Concierge and resident support",
+      "Private wellness and leisure spaces"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Full size schedule and exact delivery date",
+      "Landscape attribution and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-03",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://www.fourseasons.com/residences/private_residences/coconut-grove/",
+        "supports": "Brand confirms 70 residences, developers and interior design.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fnews%2Fcorporate%2F2024%2Fnew_four_seasons_pri_1864350245",
+        "supports": "2024 release: layouts, private elevators, architect and automation.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://floridayimby.com/2026/07/construction-goes-vertical-on-20-story-four-seasons-private-residences-coconut-grove.html",
+        "supports": "July 2 construction milestone, 20 floors and 70 homes; penthouse scope separately described.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.fourseasons.com/residences/private_residences/in-development/",
+        "supports": "2028 opening target.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://own.miami/coconut-grove/news/four-seasons-coconut-grove-construction-70-residences",
+        "supports": "October 2026 site and construction update.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Penthouse counts may be included in total or described separately; do not add them to 70. Size ranges vary by collection."
+    ],
+    "missing": [
+      "Full size schedule and exact delivery date",
+      "Landscape attribution and verified coordinates"
+    ]
+  }
+}

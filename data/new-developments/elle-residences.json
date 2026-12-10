@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "project_id": "nd-elle-residences",
+  "slug": "elle-residences",
+  "route": "development-elle-residences.html",
+  "language": "en",
+  "content_status": "content-review",
+  "verified_at": "2026-12-09",
+  "source_facts": {
+    "name": "ELLE Residences Miami",
+    "location": "Edgewater, Miami",
+    "address": "3618 NE 5th Avenue, Miami, FL 33137",
+    "stories": 26,
+    "residences": 189,
+    "status": "Pre-construction; December 2026 groundbreaking targeted but not independently confirmed",
+    "residence_types": "Furnished one- and two-bedroom homes",
+    "developers": [
+      "Vertical Developments"
+    ],
+    "architect": "Behar Font & Partners",
+    "interior_architect": "The One Atelier with ELLE",
+    "landscape_architect": "L&ND Design",
+    "official_website": "https://elleresidencesmiami.com/"
+  },
+  "source_urls": [
+    "https://elleresidencesmiami.com/",
+    "https://elleresidencesmiami.com/boutique/",
+    "https://elleresidencesmiami.com/elle_selects/elle-residences-miami-launch-party/",
+    "https://elleresidential.com/",
+    "https://www.pfsrealty.com/en/elle-residences-miami/"
+  ],
+  "content_hash": "2c637cd28c8755b59d809d2c5025209ba12d33003e470b99b60dc1de18e3b598",
+  "translatable_fields": {
+    "title": "ELLE Residences Miami",
+    "summary": "A planned Edgewater tower inspired by ELLE's fashion and design identity, combining furnished residences with indoor and outdoor social and wellness facilities.",
+    "source_notice": "Internal review only. Sources reviewed December 9, 2026. Plans, features and target dates may change. Conflicting figures are omitted or explicitly attributed. No publication or commercial terms approved.",
+    "residence_features": [
+      "Fully furnished one- and two-bedroom homes",
+      "French-inspired contemporary design"
+    ],
+    "amenities": [
+      "Two pools",
+      "Resident café and lounge",
+      "Wellness treatment room",
+      "Bicycle storage"
+    ]
+  },
+  "verification": {
+    "corrected": [],
+    "removed": [],
+    "missing_data": [
+      "Confirmed groundbreaking and delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  },
+  "media_rights": {
+    "status": "BLOCKED_PENDING_DOCUMENTED_REUSE_AUTHORIZATION",
+    "note": "No media uploaded or linked."
+  },
+  "translation_status": {
+    "en": "content_review",
+    "es": "pending_l10n_integration",
+    "ru": "pending_l10n_integration"
+  },
+  "catalogue_002": {
+    "batch": "P2-04",
+    "publication_status": "blocked",
+    "source_evidence": [
+      {
+        "url": "https://elleresidencesmiami.com/",
+        "supports": "Current homepage: 189 residences, 26 floors, bedroom types, two pools and architect.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://elleresidencesmiami.com/boutique/",
+        "supports": "Project lifestyle amenities.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://elleresidencesmiami.com/elle_selects/elle-residences-miami-launch-party/",
+        "supports": "Launch: 25 stories, 180 residences, Vertical Development and site address.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://elleresidential.com/",
+        "supports": "Earlier program and One Atelier/L&ND attribution.",
+        "checked_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pfsrealty.com/en/elle-residences-miami/",
+        "supports": "Current secondary schedule: December 2026 groundbreaking target.",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "conflicts": [
+      "Current official homepage 26/189 supersedes launch marketing 25/180 for review; final offering documents still required. No unconditional rental permission or investment return stated."
+    ],
+    "missing": [
+      "Confirmed groundbreaking and delivery",
+      "Full size schedule and verified coordinates"
+    ]
+  }
+}

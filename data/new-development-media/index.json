@@ -1,0 +1,438 @@
+{
+  "task": "ND-07-PAGE-INTEGRATION-001",
+  "status": "R2_VERIFIED",
+  "sourceFileSha256": "d2bb88160c2593fe0d0f7c88f5ce5c4a6c1b74fa0d88d8aefd7cb4966a6fa1b4",
+  "rightsEvidence": "ND-07-AGENCY-CONFIRMATION-2026-12-09",
+  "rightsBasis": "Agency confirmation, not independent review of developer contracts",
+  "objects": 4660,
+  "bytes": 1296295867,
+  "held": 63,
+  "projects": [
+    {
+      "slug": "72-park-residences",
+      "route": "development-72-park-residences.html",
+      "objects": 16
+    },
+    {
+      "slug": "888-brickell",
+      "route": "development-888-brickell.html",
+      "objects": 4
+    },
+    {
+      "slug": "armani-casa",
+      "route": "development-armani-casa.html",
+      "objects": 22
+    },
+    {
+      "slug": "bentley-residences",
+      "route": "development-bentley-residences.html",
+      "objects": 8
+    },
+    {
+      "slug": "domus-flats",
+      "route": "development-domus-flats.html",
+      "objects": 10
+    },
+    {
+      "slug": "edge-house",
+      "route": "development-edge-house.html",
+      "objects": 22
+    },
+    {
+      "slug": "icon-beach-hollywood",
+      "route": "development-icon-beach-hollywood.html",
+      "objects": 20
+    },
+    {
+      "slug": "jem-residences",
+      "route": "development-jem-residences.html",
+      "objects": 90
+    },
+    {
+      "slug": "mercedes-benz-places",
+      "route": "development-mercedes-benz-places.html",
+      "objects": 6
+    },
+    {
+      "slug": "nomad-residences-wynwood",
+      "route": "development-nomad-residences-wynwood.html",
+      "objects": 24
+    },
+    {
+      "slug": "ora-by-casa-tua",
+      "route": "development-ora-by-casa-tua.html",
+      "objects": 22
+    },
+    {
+      "slug": "pagani",
+      "route": "development-pagani.html",
+      "objects": 10
+    },
+    {
+      "slug": "rivage-bal-harbour",
+      "route": "development-rivage-bal-harbour.html",
+      "objects": 91
+    },
+    {
+      "slug": "st-regis-brickell",
+      "route": "development-st-regis-brickell.html",
+      "objects": 79
+    },
+    {
+      "slug": "st-regis-sunny-isles",
+      "route": "development-st-regis-sunny-isles.html",
+      "objects": 91
+    },
+    {
+      "slug": "the-residences-at-mandarin-oriental-miami",
+      "route": "development-the-residences-at-mandarin-oriental-miami.html",
+      "objects": 15
+    },
+    {
+      "slug": "the-rider",
+      "route": "development-the-rider.html",
+      "objects": 155
+    },
+    {
+      "slug": "the-well-bay-harbour-islands",
+      "route": "development-the-well-bay-harbour-islands.html",
+      "objects": 10
+    },
+    {
+      "slug": "villa-miami",
+      "route": "development-villa-miami.html",
+      "objects": 18
+    },
+    {
+      "slug": "14-roc-miami",
+      "route": "development-14-roc-miami.html",
+      "objects": 68
+    },
+    {
+      "slug": "120-brickell",
+      "route": "development-120-brickell.html",
+      "objects": 49
+    },
+    {
+      "slug": "twenty-sixth-and-2nd",
+      "route": "development-twenty-sixth-and-2nd.html",
+      "objects": 80
+    },
+    {
+      "slug": "palma-miami-beach",
+      "route": "development-palma-miami-beach.html",
+      "objects": 69
+    },
+    {
+      "slug": "millux-place",
+      "route": "development-millux-place.html",
+      "objects": 35
+    },
+    {
+      "slug": "ponce-park",
+      "route": "development-ponce-park.html",
+      "objects": 122
+    },
+    {
+      "slug": "viceroy-brickell",
+      "route": "development-viceroy-brickell.html",
+      "objects": 106
+    },
+    {
+      "slug": "jean-georges-miami-tropic-residences",
+      "route": "development-jean-georges-miami-tropic-residences.html",
+      "objects": 85
+    },
+    {
+      "slug": "the-standard-residences",
+      "route": "development-the-standard-residences.html",
+      "objects": 25
+    },
+    {
+      "slug": "the-william",
+      "route": "development-the-william.html",
+      "objects": 70
+    },
+    {
+      "slug": "avenia-aventura",
+      "route": "development-avenia-aventura.html",
+      "objects": 105
+    },
+    {
+      "slug": "colette",
+      "route": "development-colette.html",
+      "objects": 39
+    },
+    {
+      "slug": "frida-kahlo-residences",
+      "route": "development-frida-kahlo-residences.html",
+      "objects": 16
+    },
+    {
+      "slug": "house-of-wellness",
+      "route": "development-house-of-wellness.html",
+      "objects": 103
+    },
+    {
+      "slug": "cassia",
+      "route": "development-cassia.html",
+      "objects": 115
+    },
+    {
+      "slug": "eturna-beachside",
+      "route": "development-eturna-beachside.html",
+      "objects": 44
+    },
+    {
+      "slug": "continuum",
+      "route": "development-continuum.html",
+      "objects": 60
+    },
+    {
+      "slug": "continuum-north-bay-village",
+      "route": "development-continuum-north-bay-village.html",
+      "objects": 139
+    },
+    {
+      "slug": "la-mare-9781-signature",
+      "route": "development-la-mare-9781-signature.html",
+      "objects": 14
+    },
+    {
+      "slug": "72-carlyle",
+      "route": "development-72-carlyle.html",
+      "objects": 31
+    },
+    {
+      "slug": "619-brickell",
+      "route": "development-619-brickell.html",
+      "objects": 65
+    },
+    {
+      "slug": "okan-tower",
+      "route": "development-okan-tower.html",
+      "objects": 103
+    },
+    {
+      "slug": "delano",
+      "route": "development-delano.html",
+      "objects": 70
+    },
+    {
+      "slug": "kempinski",
+      "route": "development-kempinski.html",
+      "objects": 31
+    },
+    {
+      "slug": "seven-park",
+      "route": "development-seven-park.html",
+      "objects": 32
+    },
+    {
+      "slug": "four-seasons-coconut-grove",
+      "route": "development-four-seasons-coconut-grove.html",
+      "objects": 22
+    },
+    {
+      "slug": "vista-harbour",
+      "route": "development-vista-harbour.html",
+      "objects": 37
+    },
+    {
+      "slug": "south-flagler-house",
+      "route": "development-south-flagler-house.html",
+      "objects": 10
+    },
+    {
+      "slug": "palm-tree-residences",
+      "route": "development-palm-tree-residences.html",
+      "objects": 48
+    },
+    {
+      "slug": "ritz-carlton-residences-estero-bay",
+      "route": "development-ritz-carlton-residences-estero-bay.html",
+      "objects": 8
+    },
+    {
+      "slug": "ritz-carlton-residences-naples",
+      "route": "development-ritz-carlton-residences-naples.html",
+      "objects": 26
+    },
+    {
+      "slug": "mandarin-oriental-west-palm-beach",
+      "route": "development-mandarin-oriental-west-palm-beach.html",
+      "objects": 10
+    },
+    {
+      "slug": "shoma-bay",
+      "route": "development-shoma-bay.html",
+      "objects": 129
+    },
+    {
+      "slug": "elle-residences",
+      "route": "development-elle-residences.html",
+      "objects": 123
+    },
+    {
+      "slug": "one-park-tower",
+      "route": "development-one-park-tower.html",
+      "objects": 120
+    },
+    {
+      "slug": "ceano",
+      "route": "development-ceano.html",
+      "objects": 15
+    },
+    {
+      "slug": "cove",
+      "route": "development-cove.html",
+      "objects": 124
+    },
+    {
+      "slug": "midtown-park",
+      "route": "development-midtown-park.html",
+      "objects": 55
+    },
+    {
+      "slug": "perigon",
+      "route": "development-perigon.html",
+      "objects": 15
+    },
+    {
+      "slug": "faena",
+      "route": "development-faena.html",
+      "objects": 22
+    },
+    {
+      "slug": "the-cloud",
+      "route": "development-the-cloud.html",
+      "objects": 33
+    },
+    {
+      "slug": "fouquets-hotel-residences",
+      "route": "development-fouquets-hotel-residences.html",
+      "objects": 59
+    },
+    {
+      "slug": "ocean-terrace",
+      "route": "development-ocean-terrace.html",
+      "objects": 44
+    },
+    {
+      "slug": "ritz-carlton-residences-south-beach",
+      "route": "development-ritz-carlton-residences-south-beach.html",
+      "objects": 16
+    },
+    {
+      "slug": "anantara",
+      "route": "development-anantara.html",
+      "objects": 92
+    },
+    {
+      "slug": "nobe-park",
+      "route": "development-nobe-park.html",
+      "objects": 63
+    },
+    {
+      "slug": "viceroy-residences-fort-lauderdale",
+      "route": "development-viceroy-residences-fort-lauderdale.html",
+      "objects": 60
+    },
+    {
+      "slug": "tula",
+      "route": "development-tula.html",
+      "objects": 36
+    },
+    {
+      "slug": "shorecrest",
+      "route": "development-shorecrest.html",
+      "objects": 8
+    },
+    {
+      "slug": "123-ocean",
+      "route": "development-123-ocean.html",
+      "objects": 16
+    },
+    {
+      "slug": "seven-gables",
+      "route": "development-seven-gables.html",
+      "objects": 61
+    },
+    {
+      "slug": "shell-bay",
+      "route": "development-shell-bay.html",
+      "objects": 81
+    },
+    {
+      "slug": "modern-garden-estates",
+      "route": "development-modern-garden-estates.html",
+      "objects": 32
+    },
+    {
+      "slug": "woma",
+      "route": "development-woma.html",
+      "objects": 37
+    },
+    {
+      "slug": "alba-palm-beach",
+      "route": "development-alba-palm-beach.html",
+      "objects": 159
+    },
+    {
+      "slug": "pier-6",
+      "route": "development-pier-6.html",
+      "objects": 194
+    },
+    {
+      "slug": "edition",
+      "route": "development-edition.html",
+      "objects": 33
+    },
+    {
+      "slug": "beach-house",
+      "route": "development-beach-house.html",
+      "objects": 30
+    },
+    {
+      "slug": "75-broadway",
+      "route": "development-75-broadway.html",
+      "objects": 90
+    },
+    {
+      "slug": "riva-residences",
+      "route": "development-riva-residences.html",
+      "objects": 4
+    },
+    {
+      "slug": "ola-bay-harbor",
+      "route": "development-ola-bay-harbor.html",
+      "objects": 12
+    },
+    {
+      "slug": "one-twenty-signature",
+      "route": "development-one-twenty-signature.html",
+      "objects": 74
+    },
+    {
+      "slug": "1428-brickell",
+      "route": "development-1428-brickell.html",
+      "objects": 42
+    },
+    {
+      "slug": "2200-brickell",
+      "route": "development-2200-brickell.html",
+      "objects": 127
+    },
+    {
+      "slug": "alma-mila-bay-harbor",
+      "route": "development-alma-mila-bay-harbor.html",
+      "objects": 14
+    },
+    {
+      "slug": "parkside",
+      "route": "development-parkside.html",
+      "objects": 90
+    }
+  ],
+  "releaseApproved": false
+}

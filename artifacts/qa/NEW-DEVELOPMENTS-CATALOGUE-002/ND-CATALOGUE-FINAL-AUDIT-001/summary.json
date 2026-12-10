@@ -1,0 +1,341 @@
+{
+  "task": "ND-CATALOGUE-FINAL-AUDIT-001",
+  "date": "2026-12-09",
+  "status": "AUDIT_COMPLETE_RELEASE_BLOCKED",
+  "audited_revision": "bdcf329a281ae6cd8e8926567224b16049f6b82d",
+  "main_revision": "6c6e8b6f516b84328250d919a79cb5aeab23f165",
+  "classification": "CONNECTOR_STATIC_AND_LOCAL_MANIFEST_METADATA_ONLY",
+  "coverage": {
+    "original_source_slots": 88,
+    "active_catalogue_cards": 87,
+    "reviewed_routes": 86,
+    "nonhistorical": 85,
+    "historical_reference": 1,
+    "blocked_identity": 1,
+    "excluded": 1,
+    "new_content_review": 66,
+    "existing": 20,
+    "duplicate_route_count": 0,
+    "failed_reads": 0
+  },
+  "checks": {
+    "identity": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "contentHash": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "sourceEvidence": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "summary": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "title": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "status": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "facts": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "componentContract": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "uniqueComponents": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "templateVersion": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "map": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "noindex": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "draftSeo": {
+      "pass": 66,
+      "fail": 0,
+      "not_applicable": 20
+    },
+    "blocked": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "rights": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "localTargets": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "anchors": {
+      "pass": 1,
+      "fail": 85,
+      "not_applicable": 0
+    },
+    "noPlannedMedia": {
+      "pass": 86,
+      "fail": 0,
+      "not_applicable": 0
+    },
+    "gallery": {
+      "pass": 66,
+      "fail": 0,
+      "not_applicable": 20
+    },
+    "regeneration": {
+      "pass": 85,
+      "fail": 0,
+      "not_applicable": 1
+    },
+    "catalogueLocationFilter": {
+      "pass": 0,
+      "fail": 2,
+      "not_applicable": 0
+    }
+  },
+  "page_file_links": 6427,
+  "catalogue_file_links": 255,
+  "total_file_links": 6682,
+  "missing_file_links": 0,
+  "catalogue": {
+    "public": {
+      "cards": 20,
+      "linked": 20,
+      "missingLocationOptions": [
+        "Brickell, Miami",
+        "West Brickell, Miami",
+        "Edgewater, Miami",
+        "Wynwood, Miami",
+        "Hollywood Beach",
+        "North Beach, Miami Beach"
+      ],
+      "links": {
+        "checked": 96,
+        "missing": []
+      },
+      "remoteLofty": [
+        "development-viceroy-residences.html"
+      ],
+      "affectedCards": [
+        {
+          "route": "development-888-brickell.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-domus-flats.html",
+          "location": "West Brickell, Miami"
+        },
+        {
+          "route": "development-edge-house.html",
+          "location": "Edgewater, Miami"
+        },
+        {
+          "route": "development-ora-by-casa-tua.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-nomad-residences-wynwood.html",
+          "location": "Wynwood, Miami"
+        },
+        {
+          "route": "development-villa-miami.html",
+          "location": "Edgewater, Miami"
+        },
+        {
+          "route": "development-mercedes-benz-places.html",
+          "location": "Brickell, Miami"
+        },
+        {
+          "route": "development-icon-beach-hollywood.html",
+          "location": "Hollywood Beach"
+        },
+        {
+          "route": "development-72-park-residences.html",
+          "location": "North Beach, Miami Beach"
+        }
+      ]
+    },
+    "draft": {
+      "cards": 87,
+      "linked": 86,
+      "missingLocationOptions": [
+        "West Brickell, Miami"
+      ],
+      "links": {
+        "checked": 159,
+        "missing": []
+      },
+      "remoteLofty": [
+        "development-viceroy-residences.html"
+      ],
+      "affectedCards": [
+        {
+          "route": "development-domus-flats.html",
+          "location": "West Brickell, Miami"
+        }
+      ]
+    },
+    "regeneration": "PASS (separate connector execution)",
+    "linked_routes_exact": true,
+    "archive_and_hold_routes_absent": true,
+    "filterAudit": {
+      "public": {
+        "missing": [
+          "Brickell, Miami",
+          "West Brickell, Miami",
+          "Edgewater, Miami",
+          "Wynwood, Miami",
+          "Hollywood Beach",
+          "North Beach, Miami Beach"
+        ],
+        "affected": [
+          {
+            "route": "development-888-brickell.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-domus-flats.html",
+            "location": "West Brickell, Miami"
+          },
+          {
+            "route": "development-edge-house.html",
+            "location": "Edgewater, Miami"
+          },
+          {
+            "route": "development-ora-by-casa-tua.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-nomad-residences-wynwood.html",
+            "location": "Wynwood, Miami"
+          },
+          {
+            "route": "development-villa-miami.html",
+            "location": "Edgewater, Miami"
+          },
+          {
+            "route": "development-mercedes-benz-places.html",
+            "location": "Brickell, Miami"
+          },
+          {
+            "route": "development-icon-beach-hollywood.html",
+            "location": "Hollywood Beach"
+          },
+          {
+            "route": "development-72-park-residences.html",
+            "location": "North Beach, Miami Beach"
+          }
+        ],
+        "pass": false
+      },
+      "draft": {
+        "missing": [
+          "West Brickell, Miami"
+        ],
+        "affected": [
+          {
+            "route": "development-domus-flats.html",
+            "location": "West Brickell, Miami"
+          }
+        ],
+        "pass": false
+      }
+    }
+  },
+  "source_reference_entries": 425,
+  "records_with_missing_data": 86,
+  "records_with_conflicts": 86,
+  "source_urls_reverified_live": false,
+  "maps": {
+    "present": 82,
+    "area_only": [
+      "domus-flats",
+      "ritz-carlton-residences-naples",
+      "modern-garden-estates",
+      "alma-mila-bay-harbor"
+    ],
+    "live_google_maps_not_tested": true
+  },
+  "forms_in_project_main": 0,
+  "defects": [
+    {
+      "id": "ND-AUD-001",
+      "priority": "P0",
+      "scope": 85,
+      "issue": "TPL-05 v2 hero CTA links to missing #final-enquiry. No project main contains a form.",
+      "fix": "Restore shared enquiry target/section, with draft-safe behaviour; regenerate all 85 pages. Browser test CTA and form behavior without sending live leads."
+    },
+    {
+      "id": "ND-AUD-002",
+      "priority": "P1",
+      "scope": 9,
+      "issue": "Location filter options missing for six distinct current card location values in public 20-card catalogue, and one in the draft catalogue. site.js uses exact data-kind comparison.",
+      "fix": "Derive location options from actual cards in both catalogues; test selection.",
+      "public_affected_cards": 9,
+      "draft_affected_cards": 1
+    },
+    {
+      "id": "ND-AUD-003",
+      "priority": "P1",
+      "scope": 1,
+      "issue": "Historical Viceroy catalogue tile still uses unverified external Lofty reference image.",
+      "fix": "Confirm rights or substitute explicitly illustrative image. Keep historical label and do not include historical media in active upload queue."
+    },
+    {
+      "id": "ND-AUD-004",
+      "priority": "P1",
+      "scope": 66,
+      "issue": "New pages intentionally suppress gallery; renderer does not yet consume authorized project media. Existing v2 gallery remains empty.",
+      "fix": "Implement rights-aware hero/gallery integration after source files and permission verification."
+    }
+  ],
+  "release_gates": {
+    "identity": "Claridge excluded from linked routes; waits for Box, not blocking rest",
+    "content": "INTERNAL_REVIEW_REQUIRED; unresolved fields/conflicts retained",
+    "media": "BLOCKED_RIGHTS_AND_BINARY_VERIFICATION",
+    "static": "FAIL_CTA_AND_FILTER",
+    "browser": "NOT_RUN",
+    "node_cli": "NOT_RUN",
+    "localization": "NOT_RUN; new content EN only",
+    "production": "NOT_AUTHORIZED"
+  },
+  "media_summary_file": "media-audit.json",
+  "limitations": [
+    "No local repository checkout: network unavailable in container. All 86 native JSON/HTML pairs fetched at pinned GitHub revision and checked via extracted JavaScript functions. Full Node CLI and real browser not executed.",
+    "Source URL presence and metadata checked, not live truth or link response; historical v1 bypasses v2 checks. Batch raw evidence treats some non-applicable checks as true; aggregate explicitly excludes non-applicable rows.",
+    "Local links count quoted relative href/src only; no external HTTP, image decoding, JS runtime, layout, form submit or accessibility testing.",
+    "No changes to HTML, production, SEO, R2 or localization in audit."
+  ]
+}
