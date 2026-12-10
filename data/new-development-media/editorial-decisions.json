@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-06",
-  "sourceRevision": "6364bcf589027962bbb888027c4431fbb8223824",
+  "batch": "2026-12-10-07",
+  "sourceRevision": "7b2ac5e2d71b9087a40581fd01081b0f220add46",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -2252,6 +2252,366 @@
       "sha256": "882753d642b2276d7dafcc023820740468ff6694ad3495c438e4950630d17e65",
       "action": "exclude",
       "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-15-center-day-south-east-view.444f2bba92c99bf8.webp",
+      "sha256": "444f2bba92c99bf8d3c77ff44c4407438d613018e3d51402a036c48fadd4b43d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-10-center-day-south-east-view.df364a108936a487.webp",
+      "sha256": "df364a108936a487a44b3e43d0f465e87086ea01a86828f9527a7f76009e4f5d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-20-center-day-south-east-view.3d2aeee3c75bf8a3.webp",
+      "sha256": "3d2aeee3c75bf8a377fb800ba396c6ff7edd450937bcbf76f73fb3948b425fe4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-30-center-day-south-east-view.4748d0a0e2cb1c3c.webp",
+      "sha256": "4748d0a0e2cb1c3c4d376da3af6867edfe9d1a6be678184067181d2360c14db4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-25-center-day-south-east-view.6a7bbb19fd153a58.webp",
+      "sha256": "6a7bbb19fd153a58726719921f0dcf1a6824ade4b00d6def66d1e620f57979ab",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/gallery/180-degrees-level-35-center-day-south-east-view.2bcb08dab65af361.webp",
+      "sha256": "2bcb08dab65af36192c8e82fa9440652b7368ff7f06df54a336eecf8c8814ba9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-8-center-day-south-east-view.e6edad4e5fa03229.webp",
+      "sha256": "e6edad4e5fa03229cf416768a3d9b9772fdbac02c691b4aa512e5add7e3875f7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-10-center-day-south-east-view.1e5a8c81dbf92407.webp",
+      "sha256": "1e5a8c81dbf9240739fb7821fc1a2e6d5706e3632809858d1cbda2d8d625036b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-20-center-day-south-east-view.2b38e49bb03d7782.webp",
+      "sha256": "2b38e49bb03d778270d927744be2ce9047c794aedf1583d225935688159344ca",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-15-center-day-south-east-view.0a968beda2ed47bd.webp",
+      "sha256": "0a968beda2ed47bde1bf421bb4d0a8d7aac06cb11786ea36c4b57d0cd73181ea",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-25-center-day-south-east-view.20f658a1e64b0ede.webp",
+      "sha256": "20f658a1e64b0ede34dcf3a61869146bd43044847685bf0efaa3853ac4055145",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-35-center-day-south-east-view.f33b02664c9b3186.webp",
+      "sha256": "f33b02664c9b31860078bbbf8880408f6405ca7f559d53028d19043b6035cf11",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-30-center-day-south-east-view.90b030a29526cac8.webp",
+      "sha256": "90b030a29526cac856c11ccc8827169a90a2cce67a6dbd5f0225c7b61454a3d4",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-a-level-50-center-day-south-east-view.dddc6498de661154.webp",
+      "sha256": "dddc6498de6611542fa0d0c3b86f5223c3c52d3e8aa4656384611afcb4ab4357",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-8-center-day-south-east-view.b5521028822b2f26.webp",
+      "sha256": "b5521028822b2f266190a3f87187201569e4b69ab4f78bb4b8b761a6403d9d45",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-10-center-day-south-east-view.84591159da14534e.webp",
+      "sha256": "84591159da14534ecfc38798e0e1ca7fd8e11228cf624bfa4398276ccc1d6c03",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-15-center-day-south-east-view.3b4e182865ab2b2d.webp",
+      "sha256": "3b4e182865ab2b2dcdfa45bf82b9b87e1b2c930e51e10a067f4820f06e70bd39",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-20-center-day-south-east-view.374f8bf0ce42d741.webp",
+      "sha256": "374f8bf0ce42d741976bbb2e2eb8d7fe28ed26917da3827d47d3dc782bf94c47",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-25-center-day-south-east-view.b1f84e5a059d71d5.webp",
+      "sha256": "b1f84e5a059d71d50c65c41de99f33e0609eebf50a93985f24cb3b16721cb446",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-30-center-day-south-east-view.1ff9aab0eaab2bdc.webp",
+      "sha256": "1ff9aab0eaab2bdcd19d2330e3530ec1a4374a32fb4c432aa3f8fea7a3484c9b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-35-center-day-south-east-view.3072a6dba616fcba.webp",
+      "sha256": "3072a6dba616fcba6fbe282eed55da9b01433ce9080c547ae27cfdbc51304126",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-b-level-50-center-day-south-east-view.f58d807901e07f8f.webp",
+      "sha256": "f58d807901e07f8f32676cd8b3003a461195c22ff35807c92ca4f7cb0970f67b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-8-center-day-south-east-view.23f9fcec3588bdc9.webp",
+      "sha256": "23f9fcec3588bdc99cdbc4292aa940a153a7ce0ffccc08614f037c941e47394b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-10-center-day-south-east-view.1fa287fadde3e64b.webp",
+      "sha256": "1fa287fadde3e64bedcbbfdd3f3fd0cf2fdc58e1d4bde379731375908eb36800",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-15-center-day-south-east-view.17bd83c620f288c1.webp",
+      "sha256": "17bd83c620f288c184bd07d36f99a31afe2f2bf9f7936bfba9f7d616ad47af6c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-20-center-day-south-east-view.a6d621f846ee4e15.webp",
+      "sha256": "a6d621f846ee4e15f876c39df3e0f8192e012c694c82d848dd069d215316a4cc",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-25-center-day-south-east-view.6778059f65c0581e.webp",
+      "sha256": "6778059f65c0581e3bd6ded0f98b5249d0dcb3d04e8bf8779c2c51d8100599a2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-30-center-day-south-east-view.f73f158f760684c4.webp",
+      "sha256": "f73f158f760684c4c0bb20ca0966a88e3470dac16aa2e1f6912b20e86e430b8d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-35-center-day-south-east-view.5e06a7d99b709b4b.webp",
+      "sha256": "5e06a7d99b709b4b7a24fdbd107c9cebb0ecacc30d67fe8677754bfcaa685310",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/floorplans/unit-c-level-50-center-day-south-east-view.66c40a0bfad6661f.webp",
+      "sha256": "66c40a0bfad6661f8ba3f94222edc29ac87ecd06370a78c9f04f5ee0468fc3a6",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-15-center-day-south-east-view-thumb.fb1554c62fd77609.webp",
+      "sha256": "fb1554c62fd7760950c68efcd6e01a778ee61e25a322786e96415574b94caba5",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-10-center-day-south-east-view-thumb.a728235de27b4370.webp",
+      "sha256": "a728235de27b437098d5e0722b10b8cda8e57b7e3329a026bc6d861d143bae7f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-20-center-day-south-east-view-thumb.dc4f84e574fc630f.webp",
+      "sha256": "dc4f84e574fc630f24c873a4e681eab2ed63206e79fa7ac8654cd1779d9afa0e",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-30-center-day-south-east-view-thumb.d0b8e755412f9737.webp",
+      "sha256": "d0b8e755412f973719d7f0ee5c8ad26139dc297df751cfdb6e9fcaa4f6404060",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-25-center-day-south-east-view-thumb.a9e43a006de45032.webp",
+      "sha256": "a9e43a006de4503242cd8567e4b32234a872b37efb1dd5addf8a5a0255c6a0bb",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/180-degrees-level-35-center-day-south-east-view-thumb.c285526f6970e1e2.webp",
+      "sha256": "c285526f6970e1e2d317685badc3fdbf6180ff2cbb1367609ecd7290eb621934",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-8-center-day-south-east-view-thumb.f207937356941182.webp",
+      "sha256": "f207937356941182f3380d33e3d7cd3269c7311fd1493d942dbb5086eb3013ad",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-10-center-day-south-east-view-thumb.d8f808c1f9933a05.webp",
+      "sha256": "d8f808c1f9933a056e89ba6c4afa99a236f187db2376954fd22c9cfea67964b7",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-20-center-day-south-east-view-thumb.450a7140d7eb227e.webp",
+      "sha256": "450a7140d7eb227e4aa0c653f9ed82a3daed0165fe6fa8943f8e9653e69eca42",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-15-center-day-south-east-view-thumb.aba11ff502ea3fe6.webp",
+      "sha256": "aba11ff502ea3fe69b23bc0767797db1e1f6536a84797f9ebaf2af3bb4106810",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-25-center-day-south-east-view-thumb.ac88d41d533f555e.webp",
+      "sha256": "ac88d41d533f555ed9abf8889c0c14c864f22b78f818aa8853535138349a4ac0",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-35-center-day-south-east-view-thumb.924aefa3972db8cc.webp",
+      "sha256": "924aefa3972db8cc7268abd6dd1638321e22622df88b5edf5088822cdbb95dbd",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-30-center-day-south-east-view-thumb.a28e59908c83e0d6.webp",
+      "sha256": "a28e59908c83e0d68c7e9a73a26ce4beaf2ec9b64032bf359fa1f048d0d92203",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-a-level-50-center-day-south-east-view-thumb.9f893c43d3e9c865.webp",
+      "sha256": "9f893c43d3e9c865edecc1244fa75998c6d3bf691440fad37b59872fc4184712",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-8-center-day-south-east-view-thumb.42a6d93ab5d2bc81.webp",
+      "sha256": "42a6d93ab5d2bc81fa8df7c229e5112e74739664f16453e8975f54946e8024fe",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-10-center-day-south-east-view-thumb.24b9a44f3de9a424.webp",
+      "sha256": "24b9a44f3de9a42429b204386f80a7410f40b0e7ebc274cdf60a6cd52fe9ede4",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-15-center-day-south-east-view-thumb.2e509f9045094563.webp",
+      "sha256": "2e509f9045094563b4fc1271479bd41873720eacb12f61a4a57eeff2c99e6cc3",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-20-center-day-south-east-view-thumb.cab1f506e64cf145.webp",
+      "sha256": "cab1f506e64cf145de09fbd7a33255c323dda42863c858225ea3636f28062962",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-25-center-day-south-east-view-thumb.88f2b67b162e50fd.webp",
+      "sha256": "88f2b67b162e50fdda305dd343dd0d3d99ad8261776e1c49edfd633711118aa8",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-30-center-day-south-east-view-thumb.ed9a0ac24d33f950.webp",
+      "sha256": "ed9a0ac24d33f95054024acc208032e60a9931b2c7d9d041855eacc13478b110",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-35-center-day-south-east-view-thumb.dfbd4b5e1666d9e5.webp",
+      "sha256": "dfbd4b5e1666d9e558af5a9efe98ac7bc9ed22bf137be464ad218da2445bef39",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-b-level-50-center-day-south-east-view-thumb.d43f15e115423d68.webp",
+      "sha256": "d43f15e115423d689b7ab1b1f260e1906886643b6b39744726f64df26dafaceb",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-8-center-day-south-east-view-thumb.cce9fc8eb3151552.webp",
+      "sha256": "cce9fc8eb3151552b0ed3a9646faea4d8c37a418bc50cbe9351157f62f46398f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-10-center-day-south-east-view-thumb.b8f0b98aabf1d706.webp",
+      "sha256": "b8f0b98aabf1d706a5aeddeed5d9401b5c4791486e7269a13b701de6dcee4cf3",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-15-center-day-south-east-view-thumb.f979d0e5a648f0b5.webp",
+      "sha256": "f979d0e5a648f0b575db0ef6fbe94863619e03c2b7b8869e1686ca7febd95219",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-20-center-day-south-east-view-thumb.fddf64cef8194df7.webp",
+      "sha256": "fddf64cef8194df7c8aaf3fadd12c675be958fa87630ff4762ceab9c849193d5",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-25-center-day-south-east-view-thumb.1070c4bcb5dee532.webp",
+      "sha256": "1070c4bcb5dee532902c8d9a06f6beda706f883783e07badf3c9b5e96ed72b3d",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-30-center-day-south-east-view-thumb.acb57f6cf3c7bcea.webp",
+      "sha256": "acb57f6cf3c7bcea764ad7634e5304f4c5efb01567fe410b1e02d1ca9fabe7d9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-35-center-day-south-east-view-thumb.2aac6eea50d7aa72.webp",
+      "sha256": "2aac6eea50d7aa72ebfb0c2d7495f19a9364e8282deb21e760db05319a1020c9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/75-broadway/thumbnails/unit-c-level-50-center-day-south-east-view-thumb.ddc55970abb600b9.webp",
+      "sha256": "ddc55970abb600b916876d230e7685f5b2bdfad2015b4474989c8d7b026696d7",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
     }
   ],
   "stats": [
@@ -2488,6 +2848,15 @@
       "moved": 0,
       "gallery": 54,
       "plans": 48,
+      "validated": true
+    },
+    {
+      "slug": "75-broadway",
+      "primary": 30,
+      "thumbs": 30,
+      "moved": 0,
+      "gallery": 11,
+      "plans": 3,
       "validated": true
     }
   ]
