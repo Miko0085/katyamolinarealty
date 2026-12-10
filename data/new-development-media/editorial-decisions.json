@@ -1,0 +1,807 @@
+{
+  "task": "ND-MEDIA-REVIEW-001",
+  "batch": "2026-12-10-01",
+  "sourceRevision": "754268ab66d91d4238da1961dac17f614bb749d1",
+  "decisions": [
+    {
+      "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
+      "sha256": "31478958ec044a0f4595cece097f77d42a155dca74113895fcfac25502035382",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-rider/gallery/rider-southeastelevation-rev13.ec3e662caef5f6ad.webp",
+      "sha256": "ec3e662caef5f6adbe6aa987a9f0b1900d05ff9930955d83d0ef00f92680146b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-rider/thumbnails/rider-eastelevation-rev10-opt-02-thumb.ec41203b9b0bee84.webp",
+      "sha256": "ec41203b9b0bee84d0c40d288fabe37c5a72d98de3809e27c105b5d98094fc44",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-rider/thumbnails/rider-southeastelevation-rev13-thumb.4bec67de8aaeb2fa.webp",
+      "sha256": "4bec67de8aaeb2fa36a1129bd4a26d4788c2992dfb85d70bac1b965677eca550",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/jem-residences/floorplans/dnd-jem-fp-brand-furn-43-65k-p1.faa9e9e2df11d4ca.webp",
+      "sha256": "faa9e9e2df11d4ca33bbe21a1e27e3e2c306cd0e349a3c888655561b41f9b5bf",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/gallery/jem-salespresentation-1126-pdf-p01-967.96eb1a2463e06b18.webp",
+      "sha256": "96eb1a2463e06b1836bc71066110bdc3d147baa847a9ea11544e7041c60eb984",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/gallery/jem-salespresentation-1126-pdf-p13-1208.c381c697e705ac23.webp",
+      "sha256": "c381c697e705ac23a6c7a966ef9078b50ddb03fa536b0b6ea9a9f411d018aa19",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/gallery/jem-salespresentation-1126-pdf-p16-1179.84159e1997ba512a.webp",
+      "sha256": "84159e1997ba512a64c89ebc4ef01899a1d877e0910a6b5ae3dd01426437dfba",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/gallery/jem-salespresentation-1126-pdf-p35-1150.eecaad0452370f33.webp",
+      "sha256": "eecaad0452370f3300ba48d7f956600a0b59b7b86e25d5c31a20df00558be236",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/gallery/jem-salespresentation-1126-pdf-p35-1151.6a5777d55d81d4ee.webp",
+      "sha256": "6a5777d55d81d4eeb03e499efa80500693c574a379bb337a4bf2813f825f562a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/jem-residences/thumbnails/jem-salespresentation-1126-pdf-p01-967-thumb.d2ad49ea175f5f3f.webp",
+      "sha256": "d2ad49ea175f5f3f2080959b17d675cace68c8f930812fa3332340ede66ff61a",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/jem-residences/thumbnails/jem-salespresentation-1126-pdf-p13-1208-thumb.fb93d70c3776b10f.webp",
+      "sha256": "fb93d70c3776b10fc078e4b462850c5f0482f7c0d808349245017858e8d834ae",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/jem-residences/thumbnails/jem-salespresentation-1126-pdf-p16-1179-thumb.4c118f2f4014b361.webp",
+      "sha256": "4c118f2f4014b36154a2e883fb6e40b2edc1abad9d5e9f8d4406648361157dbd",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/jem-residences/thumbnails/jem-salespresentation-1126-pdf-p35-1150-thumb.5dc2b6c89a968d4d.webp",
+      "sha256": "5dc2b6c89a968d4d6948a6be712b5fdee2c569e450c3d90d855aeae9826842a1",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/jem-residences/thumbnails/jem-salespresentation-1126-pdf-p35-1151-thumb.1f1626f89762b5f5.webp",
+      "sha256": "1f1626f89762b5f5624c11b72c56f4bcdf34466c1282dd0b6324168cbad2a123",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-brickell/gallery/srrm-sales-presentation-pdf-p01-2803.b1ec58e2149784d3.webp",
+      "sha256": "b1ec58e2149784d30f00c1db23197518c9b20364273704cec014a8df2eaa3bb2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-brickell/gallery/srrm-sales-presentation-pdf-p13-85.13eee0d09bad8596.webp",
+      "sha256": "13eee0d09bad8596a3eea29f909ceeb3503ee15ec91556362aad84cc5253bb8b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-brickell/thumbnails/srrm-sales-presentation-pdf-p01-2803-thumb.693be00fdaddae95.webp",
+      "sha256": "693be00fdaddae95fe0ab055d19ad1f99efd703c7fea26abd0fd05ea7913a2a8",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-brickell/thumbnails/srrm-sales-presentation-pdf-p13-85-thumb.88ea4339dbaa664f.webp",
+      "sha256": "88ea4339dbaa664f60465eee65c4056954eb743d596fd290ce09316894c92e6c",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-north-east-view-day.cef2f5a665480704.webp",
+      "sha256": "cef2f5a66548070495ea32fea73d9843294b0ab2b5969cf5c58515a863087c54",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-north-east-view-sunrise.38b15dbc1c01a3ca.webp",
+      "sha256": "38b15dbc1c01a3ca641b8aa4c52bec7d45da8e25c8d7e0c7a79886cc61a6d2a1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-north-west-view-dji-0003-golden-hour.e2510b40fa5c36b6.webp",
+      "sha256": "e2510b40fa5c36b68fab6469e7c48586a8103f7ec1a4e0a3e66e4ad829f13225",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-north-west-view-twilight.d78253587e2d5fab.webp",
+      "sha256": "d78253587e2d5fab5556ac7176d5441d6b8ef7e77415cff921b3aa12986a6aac",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-south-east-view-sunrise.a2b793f39ea5f33c.webp",
+      "sha256": "a2b793f39ea5f33cefc2b1ae4829aa4e0be3a0ab2b9dbdd9d58b58e782975a1a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-south-west-view-dji-0003-golden-hour.008eaeb28a32cb63.webp",
+      "sha256": "008eaeb28a32cb63d3671287d8cc763b8ec4fef7e6209fe996f9c3c3b95dbaa6",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-south-west-views.5a4f88b3fd9fbd7d.webp",
+      "sha256": "5a4f88b3fd9fbd7d378df986cb64b0670e4c7238905b77ca9fc956fc2e02b64b",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/floorplans/rooftop-west-views-twilight.614674b12e825773.webp",
+      "sha256": "614674b12e825773641b6e8a0212796e2e0a5b5afd80feb66b8027becd5b9969",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-north-east-view-day-thumb.7fe52e651adb330c.webp",
+      "sha256": "7fe52e651adb330c43c92b1bcdc2b09aa886806f8b4857eff02cb51be3c7b321",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-north-east-view-sunrise-thumb.ed2d2e20109a6aea.webp",
+      "sha256": "ed2d2e20109a6aea7030df8e8eabc756cbcf8ad6c3d44f1de96443e3c579c390",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-north-west-view-dji-0003-golden-hour-thumb.6c5fdd064fefb823.webp",
+      "sha256": "6c5fdd064fefb823e538c02316343788c8a66ef518476100748510fd8c234b0f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-north-west-view-twilight-thumb.5fd22f5ed4ab6c13.webp",
+      "sha256": "5fd22f5ed4ab6c1321ad8ecf84e90f4cdb0275f0ca40451daea83f87dfbdbb30",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-south-east-view-sunrise-thumb.6c96f813f84d6984.webp",
+      "sha256": "6c96f813f84d69847aa9a9574ddf35de9777433715ced0f8ceb1e33ce181b332",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-south-west-view-dji-0003-golden-hour-thumb.4b7a16b1af79ba96.webp",
+      "sha256": "4b7a16b1af79ba9605a43ad04a581b651ce3250fe1c64163409403494c9d0ea6",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-south-west-views-thumb.b359e35b2a0d7bf1.webp",
+      "sha256": "b359e35b2a0d7bf165a4dbf5e65882bd4a4b2bae1762d998e852a1e179441b39",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/st-regis-sunny-isles/thumbnails/rooftop-west-views-twilight-thumb.e1be821b3d8ba4e9.webp",
+      "sha256": "e1be821b3d8ba4e9d010ed49d90cd91616d39aea0d5c270c5121930316e6d37c",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/floorplans/14roc-floorplans-digital-r6-p1.a5329bf5de5e24ce.webp",
+      "sha256": "a5329bf5de5e24ce213743ca498ec2c071983754de6692db08487fc94145f1a9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/floorplans/14roc-floorplans-digital-r6-p14.77816ce290a266ac.webp",
+      "sha256": "77816ce290a266ac811e588b9b63fcb240ced659e693c75508dd69705bd98854",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/gallery/photo-oct-19-2026-10-53-10-pm-2.af56303e42a1401b.webp",
+      "sha256": "af56303e42a1401be5411cb7b09e460ab3d431562cdce5d5bbb1288ed8b9b05a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/gallery/photo-oct-19-2026-10-53-10-pm-3.c6f3775f0d2749e0.webp",
+      "sha256": "c6f3775f0d2749e0de41c40e21682e4cbfe31d9f0c62ee98d4f6503b677bb6c5",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/gallery/photo-oct-19-2026-10-53-10-pm-4.c55ba84cf0dffc9d.webp",
+      "sha256": "c55ba84cf0dffc9d809d660a571ff8af3672cc22a6dda95e6ef1ee97d702bffc",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/gallery/photo-oct-19-2026-10-53-10-pm.831fd295745e7128.webp",
+      "sha256": "831fd295745e712847274cf615560971dd3f980f712feb54b0e18ed061ed71c2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/thumbnails/photo-oct-19-2026-10-53-10-pm-2-thumb.46bc1bf4dbb3613d.webp",
+      "sha256": "46bc1bf4dbb3613d8d4bd1f84c3c940fc03805be17deca60c7bf2ed51840733b",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/thumbnails/photo-oct-19-2026-10-53-10-pm-3-thumb.f5db8d84c39622e4.webp",
+      "sha256": "f5db8d84c39622e4ac400ed763c9e1176acdd7736b5e2d9e8f704d1922d161c1",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/thumbnails/photo-oct-19-2026-10-53-10-pm-4-thumb.597cef92fac66641.webp",
+      "sha256": "597cef92fac66641a5b402077d81b051b58b855581fe8472dcf8ae771e6c5cc1",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/14-roc-miami/thumbnails/photo-oct-19-2026-10-53-10-pm-thumb.65623d1a9c27a7e2.webp",
+      "sha256": "65623d1a9c27a7e21adb7bcb31774ad59c7639a624628157ff299fdaac10f5e8",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/120-brickell/floorplans/one-twenty-brickell-residences-key-plan-level-15-33-p1.e8d34c3aa962927d.webp",
+      "sha256": "e8d34c3aa962927d82fb16577e7b794ea027407ca32743f57654cd00980d28aa",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-324-floor-plan-p1.eedf97e1de1f751c.webp",
+      "sha256": "eedf97e1de1f751c4183e92c7aaf9fd373c2aaf7686a024cbd589ce246125945",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-329-floor-plan-p1.843cb4bde01e8bf3.webp",
+      "sha256": "843cb4bde01e8bf3c349bea5f8fca6f52f1cd6c4a233d8c4c1f3c635ccfb7069",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-328-floor-plan-p1.8b89c604e2e57c5d.webp",
+      "sha256": "8b89c604e2e57c5d59c0fb944c4287524508de0d92bd59973735b10281d0aef1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-330-floor-plan-p1.20d4fcde233ca0e2.webp",
+      "sha256": "20d4fcde233ca0e21ca3c50a6b4e26f124676984e3c894ad9176fa01acecdd8e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-331-floor-plan-p1.d30a045abc0f222b.webp",
+      "sha256": "d30a045abc0f222b859205a0ed42d404a98188b39b460bf29569b2096147617c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-332-floor-plan-p1.bf4430446805d958.webp",
+      "sha256": "bf4430446805d95831184866ccbc626312a370a4b825852fd001931bfd72808a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-333-floor-plan-p1.2f8cfdad418903a2.webp",
+      "sha256": "2f8cfdad418903a2b7a81b073760b5f1d511d14a4448af31cb5155c8cc0d0f70",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-334-floor-plan-p1.dec5ba29b3c95d01.webp",
+      "sha256": "dec5ba29b3c95d016c7f2a0d3f6ad9c8d8677d395ae25b766b8f2127afaac647",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-335-floor-plan-p1.2f3bd756ab52b5ef.webp",
+      "sha256": "2f3bd756ab52b5ef1ad4f353dc3d45952e28f4588de0d49397b286fb0053bc34",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-420-floor-plan-p1.1386efcf8af3d897.webp",
+      "sha256": "1386efcf8af3d8971c5a171f3ffb356c52eb5adad8a5d1ba824d303f3e824ee3",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-336-floor-plan-p1.83daaeb154705e70.webp",
+      "sha256": "83daaeb154705e70f55d6dd49c233c8691a9ca3d5fa1e4acaac4560bc7fd2541",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-421-floor-plan-p1.70371c2b8e575552.webp",
+      "sha256": "70371c2b8e575552fef78403945835e877cf76e66e609ce282b57c6b1e4a3dff",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-422-floor-plan-p1.d5a69b72a9a1a6b3.webp",
+      "sha256": "d5a69b72a9a1a6b379271af6d3d2da14d78fa8613539e0b111d7b4bab2dce408",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-437-floor-plan-p1.30baf0bbd6512f6b.webp",
+      "sha256": "30baf0bbd6512f6bdd0ab6b5ae5c4cd7a1208b9399b5feeb682073ea4317ec26",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-423-floor-plan-p1.1988893174bcc087.webp",
+      "sha256": "1988893174bcc087ea59a285f59e110ef4c5b70c2a510e89035c5cf6c5151797",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-405-floor-plan-p1.290c8cff0bce1486.webp",
+      "sha256": "290c8cff0bce1486d6fcf68f70a7df10a26c53aac1ab21628b6c46632859a342",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-406-floor-plan-p1.3d1ab803462ea7b1.webp",
+      "sha256": "3d1ab803462ea7b19706911bcfce5d1d0e914b2b50edced83c3bfd528b4f5b68",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-407-floor-plan-p1.9713140c592c5a55.webp",
+      "sha256": "9713140c592c5a552686c24dbbb5769adb298e6e57029bd6b0d6678cf21b9b20",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-408-floor-plan-p1.55bc425d7677567d.webp",
+      "sha256": "55bc425d7677567dbf4a551df2e19cbd5959ad60a4994ef51d45275235987f85",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-409-floor-plan-p1.317f4ce2d9a08d49.webp",
+      "sha256": "317f4ce2d9a08d49d1a47cdb975902a0cb4a6214187b9ddbfd12fba3863c0a25",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-410-floor-plan-p1.bdf4d84fdc492c80.webp",
+      "sha256": "bdf4d84fdc492c809090f2b8150b511c27a3b50fc4c38386e327954447b9816e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-412-floor-plan-p1.ef94acbebee8e1ca.webp",
+      "sha256": "ef94acbebee8e1cac7b1ae61d331a1ce1324a6da59c0eabc9fa9a352e4a18497",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-411-floor-plan-p1.78403efedc14fa4e.webp",
+      "sha256": "78403efedc14fa4e161e74c33665320d886ab259d086d86e8e36bf087e262162",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-413-floor-plan-p1.4a79a3e11258cb27.webp",
+      "sha256": "4a79a3e11258cb27d24cba62d1350730e8e75e1be857fdaf78a2b31007794cac",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-414-floor-plan-p2.23e21f3baadb1544.webp",
+      "sha256": "23e21f3baadb1544c5a04ca2cb84b92f3ff6e14c196bfecc80e8e2ca219cccff",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-lanai-415-floor-plan-p2.181bd4b33d498c4c.webp",
+      "sha256": "181bd4b33d498c4c35d175099e1244265cbe6962d2ad549b2d707202b04e9785",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-402-802-floor-plan-p2.170e59b171b2f742.webp",
+      "sha256": "170e59b171b2f742bfb166bc1e5d405492d4cf06f70ac9dbe02b4f0f604d75e7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-403-803-floor-plan-p1.a61ded43d60db844.webp",
+      "sha256": "a61ded43d60db844e5cda496d784e83ebb2bc980aa4beddb68188776a97e7672",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-424-824-floor-plan-p1.a5d310e1d547f309.webp",
+      "sha256": "a5d310e1d547f309dbd36a8bce84b0bbc5eb2224ef59c680224e1993948850a9",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/twenty-sixth-and-2nd/floorplans/26-2-430-830-floor-plan-p1.a01f364540012884.webp",
+      "sha256": "a01f364540012884eede02ea4eb9b4dfaf9b20af30010c8151c5199d9e3d6a79",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/gallery/palma-workbook-9-19-2025-pdf-p01-934.8657b8f785ad7b0d.webp",
+      "sha256": "8657b8f785ad7b0de15371f71d78941e1ee655168b57d7a42f39faa1a2623d16",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/gallery/palma-workbook-9-19-2025-pdf-p51-669.56edb16a3dea15fd.webp",
+      "sha256": "56edb16a3dea15fd709eeb43f14351e121f8966b490449b6011ae31b13bd6232",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/gallery/palma-mini-brochure-digital-english-pdf-p01-117.5a3ef4fd28021cab.webp",
+      "sha256": "5a3ef4fd28021cab2e2ce9b3dfcfc2cc869b4496475b3a63ec240be27b76fd5a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/thumbnails/palma-workbook-9-19-2025-pdf-p01-934-thumb.7d19aa6fb160dcda.webp",
+      "sha256": "7d19aa6fb160dcda2636811d25ebacbf2e1cfa1bce53dca000d213f9bef8c820",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/thumbnails/palma-workbook-9-19-2025-pdf-p51-669-thumb.2514bd3b3774e47e.webp",
+      "sha256": "2514bd3b3774e47e6726aadbce5064e589b051f33d6fe4aee2c47cc886f25a16",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/palma-miami-beach/thumbnails/palma-mini-brochure-digital-english-pdf-p01-117-thumb.895aef7eed7e501a.webp",
+      "sha256": "895aef7eed7e501a2a88b5a31d5ace9fe628fa71ca6b4c975b472687c858a8d9",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-a-floorplan-p1.7cafb4037e6b3dfe.webp",
+      "sha256": "7cafb4037e6b3dfe8b80039904c4788e299e572e5b81680a94abfca1cdffcdd1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-b-floorplan-p1.f4009c4501e36453.webp",
+      "sha256": "f4009c4501e36453c96314ae609932d4b1b0a2ad1b7a49037577156f29213804",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-c-floorplan-p1.26a90ec048b6b582.webp",
+      "sha256": "26a90ec048b6b582ceaaf75ad766f4a1a7d68d464916622f7e0839456bba2ce1",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-d-floorplan-p1.f3da91cbd65ea1be.webp",
+      "sha256": "f3da91cbd65ea1be3311b1e5d761c9f1c47c5971aeeab0cdbf60f39e640eb67d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-e-floorplan-p1.3b2ec84db58118dd.webp",
+      "sha256": "3b2ec84db58118ddbdbba72d04c23cef812f220ffc4fcf263888090754d08330",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-g-and-ph-h-combined-floorplan-p1.bf6444f684d90ec2.webp",
+      "sha256": "bf6444f684d90ec253da1ade830a50132effe78ff0e488c6dc97921f2bd9b5ac",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/ponce-park/floorplans/poncepark-ph-f-and-ph-i-floorplan-p1.9f476eb53392e232.webp",
+      "sha256": "9f476eb53392e232da7a2eee4370edb434e9864d08dfc33f20c6d3a272150892",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/viceroy-brickell/floorplans/viceroy-floorplans-digital-cityflats-p13.df4812e93b819025.webp",
+      "sha256": "df4812e93b819025e21447712a5bc90a273f33109f32f95ba55cb7d2645106f7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/viceroy-brickell/floorplans/viceroybrickell-floorplans-digital-ph-level43-p1.08abddc752a5b6d9.webp",
+      "sha256": "08abddc752a5b6d9672bca974987bf68e2f0f2800f353e7c1634895b6db2a97d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/viceroy-brickell/floorplans/viceroy-floorplans-digital-cityflats-p1.5d035bd230476c21.webp",
+      "sha256": "5d035bd230476c21f1f293a74694ec5c5cebfce994b13cef7ebb3e27dfc14fee",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/viceroy-brickell/floorplans/viceroy-floorplans-digital-cityflats-p2.ee4ce6182b884f8b.webp",
+      "sha256": "ee4ce6182b884f8bd3a33c2c0041a3c06310d2332f807cc69ee51fc3001d86cf",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/viceroy-brickell/floorplans/viceroy-floorplans-digital-cityflats-p3.199706a1cb628006.webp",
+      "sha256": "199706a1cb62800644fb268cd9a72ecf2c8099abf2ccdf797174460849df435d",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-amenity-floor-plan-p1.6f8e23932734d0cc.webp",
+      "sha256": "6f8e23932734d0ccfaa23a503f61bcf63004db84704a794debf8350f6e569bd2",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-amenity-floor-plan-p3.15b1ae0fe8c78c68.webp",
+      "sha256": "15b1ae0fe8c78c68b38c7fc7e9b374bc6d30f9033bdc8b6bad96ac275b00ec5e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-amenity-floor-plan-p4.53e52ab5e850da15.webp",
+      "sha256": "53e52ab5e850da15d4bb7fce8524099917998a7793ed136282a4ef42b0391340",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-amenity-floor-plan-p6.c38bcbd89878a165.webp",
+      "sha256": "c38bcbd89878a16559f78233458ec631ce0eb720468e03f779e2ac2c6f43be3d",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-floor-plans-p1.7e30ce81f7a7ade1.webp",
+      "sha256": "7e30ce81f7a7ade17b202e64acc0a858926137acf3c103e670961468424407b5",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/floorplans/the-william-floor-plans-p21.43a4def0f8f1a7fc.webp",
+      "sha256": "43a4def0f8f1a7fc736dadee0415451f5c01d528ccad869b03de36a95bb64856",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.d7c42e8521f1981e.webp",
+      "sha256": "d7c42e8521f1981e95ea2cabdb10aae9414f2327d986429e781911e23cb81cbd",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.a65796bf6b1eb3ac.webp",
+      "sha256": "a65796bf6b1eb3acc2192224e6a58ed9cc0773501a66198f37aa93817380fbdb",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.4b786c2d49f390b3.webp",
+      "sha256": "4b786c2d49f390b387bf86b37bf1329c4f8a8202cd157d689b5c9774c4197657",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.c4318baa0a5e2389.webp",
+      "sha256": "c4318baa0a5e2389c35ec33a31118f2d18e8612efe0989a729926b21c0b7d3ee",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.e6416de04e98a62f.webp",
+      "sha256": "e6416de04e98a62fc54f5bf0c74b8bd9e1321489f0cf7d98d5488c352e6e8e59",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.146453a462253b66.webp",
+      "sha256": "146453a462253b66890bf29980eb4f4c92a1b49667a0e03b6421ed2aad43d490",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.54d641e5a3fcbad3.webp",
+      "sha256": "54d641e5a3fcbad37f92a0faf76b197f6cfc0b8bf4d9014babb29e354bec4f00",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.55f727cc5ec4d184.webp",
+      "sha256": "55f727cc5ec4d18484413ee507467d75b65510b2e4b7c384afea22feb266165f",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.74f9c74d64b42608.webp",
+      "sha256": "74f9c74d64b42608aaf0e84ca703b04b6894bc659bbd3598765537368c39d26e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.6f2512de85de9ac4.webp",
+      "sha256": "6f2512de85de9ac4b3acc8aab9047d5222f800f3e9bd4a7a95ae5cb0f460872a",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/gallery/index-ub.f289a506c42d01b8.webp",
+      "sha256": "f289a506c42d01b8914c8454ce6da200095c1852e1ca638e75b06c4b7906a39e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.e7d6cabb33afa705.webp",
+      "sha256": "e7d6cabb33afa705576cebbfef2e2cf8c579208ff061b410ef8a46e1eb1f2362",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.ea44f51bf1771e17.webp",
+      "sha256": "ea44f51bf1771e17e97b28788894e2c9e21ee5d1b8e56ca7f2878b2b946211df",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.08c09c96c6c951a7.webp",
+      "sha256": "08c09c96c6c951a7f2ded1207849290b235e0b507e35fb849b306a97e5a10c01",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.8394901a41081128.webp",
+      "sha256": "8394901a4108112867f3550ce0b5ab9061b2cfbb02b7f6a9144fe917221bfa5b",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.f35a4bd178311121.webp",
+      "sha256": "f35a4bd17831112198b77a97c4ac64abc6f3adf84ab2fb0cf92cd5edb3a91c2e",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.e3aa288dce0f0e26.webp",
+      "sha256": "e3aa288dce0f0e2603620f28fb250e1996752edec256db913c3398f6f3e3372f",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.9db85662bec1d53e.webp",
+      "sha256": "9db85662bec1d53e4a4cd79add6f586586b58d4a97023395e84fe54f41b95e48",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.f29dda36ecea20e1.webp",
+      "sha256": "f29dda36ecea20e1f9991b8a738cc24e3a454af5572f438bc5881d4b35216f62",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.486274441c33b1c1.webp",
+      "sha256": "486274441c33b1c11fa6ff1c8a351425732687bf07c837ff59f0f08147218248",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.8fa88486dac64d0e.webp",
+      "sha256": "8fa88486dac64d0eb7f28164d5706f4eef57cbe47c950b133cd7768e78babf7b",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/the-william/thumbnails/index-ub-thumb.2e4b98ebad673d24.webp",
+      "sha256": "2e4b98ebad673d24d7bf68677897a430be788c74b9c5f8d4a38877420fb5ff16",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    }
+  ],
+  "stats": [
+    {
+      "slug": "the-rider",
+      "primary": 2,
+      "thumbs": 2,
+      "moved": 0
+    },
+    {
+      "slug": "jem-residences",
+      "primary": 6,
+      "thumbs": 5,
+      "moved": 0
+    },
+    {
+      "slug": "st-regis-brickell",
+      "primary": 2,
+      "thumbs": 2,
+      "moved": 0
+    },
+    {
+      "slug": "st-regis-sunny-isles",
+      "primary": 8,
+      "thumbs": 8,
+      "moved": 0
+    },
+    {
+      "slug": "14-roc-miami",
+      "primary": 6,
+      "thumbs": 4,
+      "moved": 0
+    },
+    {
+      "slug": "120-brickell",
+      "primary": 1,
+      "thumbs": 0,
+      "moved": 0
+    },
+    {
+      "slug": "twenty-sixth-and-2nd",
+      "primary": 30,
+      "thumbs": 0,
+      "moved": 0
+    },
+    {
+      "slug": "palma-miami-beach",
+      "primary": 3,
+      "thumbs": 3,
+      "moved": 0
+    },
+    {
+      "slug": "ponce-park",
+      "primary": 7,
+      "thumbs": 0,
+      "moved": 0
+    },
+    {
+      "slug": "viceroy-brickell",
+      "primary": 2,
+      "thumbs": 0,
+      "moved": 3
+    },
+    {
+      "slug": "the-william",
+      "primary": 17,
+      "thumbs": 11,
+      "moved": 0
+    }
+  ]
+}
