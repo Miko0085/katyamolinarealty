@@ -48,7 +48,8 @@ function nativeDraft(d){
 }
 
 const model=JSON.parse(fs.readFileSync('data/new-development-projects.json','utf8'));
-const drafts=model.draft_records;
+const retiredRoutes=new Set(JSON.parse(fs.readFileSync('data/retired-development-routes.json','utf8')).routes);
+const drafts=model.draft_records.filter(d=>!retiredRoutes.has(d.route));
 const {bySlug:mediaBySlug}=loadDevelopmentMedia();
 if(!Array.isArray(drafts)||new Set(drafts.map(d=>d.route)).size!==drafts.length||drafts.some(d=>!/^development-[a-z0-9-]+\.html$/.test(d.route)||model.records.some(r=>r.route===d.route)||d.route==='development-viceroy-residences.html'||!['draft','content-review','identity-hold'].includes(d.contentStatus)||d.publicationStatus!=='blocked'))throw Error('Invalid draft registry');
 const shell=fs.readFileSync('development-72-park-residences.html','utf8');
