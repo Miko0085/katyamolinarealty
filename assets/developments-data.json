@@ -26,31 +26,6 @@
     "review_status": "source summary; verify before publication"
   },
   {
-    "name": "888 Brickell",
-    "slug": "888-brickell",
-    "source": "https://www.katyamolinarealty.com/888_brickell",
-    "location": "Brickell",
-    "summary": "Dolce & Gabbana-branded residences with furnished interiors and private outdoor loggias.",
-    "facts": [
-      "259 residences",
-      "90 stories (source figure)",
-      "JDS Development Group",
-      "Studio Sofield"
-    ],
-    "amenities": [
-      "Indoor padel",
-      "Wellness spa",
-      "Private dining",
-      "Concierge",
-      "Screening room"
-    ],
-    "source_documents": [],
-    "media_status": "pending authorized local files",
-    "pricing": null,
-    "availability": null,
-    "review_status": "source summary; verify before publication"
-  },
-  {
     "name": "The Rider",
     "slug": "the-rider",
     "source": "https://www.katyamolinarealty.com/the_rider_residences",
@@ -121,31 +96,6 @@
       "Outdoor fitness",
       "Coworking",
       "Spa and salt room"
-    ],
-    "source_documents": [],
-    "media_status": "pending authorized local files",
-    "pricing": null,
-    "availability": null,
-    "review_status": "source summary; verify before publication"
-  },
-  {
-    "name": "Armani Casa",
-    "slug": "armani-casa",
-    "source": "https://www.katyamolinarealty.com/armani_casa",
-    "location": "Pompano Beach",
-    "summary": "An oceanfront ARMANI/CASA project at 1550 N Ocean Blvd with single-residence-per-floor layouts.",
-    "facts": [
-      "28 residences",
-      "19 stories (source figure)",
-      "SP Development",
-      "G3 AEC"
-    ],
-    "amenities": [
-      "Lap pool",
-      "Spa and hammam",
-      "Business lounge",
-      "Fitness studio",
-      "Watersports storage"
     ],
     "source_documents": [],
     "media_status": "pending authorized local files",
@@ -365,35 +315,6 @@
       "Factsheet",
       "Floorplans A",
       "Floorplans B"
-    ],
-    "media_status": "pending authorized local files",
-    "pricing": null,
-    "availability": null,
-    "review_status": "source summary; verify before publication"
-  },
-  {
-    "name": "Mercedes-Benz Places",
-    "slug": "mercedes-benz-places",
-    "source": "https://www.katyamolinarealty.com/mercedesbenz",
-    "location": "Brickell",
-    "summary": "Mercedes-Benz-branded residential living with integrated technology and wellness spaces.",
-    "facts": [
-      "Woods Bagot kitchen design"
-    ],
-    "amenities": [
-      "Rooftop pool",
-      "Wellness center",
-      "Race simulator",
-      "Padel",
-      "Recording studio"
-    ],
-    "source_documents": [
-      "Studio plans",
-      "Floorplates",
-      "1 bedroom plans",
-      "2 bedroom plans",
-      "3 bedroom plans",
-      "Factsheet"
     ],
     "media_status": "pending authorized local files",
     "pricing": null,
