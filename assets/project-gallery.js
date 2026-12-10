@@ -1,5 +1,13 @@
 /* Project Gallery Slider: no dependency, no autoplay, native swipe and dialog. */
-(()=>{for(const root of document.querySelectorAll('[data-project-gallery]')){
+(()=>{
+ // Legacy generated pages: remove the floor-plan disclosure, never collapse plans.
+ for(const section of document.querySelectorAll('main section#floorplans, main section[data-template-component="floorplans"]')){
+   for(const details of section.querySelectorAll('details.project-media-details')){
+     const gallery=details.querySelector('[data-project-gallery]');
+     if(gallery)details.replaceWith(gallery);
+   }
+ }
+ for(const root of document.querySelectorAll('[data-project-gallery]')){
  const track=root.querySelector('.pg-track'),slides=[...root.querySelectorAll('.pg-slide')],thumbs=[...root.querySelectorAll('.pg-thumbs button')],prev=root.querySelector('.pg-prev'),next=root.querySelector('.pg-next'),controls=root.querySelector('.pg-controls'),count=root.querySelector('.pg-count'),dialog=root.querySelector('.pg-dialog');
  if(!track||!slides.length||thumbs.length!==slides.length||!dialog)continue;
  const unavailableMessage='Project imagery is unavailable from its current source. The gallery will return when verified images are supplied.';
