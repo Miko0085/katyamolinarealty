@@ -1,0 +1,26 @@
+name: ND-06 release build
+on:
+  push:
+    branches: [feature/new-developments-catalogue-002]
+    paths: ['.github/workflows/nd06-release.yml','scripts/prepare-nd06-release.mjs']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/prepare-nd06-release.mjs
+      - run: node scripts/qa/nd06-release-audit.mjs
+      - name: Commit verified release projection
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- development-*.html
+          git diff --cached --quiet || git commit -m "ND-06: finalize 85 release pages"
+          git push origin HEAD:feature/new-developments-catalogue-002

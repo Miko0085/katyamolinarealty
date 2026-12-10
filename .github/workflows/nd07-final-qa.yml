@@ -33,7 +33,7 @@ jobs:
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
       - run: npx playwright install --with-deps ${{ matrix.browser }}
       - name: Static catalogue regression
-        run: node scripts/qa/audit-new-development-catalogue.mjs artifacts/qa/ND-07-FINAL-QA/static.json
+        run: node scripts/qa/nd06-release-audit.mjs
       - name: Browser catalogue regression
         if: always()
         run: |
