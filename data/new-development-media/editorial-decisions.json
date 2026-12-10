@@ -1,7 +1,7 @@
 {
   "task": "ND-MEDIA-REVIEW-001",
-  "batch": "2026-12-10-01",
-  "sourceRevision": "754268ab66d91d4238da1961dac17f614bb749d1",
+  "batch": "2026-12-10-02",
+  "sourceRevision": "2598b9060180431ea2453648434aa92cf96d2731",
   "decisions": [
     {
       "objectKey": "developments/the-rider/gallery/rider-eastelevation-rev10-opt-02.31478958ec044a0f.webp",
@@ -734,6 +734,342 @@
       "sha256": "2e4b98ebad673d24d7bf68677897a430be788c74b9c5f8d4a38877420fb5ff16",
       "action": "exclude",
       "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/one-twenty-signature/floorplans/one-twenty-signature-residences-offices-key-plan-lvl-4-8-p1.dff8b1b6c756cb93.webp",
+      "sha256": "dff8b1b6c756cb939d1f1f94ef4edf59f0dbc4f76cb2acf4128b21529a6de56e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/one-twenty-signature/floorplans/one-twenty-signature-residences-offices-key-plan-lvl-9-10-p1.9972e3b98a7068c9.webp",
+      "sha256": "9972e3b98a7068c971344d257609da50aab6d9524fbc35233fa3616b7a3b8483",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/one-twenty-signature/floorplans/one-twenty-brickell-signature-typical-key-plan-lvl-14-40-p1.c9cc014a8fae28a0.webp",
+      "sha256": "c9cc014a8fae28a0ad24fb679d910489de1a8c3bf832cddfe1862f4f5edef614",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/seven-gables/floorplans/the-lanai-collection-pdf-floor-plans-p1.1f9cd1963e711c05.webp",
+      "sha256": "1f9cd1963e711c05d7c950457d94ae610135c88eb88908fb284a5a3b4b0b3b78",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/floorplans/nobe-amenity-keyplan-p1.7fa9f41d831306b0.webp",
+      "sha256": "7fa9f41d831306b07facf6da034e5d281ba133b6131db711e9bf0457dc9cb7e7",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/floorplans/nobe-residential-keyplan-p1.b2e9903a93cf6119.webp",
+      "sha256": "b2e9903a93cf61194cfa806c122db369d1cf83f5968b6fc8f4f5fda1b397827e",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/gallery/nobeparc-north-beach-is-having-it-s-moment-wa.c1e46dc4ee0a44c3.webp",
+      "sha256": "c1e46dc4ee0a44c38f6d17106a32f5ed3a37cb09cb968b74afd8904be49fc355",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/floorplans/nobeparc-launch-wa.251e25d7e1d41ccf.webp",
+      "sha256": "251e25d7e1d41ccfabf5ce71e89e7ecb662afb31b56ea9403286b2dedcfcd302",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/gallery/photo-16-06-26-2-48-31-pm.a3d2ec2418ae97e6.webp",
+      "sha256": "a3d2ec2418ae97e63d2e76fbefa395690b0a46c74320e47c04cf09447ee307a6",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/nobe-park/thumbnails/nobeparc-north-beach-is-having-it-s-moment-wa-thumb.3e5661c8c71609f2.webp",
+      "sha256": "3e5661c8c71609f25d834239d0977cede7dcd30e504ba74edd15c376103ea6e7",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/nobe-park/thumbnails/nobeparc-launch-wa-thumb.8602fbc624d3ce8a.webp",
+      "sha256": "8602fbc624d3ce8aa913c2a43b1de4a44c116004c77b348392c85e11ab24b0a7",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/nobe-park/thumbnails/photo-16-06-26-2-48-31-pm-thumb.d0ff06987eadcc00.webp",
+      "sha256": "d0ff06987eadcc00e95ee3ed061008e42c7d77915decd2e98101141c96140e49",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/one-park-tower/floorplans/one-park-tower-amenity-plan-p1.aba7e0f5b8aa41a7.webp",
+      "sha256": "aba7e0f5b8aa41a7eff0cf3517e8720861ab40942b51b460f7208b946cd1b6ec",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/one-park-tower/floorplans/oneparktower-masterplan-p1.0830edf7ca9533fb.webp",
+      "sha256": "0830edf7ca9533fb0fdda76f561a2c0d71f351fddcfb0b2db1726478f21efb53",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/gallery/yacht-club-membership-whatsapp-unbranded.94ed059e3e39ccf9.webp",
+      "sha256": "94ed059e3e39ccf9f1ca9e6bb0d821eb766041b78e37893007407017cc891a8c",
+      "action": "exclude",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/thumbnails/yacht-club-membership-whatsapp-unbranded-thumb.163f8aa550b7b37e.webp",
+      "sha256": "163f8aa550b7b37ea3e7fa64d4891224e6eb717d57a54b8e741aad9ea56f8735",
+      "action": "exclude",
+      "reason": "unused-associated-thumbnail"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/2-level-7-unit-2-3-87ft-n-180o.c7e9815b3912bdc6.webp",
+      "sha256": "c7e9815b3912bdc6d4084986088b08df419a72846af544d11aeaac72eb432ab5",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/13-level-13-unit-4-147-ft-ne-180o.4895da96ae89d90d.webp",
+      "sha256": "4895da96ae89d90d40a5e9ac2fc85e9e4d8a51439f155cb7495855a4571275c2",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/14-level-13-unit-5-147-ft-se-180o.c43207f62b82232e.webp",
+      "sha256": "c43207f62b82232e2165a6282b339f51752510da378681af26605d18546e2bf0",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/23-level-19-unit-4-207-ft-ne-180o.6d61a442f00e7193.webp",
+      "sha256": "6d61a442f00e719347fa44c0322f2fe38051133bbd66d0fccc1f7b667db5d38d",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/24-level-19-unit-5-207-ft-se-180o.03f7e5c35ea3aaab.webp",
+      "sha256": "03f7e5c35ea3aaaba7eee61ba1367bb8f58fcdd7823ea3b3e2afe02b8e7a9b03",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/30-level-25-unit-2-3-267-ft-n-180o.14ccb446ebd3d9f0.webp",
+      "sha256": "14ccb446ebd3d9f041ee45b90ae89e0c69395231588a6d616b750887005cf86a",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/33-level-25-unit-6-7-267-ft-s-180o.4d659c51a79397d6.webp",
+      "sha256": "4d659c51a79397d6745efca5287d039d72e61224c6dad689f7bd21515b73bbe3",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-13-unit-6-7-147-ft-s-pinksunset-180-o.27bd53d5b0d3d220.webp",
+      "sha256": "27bd53d5b0d3d220e4d48b14fdbcb0dbaa3e84257b77170ceda8c3a63438f0c4",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-10-unit-1-117-ft-w-pinksunset-180.a69571493484941f.webp",
+      "sha256": "a69571493484941fd0ba0ec8e97501d3177340c7558d66fb49a2d7945e0e27f2",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/32-level-25-unit-5-267-ft-se-180o.199b60cd9b4ba871.webp",
+      "sha256": "199b60cd9b4ba8717bee09a4a578f8562072af7c9d52d59d42b70a5194ef3da8",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-1-207-ft-w-pinksunset-180.85df7f7c9f1b08c2.webp",
+      "sha256": "85df7f7c9f1b08c2c56dc2b649855a8be470956ad1bee2c086de39067ab674a8",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-10-unit-2-3-117-ft-n-twilight-180-o.5393e74650d86c3a.webp",
+      "sha256": "5393e74650d86c3a033ec6c1851914203518502a20e24f61f83a4cc9151da83e",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-7-unit-2-3-87-ft-n-twilight-180-o.eeee4d592b392d25.webp",
+      "sha256": "eeee4d592b392d254818674855b23b44426299e6601b4c94c848c9055a6324ff",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-13-unit-2-3-147-ft-n-twilight-180-o.8daf21e4da17bd6d.webp",
+      "sha256": "8daf21e4da17bd6df2e90ad485c91f3bac9ee4d1b55817e304b622f7011b2c17",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-16-unit-2-3-177-ft-n-twilight-180-o.54c64971c15f87c5.webp",
+      "sha256": "54c64971c15f87c58bd086b3616b652acdbbb2d17fd0cbdb49616b60b6b49819",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-2-3-207-ft-n-twilight-180o.23c45c94f0283cf5.webp",
+      "sha256": "23c45c94f0283cf558020c4e7b2352a21ef80c2b7a872a817e98c4926261204e",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-22-unit-2-3-237-ft-n-twilight-180o.dc30f8b5b98065d1.webp",
+      "sha256": "dc30f8b5b98065d194bc468da2de749ea58c9d062c3e954bec681e0e947789ee",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-25-unit-2-3-267-ft-n-twilight-180o.bfff7f4d0df170d2.webp",
+      "sha256": "bfff7f4d0df170d2529112a110cbe1b192038e894017145bce03b5e728f0af21",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-10-unit-4-117-ft-ne-twilight-180-o.81f831a724479f61.webp",
+      "sha256": "81f831a724479f61b7e31923ea0f695203cd9099ee22e8c9b2be772f881e39d4",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-7-unit-4-87-ft-ne-twilight-180.88d72ae939ddfe53.webp",
+      "sha256": "88d72ae939ddfe539951c5f6dfb28b6d8cd6a788095d977b07de6891e8922fc3",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-13-unit-4-147-ft-ne-twilight-180-o.a40e89852d729ff4.webp",
+      "sha256": "a40e89852d729ff4bac95a1330302df5e5582408c8b2ffe228ecf7b61a546496",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-16-unit-4-177-ft-ne-twilight-180-o.acdcedc5e49a3b28.webp",
+      "sha256": "acdcedc5e49a3b28e6864a8d16eba68b32f8d9adadb41863de14ffcc0e8481c4",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-4-207-ft-ne-twilight-180o.080b9a129df8af7a.webp",
+      "sha256": "080b9a129df8af7a584a4cf887bdb88b93bfced6ba795160cad26d9e9e000e86",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-22-unit-4-237-ft-ne-twilight-180o.ee881cf2968b3ab1.webp",
+      "sha256": "ee881cf2968b3ab1b411616377d8587e4a3416150d20d8bc136a2d28586825e5",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-25-unit-4-267-ft-ne-twilight-180o.579c070283f82c0d.webp",
+      "sha256": "579c070283f82c0dd3f37174e76532252f7f1cd9c63943055c9a1f5e4cc8b8fc",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-7-unit-6-7-87-ft-s-twilight-180-o.724bfeaeb4ae04b3.webp",
+      "sha256": "724bfeaeb4ae04b34c9f97479419ad90c120050db525085257664f9d5f2e9932",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-13-unit-6-7-147-ft-s-twilight-180-o.bdf23c6a481be3ed.webp",
+      "sha256": "bdf23c6a481be3ed8a93d14ff5944eecbf746570e89c5c16d2049841712b218d",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-10-unit-6-7-117-ft-s-twilight-180-o.94cbd7c2d12521c6.webp",
+      "sha256": "94cbd7c2d12521c61ccc03e2377e7a6991caf9efa42471531ad7525efd9e2fc2",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-16-unit-6-7-177-ft-s-twilight-180-o.22ec75a5d70a011d.webp",
+      "sha256": "22ec75a5d70a011d69f8cb5d2541e0fe74b183e6ecd46c61a6c2b507fbb32c16",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-22-unit-6-7-237-ft-s-twilight-180o.53caf0042153f816.webp",
+      "sha256": "53caf0042153f81645e4f4544f16476674a6dc28bad5a8222e06d3395348ddd5",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-6-7-207-ft-s-twilight-180o.b81cf5a24cbfa477.webp",
+      "sha256": "b81cf5a24cbfa477701ee3c71d9cc6d9e2e3991b4fc27224118678736d4da6d2",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-25-unit-6-7-267ft-s-twilight-180o.110e749ba9d92fc9.webp",
+      "sha256": "110e749ba9d92fc9d0125614a96d78030dbd65a0ac6e834a0095f3dc0e3f3703",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-7-unit-5-87-ft-se-twilight-180-o.1eb3d464e2b5efa3.webp",
+      "sha256": "1eb3d464e2b5efa388e2e15347ffc21eba545bee0bcd288134625fcf998b4fa3",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-13-unit-5-147-ft-se-twilight-180-o.b0b82fbe91b14d04.webp",
+      "sha256": "b0b82fbe91b14d046bdfdcc60fef6701ae9e4eab8e90eece1bef33c9f3afbee7",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-5-207-ft-se-twilight-180o.a292cc870f2f77d3.webp",
+      "sha256": "a292cc870f2f77d35a9107d9cafe4a879a9e861fd864cafab40d8f1a753487e7",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-7-unit-1-87-ft-w-twilight-180o.f29725038fb79720.webp",
+      "sha256": "f29725038fb797203c034a48e41c1024cb670816fbf9b96dc899afab5bf758b1",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-22-unit-5-237-ft-se-twilight-180o.fafd986dd00d84d2.webp",
+      "sha256": "fafd986dd00d84d2e9359dcad8ae3e65c6bd36dc664eab404cdf6e8acf814ecb",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-25-unit-5-267-ft-se-twilight-180o.2025e1a61e70bf0e.webp",
+      "sha256": "2025e1a61e70bf0eb45f53045f78a83d9f5f49e23b7d95362c58cb63e7026ecd",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/continuum-north-bay-village/floorplans/level-19-unit-1-207-ft-w-twilight-180o.7060996f219ab77f.webp",
+      "sha256": "7060996f219ab77fcf746cb3a40f9c9e6438a91d780f3b7095ed079d28abde29",
+      "action": "display-in-gallery",
+      "reason": "user-review"
+    },
+    {
+      "objectKey": "developments/eturna-beachside/floorplans/floorplans-p1.a5ae8a4772eb6753.webp",
+      "sha256": "a5ae8a4772eb6753b6cdf4fe05ee2e2a7eeee7d64abd2796e5c318fa211d65f8",
+      "action": "exclude",
+      "reason": "user-review"
     }
   ],
   "stats": [
@@ -802,6 +1138,60 @@
       "primary": 17,
       "thumbs": 11,
       "moved": 0
+    },
+    {
+      "slug": "one-twenty-signature",
+      "primary": 3,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 16,
+      "plans": 35,
+      "validated": true
+    },
+    {
+      "slug": "seven-gables",
+      "primary": 1,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 7,
+      "plans": 42,
+      "validated": true
+    },
+    {
+      "slug": "nobe-park",
+      "primary": 5,
+      "thumbs": 3,
+      "moved": 0,
+      "gallery": 3,
+      "plans": 44,
+      "validated": true
+    },
+    {
+      "slug": "one-park-tower",
+      "primary": 2,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 43,
+      "plans": 27,
+      "validated": true
+    },
+    {
+      "slug": "continuum-north-bay-village",
+      "primary": 1,
+      "thumbs": 1,
+      "moved": 39,
+      "gallery": 66,
+      "plans": 0,
+      "validated": true
+    },
+    {
+      "slug": "eturna-beachside",
+      "primary": 1,
+      "thumbs": 0,
+      "moved": 0,
+      "gallery": 8,
+      "plans": 22,
+      "validated": true
     }
   ]
 }
