@@ -6,6 +6,7 @@ const {bySlug}=loadDevelopmentMedia();
 const review=JSON.parse(fs.readFileSync('data/new-development-media/editorial-decisions.json','utf8'));
 const changed=[];
 for(const {slug} of review.stats){
+ if(!bySlug[slug])continue;
  const route='development-'+slug+'.html';
  const original=fs.readFileSync(route,'utf8');
  const title=original.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]*>/g,'').replaceAll('&amp;','&');
