@@ -6,7 +6,7 @@ const stem=x=>x.objectKey.split('/').at(-1).replace(/\.[a-f0-9]{16}\.(webp|pdf)$
 export function mediaForProject(rows,slug){
  fail(Array.isArray(rows)&&rows.length>0&&/^[a-z0-9-]+$/.test(slug),'Missing project media '+slug);
  for(const x of rows)fail(x.project===slug&&['hero','gallery','floorplans','thumbnails','brochures'].includes(x.role)&&/^[a-f0-9]{64}$/.test(x.sha256)&&new RegExp('^developments/'+slug+'/'+x.role+'/[a-z0-9-]+\\.'+x.sha256.slice(0,16)+'\\.'+(x.role==='brochures'?'pdf':'webp')+'$').test(x.objectKey)&&x.publicUrl===base+x.objectKey&&Number.isSafeInteger(x.bytes)&&x.bytes>0&&(x.role==='brochures'||(Number.isSafeInteger(x.width)&&x.width>0&&Number.isSafeInteger(x.height)&&x.height>0)),'Invalid media '+x.objectKey);
- const pick=role=>rows.filter(x=>x.role===role);
+ const pick=role=>rows.filter(x=>(x.displayRole||x.role)===role);
  const heroes=pick('hero'),desktop=heroes.filter(x=>x.category==='hero-desktop'||stem(x).endsWith('-hero-desktop')),mobile=heroes.filter(x=>x.category==='hero-mobile'||stem(x).endsWith('-hero-mobile'));
  const gallery=pick('gallery'),plans=pick('floorplans'),brochures=pick('brochures'),thumbs=pick('thumbnails');
  fail(heroes.length===2&&desktop.length===1&&mobile.length===1&&gallery.length>0,'Hero/gallery contract '+slug);

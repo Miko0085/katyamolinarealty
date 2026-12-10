@@ -14,5 +14,12 @@ export function loadDevelopmentMedia(){
   bySlug[p.slug]=rows;
  }
  if(hashes.size!==index.objects||bytes!==index.bytes)throw Error('Media totals mismatch');
+ const review=JSON.parse(fs.readFileSync('data/new-development-media/editorial-decisions.json','utf8'));
+ const decisions=new Map();
+ for(const d of review.decisions){if(decisions.has(d.objectKey)||!keys.has(d.objectKey)||!['exclude','display-in-gallery'].includes(d.action))throw Error('Invalid editorial decision '+d.objectKey);decisions.set(d.objectKey,d)}
+ for(const [slug,rows] of Object.entries(bySlug)){
+   bySlug[slug]=rows.filter(x=>{const d=decisions.get(x.objectKey);if(d&&d.sha256!==x.sha256)throw Error('Editorial hash mismatch '+x.objectKey);return d?.action!=='exclude'}).map(x=>{const d=decisions.get(x.objectKey);if(d?.action==='display-in-gallery'){if(x.role!=='floorplans')throw Error('Invalid display override '+x.objectKey);return {...x,displayRole:'gallery'}}return x});
+   mediaForProject(bySlug[slug],slug);
+ }
  return {index,bySlug};
 }

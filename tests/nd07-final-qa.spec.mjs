@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import {loadDevelopmentMedia} from '../scripts/templates/load-development-media.mjs';
+const {bySlug:activeMedia}=loadDevelopmentMedia();
 import {test,expect} from '@playwright/test';
 const base='http://127.0.0.1:4173/';
 const index=JSON.parse(fs.readFileSync('data/new-development-media/index.json','utf8'));
@@ -71,8 +73,8 @@ for(const width of [1440,390]){
  for(const {slug,route} of index.projects)test('project '+width+' '+slug,async({page},info)=>{
   test.setTimeout(75000);
   const logs=await setup(page,width);
-  const rows=JSON.parse(fs.readFileSync('data/new-development-media/'+slug+'.json','utf8'));
-  const by=role=>rows.filter(r=>r.role===role);
+  const rows=activeMedia[slug];
+  const by=role=>rows.filter(r=>(r.displayRole||r.role)===role);
   const hero=by('hero').find(r=>r.category===(width===390?'hero-mobile':'hero-desktop')||r.objectKey.includes(width===390?'-hero-mobile.':'-hero-desktop.'));
   const extra={slug,width,route,hero:hero?.publicUrl,gallery:by('gallery').length,floorplans:by('floorplans').length,brochures:by('brochures').length};
   try{
@@ -108,8 +110,7 @@ for(const width of [1440,390]){
    await gallery(page.locator('#gallery [data-project-gallery]'),by('gallery').length);
    const plans=by('floorplans');
    if(plans.length){
-    await page.locator('#floorplans summary').click();
-    await expect(page.locator('#floorplans details')).toHaveAttribute('open','');
+    await expect(page.locator('#floorplans details')).toHaveCount(0);
     await gallery(page.locator('#floorplans [data-project-gallery]'),plans.length);
    }else await expect(page.locator('#floorplans')).toHaveCount(0);
    const brochures=by('brochures');

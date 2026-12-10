@@ -42,7 +42,7 @@ async function capture(context,c,kind,name){
   await page.evaluate(()=>Promise.race([document.fonts.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Font timeout')),15000))]));
   if(c.section){
    const el=page.locator(c.section).first();
-   if(c.section==='#floorplans')await el.locator('summary').click();
+   if(c.section==='#floorplans'&&await el.locator('summary').count())await el.locator('summary').click();
    await el.scrollIntoViewIfNeeded();
   }else await page.evaluate(()=>window.scrollTo(0,0));
   // Decode only visible images; no bulk R2 re-download. Exclude inactive horizontal slides.
