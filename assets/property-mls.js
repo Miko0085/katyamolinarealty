@@ -22,7 +22,7 @@ function gallery(urls){
  const root=el('div','project-gallery');root.dataset.projectGallery='';root.setAttribute('aria-label','Property gallery');
  const stage=el('div','pg-stage'),track=el('div','pg-track'),controls=el('div','pg-controls'),thumbs=el('div','pg-thumbs'),count=el('span','pg-count','01 / '+String(urls.length).padStart(2,'0'));
  const prev=button('pg-prev','Previous image','‹'),next=button('pg-next','Next image','›');prev.hidden=next.hidden=controls.hidden=true;
- urls.forEach((url,i)=>{const a=el('a','pg-slide');a.href=url;a.rel='noopener noreferrer';a.target='_blank';a.append(image(url,'Property photograph '+(i+1)));track.append(a);const b=button('','View image '+(i+1),String(i+1));b.setAttribute('aria-pressed',String(i===0));thumbs.append(b);});
+ urls.forEach((url,i)=>{const a=el('a','pg-slide');a.href=url;a.rel='noopener noreferrer';a.target='_blank';a.append(image(url,'Property photograph '+(i+1)));track.append(a);const b=button('','View image '+(i+1));b.append(image(url,''));b.setAttribute('aria-pressed',String(i===0));thumbs.append(b);});
  stage.append(track,prev,next);controls.append(thumbs,count);
  const d=el('dialog','pg-dialog');d.setAttribute('aria-label','Property photograph');const close=button('pg-close','Close gallery','×'),dp=button('pg-dialog-prev','Previous image','‹'),dn=button('pg-dialog-next','Next image','›');const img=el('img');img.alt='Property photograph';img.referrerPolicy='no-referrer';d.append(close,dp,img,dn);
  root.append(stage,controls,d);$('mls-gallery').append(root);show('gallery');
@@ -32,17 +32,25 @@ function render(p){
  if(!Object.hasOwn(routes,p.mode)||!validId(p.id)||!str(p.broker)||p.status!=='Active')throw Error('Unexpected listing response.');
  const title=str(p.title)||'Property',location=[str(p.city),str(p.state),str(p.postalCode)].filter(Boolean).join(', '),price=money(p.price)+(finite(p.price)&&p.mode==='rent'&&str(p.rentFrequency)?' / '+str(p.rentFrequency):'');
  document.title=title+' | Molina Group';$('mls-title').textContent=title;$('mls-crumb').textContent=title;$('mls-eyebrow').textContent='MOLINA GROUP · '+[location,'MLS', 'Active'].filter(Boolean).join(' · ');
- $('mls-hero-summary').textContent=[str(p.type),price].filter(Boolean).join(' · ');
+ $('mls-hero-summary').textContent=[str(p.type),price].filter(Boolean).join(' · ');$('mls-overview-title').textContent=title;
  $('mls-back').href=routes[p.mode]+'?idx=live';$('mls-back').textContent=labels[p.mode];
  const urls=[...new Set([p.img,...(Array.isArray(p.gallery)?p.gallery:[])].map(photo).filter(Boolean))].slice(0,40);
  if(urls.length){const hero=image(urls[0],title+' — listing photograph',true);main.querySelector('.hero-image').append(hero);gallery(urls);}
  $('mls-price').textContent=price;$('mls-price').hidden=!price;$('mls-description').textContent=str(p.description);$('mls-description').hidden=!str(p.description);if(price||str(p.description))show('overview');
- const facts=[['Property type',str(p.type)],['Transaction',p.mode==='rent'?'Lease':'Sale'],['Status','Active'],['Address',[title,location].filter(Boolean).join(', ')],...(p.mode==='commercial'?[]:[['Bedrooms',value(p.beds)],['Bathrooms',value(p.baths)],['Living area',area(p.sqft,p.areaUnits)]]),['Building area',area(p.buildingArea,p.buildingAreaUnits)],['Year built',value(p.year)],['Parking spaces',value(p.parking)],['Association fee',finite(p.hoa)?[money(p.hoa),str(p.hoaFrequency)].filter(Boolean).join(' / '):''],['Annual tax',finite(p.tax)?[money(p.tax),value(p.taxYear)].filter(Boolean).join(' · '):''],...(p.mode==='rent'?[['Furnished',str(p.furnished)],['Lease term',str(p.leaseTerm)],['Available from',str(p.availability)]]:[]),['Waterfront',p.waterfront===true?'Yes':p.waterfront===false?'No':''],['Private pool',p.privatePool===true?'Yes':p.privatePool===false?'No':'']];
+ const facts=[['Location',location],['Property type',str(p.type)],['Transaction',p.mode==='rent'?'Lease':'Sale'],['Status','Active'],['Address',[title,location].filter(Boolean).join(', ')],...(p.mode==='commercial'?[]:[['Bedrooms',value(p.beds)],['Bathrooms',value(p.baths)],['Living area',area(p.sqft,p.areaUnits)]]),['Building area',area(p.buildingArea,p.buildingAreaUnits)],['Year built',value(p.year)],['Parking spaces',value(p.parking)],['Association fee',finite(p.hoa)?[money(p.hoa),str(p.hoaFrequency)].filter(Boolean).join(' / '):''],['Annual tax',finite(p.tax)?[money(p.tax),value(p.taxYear)].filter(Boolean).join(' · '):''],...(p.mode==='rent'?[['Furnished',str(p.furnished)],['Lease term',str(p.leaseTerm)],['Available from',str(p.availability)]]:[]),['Waterfront',p.waterfront===true?'Yes':p.waterfront===false?'No':''],['Private pool',p.privatePool===true?'Yes':p.privatePool===false?'No':'']];
  for(const [k,v] of facts){if(v==='')continue;const row=el('div');row.append(el('dt','',k),el('dd','',v));$('information').querySelector('dl').append(row);}show('information');
- for(const [label,items] of [['Interior',p.interior],['Exterior',p.exterior],['Amenities',p.amenities],['Community',p.community],['Appliances',p.appliances],['Parking',p.parkingFeatures],['Rent includes',p.mode==='rent'?p.rentIncludes:null]]){const entries=Array.isArray(items)?[...new Set(items.map(str).filter(Boolean))]:[];if(!entries.length)continue;const group=el('div','mls-feature-group'),list=el('ul','project-info-list');entries.forEach(v=>list.append(el('li','',v)));group.append(el('h3','',label),list);$('mls-features').append(group);}if($('mls-features').children.length)show('features');
- if(location){$('mls-address').textContent=[title,location].join(', ');show('location');}
- if(finite(p.lat)&&finite(p.lng)&&Math.abs(p.lat)<=90&&Math.abs(p.lng)<=180&&(p.lat!==0||p.lng!==0)){
-  show('location');const b=button('btn secondary','Load property map','Load map');$('mls-map').append(b);b.onclick=()=>{const f=el('iframe','project-map');f.title='Property location';f.loading='lazy';f.referrerPolicy='no-referrer';f.src='https://maps.google.com/maps?q='+encodeURIComponent(p.lat+','+p.lng)+'&z=15&output=embed';b.replaceWith(f);};
+ const entries=items=>Array.isArray(items)?items.map(str).filter(Boolean):[];
+ const featureSections=[['features',[...entries(p.interior),...entries(p.appliances)]],['exterior',entries(p.exterior)],['building',entries(p.amenities)],['community',entries(p.community)],['parking',entries(p.parkingFeatures)],['rent-includes',p.mode==='rent'?entries(p.rentIncludes):[]]];
+ for(const [id,items] of featureSections){const unique=[...new Set(items)];if(!unique.length)continue;const list=$(id).querySelector('ul');unique.forEach(v=>list.append(el('li','',v)));show(id);}
+ const address=[str(p.title),location].filter(Boolean).join(', ');
+ if(address){$('mls-address').textContent=address;show('location');}
+ const coordinates=finite(p.lat)&&finite(p.lng)&&Math.abs(p.lat)<=90&&Math.abs(p.lng)<=180&&(p.lat!==0||p.lng!==0);
+ // Never invent an address or map pin from a city-only fallback.
+ const streetAddress=/^\s*\d+[A-Za-z]?\s+\S/.test(str(p.title))&&!!str(p.city);
+ if(coordinates||streetAddress){
+  const f=el('iframe','project-map');f.title='Map — '+title;f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;
+  f.src='https://maps.google.com/maps?q='+encodeURIComponent(coordinates?p.lat+','+p.lng:address)+'&output=embed';
+  $('mls-map').append(f);$('mls-map-note').textContent=coordinates?'Map location reflects the supplied MLS coordinates.':'Map location reflects the supplied MLS address.';show('mls-map-note');show('location');
  }
  $('mls-credit').textContent=['MLS '+str(p.listingId),'Listing courtesy of '+str(p.broker),str(p.attribution)].filter(Boolean).join(' · ');$('mls-updated').textContent=str(p.updated)?'MLS last modified: '+str(p.updated):'';show('mls-attribution');
  const footer=document.querySelector('.footer-review');if(footer)footer.textContent='Live IDX test preview — final MLS disclosure pending.';const notice=document.querySelector('.notice');if(notice)notice.textContent='Live IDX test preview · No inquiry submission';
