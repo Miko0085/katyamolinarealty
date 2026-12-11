@@ -65,7 +65,10 @@ export async function handle(request,env,route,id){
  let stage='FETCH',timer,controller;
  try{
   controller=new AbortController();timer=setTimeout(()=>controller.abort(),12000);
-  const res=await fetch(q.u.toString(),{headers:{Authorization:'Bearer '+env.BRIDGE_SERVER_TOKEN,Accept:'application/json'},redirect:'error',signal:controller.signal});
+  const res=await fetch(q.u.toString(),{headers:{Authorization:'Bearer '+env.BRIDGE_SERVER_TOKEN,Accept:'application/json'},redirect:'manual',signal:controller.signal});
+  // Older Workers compatibility dates reject redirect:'error' before sending a request.
+  // Manual mode never follows redirects or forwards the bearer token to another URL.
+  if(res.status>=300&&res.status<400)return send({error:'IDX provider redirect blocked',code:'BRIDGE_REDIRECT_'+res.status},502);
   if(!res.ok)return send({error:'IDX provider unavailable',code:'BRIDGE_HTTP_'+res.status},502);
   stage='JSON';const data=await res.json();
   stage='SHAPE';if(!data||!Array.isArray(data.value))return send({error:'Invalid provider response',code:'BRIDGE_RESPONSE_SHAPE'},502);
