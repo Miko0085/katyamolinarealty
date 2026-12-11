@@ -26,7 +26,7 @@ printf '{"version":1,"include":["/*"],"exclude":[]}\n' > "$OUT/site/_routes.json
 if [[ "${1:-}" == "--deploy" ]]; then
   [[ "${2:-}" == "molina-public/idx-review" ]] || { echo 'Wrong preview target' >&2; exit 1; }
   [[ -z "$(git status --porcelain --untracked-files=no)" ]] || { echo 'Tracked files modified' >&2; exit 1; }
-  (cd "$OUT" && npx --yes wrangler@4.171.0 pages deploy site --project-name=molina-public --branch=idx-review --commit-hash="$COMMIT")
+  (cd "$OUT" && npm install --no-audit --no-fund --ignore-scripts --no-save --package-lock=false jose@6.1.3 && npx --yes wrangler@4.171.0 pages deploy site --project-name=molina-public --branch=idx-review --commit-hash="$COMMIT")
 else
   find "$OUT/site" -type f | sort
   echo 'Preview build inspection complete; nothing deployed.'
