@@ -1,0 +1,3 @@
+# IDX-MAP-002 — viewport search
+
+Grid remains paginated; List and Map use visible coordinate bounds with the same search filters. Debounce 500ms after moveend, abort superseded fetches, do not refit after each response. Server validates all four bounds and prohibits page/limit in geographic queries. Up to 200 rows per request, same IDX eligibility and normalized fields, postfilter actual coordinates. Clusters are screen-space groups of loaded listings only, not global aggregate counts; explicit partial coverage when upstream count exceeds returned rows. Zoom in to narrow the area. List and Map show the same loaded records. No extra service or database. Live provider support for latitude/longitude range and top 200, browser and performance remain to be verified.

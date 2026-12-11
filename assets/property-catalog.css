@@ -70,3 +70,5 @@ html body .property-catalog[data-source="live"] .idx-layout.map-only .idx-map{wi
 [data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-show-on-map{display:block}
 @media(max-width:900px){html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only){grid-template-columns:1fr}html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-map{position:static;grid-row:1;height:420px}}
 @media(max-width:520px){html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-card>a{display:flex}}
+
+.idx-map-cluster{display:grid;place-items:center;min-width:40px;height:40px;background:var(--violet,#4105f2);font-weight:600}

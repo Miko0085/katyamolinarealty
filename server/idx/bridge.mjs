@@ -22,10 +22,21 @@ const text=v=>typeof v==='string'?v:'';
 const num=v=>typeof v==='number'&&Number.isFinite(v)?v:null;
 const bool=v=>typeof v==='boolean'?v:null;
 const arr=v=>Array.isArray(v)?v.filter(x=>typeof x==='string'):[];
+export const MAP_LIMIT=200;
 export function query(params, legacy=false){
- validateKeys(params,allowed);
+ const geo=['south','west','north','east'],viewport=geo.some(k=>params.has(k));
+ validateKeys(params,new Set([...allowed,...geo]));
+ if(viewport&&(!geo.every(k=>params.has(k))||params.has('page')||params.has('limit')||legacy))bad('BOUNDS_INVALID');
  const mode=readMode(params);
  const f=[...eligibility(),'PropertyType eq '+literal(MODES[mode])];
+ let bounds=null;
+ if(viewport){
+  const values=geo.map(k=>{const v=params.get(k);if(!/^-?\d{1,3}(\.\d{1,8})?$/.test(v))bad('BOUNDS_INVALID');return Number(v);});
+  const [south,west,north,east]=values;
+  if(south < -90||north>90||west < -180||east>180||south>=north||west>=east)bad('BOUNDS_INVALID');
+  bounds={south,west,north,east};
+  f.push('Latitude ge '+south,'Latitude le '+north,'Longitude ge '+west,'Longitude le '+east);
+ }
  const type=params.get('type');if(type){if(!TYPES.includes(type))bad('TYPE_INVALID');f.push('PropertySubType eq '+literal(type));}
  const city=params.get('city');if(city){if(city.length>80||/[\x00-\x1f\x7f]/.test(city))bad('CITY_INVALID');f.push('City eq '+literal(city));}
  for(const [k,field] of Object.entries(ranges)){
@@ -37,8 +48,8 @@ export function query(params, legacy=false){
   const v=params.get(k);if(v!==null){if(!['true','false'].includes(v))bad('BOOLEAN_INVALID');f.push(field+' eq '+v);}
  }
  const int=(k,d,max)=>{const v=params.get(k);if(v===null)return d;if(!/^\d{1,6}$/.test(v)||+v<1||+v>max)bad(k==='page'?'PAGE_INVALID':'LIMIT_INVALID');return +v;};
- const limit=int('limit',legacy?12:24,48),maxPage=maxPageForLimit(limit),page=int('page',1,maxPage),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
- const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit,maxPage};
+ const limit=viewport?MAP_LIMIT:int('limit',legacy?12:24,48),maxPage=viewport?1:maxPageForLimit(limit),page=int('page',1,maxPage),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
+ const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit,maxPage,bounds};
 }
 function eligibility(){return ["StandardStatus eq 'Active'","IDXParticipationYN eq true","InternetEntireListingDisplayYN eq true","InternetAddressDisplayYN eq true","(MIAMIRE_IsDeleted eq false or MIAMIRE_IsDeleted eq null)","(MIAMIRE_MLSOnlyYN eq false or MIAMIRE_MLSOnlyYN eq null)"];}
 function eligible(p){return p&&p.StandardStatus==='Active'&&p.IDXParticipationYN===true&&p.InternetEntireListingDisplayYN===true&&p.InternetAddressDisplayYN===true&&p.MIAMIRE_IsDeleted!==true&&p.MIAMIRE_MLSOnlyYN!==true&&Object.values(MODES).includes(p.PropertyType)&&typeof p.ListingKey==='string'&&!!p.ListingKey&&!!text(p.ListOfficeName);}
@@ -77,8 +88,8 @@ export async function handle(request,env,route,id){
   stage='SHAPE';if(!data||!Array.isArray(data.value))return send({error:'Invalid provider response',code:'BRIDGE_RESPONSE_SHAPE'},502);
   stage='NORMALIZE';
   if(route==='property'){const rows=data.value.filter(p=>p&&p.ListingKey===id).map(p=>normalize(p,true)).filter(Boolean);return rows.length===1?send({source:'Miami REALTORS IDX via Bridge',property:rows[0]}):send({error:'Property unavailable'},404);}
-  const listings=data.value.filter(p=>p&&p.PropertyType===MODES[q.mode]).map(p=>normalize(p)).filter(Boolean).slice(0,q.limit);
-  const rawCount=data['@odata.count'];const candidate=typeof rawCount==='string'&&/^\d+$/.test(rawCount)?Number(rawCount):rawCount;const count=Number.isSafeInteger(candidate)&&candidate>=0?candidate:null;return send({source:'Miami REALTORS IDX via Bridge',mode:q.mode,listings,page:q.page,limit:q.limit,total:count,maxPage:q.maxPage,hasMore:q.page<q.maxPage&&(count!==null?q.page*q.limit<count:Boolean(data['@odata.nextLink']))});
+  const listings=data.value.filter(p=>p&&p.PropertyType===MODES[q.mode]).map(p=>normalize(p)).filter(p=>p&&(!q.bounds||(p.lat!==null&&p.lng!==null&&p.lat>=q.bounds.south&&p.lat<=q.bounds.north&&p.lng>=q.bounds.west&&p.lng<=q.bounds.east))).slice(0,q.limit);
+  const rawCount=data['@odata.count'];const candidate=typeof rawCount==='string'&&/^\d+$/.test(rawCount)?Number(rawCount):rawCount;const count=Number.isSafeInteger(candidate)&&candidate>=0?candidate:null;return send({source:'Miami REALTORS IDX via Bridge',mode:q.mode,listings,page:q.page,limit:q.limit,total:count,maxPage:q.maxPage,viewport:!!q.bounds,truncated:!!q.bounds&&(count===null?Boolean(data['@odata.nextLink'])||data.value.length>=q.limit:count>data.value.length||Boolean(data['@odata.nextLink'])),hasMore:q.page<q.maxPage&&(count!==null?q.page*q.limit<count:Boolean(data['@odata.nextLink']))});
  }catch(e){const kind=['TypeError','SyntaxError','AbortError','TimeoutError','RangeError'].includes(e?.name)?e.name.toUpperCase():'OTHER';const code=controller?.signal.aborted?'BRIDGE_TIMEOUT':'BRIDGE_'+stage+'_'+kind;console.warn('IDX_FAILURE',code);return send({error:'IDX request failed',code},502);}
  finally{if(timer!==undefined)clearTimeout(timer);}
 }
