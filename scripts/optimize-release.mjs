@@ -23,13 +23,14 @@ export function optimizeHtml(html,page,pages,media,{production=true}={}){
  if(production&&!dynamic&&page!=='404.html'){
  html=html.replace(/<head\b[^>]*>[\s\S]*?<\/head>/i,head=>{
   const existing=new Map();
+  let canonicalSeen=false;
   head=head.replace(/<link\b[^>]*>/gi,tag=>{
    const rel=attr(tag,'rel'),lang=attr(tag,'hreflang'),href=attr(tag,'href');
-   if(rel==='canonical')return '';
+   if(rel==='canonical'){if(canonicalSeen)return '';canonicalSeen=true;return set(tag,'href',canonical(page));}
    if(rel==='alternate'&&lang&&href){const p=targetPage(href,page);if(!p||!pages.has(p))return '';existing.set(lang,p);alternates++;return set(tag,'href',canonical(p));}
    return tag;
   });
-  let extra='<link rel="canonical" href="'+canonical(page)+'">';
+  let extra=canonicalSeen?'':'<link rel="canonical" href="'+canonical(page)+'">';
   if(existing.has('en-US')&&!existing.has('x-default'))extra+='<link rel="alternate" hreflang="x-default" href="'+canonical(existing.get('en-US'))+'">';
   head=head.replace(/<meta\b[^>]*>/gi,tag=>attr(tag,'property')==='og:url'?set(tag,'content',canonical(page)):tag);
   if(!/<meta\b[^>]*\bname=["']description["']/i.test(head)){
