@@ -32,7 +32,7 @@ try {
     [IO.File]::WriteAllText((Join-Path $site 'index.html'),'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Molina IDX Preview</title><h1>IDX review</h1><p>Restricted development preview.</p><ul><li><a href="/real-estate">Real Estate EN</a></li><li><a href="/es/real-estate">ES</a></li><li><a href="/ru/real-estate">RU</a></li><li><a href="/buy?idx=live">Buy</a></li><li><a href="/rent?idx=live">Rent</a></li><li><a href="/commercial?idx=live">Commercial</a></li></ul></html>',$utf8)
     Push-Location $root
     try {
-        Run node @('--test','tests/idx-query.test.mjs','tests/idx-pagination.test.mjs')
+        Run node @('--test','tests/idx-query.test.mjs','tests/idx-pagination.test.mjs','tests/idx-release-stamp.test.mjs')
         foreach ($f in @('assets/idx-hub.js','assets/idx-catalog.js','assets/site.js')) { Run node @('--check',$f) }
     } finally { Pop-Location }
     Push-Location $tmp
@@ -42,6 +42,7 @@ try {
         New-Item -ItemType Directory -Force $vendor | Out-Null
         foreach ($f in @('leaflet.js','leaflet.css','images')) { Copy-Item -LiteralPath (Join-Path $tmp "node_modules/leaflet/dist/$f") -Destination $vendor -Recurse -Force }
         Copy-Item -LiteralPath (Join-Path $tmp 'node_modules/leaflet/LICENSE') -Destination $vendor
+        Run node @((Join-Path $root 'scripts/stamp-idx-release.mjs'),$site,$commit)
         Write-Host "Preview files: $((Get-ChildItem $site -Recurse -File).Count)"
         if ($Deploy) {
             Run npx.cmd @('--yes','wrangler@4.171.0','pages','deploy','site','--project-name=molina-public','--branch=idx-review',"--commit-hash=$commit")

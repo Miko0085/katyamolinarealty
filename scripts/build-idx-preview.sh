@@ -23,6 +23,8 @@ mkdir -p "$OUT/site/_worker.js"
 cp server/idx/preview-worker.mjs "$OUT/site/_worker.js/index.js"
 cp server/idx/bridge.mjs "$OUT/site/_worker.js/bridge.mjs"
 printf '{"version":1,"include":["/*"],"exclude":[]}\n' > "$OUT/site/_routes.json"
+node --test tests/idx-release-stamp.test.mjs
+node scripts/stamp-idx-release.mjs "$OUT/site" "$COMMIT"
 # No deploy by default. Require an explicit action and exact target.
 if [[ "${1:-}" == "--deploy" ]]; then
   [[ "${2:-}" == "molina-public/idx-review" ]] || { echo 'Wrong preview target' >&2; exit 1; }

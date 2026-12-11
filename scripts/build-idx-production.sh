@@ -55,5 +55,7 @@ for p in base.rglob('*'):
   if rel.name.startswith('.env') or rel.name.startswith('.dev.vars') or '.git' in rel.parts: raise SystemExit('Private path in baseline: '+str(rel))
   if rel.as_posix()!='_worker.js' and not (out/rel).is_file(): raise SystemExit('Lost baseline file: '+str(rel))
 PY
+node --test tests/idx-release-stamp.test.mjs
+node scripts/stamp-idx-release.mjs "$TMP/site" "$(git rev-parse HEAD)"
 mv "$TMP/site" "$OUT"
 echo "Candidate built: $OUT — NOT DEPLOYED. Public IDX remains disabled until compliance and release sign-off."
