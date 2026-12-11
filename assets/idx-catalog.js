@@ -48,7 +48,7 @@ function renderPager(d){
  for(const n of p.items){if(n===null){const dots=el('span','idx-page-ellipsis','…');dots.setAttribute('aria-hidden','true');pageButtons.append(dots);}else pageButtons.append(btn(n,n,false,n===page));}
  pageButtons.append(btn('Next',page+1,!p.next));
  pageLabel.textContent=p.known?(p.totalPages?'Page '+fmt(page)+' of '+fmt(p.totalPages):'No results'):'Page '+fmt(page)+' · Total pages unavailable';
- pageNote.textContent=p.capped?'Preview supports browsing the first '+fmt(p.available)+' pages. Refine your search to reach other listings.':'';
+ pageNote.textContent=p.capped?'Bridge search supports browsing the first '+fmt(p.available)+' pages for this query. Refine your filters to find more listings.':'';
  pageNote.hidden=!p.capped;pager.hidden=p.known&&p.totalPages===0;
 }
 const money=p=>Number.isFinite(p.price)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(p.price)+(mode==='rent'&&p.rentFrequency?' / '+p.rentFrequency:''):'Price unavailable';

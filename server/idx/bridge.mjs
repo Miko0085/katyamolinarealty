@@ -3,6 +3,8 @@ const BASE='https://api.bridgedataoutput.com/api/v2/OData/miamire/Property';
 export const MODES=Object.freeze({buy:'Residential',rent:'Residential Lease',commercial:'Commercial Sale'});
 export const TYPES=Object.freeze(['Office','Duplex','Apartment','Timeshare','Quadruplex','Income/MultiFamily','Triplex','Mobile Home','Restaurant/Entertainment','Multi Family','Residential','Single Family Residence','Lease','Industrial','Stock Cooperative','Special Purpose','Condominium','Efficiency','Retail','Agriculture','Commercial','Hotel/Motel','Flex Space','Dockominium','Mixed Use','Townhouse','Villa']);
 export const MAX_PAGE=500;
+export const BRIDGE_RESULT_WINDOW=10000;
+export const maxPageForLimit=limit=>Math.min(MAX_PAGE,Math.floor(BRIDGE_RESULT_WINDOW/limit));
 const SORT={default:'ModificationTimestamp desc',new:'OriginalEntryTimestamp desc',asc:'ListPrice asc',desc:'ListPrice desc',area:'LivingArea desc'};
 const fields='ListingKey ListingId PropertyType PropertySubType StandardStatus IDXParticipationYN InternetEntireListingDisplayYN InternetAddressDisplayYN MIAMIRE_IsDeleted MIAMIRE_MLSOnlyYN StreetNumber StreetDirPrefix StreetName StreetSuffix StreetDirSuffix UnitNumber City StateOrProvince PostalCode MIAMIRE_Neighborhoods ListPrice BedroomsTotal BathroomsTotalDecimal BathroomsTotalInteger LivingArea LivingAreaUnits BuildingAreaTotal BuildingAreaUnits YearBuilt Latitude Longitude Media ListOfficeName AttributionContact ModificationTimestamp OriginalEntryTimestamp MIAMIRE_RentPriceFreq'.split(' ');
 const details='PublicRemarks InteriorFeatures ExteriorFeatures AssociationAmenities CommunityFeatures Appliances ParkingFeatures ParkingTotal AssociationFee AssociationFeeFrequency TaxAnnualAmount TaxYear LeaseTerm RentIncludes Furnished AvailabilityDate WaterfrontYN PoolPrivateYN MIAMIRE_PoolYN'.split(' ');
@@ -35,8 +37,8 @@ export function query(params, legacy=false){
   const v=params.get(k);if(v!==null){if(!['true','false'].includes(v))bad('BOOLEAN_INVALID');f.push(field+' eq '+v);}
  }
  const int=(k,d,max)=>{const v=params.get(k);if(v===null)return d;if(!/^\d{1,6}$/.test(v)||+v<1||+v>max)bad(k==='page'?'PAGE_INVALID':'LIMIT_INVALID');return +v;};
- const page=int('page',1,MAX_PAGE),limit=int('limit',legacy?12:24,48),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
- const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit};
+ const limit=int('limit',legacy?12:24,48),maxPage=maxPageForLimit(limit),page=int('page',1,maxPage),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
+ const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit,maxPage};
 }
 function eligibility(){return ["StandardStatus eq 'Active'","IDXParticipationYN eq true","InternetEntireListingDisplayYN eq true","InternetAddressDisplayYN eq true","(MIAMIRE_IsDeleted eq false or MIAMIRE_IsDeleted eq null)","(MIAMIRE_MLSOnlyYN eq false or MIAMIRE_MLSOnlyYN eq null)"];}
 function eligible(p){return p&&p.StandardStatus==='Active'&&p.IDXParticipationYN===true&&p.InternetEntireListingDisplayYN===true&&p.InternetAddressDisplayYN===true&&p.MIAMIRE_IsDeleted!==true&&p.MIAMIRE_MLSOnlyYN!==true&&Object.values(MODES).includes(p.PropertyType)&&typeof p.ListingKey==='string'&&!!p.ListingKey&&!!text(p.ListOfficeName);}
@@ -76,7 +78,7 @@ export async function handle(request,env,route,id){
   stage='NORMALIZE';
   if(route==='property'){const rows=data.value.filter(p=>p&&p.ListingKey===id).map(p=>normalize(p,true)).filter(Boolean);return rows.length===1?send({source:'Miami REALTORS IDX via Bridge',property:rows[0]}):send({error:'Property unavailable'},404);}
   const listings=data.value.filter(p=>p&&p.PropertyType===MODES[q.mode]).map(p=>normalize(p)).filter(Boolean).slice(0,q.limit);
-  const rawCount=data['@odata.count'];const candidate=typeof rawCount==='string'&&/^\d+$/.test(rawCount)?Number(rawCount):rawCount;const count=Number.isSafeInteger(candidate)&&candidate>=0?candidate:null;return send({source:'Miami REALTORS IDX via Bridge',mode:q.mode,listings,page:q.page,limit:q.limit,total:count,maxPage:MAX_PAGE,hasMore:count!==null?q.page*q.limit<count:Boolean(data['@odata.nextLink'])});
+  const rawCount=data['@odata.count'];const candidate=typeof rawCount==='string'&&/^\d+$/.test(rawCount)?Number(rawCount):rawCount;const count=Number.isSafeInteger(candidate)&&candidate>=0?candidate:null;return send({source:'Miami REALTORS IDX via Bridge',mode:q.mode,listings,page:q.page,limit:q.limit,total:count,maxPage:q.maxPage,hasMore:q.page<q.maxPage&&(count!==null?q.page*q.limit<count:Boolean(data['@odata.nextLink']))});
  }catch(e){const kind=['TypeError','SyntaxError','AbortError','TimeoutError','RangeError'].includes(e?.name)?e.name.toUpperCase():'OTHER';const code=controller?.signal.aborted?'BRIDGE_TIMEOUT':'BRIDGE_'+stage+'_'+kind;console.warn('IDX_FAILURE',code);return send({error:'IDX request failed',code},502);}
  finally{if(timer!==undefined)clearTimeout(timer);}
 }
