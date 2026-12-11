@@ -44,7 +44,7 @@ async function load(){
  const u=new URL('/api/idx/search',location.origin);u.searchParams.set('mode',mode);u.searchParams.set('page',page);u.searchParams.set('limit',24);u.searchParams.set('sort',$('idx-sort').value);
  const city=$('idx-search').value.trim();if(city)u.searchParams.set('city',city);for(const [k,v] of Object.entries(state))if(v!=='')u.searchParams.set(k,v);
  try{
- const res=await fetch(u,{signal:controller.signal,headers:{Accept:'application/json'},cache:'no-store'});if(!res.ok)throw Error(res.status===503?'Live IDX is disabled or not configured.':'Live IDX is temporarily unavailable.');
+ const res=await fetch(u,{signal:controller.signal,headers:{Accept:'application/json'},cache:'no-store'});if(!res.ok){const err=await res.json().catch(()=>({}));const code=typeof err.code==='string'&&/^[A-Z0-9_]{1,64}$/.test(err.code)?' · '+err.code:'';throw Error('Live IDX request failed (HTTP '+res.status+')'+code);}
  const d=await res.json();if(d.source!=='Miami REALTORS IDX via Bridge'||d.mode!==mode||!Array.isArray(d.listings))throw Error('Unexpected IDX response.');
  if(ticket!==seq)return;
  cards.replaceChildren(...d.listings.map(card));count.textContent=d.listings.length+' MLS listings on this page';pageLabel.textContent='Page '+page;prev.disabled=page<=1;next.disabled=!d.hasMore||page>=500;

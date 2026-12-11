@@ -9,27 +9,32 @@ const ranges={price:'ListPrice',beds:'BedroomsTotal',baths:'BathroomsTotalDecima
 const allowed=new Set(['mode','type','city','sort','page','limit','waterfront','pool','pets',...Object.keys(ranges).flatMap(k=>[k+'Min',k+'Max'])]);
 const literal=s=>"'"+s.replaceAll("'","''")+"'";
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
-const bad=()=>{throw new Error('Invalid query');};
+class QueryError extends Error{constructor(code){super(code);this.code=code;}}
+const bad=(code)=>{throw new QueryError(code);};
+const tracking=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id'];
+function cleanParams(url){const p=new URL(url).searchParams;for(const k of tracking)p.delete(k);return p;}
+function validateKeys(params,keys){for(const k of new Set(params.keys())){if(!keys.has(k))bad('UNKNOWN_PARAMETER');if(params.getAll(k).length!==1)bad('DUPLICATE_PARAMETER');}}
+function readMode(params){const mode=params.get('mode');if(!mode)bad('MODE_MISSING');if(!own(MODES,mode))bad('MODE_INVALID');return mode;}
 const text=v=>typeof v==='string'?v:'';
 const num=v=>typeof v==='number'&&Number.isFinite(v)?v:null;
 const bool=v=>typeof v==='boolean'?v:null;
 const arr=v=>Array.isArray(v)?v.filter(x=>typeof x==='string'):[];
 export function query(params, legacy=false){
- for(const k of params.keys()) if(!allowed.has(k)||params.getAll(k).length!==1) bad();
- const mode=params.get('mode');if(!own(MODES,mode))bad();
+ validateKeys(params,allowed);
+ const mode=readMode(params);
  const f=[...eligibility(),'PropertyType eq '+literal(MODES[mode])];
- const type=params.get('type');if(type){if(!TYPES.includes(type))bad();f.push('PropertySubType eq '+literal(type));}
- const city=params.get('city');if(city){if(city.length>80||/[\x00-\x1f\x7f]/.test(city))bad();f.push('City eq '+literal(city));}
+ const type=params.get('type');if(type){if(!TYPES.includes(type))bad('TYPE_INVALID');f.push('PropertySubType eq '+literal(type));}
+ const city=params.get('city');if(city){if(city.length>80||/[\x00-\x1f\x7f]/.test(city))bad('CITY_INVALID');f.push('City eq '+literal(city));}
  for(const [k,field] of Object.entries(ranges)){
-  const values=['Min','Max'].map(s=>{const v=params.get(k+s);if(v===null)return null;if(!/^\d{1,12}(\.\d{1,3})?$/.test(v)||Number(v)>1e10)bad();return Number(v);});
-  if(values[0]!==null&&values[1]!==null&&values[0]>values[1])bad();
+  const values=['Min','Max'].map(s=>{const v=params.get(k+s);if(v===null)return null;if(!/^\d{1,12}(\.\d{1,3})?$/.test(v)||Number(v)>1e10)bad('RANGE_INVALID');return Number(v);});
+  if(values[0]!==null&&values[1]!==null&&values[0]>values[1])bad('RANGE_ORDER_INVALID');
   if(values[0]!==null)f.push(field+' ge '+values[0]);if(values[1]!==null)f.push(field+' le '+values[1]);
  }
  for(const [k,field] of Object.entries({waterfront:'WaterfrontYN',pool:'MIAMIRE_PoolYN',pets:'MIAMIRE_PetsAllowedYN'})){
-  const v=params.get(k);if(v!==null){if(!['true','false'].includes(v))bad();f.push(field+' eq '+v);}
+  const v=params.get(k);if(v!==null){if(!['true','false'].includes(v))bad('BOOLEAN_INVALID');f.push(field+' eq '+v);}
  }
- const int=(k,d,max)=>{const v=params.get(k);if(v===null)return d;if(!/^\d{1,6}$/.test(v)||+v<1||+v>max)bad();return +v;};
- const page=int('page',1,500),limit=int('limit',legacy?12:24,48),sort=params.get('sort')||'default';if(!own(SORT,sort))bad();
+ const int=(k,d,max)=>{const v=params.get(k);if(v===null)return d;if(!/^\d{1,6}$/.test(v)||+v<1||+v>max)bad(k==='page'?'PAGE_INVALID':'LIMIT_INVALID');return +v;};
+ const page=int('page',1,500),limit=int('limit',legacy?12:24,48),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
  const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit};
 }
 function eligibility(){return ["StandardStatus eq 'Active'","IDXParticipationYN eq true","InternetEntireListingDisplayYN eq true","InternetAddressDisplayYN eq true","(MIAMIRE_IsDeleted eq false or MIAMIRE_IsDeleted eq null)","(MIAMIRE_MLSOnlyYN eq false or MIAMIRE_MLSOnlyYN eq null)"];}
@@ -50,18 +55,18 @@ export async function handle(request,env,route,id){
  if(!env.BRIDGE_SERVER_TOKEN)return send({error:'IDX unavailable'},503);
  let q;
  try{
-  const params=new URL(request.url).searchParams;
-  if(route==='filters'){if([...params.keys()].some(k=>k!=='mode')||!own(MODES,params.get('mode'))||params.getAll('mode').length!==1)bad();return send({mode:params.get('mode'),types:TYPES,availability:'lookup-only'});}
-  if(route==='property'){if([...params.keys()].length||typeof id!=='string'||! /^[A-Za-z0-9_-]{1,255}$/.test(id))bad();const u=new URL(BASE);u.searchParams.set('$filter',[...eligibility(),'ListingKey eq '+literal(id),'('+Object.values(MODES).map(v=>'PropertyType eq '+literal(v)).join(' or ')+')'].join(' and '));u.searchParams.set('$select',[...fields,...details].join(','));u.searchParams.set('$top','2');q={u};}
-  else if(route==='search'||route==='listings'||route==='featured'){q=query(params,route!=='search');if(route==='featured'&&(q.page!==1||q.limit>12))bad();}
+  const params=cleanParams(request.url);
+  if(route==='filters'){validateKeys(params,new Set(['mode']));return send({mode:readMode(params),types:TYPES,availability:'lookup-only'});}
+  if(route==='property'){validateKeys(params,new Set());if(typeof id!=='string'||! /^[A-Za-z0-9_-]{1,255}$/.test(id))bad('LISTING_ID_INVALID');const u=new URL(BASE);u.searchParams.set('$filter',[...eligibility(),'ListingKey eq '+literal(id),'('+Object.values(MODES).map(v=>'PropertyType eq '+literal(v)).join(' or ')+')'].join(' and '));u.searchParams.set('$select',[...fields,...details].join(','));u.searchParams.set('$top','2');q={u};}
+  else if(route==='search'||route==='listings'||route==='featured'){q=query(params,route!=='search');if(route==='featured'&&(q.page!==1||q.limit>12))bad('FEATURED_LIMIT_INVALID');}
   else return send({error:'Not found'},404);
- }catch{return send({error:'Invalid query'},400);}
+ }catch(e){if(e instanceof QueryError)return send({error:'Invalid query',code:e.code},400);return send({error:'Query construction failed',code:'QUERY_INTERNAL_ERROR'},500);}
  try{
   const res=await fetch(q.u,{headers:{Authorization:'Bearer '+env.BRIDGE_SERVER_TOKEN,Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(12000)});
-  if(!res.ok)return send({error:'IDX provider unavailable'},502);
+  if(!res.ok)return send({error:'IDX provider unavailable',code:'BRIDGE_HTTP_'+res.status},502);
   const data=await res.json();if(!Array.isArray(data.value))return send({error:'Invalid provider response'},502);
   if(route==='property'){const rows=data.value.filter(p=>p.ListingKey===id).map(p=>normalize(p,true)).filter(Boolean);return rows.length===1?send({source:'Miami REALTORS IDX via Bridge',property:rows[0]}):send({error:'Property unavailable'},404);}
   const listings=data.value.filter(p=>p.PropertyType===MODES[q.mode]).map(p=>normalize(p)).filter(Boolean).slice(0,q.limit);
   const count=num(data['@odata.count']);return send({source:'Miami REALTORS IDX via Bridge',mode:q.mode,listings,page:q.page,limit:q.limit,total:count,hasMore:count!==null?q.page*q.limit<count:Boolean(data['@odata.nextLink'])});
- }catch{return send({error:'IDX request failed'},502);}
+ }catch(e){return send({error:'IDX request failed',code:e?.name==='TimeoutError'?'BRIDGE_TIMEOUT':'BRIDGE_REQUEST_FAILED'},502);}
 }
