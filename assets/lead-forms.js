@@ -56,6 +56,8 @@
 'use strict';
 const main=document.querySelector('main');if(!main)return;
 const page=MolinaRoute.page;
+// AGENTS-FORM-001: directory has direct contact actions, not a global inquiry form.
+if(page==='agents.html'||main.classList.contains('agents-directory'))return;
 // Hydrate the renderer-owned enquiry placeholder in place instead of appending a duplicate.
 // Keep its static contact fallback when JS is unavailable. Use the same Luxury Portrait
 // component as other pages; the preview submit handler never transmits or stores data.
@@ -71,7 +73,7 @@ const isLanding=/^landing-viceroy-/.test(page);
 const isYachtDetail=['yacht-details.html','yacht-charter-details.html','yacht-flybridge.html','yacht-sport.html'].includes(page);
 const servicePages=['developer-representation.html','development-marketing.html','sales-team-management.html','realtor-collaborations.html','luxury-brand-partnerships.html','partnerships.html'];
 const isMedia=main.hasAttribute('data-media-kind');
-const supported=['blog.html','articles.html','videos.html','index.html','contact.html','about.html','agents.html','agent-hybrid.html','real-estate.html','buy.html','rent.html','commercial.html','sell.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','investments.html','private-client.html','academy.html',...servicePages];
+const supported=['blog.html','articles.html','videos.html','index.html','contact.html','about.html','agent-hybrid.html','real-estate.html','buy.html','rent.html','commercial.html','sell.html','developments.html','yachting.html','yachts-for-sale.html','yacht-charter.html','investments.html','private-client.html','academy.html',...servicePages];
 if(!isProperty&&!isProject&&!isLanding&&!isYachtDetail&&!isMedia&&!supported.includes(page))return;
 const title=main.querySelector('h1')?.textContent.trim()||document.title.split('|')[0].trim();
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
