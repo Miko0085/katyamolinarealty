@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([Parameter(Mandatory=$true)][ValidatePattern('^[0-9a-f]{40}$')][string]$BaselineSha,[switch]$Deploy)
+param([Parameter(Mandatory=$true)][ValidatePattern('^[0-9a-f]{40}$')][string]$BaselineSha,[switch]$Deploy,[switch]$UseVariants)
 $ErrorActionPreference='Stop'
 $root=(git -C $PSScriptRoot rev-parse --show-toplevel).Trim()
 if($LASTEXITCODE -ne 0){throw 'Git required'}
@@ -22,7 +22,17 @@ try {
  if($LASTEXITCODE -ne 0){throw 'Tests failed'}
  New-Item -ItemType Directory -Force $target | Out-Null
  Get-ChildItem $base -Force | Copy-Item -Destination $target -Recurse -Force
- & node scripts/optimize-release.mjs $target (Join-Path $root "data/media-registry.json") --production
+ $optArgs=@('scripts/optimize-release.mjs',$target,(Join-Path $root 'data/media-registry.json'),'--production')
+ if($UseVariants){
+  $vr=Join-Path $root 'artifacts/perf-variants/registry.json'
+  $proof=Join-Path $root 'artifacts/perf-variants/public-verification.json'
+  if(-not(Test-Path $vr) -or -not(Test-Path $proof)){throw 'Verified variants required'}
+  $v=Get-Content $vr -Raw | ConvertFrom-Json
+  $p=Get-Content $proof -Raw | ConvertFrom-Json
+  if(-not $p.pass -or @($v.objects | Where-Object uploadStatus -ne 'VERIFIED').Count){throw 'Incomplete verification'}
+  $optArgs+= "--variants=$vr"
+ }
+ & node @optArgs
  if($LASTEXITCODE -ne 0){throw "Optimization failed; do not deploy"}
  & node scripts/stamp-idx-release.mjs $target $sha
  if($LASTEXITCODE -ne 0){throw 'Stamp failed; do not deploy'}

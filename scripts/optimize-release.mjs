@@ -16,7 +16,16 @@ const descriptions={
 };
 export function canonical(page){return origin+'/'+page.replaceAll('\\','/').replace(/(^|\/)index\.html$/,'$1').replace(/\.html$/,'');}
 function targetPage(href,page){try{const u=new URL(href,new URL('/'+page,origin));if(u.origin!==origin&&!(u.hostname==='miko0085.github.io'&&u.pathname.startsWith('/katyamolinarealty/')))return null;let p=u.pathname.replace(/^\/katyamolinarealty\//,'/').replace(/^\//,'');if(!p||p.endsWith('/'))p+='index.html';else if(!p.endsWith('.html'))p+='.html';return p;}catch{return null;}}
-export function optimizeHtml(html,page,pages,media,{production=true}={}){
+export function extractDescription(html,page){
+ if(/(?:^|\/)property-/.test(page))return null;
+ const main=html.match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0]||'';
+ const clean=x=>x.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
+ const preferred=[...main.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>clean(m[1])).filter(p=>p.length>=65&&!/^(?:Sources reviewed|Location:|Demo listing|Preview|Disclaimer|©)/i.test(p));
+ const p=preferred[0];if(!p)return null;
+ if(p.length<=180)return p;
+ const cut=p.slice(0,177),last=cut.lastIndexOf(' ');return cut.slice(0,last>80?last:177)+'…';
+}
+export function optimizeHtml(html,page,pages,media,{production=true,variants=new Map()}={}){
  let dimensions=0,alternates=0,missingDescription=false;
  // Never generate a canonical for the shared dynamic MLS details route.
  const dynamic=page.endsWith('property-mls.html');
@@ -34,7 +43,7 @@ export function optimizeHtml(html,page,pages,media,{production=true}={}){
   if(existing.has('en-US')&&!existing.has('x-default'))extra+='<link rel="alternate" hreflang="x-default" href="'+canonical(existing.get('en-US'))+'">';
   head=head.replace(/<meta\b[^>]*>/gi,tag=>attr(tag,'property')==='og:url'?set(tag,'content',canonical(page)):tag);
   if(!/<meta\b[^>]*\bname=["']description["']/i.test(head)){
-    const d=descriptions[page];if(d)extra+='<meta name="description" content="'+esc(d)+'">';else missingDescription=true;
+    const d=descriptions[page]||extractDescription(html,page);if(d)extra+='<meta name="description" content="'+esc(d)+'">';else missingDescription=true;
   }
   return head.replace(/<\/head>/i,extra+'</head>');
  });
@@ -46,6 +55,12 @@ export function optimizeHtml(html,page,pages,media,{production=true}={}){
   if(!attr(tag,'width')){tag=set(tag,'width',m.width);dimensions++;}
   if(!attr(tag,'height')){tag=set(tag,'height',m.height);dimensions++;}
   if(/^<img\b/i.test(tag)&&!attr(tag,'decoding'))tag=set(tag,'decoding','async');
+  // Only homepage below-fold images; shared originals elsewhere stay untouched.
+  if(/^<img\b/i.test(tag)&&/^(?:(?:es|ru)\/)?index\.html$/.test(page)&&attr(tag,'loading')==='lazy'&&!attr(tag,'srcset')&&variants.has(url)){
+   const v=variants.get(url);tag=set(tag,'srcset',v.map(x=>x.publicUrl+' '+x.width+'w').join(', ')+', '+url+' '+m.width+'w');
+   // Conservative full-width mobile, up to three card columns on desktop.
+   tag=set(tag,'sizes','(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 40vw');
+  }
   return tag;
  });
  // Preserve the approved hero and its mobile art direction. Lazy-load only explicit below-fold homepage tiles and portrait.
@@ -54,15 +69,25 @@ export function optimizeHtml(html,page,pages,media,{production=true}={}){
  }
  return {html,dimensions,alternates,missingDescription};
 }
-export function run(root,registryPath,{production=false,auditOnly=false}={}){
+export function run(root,registryPath,{production=false,auditOnly=false,variantRegistry=null}={}){
  root=path.resolve(root);if(fs.existsSync(path.join(root,'.git'))||!fs.existsSync(path.join(root,'assets'))||!fs.existsSync(path.join(root,'index.html')))throw Error('Use staged site, not repository');
  const registry=JSON.parse(fs.readFileSync(registryPath,'utf8'));
  const media=new Map(registry.objects.filter(o=>o.uploadStatus==='VERIFIED'&&o.rightsStatus==='APPROVED_FOR_PUBLIC_UPLOAD').map(o=>[o.publicUrl,o]));
+ const variants=new Map();
+ if(variantRegistry){
+  const reg=JSON.parse(fs.readFileSync(variantRegistry,'utf8'));
+  for(const o of reg.objects){
+   const parent=media.get(o.parentUrl);
+   if(!parent||o.parentMediaId!==parent.mediaId||o.uploadStatus!=='VERIFIED'||o.rightsStatus!=='APPROVED_FOR_PUBLIC_UPLOAD'||!o.publicUrl.startsWith('https://media.molinagroup.co/')||o.width>=parent.width)continue;
+   const rows=variants.get(o.parentUrl)||[];rows.push(o);variants.set(o.parentUrl,rows);
+  }
+  for(const rows of variants.values())rows.sort((a,b)=>a.width-b.width);
+ }
  const pages=new Set();
  function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isSymbolicLink())throw Error('Symlink '+p);if(e.isDirectory()){if(e.name!=='_worker.js')walk(p);}else if(e.name.endsWith('.html'))pages.add(path.relative(root,p).replaceAll('\\','/'));}}
  walk(root);
  const report={pages:pages.size,changed:0,dimensions:0,alternates:0,missingDescriptions:[],homeImages:[],production,auditOnly};
- for(const page of pages){const p=path.join(root,page),before=fs.readFileSync(p,'utf8');const r=optimizeHtml(before,page,pages,media,{production});report.dimensions+=r.dimensions;report.alternates+=r.alternates;if(r.missingDescription)report.missingDescriptions.push(page);
+ for(const page of pages){const p=path.join(root,page),before=fs.readFileSync(p,'utf8');const r=optimizeHtml(before,page,pages,media,{production,variants});report.dimensions+=r.dimensions;report.alternates+=r.alternates;if(r.missingDescription)report.missingDescriptions.push(page);
  if(before!==r.html){report.changed++;if(!auditOnly)fs.writeFileSync(p,r.html);}
  if(page==='index.html'){const urls=new Set([...before.matchAll(/<(?:img|source)\b[^>]*>/gi)].map(m=>attr(m[0],'src')||attr(m[0],'srcset')));report.homeImages=[...urls].map(u=>media.get(u)).filter(Boolean).map(({publicUrl,bytes,width,height,mimeType})=>({publicUrl,bytes,width,height,mimeType}));}
  }
@@ -70,5 +95,5 @@ export function run(root,registryPath,{production=false,auditOnly=false}={}){
 }
 if(process.argv[1]&&pathToFileURL(path.resolve(process.argv[1])).href===import.meta.url){
  const [root,registry,...flags]=process.argv.slice(2);if(!root||!registry)throw Error('Usage: node optimize-release.mjs SITE MEDIA_REGISTRY [--production] [--audit]');
- console.log(JSON.stringify(run(root,registry,{production:flags.includes('--production'),auditOnly:flags.includes('--audit')}),null,2));
+ console.log(JSON.stringify(run(root,registry,{production:flags.includes('--production'),auditOnly:flags.includes('--audit'),variantRegistry:flags.find(f=>f.startsWith('--variants='))?.slice(11)}),null,2));
 }
