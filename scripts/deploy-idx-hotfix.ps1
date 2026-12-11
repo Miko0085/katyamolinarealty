@@ -18,10 +18,12 @@ if(-not(Select-String -Quiet -SimpleMatch 'About the property' (Join-Path $base 
 if(Select-String -Quiet -SimpleMatch 'id="idx-hub-search"' (Join-Path $base 'real-estate.html')){throw 'Baseline still has hub search'}
 Push-Location $root
 try {
- & node --test tests/idx-query.test.mjs tests/idx-pagination.test.mjs tests/idx-release-stamp.test.mjs
+ & node --test tests/idx-query.test.mjs tests/idx-pagination.test.mjs tests/idx-release-stamp.test.mjs tests/optimize-release.test.mjs
  if($LASTEXITCODE -ne 0){throw 'Tests failed'}
  New-Item -ItemType Directory -Force $target | Out-Null
  Get-ChildItem $base -Force | Copy-Item -Destination $target -Recurse -Force
+ & node scripts/optimize-release.mjs $target (Join-Path $root "data/media-registry.json") --production
+ if($LASTEXITCODE -ne 0){throw "Optimization failed; do not deploy"}
  & node scripts/stamp-idx-release.mjs $target $sha
  if($LASTEXITCODE -ne 0){throw 'Stamp failed; do not deploy'}
  $baselineFiles=@(Get-ChildItem $base -Recurse -File -Force)
@@ -33,7 +35,7 @@ try {
   if(-not(Test-Path $next -PathType Leaf)){throw "Missing file $relative"}
   if($f.Extension -ne '.html' -and $relative -ne '_headers' -and (Get-FileHash $f.FullName).Hash -ne (Get-FileHash $next).Hash){throw "Unexpected changed file $relative"}
  }
- $manifest=[ordered]@{task='IDX-PRODUCTION-HOTFIX-001';source_commit_sha=$sha;baseline_sha=$BaselineSha;artifact_files=$candidateFiles.Count;changes='HTML cache versions and header navigation; assets revalidation';deployed=$false}
+ $manifest=[ordered]@{task='IDX-PRODUCTION-HOTFIX-001';source_commit_sha=$sha;baseline_sha=$BaselineSha;artifact_files=$candidateFiles.Count;changes='SEO foundation, image dimensions, HTML cache versions and header navigation; assets revalidation';deployed=$false}
  $manifestPath=Join-Path (Split-Path $target) 'release-manifest.json'
  [IO.File]::WriteAllText($manifestPath,($manifest|ConvertTo-Json),[Text.UTF8Encoding]::new($false))
  Write-Host "Candidate ready: $target ($($candidateFiles.Count) files)"
