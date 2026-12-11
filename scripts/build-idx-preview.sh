@@ -2,6 +2,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 # Separate temporary directory; never stage an entire repository or production output.
+COMMIT="$(git rev-parse HEAD)"
 OUT="$(mktemp -d "${TMPDIR:-/tmp}/molina-idx-preview.XXXXXX")"
 trap 'rm -rf "$OUT"' EXIT
 mkdir -p "$OUT/site/assets/fonts"
@@ -25,7 +26,7 @@ printf '{"version":1,"include":["/*"],"exclude":[]}\n' > "$OUT/site/_routes.json
 if [[ "${1:-}" == "--deploy" ]]; then
   [[ "${2:-}" == "molina-public/idx-review" ]] || { echo 'Wrong preview target' >&2; exit 1; }
   [[ -z "$(git status --porcelain --untracked-files=no)" ]] || { echo 'Tracked files modified' >&2; exit 1; }
-  (cd "$OUT" && npx --yes wrangler@4.171.0 pages deploy site --project-name=molina-public --branch=idx-review --commit-hash="$(git -C "$OLDPWD" rev-parse HEAD)")
+  (cd "$OUT" && npx --yes wrangler@4.171.0 pages deploy site --project-name=molina-public --branch=idx-review --commit-hash="$COMMIT")
 else
   find "$OUT/site" -type f | sort
   echo 'Preview build inspection complete; nothing deployed.'
