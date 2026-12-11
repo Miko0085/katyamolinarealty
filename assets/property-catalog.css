@@ -41,3 +41,13 @@ html body .property-catalog .idx-layout.map-only > .idx-results { display:none; 
 
 /* IDX live list: no schematic map. */
 html body .property-catalog .idx-cards.idx-live-list{grid-template-columns:1fr}html body .property-catalog .idx-live-list .idx-card>a{display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr)}html body .property-catalog .idx-pagination{justify-content:center;margin:24px 0}html body .property-catalog [hidden]{display:none!important}@media(max-width:520px){html body .property-catalog .idx-live-list .idx-card>a{display:flex}}
+
+/* Numbered IDX pagination, shared across all three live catalogues. */
+html body .property-catalog .idx-pagination{display:flex;flex-direction:column;align-items:center;gap:12px;margin:32px 0}
+html body .property-catalog .idx-page-buttons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px}
+html body .property-catalog .idx-page-button{min-width:44px;min-height:44px;padding:8px 14px;border:var(--mol-divider-soft);border-radius:var(--mol-radius-button,999px);background:white;color:var(--ink);font:inherit;cursor:pointer}
+html body .property-catalog .idx-page-button.active{background:var(--violet);color:white;border-color:var(--violet)}
+html body .property-catalog .idx-page-button:disabled{opacity:.42;cursor:default}
+html body .property-catalog .idx-page-button:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+html body .property-catalog .idx-page-label,html body .property-catalog .idx-page-note{margin:0;text-align:center;color:var(--gray);font-size:var(--mol-body-s-size)}
+html body .property-catalog .idx-page-ellipsis{padding:0 4px}

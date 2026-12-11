@@ -23,9 +23,23 @@ views.querySelectorAll('button:not([data-view="map"])').forEach(b=>b.onclick=()=
 const types={buy:['Condominium','Single Family Residence','Townhouse','Hotel/Motel','Mobile Home','Stock Cooperative'],rent:['Condominium','Single Family Residence','Apartment','Multi Family','Villa','Townhouse','Efficiency'],commercial:['Office','Retail','Industrial','Mixed Use','Flex Space','Special Purpose','Income/MultiFamily','Restaurant/Entertainment','Hotel/Motel','Commercial']};
 const lookup=['Office','Duplex','Apartment','Timeshare','Quadruplex','Income/MultiFamily','Triplex','Mobile Home','Restaurant/Entertainment','Multi Family','Residential','Single Family Residence','Lease','Industrial','Stock Cooperative','Special Purpose','Condominium','Efficiency','Retail','Agriculture','Commercial','Hotel/Motel','Flex Space','Dockominium','Mixed Use','Townhouse','Villa'];
 const labels={price:'Price',beds:'Bedrooms',baths:'Bathrooms',area:'Living area (MLS units)',year:'Year built'};
+const {PAGE_SIZE,pagination}=await import(new URL('assets/idx-pagination.mjs',base).href);
 let page=1,seq=0,controller,active='';
-const pager=el('div','idx-row idx-pagination'),prev=el('button','','Previous'),next=el('button','','Next'),pageLabel=el('span','','Page 1');prev.type=next.type='button';prev.disabled=next.disabled=true;pager.append(prev,pageLabel,next);cards.after(pager);
-prev.onclick=()=>{if(page>1){page--;load();}};next.onclick=()=>{if(!next.disabled){page++;load();}};
+const pager=el('nav','idx-pagination');pager.setAttribute('aria-label','Results pages');
+const pageLabel=el('p','idx-page-label'),pageButtons=el('div','idx-page-buttons'),pageNote=el('p','idx-page-note');
+pager.append(pageLabel,pageButtons,pageNote);cards.after(pager);pager.hidden=true;
+const fmt=n=>n.toLocaleString('en-US');
+function go(n){if(n<1||n===page)return;page=n;load(true);}
+function renderPager(d){
+ const p=pagination(d.total,page,d.limit,d.maxPage,d.hasMore);
+ const btn=(label,n,disabled=false,current=false)=>{const b=el('button','idx-page-button'+(current?' active':''),label);b.type='button';b.disabled=disabled;b.setAttribute('aria-label',current?'Page '+n+', current page':typeof label==='number'?'Go to page '+n:label+' page');if(current)b.setAttribute('aria-current','page');b.onclick=()=>go(n);return b;};
+ pageButtons.replaceChildren(btn('Previous',page-1,!p.previous));
+ for(const n of p.items){if(n===null){const dots=el('span','idx-page-ellipsis','…');dots.setAttribute('aria-hidden','true');pageButtons.append(dots);}else pageButtons.append(btn(n,n,false,n===page));}
+ pageButtons.append(btn('Next',page+1,!p.next));
+ pageLabel.textContent=p.known?(p.totalPages?'Page '+fmt(page)+' of '+fmt(p.totalPages):'No results'):'Page '+fmt(page)+' · Total pages unavailable';
+ pageNote.textContent=p.capped?'Preview supports browsing the first '+fmt(p.available)+' pages. Refine your search to reach other listings.':'';
+ pageNote.hidden=!p.capped;pager.hidden=p.known&&p.totalPages===0;
+}
 const money=p=>Number.isFinite(p.price)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(p.price)+(mode==='rent'&&p.rentFrequency?' / '+p.rentFrequency:''):'Price unavailable';
 function card(p){
  const a=el('article','idx-card'),link=el('a'),photo=el('div','idx-photo'),info=el('div','idx-info');
@@ -39,20 +53,25 @@ function card(p){
  info.append(el('small','','MLS '+p.listingId+' · Listing courtesy of '+p.broker),el('p','','View property ↗'));
  link.append(photo,info);a.append(link);return a;
 }
-async function load(){
- const ticket=++seq;controller?.abort();controller=new AbortController();prev.disabled=next.disabled=true;cards.replaceChildren();count.textContent='Loading listings…';message.textContent='';shell.setAttribute('aria-busy','true');
- const u=new URL('/api/idx/search',location.origin);u.searchParams.set('mode',mode);u.searchParams.set('page',page);u.searchParams.set('limit',24);u.searchParams.set('sort',$('idx-sort').value);
+async function load(scroll=false){
+ const ticket=++seq;controller?.abort();controller=new AbortController();pager.hidden=true;cards.replaceChildren();count.textContent='Loading listings…';message.textContent='';shell.setAttribute('aria-busy','true');
+ const u=new URL('/api/idx/search',location.origin);u.searchParams.set('mode',mode);u.searchParams.set('page',page);u.searchParams.set('limit',PAGE_SIZE);u.searchParams.set('sort',$('idx-sort').value);
  const city=$('idx-search').value.trim();if(city)u.searchParams.set('city',city);for(const [k,v] of Object.entries(state))if(v!=='')u.searchParams.set(k,v);
  try{
  const res=await fetch(u,{signal:controller.signal,headers:{Accept:'application/json'},cache:'no-store'});if(!res.ok){const err=await res.json().catch(()=>({}));const code=typeof err.code==='string'&&/^[A-Z0-9_]{1,64}$/.test(err.code)?' · '+err.code:'';throw Error('Live IDX request failed (HTTP '+res.status+')'+code);}
  const d=await res.json();if(d.source!=='Miami REALTORS IDX via Bridge'||d.mode!==mode||!Array.isArray(d.listings))throw Error('Unexpected IDX response.');
  if(ticket!==seq)return;
- cards.replaceChildren(...d.listings.map(card));count.textContent=d.listings.length+' MLS listings on this page';pageLabel.textContent='Page '+page;prev.disabled=page<=1;next.disabled=!d.hasMore||page>=500;
+ if(d.page!==page||d.limit!==PAGE_SIZE||!Number.isSafeInteger(d.maxPage)||d.maxPage<1)throw Error('Unexpected IDX pagination response.');
+ cards.replaceChildren(...d.listings.map(card));
+ const known=Number.isSafeInteger(d.total)&&d.total>=0;
+ const start=(page-1)*d.limit+1,end=Math.min(page*d.limit,known?d.total:page*d.limit);
+ count.textContent=(known?fmt(d.total)+' MLS results':'MLS results')+' · '+fmt(d.listings.length)+' shown'+(known&&d.total>0&&start<=end?' · Results '+fmt(start)+'–'+fmt(end):'');
+ renderPager(d);if(scroll)count.scrollIntoView({block:'center',behavior:'auto'});
  message.textContent=d.listings.length?'':'No matching displayable listings. Adjust filters or try another page.';
  shell.querySelector('.idx-top p').textContent='South Florida · Miami REALTORS IDX · Live preview';
  const footer=document.querySelector('.footer-review');if(footer)footer.textContent='Live IDX test preview — final MLS disclosure pending.';
  const notice=document.querySelector('.notice');if(notice)notice.textContent='Live IDX test preview · No inquiry submission';
- }catch(e){if(ticket!==seq)return;count.textContent='Live IDX unavailable';message.textContent=e.name==='AbortError'?'Request cancelled.':e.message;prev.disabled=page<=1;}
+ }catch(e){if(ticket!==seq)return;count.textContent='Live IDX unavailable';message.textContent=e.name==='AbortError'?'Request cancelled.':e.message;pager.hidden=true;}
  finally{if(ticket===seq)shell.removeAttribute('aria-busy');}
 }
 function range(k){const wrap=el('div'),label=el('label','',labels[k]),row=el('div','idx-range');for(const suffix of ['Min','Max']){const i=el('input');i.type='number';i.min='0';i.step='any';i.placeholder=suffix;i.setAttribute('aria-label',labels[k]+' '+suffix);i.value=state[k+suffix]??'';i.dataset.key=k+suffix;row.append(i);}wrap.append(label,row);return wrap;}

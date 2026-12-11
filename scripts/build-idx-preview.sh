@@ -11,7 +11,7 @@ for f in buy.html rent.html commercial.html property-mls.html; do
   cp "$f" "$OUT/site/$f"
 done
 # Explicit dependencies for these four review pages, not an unrestricted assets copy.
-for f in site.css molina-design-system.css lead-forms.css lead-luxury.css property-catalog.css rent-catalog.css property-information.css project-information.css project-gallery.css property-mls.css campaign-landing.css site.js i18n.js listings.js catalog.js idx-catalog.js lead-forms.js property-mls.js project-gallery.js content-locales.json molina-group-original.svg map-demo.svg; do
+for f in site.css molina-design-system.css lead-forms.css lead-luxury.css property-catalog.css rent-catalog.css property-information.css project-information.css project-gallery.css property-mls.css campaign-landing.css site.js i18n.js listings.js catalog.js idx-catalog.js idx-pagination.mjs lead-forms.js property-mls.js project-gallery.js content-locales.json molina-group-original.svg map-demo.svg; do
   git ls-files --error-unmatch "assets/$f" >/dev/null
   cp "assets/$f" "$OUT/site/assets/$f"
 done
