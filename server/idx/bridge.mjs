@@ -25,8 +25,9 @@ const arr=v=>Array.isArray(v)?v.filter(x=>typeof x==='string'):[];
 export const MAP_LIMIT=200;
 export function query(params, legacy=false){
  const geo=['south','west','north','east'],viewport=geo.some(k=>params.has(k));
- validateKeys(params,new Set([...allowed,...geo]));
- if(viewport&&(!geo.every(k=>params.has(k))||params.has('page')||params.has('limit')||legacy))bad('BOUNDS_INVALID');
+ validateKeys(params,new Set([...allowed,...geo,'view']));
+ const list=params.get('view')==='list';if(params.has('view')&&(!list||!viewport||legacy))bad('BOUNDS_INVALID');
+ if(viewport&&(!geo.every(k=>params.has(k))||(!list&&(params.has('page')||params.has('limit')))||legacy))bad('BOUNDS_INVALID');
  const mode=readMode(params);
  const f=[...eligibility(),'PropertyType eq '+literal(MODES[mode])];
  let bounds=null;
@@ -48,7 +49,7 @@ export function query(params, legacy=false){
   const v=params.get(k);if(v!==null){if(!['true','false'].includes(v))bad('BOOLEAN_INVALID');f.push(field+' eq '+v);}
  }
  const int=(k,d,max)=>{const v=params.get(k);if(v===null)return d;if(!/^\d{1,6}$/.test(v)||+v<1||+v>max)bad(k==='page'?'PAGE_INVALID':'LIMIT_INVALID');return +v;};
- const limit=viewport?MAP_LIMIT:int('limit',legacy?12:24,48),maxPage=viewport?1:maxPageForLimit(limit),page=int('page',1,maxPage),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
+ const limit=viewport&&!list?MAP_LIMIT:int('limit',legacy?12:24,48),maxPage=viewport&&!list?1:maxPageForLimit(limit),page=int('page',1,maxPage),sort=params.get('sort')||'default';if(!own(SORT,sort))bad('SORT_INVALID');
  const u=new URL(BASE);u.searchParams.set('$filter',f.join(' and '));u.searchParams.set('$select',fields.join(','));u.searchParams.set('$orderby',SORT[sort]+',ListingKey asc');u.searchParams.set('$top',String(limit));u.searchParams.set('$skip',String((page-1)*limit));u.searchParams.set('$count','true');return {u,mode,page,limit,maxPage,bounds};
 }
 function eligibility(){return ["StandardStatus eq 'Active'","IDXParticipationYN eq true","InternetEntireListingDisplayYN eq true","InternetAddressDisplayYN eq true","(MIAMIRE_IsDeleted eq false or MIAMIRE_IsDeleted eq null)","(MIAMIRE_MLSOnlyYN eq false or MIAMIRE_MLSOnlyYN eq null)"];}

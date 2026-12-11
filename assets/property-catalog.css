@@ -76,3 +76,5 @@ html body .property-catalog[data-source="live"] .idx-layout.map-only .idx-map{wi
 /* List pagination stays below the cards; Map and Grid layout remain unchanged. */
 html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-page-buttons{gap:4px}
 html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-page-button{padding:8px 10px}
+
+html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) #idx-cards{scroll-margin-top:130px}

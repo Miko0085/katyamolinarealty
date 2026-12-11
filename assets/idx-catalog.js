@@ -17,19 +17,19 @@ $('idx-search').setAttribute('aria-label','City');
 $('idx-save').hidden=true;
 const layout=shell.querySelector('.idx-layout'),mapHost=shell.querySelector('.idx-map'),views=shell.querySelector('.catalog-views');
 mapHost.replaceChildren();mapHost.hidden=true;layout.classList.add('cards-only');
-let view='grid',mapController,mapPromise,mapRows=[],bounds=null,mapTimer;
+let view='grid',mapController,mapPromise,mapRows=[],bounds=null,mapTimer,mapCacheKey='',pageRows=[];
 const detailUrl=p=>{const u=new URL('property-mls.html',base);u.searchParams.set('id',p.id);return u.href;};
 function selectCard(id){for(const node of cards.children)node.classList.toggle('idx-map-selected',node.dataset.listingKey===id);if(view==='list'){const node=[...cards.children].find(n=>n.dataset.listingKey===id);node?.scrollIntoView({block:'nearest',behavior:'smooth'});}}
 async function syncMap(){
  if(view==='grid'){mapController?.setVisible(false);return;}
- try{if(!mapPromise)mapPromise=import(new URL('assets/idx-live-map.mjs',base).href).then(m=>m.createListingMap(mapHost,{base,price:money,link:detailUrl,select:selectCard,onViewport:next=>{if(view!=='map')return;bounds=next;clearTimeout(mapTimer);controller?.abort();++seq;mapTimer=setTimeout(()=>{if(view==='map')load();},500);}}));
- mapController=await mapPromise;await mapController.setVisible(view!=='grid',view==='list'?'page':'viewport');if(view==='list')mapController.setRows(mapRows,false,null,{fit:true});}
+ try{if(!mapPromise)mapPromise=import(new URL('assets/idx-live-map.mjs',base).href).then(m=>m.createListingMap(mapHost,{base,price:money,link:detailUrl,select:selectCard,onViewport:next=>{if(view==='grid')return;const changed=JSON.stringify(bounds)!==JSON.stringify(next);bounds=next;if(view==='list'){if(!changed&&mapCacheKey)return;page=1;mapCacheKey='';}clearTimeout(mapTimer);controller?.abort();++seq;mapTimer=setTimeout(()=>{if(view!=='grid')load();},500);}}));
+ mapController=await mapPromise;await mapController.setVisible(view!=='grid','viewport');}
  catch{mapHost.textContent='Interactive map unavailable. Please use Grid view.';}
 }
 views.querySelectorAll('button').forEach(b=>b.onclick=()=>{
- const old=view;view=b.dataset.view;if(old===view)return;clearTimeout(mapTimer);controller?.abort();++seq;pager.hidden=true;cards.replaceChildren();mapRows=[];mapController?.setRows([]);layout.classList.toggle('cards-only',view==='grid');layout.classList.toggle('map-only',view==='map');
+ const old=view;view=b.dataset.view;if(old===view)return;clearTimeout(mapTimer);controller?.abort();++seq;pager.hidden=true;cards.replaceChildren();mapRows=[];pageRows=[];mapCacheKey='';bounds=null;mapController?.setRows([]);layout.classList.toggle('cards-only',view==='grid');layout.classList.toggle('map-only',view==='map');
  mapHost.hidden=view==='grid';cards.classList.toggle('grid-mode',view==='grid');
- views.querySelectorAll('button').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});if(view==='grid'){syncMap();load();}else if(view==='list'){syncMap();load();}else syncMap();
+ views.querySelectorAll('button').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});if(view==='grid'){syncMap();load();}else syncMap();
 });
 const types={buy:['Condominium','Single Family Residence','Townhouse','Hotel/Motel','Mobile Home','Stock Cooperative'],rent:['Condominium','Single Family Residence','Apartment','Multi Family','Villa','Townhouse','Efficiency'],commercial:['Office','Retail','Industrial','Mixed Use','Flex Space','Special Purpose','Income/MultiFamily','Restaurant/Entertainment','Hotel/Motel','Commercial']};
 const lookup=['Office','Duplex','Apartment','Timeshare','Quadruplex','Income/MultiFamily','Triplex','Mobile Home','Restaurant/Entertainment','Multi Family','Residential','Single Family Residence','Lease','Industrial','Stock Cooperative','Special Purpose','Condominium','Efficiency','Retail','Agriculture','Commercial','Hotel/Motel','Flex Space','Dockominium','Mixed Use','Townhouse','Villa'];
@@ -65,20 +65,23 @@ function card(p){
  link.append(photo,info);a.append(link);if(Number.isFinite(p.lat)&&Number.isFinite(p.lng)){const b=el('button','idx-show-on-map','Show on map');b.type='button';b.onclick=()=>{mapController?.focus(p.id);};a.append(b);}return a;
 }
 async function load(scroll=false){
- clearTimeout(mapTimer);const geographic=view==='map';if(geographic&&!bounds)return;
- const ticket=++seq;controller?.abort();controller=new AbortController();pager.hidden=true;cards.replaceChildren();mapRows=[];mapController?.setRows([]);count.textContent='Loading listings…';message.textContent='';shell.setAttribute('aria-busy','true');
- const u=new URL('/api/idx/search',location.origin);u.searchParams.set('mode',mode);if(geographic){for(const [k,v] of Object.entries(bounds))u.searchParams.set(k,v);}else{u.searchParams.set('page',page);u.searchParams.set('limit',PAGE_SIZE);}u.searchParams.set('sort',$('idx-sort').value);
+ clearTimeout(mapTimer);const geographic=view==='map',split=view==='list';if((geographic||split)&&!bounds)return;
+ const ticket=++seq;controller?.abort();controller=new AbortController();pager.hidden=true;cards.replaceChildren();if(!split){mapRows=[];mapController?.setRows([]);}count.textContent='Loading listings…';message.textContent='';shell.setAttribute('aria-busy','true');
+ const u=new URL('/api/idx/search',location.origin);u.searchParams.set('mode',mode);if(geographic||split){for(const [k,v] of Object.entries(bounds))u.searchParams.set(k,v);}if(!geographic){u.searchParams.set('page',page);u.searchParams.set('limit',PAGE_SIZE);}if(split)u.searchParams.set('view','list');u.searchParams.set('sort',$('idx-sort').value);
  const city=$('idx-search').value.trim();if(city)u.searchParams.set('city',city);for(const [k,v] of Object.entries(state))if(v!=='')u.searchParams.set(k,v);
  try{
+ const markerUrl=new URL(u);for(const k of ['page','limit','view'])markerUrl.searchParams.delete(k);const markerKey=markerUrl.href;
+ const fetchMarkers=split&&mapCacheKey!==markerKey;const markerTask=fetchMarkers?fetch(markerUrl,{signal:controller.signal,headers:{Accept:'application/json'},cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('Map request failed');const d=await r.json();if(d.source!=='Miami REALTORS IDX via Bridge'||d.mode!==mode||d.viewport!==true||!Array.isArray(d.listings))throw Error('Unexpected map response');return d;}).catch(()=>null):Promise.resolve(null);
+ if(fetchMarkers){mapRows=[];mapController?.setRows([]);}
  const res=await fetch(u,{signal:controller.signal,headers:{Accept:'application/json'},cache:'no-store'});if(!res.ok){const err=await res.json().catch(()=>({}));const code=typeof err.code==='string'&&/^[A-Z0-9_]{1,64}$/.test(err.code)?' · '+err.code:'';throw Error('Live IDX request failed (HTTP '+res.status+')'+code);}
  const d=await res.json();if(d.source!=='Miami REALTORS IDX via Bridge'||d.mode!==mode||!Array.isArray(d.listings))throw Error('Unexpected IDX response.');
  if(ticket!==seq)return;
- if(geographic?d.viewport!==true:(d.viewport===true||d.page!==page||d.limit!==PAGE_SIZE||!Number.isSafeInteger(d.maxPage)||d.maxPage<1))throw Error('Unexpected IDX pagination response.');
- cards.replaceChildren(...d.listings.map(card));mapRows=d.listings;if(geographic)mapController?.setRows(mapRows,d.truncated,d.total);else if(view==='list')mapController?.setRows(mapRows,false,null,{fit:true});
+ if(geographic?d.viewport!==true:(d.viewport!==split||d.page!==page||d.limit!==PAGE_SIZE||!Number.isSafeInteger(d.maxPage)||d.maxPage<1))throw Error('Unexpected IDX pagination response.');
+ cards.replaceChildren(...d.listings.map(card));if(geographic){mapRows=d.listings;mapController?.setRows(mapRows,d.truncated,d.total);}if(split){pageRows=d.listings;const md=await markerTask;if(ticket!==seq)return;if(md){mapRows=md.listings;mapCacheKey=markerKey;mapController?.setRows([...new Map([...mapRows,...pageRows].map(p=>[p.id,p])).values()],md.truncated,md.total);}else if(fetchMarkers){mapCacheKey='';mapController?.setRows(pageRows,true,d.total);mapController?.setNotice('Map area request unavailable; showing current page only.');}else mapController?.setRows([...new Map([...mapRows,...pageRows].map(p=>[p.id,p])).values()],true,d.total);}
  const known=Number.isSafeInteger(d.total)&&d.total>=0;
  const start=(page-1)*d.limit+1,end=Math.min(page*d.limit,known?d.total:page*d.limit);
- if(geographic){count.textContent=(known?fmt(d.total)+' MLS results in map area':'MLS results in map area')+' · '+fmt(d.listings.length)+' shown';pager.hidden=true;}else{count.textContent=(known?fmt(d.total)+' MLS results':'MLS results')+' · '+fmt(d.listings.length)+' shown'+(known&&d.total>0&&start<=end?' · Results '+fmt(start)+'–'+fmt(end):'');
- renderPager(d);if(scroll)count.scrollIntoView({block:'center',behavior:'auto'});}
+ if(geographic){count.textContent=(known?fmt(d.total)+' MLS results in map area':'MLS results in map area')+' · '+fmt(d.listings.length)+' shown';pager.hidden=true;}else{count.textContent=(known?fmt(d.total)+' MLS results':'MLS results')+(split?' in map area':'')+' · '+fmt(d.listings.length)+' shown'+(known&&d.total>0&&start<=end?' · Results '+fmt(start)+'–'+fmt(end):'');
+ renderPager(d);if(scroll){if(split)cards.scrollIntoView({block:'start',behavior:'auto'});else count.scrollIntoView({block:'center',behavior:'auto'});}}
  message.textContent=geographic&&d.truncated?'More listings in this area. Zoom in or refine filters to see more.':d.listings.length?'':'No matching displayable listings. Adjust filters or area.';
  shell.querySelector('.idx-top p').textContent='South Florida · Miami REALTORS IDX · Live preview';
  const footer=document.querySelector('.footer-review');if(footer)footer.textContent='Live IDX test preview — final MLS disclosure pending.';
