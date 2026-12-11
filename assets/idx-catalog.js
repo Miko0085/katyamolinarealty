@@ -14,6 +14,7 @@ shell.dataset.source='live';
 shell.querySelector('.idx-top p').textContent='Miami REALTORS IDX · Live connection requested';
 $('idx-search').placeholder='City (exact name)';
 $('idx-search').setAttribute('aria-label','City');
+const initialCity=new URL(location.href).searchParams.get('city');if(initialCity&&initialCity.length<=80)$('idx-search').value=initialCity;
 $('idx-save').hidden=true;
 const layout=shell.querySelector('.idx-layout'),mapHost=shell.querySelector('.idx-map'),views=shell.querySelector('.catalog-views');
 mapHost.replaceChildren();mapHost.hidden=true;layout.classList.add('cards-only');

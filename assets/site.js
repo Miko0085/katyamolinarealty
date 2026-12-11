@@ -246,3 +246,6 @@ document.body.classList.add('has-photo-hero');const crumb=main.querySelector(':s
 
 /* Retired developments: suppress legacy discovery links until static cleanup is complete. */
 (()=>{const retired=new Set(["development-armani-casa.html","development-888-brickell.html","development-mercedes-benz-places.html","development-perigon.html","development-ceano.html"]);for(const a of document.querySelectorAll('a[href]')){try{const u=new URL(a.getAttribute('href'),location.href);if(u.origin!==location.origin||!retired.has(u.pathname.split('/').pop()))continue;const card=a.closest('article.card');(card||a).remove()}catch{}}})();
+
+// IDX-HUB-001: remove redundant Residential nav item; route Commercial to the live catalogue.
+(()=>{const base=new URL('../',document.currentScript.src);for(const menu of document.querySelectorAll('header .dropdown')){for(const a of menu.querySelectorAll('a[href]')){const href=a.getAttribute('href');if(/(?:^|\/)real-estate\.html#residential$/.test(href))a.remove();else if(/(?:^|\/)real-estate\.html#commercial$/.test(href)){const u=new URL('commercial.html',base);u.searchParams.set('idx','live');a.href=u.href;}}}})();
