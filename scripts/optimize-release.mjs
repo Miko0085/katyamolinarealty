@@ -51,9 +51,12 @@ export function optimizeHtml(html,page,pages,media,{production=true,variants=new
  html=html.replace(/<(?:img|source)\b[^>]*>/gi,tag=>{
   const url=attr(tag,'src')||attr(tag,'srcset'),m=media.get(url);
   if(!m||!Number.isInteger(m.width)||!Number.isInteger(m.height)||m.width<=0||m.height<=0)return tag;
-  // Do not change already defined dimensions or alter external/MLS images.
-  if(!attr(tag,'width')){tag=set(tag,'width',m.width);dimensions++;}
-  if(!attr(tag,'height')){tag=set(tag,'height',m.height);dimensions++;}
+  // Intrinsic dimensions can become CSS presentational hints and override the
+  // approved aspect-ratio when height is not explicitly reset. Keep baseline
+  // geometry unchanged. Only a template reviewed in browser may opt in.
+  if(/\sdata-perf-intrinsic=(["'])approved\1/i.test(tag)&&!attr(tag,'width')&&!attr(tag,'height')){
+   tag=set(tag,'width',m.width);tag=set(tag,'height',m.height);dimensions+=2;
+  }
   if(/^<img\b/i.test(tag)&&!attr(tag,'decoding'))tag=set(tag,'decoding','async');
   // Only homepage below-fold images; shared originals elsewhere stay untouched.
   if(/^<img\b/i.test(tag)&&/^(?:(?:es|ru)\/)?index\.html$/.test(page)&&attr(tag,'loading')==='lazy'&&!attr(tag,'srcset')&&variants.has(url)){
