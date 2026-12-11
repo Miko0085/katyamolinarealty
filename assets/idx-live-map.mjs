@@ -5,7 +5,7 @@ export function createListingMap(host,{base,price,link,select,onViewport}){
  const canvas=document.createElement('div');canvas.className='idx-live-map-canvas';canvas.setAttribute('aria-label','Interactive map of current MLS results');
  const note=document.createElement('p');note.className='idx-live-map-note';note.setAttribute('role','status');
  wrap.append(canvas,note);host.replaceChildren(wrap);
- let map,layer,init,rows=[],markers=new Map(),visible=false,truncated=false,total=null,suppress=false;
+ let map,layer,init,rows=[],markers=new Map(),visible=false,truncated=false,total=null,suppress=false,scope='viewport';
  const loadAssets=()=>new Promise((resolve,reject)=>{
   const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('assets/vendor/leaflet/leaflet.css',base).href;
   const script=document.createElement('script');script.src=new URL('assets/vendor/leaflet/leaflet.js',base).href;
@@ -26,7 +26,7 @@ export function createListingMap(host,{base,price,link,select,onViewport}){
   box.append(strong,title,a,credit);return box;
  }
  function notify(){
-  if(!map||!visible)return;const b=map.getBounds(),round=n=>Math.round(n*1e6)/1e6;
+  if(!map||!visible||scope!=='viewport')return;const b=map.getBounds(),round=n=>Math.round(n*1e6)/1e6;
   const bounds={south:round(Math.max(-85,b.getSouth())),west:round(Math.max(-180,b.getWest())),north:round(Math.min(85,b.getNorth())),east:round(Math.min(180,b.getEast()))};
   if(bounds.south<bounds.north&&bounds.west<bounds.east)onViewport(bounds);
  }
@@ -47,7 +47,7 @@ export function createListingMap(host,{base,price,link,select,onViewport}){
    }
    for(const item of group)markers.set(item.id,{marker,item,group});marker.addTo(layer);
   }
-  note.textContent=valid.length+' loaded listings mapped'+(Number.isSafeInteger(total)?' of '+total.toLocaleString('en-US')+' area matches':'')+'.'+(truncated?' Partial coverage — zoom in or refine filters.':'');
+  note.textContent=scope==='page'?valid.length+' of '+rows.length+' listings on this page mapped.':valid.length+' loaded listings mapped'+(Number.isSafeInteger(total)?' of '+total.toLocaleString('en-US')+' area matches':'')+'.'+(truncated?' Partial coverage — zoom in or refine filters.':'');
  }
- return {setRows(next,partial=false,count=null){rows=next;truncated=partial;total=count;paint();},async setVisible(value){visible=value;if(!value)return;try{if(!init)init=initialize();await init;if(!visible)return;suppress=true;map.invalidateSize({pan:false});suppress=false;paint();notify();}catch{note.textContent='Interactive map unavailable. Please use Grid view.';}},focus(id){const entry=markers.get(id);if(!visible||!entry)return;if(entry.group.length>1&&new Set(entry.group.map(p=>p.lat+','+p.lng)).size>1){map.setView([entry.item.lat,entry.item.lng],17);return;}entry.marker.openPopup();}};
+ return {setRows(next,partial=false,count=null,options={}){rows=next;truncated=partial;total=count;if(options.fit&&scope==='page'&&visible&&map){const valid=rows.filter(validCoordinates);if(valid.length){suppress=true;map.fitBounds(window.L.latLngBounds(valid.map(p=>[p.lat,p.lng])),{padding:[40,40],maxZoom:15,animate:false});suppress=false;}}paint();},async setVisible(value,mode='viewport'){visible=value;scope=mode;if(!value)return;try{if(!init)init=initialize();await init;if(!visible)return;suppress=true;map.invalidateSize({pan:false});suppress=false;paint();notify();}catch{note.textContent='Interactive map unavailable. Please use Grid view.';}},focus(id){const entry=markers.get(id);if(!visible||!entry)return;if(entry.group.length>1&&new Set(entry.group.map(p=>p.lat+','+p.lng)).size>1){map.setView([entry.item.lat,entry.item.lng],17);return;}entry.marker.openPopup();}};
 }

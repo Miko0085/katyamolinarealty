@@ -72,3 +72,7 @@ html body .property-catalog[data-source="live"] .idx-layout.map-only .idx-map{wi
 @media(max-width:520px){html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-card>a{display:flex}}
 
 .idx-map-cluster{display:grid;place-items:center;min-width:40px;height:40px;background:var(--violet,#4105f2);font-weight:600}
+
+/* List pagination stays below the cards; Map and Grid layout remain unchanged. */
+html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-page-buttons{gap:4px}
+html body .property-catalog[data-source="live"] .idx-layout:not(.cards-only):not(.map-only) .idx-page-button{padding:8px 10px}
