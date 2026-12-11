@@ -37,6 +37,7 @@ export function optimizeHtml(html,page,pages,media,{production=true}={}){
   }
   return head.replace(/<\/head>/i,extra+'</head>');
  });
+ }
  html=html.replace(/<(?:img|source)\b[^>]*>/gi,tag=>{
   const url=attr(tag,'src')||attr(tag,'srcset'),m=media.get(url);
   if(!m||!Number.isInteger(m.width)||!Number.isInteger(m.height)||m.width<=0||m.height<=0)return tag;
