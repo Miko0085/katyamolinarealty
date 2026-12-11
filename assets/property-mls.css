@@ -1,0 +1,8 @@
+/* Scoped MLS adaptations; developer templates remain untouched. */
+[data-template-id="TPL-MLS-DETAILS"] [hidden]{display:none!important}
+[data-template-id="TPL-MLS-DETAILS"] .hero-image{background:var(--ink,#383838)}
+[data-template-id="TPL-MLS-DETAILS"] .mls-feature-group{margin-bottom:var(--mol-space-24)}
+[data-template-id="TPL-MLS-DETAILS"] .pg-thumbs button{min-width:44px;min-height:44px;color:var(--ink);background:white}
+[data-template-id="TPL-MLS-DETAILS"] .pg-thumbs button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:-2px}
+[data-template-id="TPL-MLS-DETAILS"] .project-info-facts dd{overflow-wrap:anywhere}
+[data-template-id="TPL-MLS-DETAILS"] .project-info-section p{overflow-wrap:anywhere}

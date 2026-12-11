@@ -1,0 +1,3 @@
+# IDX-07 — Dynamic MLS property details
+
+Approved visual basis: TPL-05 (current Palma page), independent template ID TPL-MLS-DETAILS. Existing developer and demo property pages unchanged. Uses existing project-information and gallery styles and scripts, shared Luxury Portrait after successful fetch. Numeric gallery selectors avoid eager loading all thumbnail photos; maximum 40 images. Click-to-load map. No floor plans or similar listings fabricated: omitted until a verified source/related endpoint is implemented. No mock fallback on API failure. English only. Forms remain preview-only; listing context in DOM, no CRM or transmission. Live catalogue links use ListingKey. No deploy. Verify with a locally authorized API and browser; no live QA claimed.

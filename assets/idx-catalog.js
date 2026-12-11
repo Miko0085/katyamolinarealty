@@ -29,16 +29,14 @@ prev.onclick=()=>{if(page>1){page--;load();}};next.onclick=()=>{if(!next.disable
 const money=p=>Number.isFinite(p.price)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(p.price)+(mode==='rent'&&p.rentFrequency?' / '+p.rentFrequency:''):'Price unavailable';
 function card(p){
  const a=el('article','idx-card'),link=el('a'),photo=el('div','idx-photo'),info=el('div','idx-info');
- // Until IDX-07 lands, link to the existing enquiry instead of a fictional detail page.
- link.href='#final-enquiry';
+ const detail=new URL('property-mls.html',base);detail.searchParams.set('id',p.id);link.href=detail.href;
  if(p.img){try{const u=new URL(p.img);if(u.protocol==='https:'&&!u.username&&!u.password){const i=el('img');i.src=u.href;i.alt='Listing photograph';i.loading='lazy';i.referrerPolicy='no-referrer';i.onerror=()=>i.remove();photo.append(i);}}catch{}}
  photo.append(el('span','','Active · MLS'));
  info.append(el('div','idx-price',money(p)),el('h3','',p.title||'Property'),el('p','',[p.city,p.state,p.type].filter(Boolean).join(' · ')));
  const facts=[];if(mode!=='commercial'){if(Number.isFinite(p.beds))facts.push(p.beds+' beds');if(Number.isFinite(p.baths))facts.push(p.baths+' baths');}
  const area=mode==='commercial'?p.buildingArea:p.sqft,units=mode==='commercial'?p.buildingAreaUnits:p.areaUnits;if(Number.isFinite(area))facts.push(area.toLocaleString('en-US')+(units?' '+units:''));
  if(facts.length)info.append(el('p','',facts.join(' · ')));
- info.append(el('small','','MLS '+p.listingId+' · Listing courtesy of '+p.broker),el('p','','Request information ↗'));
- link.onclick=()=>{const f=document.querySelector('#final-enquiry [data-mol-lead-form]');if(f){f.dataset.listingKey=p.id;f.dataset.listingId=p.listingId;const m=f.querySelector('[data-lead-field="message"]');if(m)m.value='Interested in MLS '+p.listingId+' — '+p.title;}};
+ info.append(el('small','','MLS '+p.listingId+' · Listing courtesy of '+p.broker),el('p','','View property ↗'));
  link.append(photo,info);a.append(link);return a;
 }
 async function load(){
