@@ -1,0 +1,7 @@
+# IDX-10 — Cloudflare Access preview
+
+Existing molina-public Pages project. Preview only, branch idx-review. Verify in dashboard that idx-review is not the production branch. Restrict previews must be enabled and Access policy limited to approved users. Preview variables: BRIDGE_SERVER_TOKEN (Secret), IDX_PUBLIC_ENABLED=false, IDX_PREVIEW_ENABLED=true, CF_ACCESS_TEAM_DOMAIN (team.cloudflareaccess.com or https://team.cloudflareaccess.com), CF_ACCESS_AUD (application AUD). No separate password. No production variables or deployment changes.
+
+The worker uses jose@6.1.3 with remote Cloudflare JWKS to validate RS256 signature, issuer, application audience and required expiry. Invalid or missing JWT returns 403 and an allowlisted X-IDX-Access-Error category (also logged without credentials). Build installs the pinned dependency outside the public site directory. Preview host/config gates and no-store/noindex remain. No password. Live verification pending.
+
+Run from clean checkout: bash scripts/build-idx-preview.sh; npx --yes wrangler@4.171.0 login; bash scripts/build-idx-preview.sh --deploy molina-public/idx-review. Confirm deployment is Preview, use its returned HTTPS URL, verify unauthorized API is blocked, sign in through Access and open /buy?idx=live, /rent?idx=live, /commercial?idx=live. Details via cards. Only four review routes and navigation index; other routes not yet included. Actual deployment and live QA pending.

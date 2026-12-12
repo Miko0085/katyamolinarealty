@@ -1,0 +1,3 @@
+# IDX-MAP-003 — hybrid List + Map
+
+Grid remains global paginated search. Standalone Map remains viewport-only search. List uses two independent queries with identical bounds and filters: 24 paginated cards and up to 200 area marker records. Page changes reuse marker results for the same query, retain map center/zoom, and include current-page markers if outside the initial marker sample. Pan/zoom resets List to page one after 500ms. Abort superseded requests. The existing result-window limit remains. Marker coverage is explicitly partial when capped; no full-inventory aggregation. Browser QA pending.

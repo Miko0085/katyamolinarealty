@@ -1,0 +1,2 @@
+# IDX-DETAILS-002
+Preview only. Hero and existing section sequence unchanged. Overview H2 is About the property, MLS remarks remain on left, asking/rental price and contact/viewing/share actions on right (63/37). Missing description hides left copy. Mobile stacks below description. Contact buttons enabled only after existing preview form is initialized; set existing interest options. Share uses canonical public URL and native share/clipboard/manual fallback. No live submission or API changes. Browser QA pending.

@@ -1,0 +1,25 @@
+/* Scoped MLS adaptations; developer templates remain untouched. */
+[data-template-id="TPL-MLS-DETAILS"] [hidden]{display:none!important}
+[data-template-id="TPL-MLS-DETAILS"] .hero-image{background:var(--ink,#383838)}
+[data-template-id="TPL-MLS-DETAILS"] .project-info-facts dd{overflow-wrap:anywhere}
+[data-template-id="TPL-MLS-DETAILS"] .project-info-section p{overflow-wrap:anywhere}
+[data-template-id="TPL-MLS-DETAILS"] .mls-overview-price{font-size:var(--mol-h3-size,clamp(26px,3vw,48px));font-weight:500;line-height:1.2;color:var(--ink)}
+[data-template-id="TPL-MLS-DETAILS"] .pg-slide img{height:auto;aspect-ratio:16/9;object-fit:contain}
+
+/* IDX-DETAILS-002: only Overview changes; facts and gallery remain full width. */
+[data-template-id="TPL-MLS-DETAILS"] .mls-overview{display:grid;grid-template-columns:minmax(0,63fr) minmax(0,37fr);gap:clamp(24px,3vw,48px);align-items:start}
+[data-template-id="TPL-MLS-DETAILS"] .mls-overview-copy{min-width:0}
+[data-template-id="TPL-MLS-DETAILS"] .mls-no-description .mls-price-card{grid-column:2}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-card{min-width:0;background:#fff;border-radius:var(--mol-radius-card,8px);padding:clamp(24px,3vw,40px);display:grid;gap:22px;align-content:start}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-card h3{margin:0;font-size:clamp(20px,1.5vw,26px);font-weight:500;line-height:1.3}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-card p{margin:0}
+[data-template-id="TPL-MLS-DETAILS"] #mls-price-label{font-size:15px;color:#666;margin-bottom:6px}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-card .mls-overview-price{font-size:clamp(28px,2.4vw,40px);font-weight:500;line-height:1.2}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-actions{display:grid;gap:12px}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-actions .btn{width:100%;box-sizing:border-box;justify-content:center;text-align:center;display:flex;align-items:center;min-height:48px;margin:0}
+[data-template-id="TPL-MLS-DETAILS"] .mls-price-actions .mls-viewing{background:transparent;color:var(--violet,#4300ed);border:1px solid var(--violet,#4300ed)}
+[data-template-id="TPL-MLS-DETAILS"] .mls-share{display:inline-flex;align-items:center;gap:8px;justify-self:start;background:none;border:0;padding:4px 0;color:inherit;font:inherit;cursor:pointer}
+[data-template-id="TPL-MLS-DETAILS"] .mls-share:focus-visible{outline:2px solid var(--violet,#4300ed);outline-offset:4px}
+[data-template-id="TPL-MLS-DETAILS"] .mls-card-note,[data-template-id="TPL-MLS-DETAILS"] .mls-share-status{font-size:13px;color:#666}
+[data-template-id="TPL-MLS-DETAILS"] #mls-share-url{width:100%;box-sizing:border-box;font:inherit}
+@media(max-width:760px){[data-template-id="TPL-MLS-DETAILS"] .mls-overview{grid-template-columns:minmax(0,1fr);gap:24px}[data-template-id="TPL-MLS-DETAILS"] .mls-no-description .mls-price-card{grid-column:1}}

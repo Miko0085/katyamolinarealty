@@ -1,3 +1,12 @@
 .env.r2
 .r2-upload-reservations.json
 node_modules/
+
+# Cloudflare Pages local secrets
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Public-only static build
+dist/
