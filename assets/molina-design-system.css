@@ -10,12 +10,12 @@
 }
 @font-face {
   font-family: Aida;
-  src: local("Aida Light"), local("Aida-Light");
+  src: url("fonts/Aida-Light.otf") format("opentype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
-/* Aida remains the approved display face. No commercial font file is distributed. */
+/* Aida Light is the approved self-hosted display face (HTML-FONT-001). */
 :root {
   --violet: #4105F2;
   --red: #F20540;

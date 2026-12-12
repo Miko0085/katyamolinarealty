@@ -25,7 +25,7 @@ Overline and Caption uppercase; heading roles are distinct from semantic tags. U
 
 ## Fonts and languages
 
-Outfit is self-hosted from the official Google Fonts repository, under SIL OFL 1.1. Upstream font blob: 466d6245f9582df39bf73da91a8b3c938fd061cd. License blob: 723cd447edee83ed3bb07c3343f478d352aa7440. The unmodified variable TTF is used in this pilot; WordPress uses WOFF2. Aida Light remains the approved H1 typeface; only local installed Aida is referenced until a licensed webfont is supplied and public distribution rights are confirmed. No Aida binary is committed or converted. The existing guideline fallback is Helvetica Neue / Helvetica / Arial / sans-serif. Russian uses that fallback for both roles; Spanish is intended to use brand fonts. Actual browser font rendering and language coverage have not been independently verified in this pilot.
+Outfit is self-hosted from the official Google Fonts repository, under SIL OFL 1.1. Upstream font blob: 466d6245f9582df39bf73da91a8b3c938fd061cd. License blob: 723cd447edee83ed3bb07c3343f478d352aa7440. The unmodified variable TTF is used in this pilot; WordPress uses WOFF2. Aida Light remains the approved H1 typeface. HTML-FONT-001: the owner confirmed permission from the rights holder for public repository distribution and website use; the original OTF files are stored in `assets/fonts/`. The normal 300 face is self-hosted via `url("fonts/Aida-Light.otf") format("opentype")`. The supplied `Aida-LightItalic.otf` is retained unmodified and is not newly activated by this normal-face hotfix. No font conversion or typography token changes. The existing guideline fallback is Helvetica Neue / Helvetica / Arial / sans-serif. Russian uses that fallback for both roles; Spanish is intended to use brand fonts. Actual browser font rendering and language coverage have not been independently verified in this pilot.
 
 ## Palette / layout / shape
 
@@ -37,7 +37,7 @@ Hybrid agent profile; Information composition for separate Property Details and 
 
 ## Verification status
 
-This is a first implementation checkpoint, not a browser or visual acceptance report. Verify computed sizes, actual rendered fonts, overflow, responsive geometry, and EN/ES/RU before expanding to all routes. Font asset publication approval for Aida and any existing third-party photography rights remain separate launch gates.
+This is a first implementation checkpoint, not a browser or visual acceptance report. Verify computed sizes, actual rendered fonts, overflow, responsive geometry, and EN/ES/RU before expanding to all routes. Aida publication permission was confirmed by the owner for HTML-FONT-001; browser verification and any existing third-party photography rights remain separate launch gates.
 
 ### Full-bleed section rule (owner feedback 2026-12-04)
 Photo hero covers, full-width Quick Inquiry and CTA background bands extend to both viewport edges; no white side strips. In a shared gutter wrapper cancel the same responsive gutter with negative inline margins and auto width. Do not use 100vw (scrollbar overflow risk). Keep internal text, forms and controls inset by the shared gutter or a larger component-local readable measure. Ordinary content and cards retain their gutters. Header and footer bands remain full width.
